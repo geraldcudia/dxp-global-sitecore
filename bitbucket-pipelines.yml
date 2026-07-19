@@ -1,0 +1,22 @@
+image: atlassian/default-image:4
+
+pipelines:
+  branches:
+    '**':
+      - step:
+          name: Mirror to Azure DevOps
+          clone:
+            depth: full
+          script:
+            - git remote add azure https://${AZURE_DEVOPS_USER}:${AZURE_DEVOPS_PAT}@dev.azure.com/minorhotels-digital/Sitecore%20AI%20Implementation/_git/Sitecore%20AI%20Implementation
+            - git push azure --all
+            - git push azure --tags
+  tags:
+    '**':
+      - step:
+          name: Mirror tags to Azure DevOps
+          clone:
+            depth: full
+          script:
+            - git remote add azure https://${AZURE_DEVOPS_USER}:${AZURE_DEVOPS_PAT}@dev.azure.com/minorhotels-digital/Sitecore%20AI%20Implementation/_git/Sitecore%20AI%20Implementation
+            - git push azure --tags
