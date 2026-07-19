@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.DCA.Social",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "settingsSocial",
+        "path": "/sitecore/system/Settings/Feature/DCA/DCASocial",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "renderingsSocial",
+        "path": "/sitecore/layout/Renderings/Feature/DCA/DCASocial",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesSocial",
+        "path": "/sitecore/templates/Feature/DCA/DCASocial",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesSocial",
+        "path": "/sitecore/templates/Branches/Feature/DCA/DCASocial",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsSocial",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/DCA/DCASocial",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "layoutsSocial",
+        "path": "/sitecore/layout/Layouts/Feature/DCA/DCASocial",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

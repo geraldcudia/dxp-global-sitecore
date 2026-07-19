@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Navigation",
+  "items": {
+    "includes": [
+      {
+        "name": "templatesNavigation",
+        "path": "/sitecore/templates/Foundation/DCA/DCANavigation",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

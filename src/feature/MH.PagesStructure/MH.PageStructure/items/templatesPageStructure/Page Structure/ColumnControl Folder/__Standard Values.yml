@@ -1,0 +1,36 @@
+﻿---
+ID: "a4460fbe-4f08-4d96-9841-6c442bf2485d"
+Parent: "1e03c78b-30db-46ac-9488-ecc9c15b78a0"
+Template: "1e03c78b-30db-46ac-9488-ecc9c15b78a0"
+Path: /sitecore/templates/Feature/MH/Page Structure/ColumnControl Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {86177C1E-6A26-44E9-8BCA-ECD6C139889D}
+    {1E03C78B-30DB-46AC-9488-ECC9C15B78A0}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "17575319-1d6c-42a7-a715-aa56ee4e419c"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20120621T071508Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "907e494b-4c2b-41d5-b592-3ac47d42b408"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T041819Z

@@ -1,0 +1,300 @@
+{
+  "summary": {
+    "fields": {
+      "hero": {
+        "hotelName": { "value": "Anantara Koh Yao Yai Resort & Villas" },
+        "photoLibraryLabel": { "value": "View photo gallery" },
+        "view360Label": { "value": "360 degree view" },
+        "shareLabel": { "value": "Share this hotel" }
+      },
+      "location": {
+        "addressLabel": {
+          "value": "88, 8, Koh Yao Yai, Ko Yao District, Phang Nga 82160, Thailand"
+        }
+      },
+      "rating": {
+        "value": { "value": "4.8/5" },
+        "reviewsCount": { "value": "248" },
+        "reviewsLabel": { "value": "reviews" }
+      },
+      "description": {
+        "value": "Perched on the pristine shores of Koh Yao Yai — one of Thailand's last unspoiled islands — this all-villa sanctuary offers an intimate escape into nature. Surrounded by emerald limestone cliffs, turquoise waters, and lush jungle."
+      },
+      "readMoreLabel": { "value": "READ MORE" },
+      "readLessLabel": { "value": "READ LESS" },
+      "allAmenitiesLabel": { "value": "ALL AMENITIES" },
+      "modalTitle": { "value": "All Amenities" },
+      "amenitiesYoullEnjoyTitleLabel": { "value": "AMENITIES YOU'LL ENJOY" },
+      "moreAmenitiesTitleLabel": { "value": "MORE AMENITIES" },
+      "closeLabel": { "value": "Close" },
+      "featuresTitleLabel": { "value": "FEATURES" },
+      "policiesTitleLabel": { "value": "POLICIES" },
+      "checkInLabel": { "value": "Check-in" },
+      "checkOutLabel": { "value": "Check-out" }
+    },
+    "heroImages": [
+      {
+        "src": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1440&q=80",
+        "alt": { "value": "Anantara Koh Yao Yai Resort & Villas exterior" }
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1440&q=80",
+        "alt": { "value": "Resort pool overlooking the ocean" }
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1440&q=80",
+        "alt": { "value": "Villa interior with sea view" }
+      }
+    ],
+    "hotelStarRating": 5,
+    "layout": "horizontal",
+    "amenities": [
+      { "icon": "beach", "label": { "value": "Beachfront" } },
+      { "icon": "pool", "label": { "value": "Water sports centre" } },
+      { "icon": "pool", "label": { "value": "Private pool" } },
+      { "icon": "parking", "label": { "value": "Private beach" } },
+      { "icon": "wifi", "label": { "value": "Free WiFi" } },
+      { "icon": "restaurant", "label": { "value": "On-site Restaurant" } },
+      { "icon": "spa", "label": { "value": "Spa" } }
+    ],
+    "moreAmenities": [
+      { "icon": "gym", "label": { "value": "Fitness Center" } },
+      { "icon": "concierge", "label": { "value": "Concierge" } },
+      { "icon": "laundry", "label": { "value": "Laundry" } },
+      { "icon": "meeting-room", "label": { "value": "Meeting Room" } },
+      { "icon": "room-service", "label": { "value": "Room Service" } }
+    ],
+    "features": [
+      {
+        "label": {
+          "value": "148 suites, including beachfront pool villas & sea-view penthouses with villa hosts"
+        }
+      },
+      {
+        "label": {
+          "value": "Winner of the TripAdvisor Travelers' Choice Award 2025"
+        }
+      },
+      {
+        "label": {
+          "value": "Named as one of TIME World's Greatest Places 2025"
+        }
+      }
+    ],
+    "policies": {
+      "checkInTime": { "value": "03:00 PM" },
+      "checkOutTime": { "value": "12:00 PM" }
+    }
+  },
+  "filterConfig": {
+    "priceRangeLimit": { "min": 5000, "max": 50000, "currency": "THB" },
+    "roomTypeOptions": [
+      { "id": "deluxe", "label": "Deluxe" },
+      { "id": "superior", "label": "Superior" },
+      { "id": "suite", "label": "Suite" },
+      { "id": "villa", "label": "Villa" },
+      { "id": "pool-villa", "label": "Pool Villa" }
+    ],
+    "roomAmenityOptions": [
+      { "id": "desk", "label": "Desk", "iconName": "desk" },
+      { "id": "alarm", "label": "Alarm clock", "iconName": "alarm" },
+      { "id": "iron", "label": "Iron and ironing board", "iconName": "iron" },
+      { "id": "speaker", "label": "Bluetooth speaker", "iconName": "speaker" }
+    ]
+  },
+  "rooms": [
+    {
+      "roomId": "room-1",
+      "roomName": "Deluxe Pool Villa",
+      "images": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+      ],
+      "highlights": [
+        { "icon": "king-bed", "label": "King bed" },
+        { "icon": "guests", "label": "Max 2 guests" },
+        { "icon": "room-size", "label": "85 m\u00B2" }
+      ],
+      "facilities": [
+        "Kitchenette",
+        "Walk-in wardrobe",
+        "Indoor and outdoor showers"
+      ],
+      "badge": "Only 3 rooms left",
+      "price": 36120,
+      "currency": "THB",
+      "duration": "for 3 nights",
+      "brandId": "anantara",
+      "roomDetail": {
+        "roomName": "Deluxe Pool Villa",
+        "description": "Wake up to beautiful river views in this spacious room designed for comfort and relaxation.",
+        "images": [
+          "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80"
+        ],
+        "highlights": [
+          { "icon": "king-bed", "label": "King bed" },
+          { "icon": "guests", "label": "Max 2 guests" },
+          { "icon": "room-size", "label": "85 m\u00B2" }
+        ],
+        "amenityGroups": [
+          {
+            "label": "Highlights",
+            "items": [
+              { "icon": "kitchenette", "label": "Kitchenette" },
+              { "icon": "wifi", "label": "Complimentary WiFi" },
+              { "icon": "wardrobe", "label": "Walk-in wardrobe" },
+              { "icon": "private-pool", "label": "Private pool" },
+              { "icon": "shower", "label": "Indoor & outdoor showers" }
+            ]
+          },
+          {
+            "label": "Amenities & Services",
+            "items": [
+              { "icon": "sofa", "label": "Sofa & Chair" },
+              { "icon": "safe-box", "label": "Safe, in room" },
+              { "icon": "desk", "label": "Desk, writing/work" }
+            ]
+          }
+        ],
+        "modalTitle": "Room Details"
+      },
+      "rates": [
+        {
+          "rateName": "Rate name A",
+          "description": "Description",
+          "cancellationLabel": "Non-refundable",
+          "breakfastAddonPrice": 500,
+          "breakfastAddonCurrency": "THB",
+          "breakfastAddonLabel": "Add breakfast",
+          "earnPointsLabel": "Earn D$375",
+          "originalPrice": 39500,
+          "currentPrice": 37500,
+          "currency": "THB",
+          "duration": "for 3 nights",
+          "selectLabel": "Select"
+        },
+        {
+          "rateName": "Rate name B",
+          "description": "Description",
+          "cancellationLabel": "Free cancellation",
+          "breakfastAddonPrice": 500,
+          "breakfastAddonCurrency": "THB",
+          "breakfastAddonLabel": "Add breakfast",
+          "earnPointsLabel": "Earn D$375",
+          "originalPrice": 39500,
+          "currentPrice": 37500,
+          "currency": "THB",
+          "duration": "for 3 nights",
+          "selectLabel": "Select"
+        },
+        {
+          "rateName": "Rate name C",
+          "description": "Description",
+          "cancellationLabel": "Free cancellation",
+          "breakfastAddonPrice": 500,
+          "breakfastAddonCurrency": "THB",
+          "breakfastAddonLabel": "Add breakfast",
+          "earnPointsLabel": "Earn D$375",
+          "originalPrice": 39500,
+          "currentPrice": 37500,
+          "currency": "THB",
+          "duration": "for 3 nights",
+          "selectLabel": "Select"
+        }
+      ]
+    },
+    {
+      "roomId": "room-2",
+      "roomName": "Ocean View Suite",
+      "images": [
+        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80"
+      ],
+      "highlights": [
+        { "icon": "king-bed", "label": "King bed" },
+        { "icon": "guests", "label": "Max 3 guests" },
+        { "icon": "room-size", "label": "120 m\u00B2" }
+      ],
+      "facilities": ["Ocean view", "Balcony", "Butler service"],
+      "price": 45000,
+      "currency": "THB",
+      "duration": "for 3 nights",
+      "brandId": "anantara",
+      "roomDetail": {
+        "roomName": "Ocean View Suite",
+        "description": "A premium suite offering panoramic ocean views with a private balcony and butler service.",
+        "images": [
+          "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+        ],
+        "highlights": [
+          { "icon": "king-bed", "label": "King bed" },
+          { "icon": "guests", "label": "Max 3 guests" },
+          { "icon": "room-size", "label": "120 m\u00B2" }
+        ],
+        "amenityGroups": [
+          {
+            "label": "Highlights",
+            "items": [
+              { "icon": "balcony", "label": "Private balcony" },
+              { "icon": "wifi", "label": "Complimentary WiFi" },
+              { "icon": "ocean-view", "label": "Ocean view" }
+            ]
+          },
+          {
+            "label": "Amenities & Services",
+            "items": [
+              { "icon": "sofa", "label": "Sofa & Chair" },
+              { "icon": "safe-box", "label": "Safe, in room" },
+              { "icon": "desk", "label": "Desk, writing/work" }
+            ]
+          }
+        ],
+        "modalTitle": "Room Details"
+      },
+      "rates": [
+        {
+          "rateName": "Best Flexible Rate",
+          "description": "Includes breakfast for 2 guests",
+          "cancellationLabel": "Free cancellation",
+          "breakfastAddonPrice": 500,
+          "breakfastAddonCurrency": "THB",
+          "breakfastAddonLabel": "Add breakfast",
+          "earnPointsLabel": "Earn D$450",
+          "currentPrice": 45000,
+          "currency": "THB",
+          "duration": "for 3 nights",
+          "selectLabel": "Select"
+        }
+      ]
+    }
+  ],
+  "roomLabels": {
+    "viewDetailsLabel": "View room details",
+    "showAllRatesLabel": "Show all rates",
+    "fromLabel": "From"
+  },
+  "filterLabels": {
+    "filtersLabel": "Filters",
+    "modalTitleLabel": "Filters",
+    "priceRangeLabel": "Price range",
+    "minPriceLabel": "Min",
+    "maxPriceLabel": "Max",
+    "roomTypeSectionLabel": "Room type",
+    "roomAmenitiesSectionLabel": "Room amenities",
+    "clearAllLabel": "Clear all",
+    "applyLabel": "Apply"
+  },
+  "rateLabels": {
+    "memberTierPrefix": "You are enjoying ",
+    "memberTierSuffix": " rate",
+    "benefit1Label": "Direct booking earn up to 200 credits",
+    "benefit2Label": "Best flexible rate guarantee",
+    "closeAriaLabel": "Close rate details"
+  },
+  "detailLabels": {
+    "modalTitle": "Room Details",
+    "closeButtonAriaLabel": "Close room details"
+  },
+  "emptyStateLabel": "No rooms available"
+}

@@ -1,0 +1,35 @@
+﻿---
+ID: "32914d9a-4832-4143-bbe0-390e79f3f3d3"
+Parent: "11612866-eec3-4be6-a4ef-3971566adba6"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/DCA/DCANavigation/Available Headless DCANavigation Renderings/$name
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {B8BC79DA-DFD5-4F98-912A-B7BC40C120F5}
+    {DC99D02C-C450-4322-9907-64827E365260}
+    {65F6B88C-D802-4B55-B069-8D99E7BF982A}
+    {D080CBF8-D7CC-4E3E-90A4-0281FCBA05D5}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171113T104335Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c2c03025-a25e-469a-a1f8-6168f19dc2a9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ridelemios@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240916T021536Z

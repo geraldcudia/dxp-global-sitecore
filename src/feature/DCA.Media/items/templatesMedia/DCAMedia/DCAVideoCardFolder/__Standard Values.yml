@@ -1,0 +1,33 @@
+﻿---
+ID: "18909229-5861-4294-bfe4-320652d7e2ab"
+Parent: "b3c490e3-5bd2-4db3-a878-2991038319ac"
+Template: "b3c490e3-5bd2-4db3-a878-2991038319ac"
+Path: /sitecore/templates/Feature/DCA/DCAMedia/DCAVideoCardFolder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {EBC1ED41-CFAD-4756-909F-463C53A358D9}
+    {B3C490E3-5BD2-4DB3-A878-2991038319AC}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20120621T071605Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ee3ce23b-228c-487e-843f-9dba78d35adc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mejolly@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240410T000245Z

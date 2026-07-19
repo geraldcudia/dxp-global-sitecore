@@ -1,0 +1,33 @@
+﻿---
+ID: "c2232441-b1ef-493f-8a04-91cd9a0c3c37"
+Parent: "59a0394f-69ee-4f55-a56c-cd189c845128"
+Template: "59a0394f-69ee-4f55-a56c-cd189c845128"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211012T120926Z
+    - ID: "2848daf3-6115-4019-8e9a-4cc5c961718a"
+      Hint: Variant
+      Value: "badge-price-overlay"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JssImport
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9c59bbdc-8dae-48e5-8283-bccd78a641b6"
+    - ID: "b3fbf7c3-a41b-4aaf-8ae9-108c73808324"
+      Hint: AutoplayInterval
+      Value: 4000
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T084534Z

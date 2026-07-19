@@ -1,0 +1,44 @@
+﻿---
+ID: "3b71522c-5ce6-43be-b32e-fbc4d7ee6d9c"
+Parent: "452660e0-6a00-49ad-ae86-1e365034c98d"
+Template: "452660e0-6a00-49ad-ae86-1e365034c98d"
+Path: "/sitecore/templates/Project/mh-base/Landing Page/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {147451BA-3F34-44B2-8F52-C3CB8CCC2BD2}
+    {C14B6289-8AC2-439C-9E5B-40DE9F820C3F}
+    {5FDA836E-1C67-4995-B1CE-21F8F004FD1D}
+    {F606CBC2-02D8-4A68-BB5B-A26F8E945C46}
+    {C80DA1EA-49FD-4EF9-9F8B-B052D3DB9AFE}
+    {1C6E08A1-239D-48FD-A7E8-1C84664BD355}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "11125981-b42d-485f-bff2-2d74a06b309c"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T031329Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "44d2bfdc-1959-42b2-8d10-1f30c87a9163"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T015338Z

@@ -1,0 +1,52 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "ignoreDeprecations": "5.0",
+    "paths": {
+      "@mhadm/core": ["src/mh-web-core/index.ts"],
+      "@mhadm/core/globals.css": ["src/mh-web-core/globals.css"],
+      "@mhadm/core/server": ["src/mh-web-core/server.ts"],
+      "@mhadm/ui-kit": ["src/mh-web-core/ui-kit/src/index.ts"],
+      "@mhadm/ui-kit/*": ["src/mh-web-core/ui-kit/src/*"],
+      "@mhadm/ui-kit/api": ["src/mh-web-core/ui-kit/src/api/index.ts"],
+      "@mhadm/ui-kit/api/*": ["src/mh-web-core/ui-kit/src/api/*"],
+      "@mhadm/sdk-next": ["src/mh-web-core/sdk-next/src/index.ts"],
+      "@mhadm/sdk-next/client": ["src/mh-web-core/sdk-next/src/client.ts"],
+      "@mhadm/utility": ["src/mh-web-core/utility/src/index.ts"],
+      "components/*": ["src/components/*"],
+      "lib/*": ["src/lib/*"],
+      "temp/*": ["src/temp/*"],
+      "assets/*": ["src/assets/*"],
+      ".sitecore/*": [".sitecore/*"],
+      "enumerations/*": ["src/enumerations/*"],
+      "next/*": ["node_modules/next/*"]
+    },
+    "target": "ES2017",
+    "types": ["node"],
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "strictFunctionTypes": false,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": [
+    "node_modules",
+    "src/mh-web-core/**/*.stories.tsx",
+    "src/mh-web-core/**/*.stories.ts"
+  ]
+}

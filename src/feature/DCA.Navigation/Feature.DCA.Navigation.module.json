@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.DCA.Navigation",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+          "name": "settingsNavigation",
+          "path": "/sitecore/system/Settings/Feature/DCA/DCANavigation",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "renderingsNavigation",
+          "path": "/sitecore/layout/Renderings/Feature/DCA/DCANavigation",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "templatesNavigation",
+          "path": "/sitecore/templates/Feature/DCA/DCANavigation",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "branchesNavigation",
+          "path": "/sitecore/templates/Branches/Feature/DCA/DCANavigation",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "placeholderSettingsNavigation",
+          "path": "/sitecore/layout/Placeholder Settings/Feature/DCA/DCANavigation",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "layoutsNavigation",
+          "path": "/sitecore/layout/Layouts/Feature/DCA/DCANavigation",
+          "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

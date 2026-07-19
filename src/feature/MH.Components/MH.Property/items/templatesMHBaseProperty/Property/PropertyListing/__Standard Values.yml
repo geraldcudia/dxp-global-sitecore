@@ -1,0 +1,191 @@
+﻿---
+ID: "3a96e386-46fe-4cd7-b7e2-5f1d0ece2162"
+Parent: "0630ea78-a7c3-466c-b1cc-00348fa4ec90"
+Template: "0630ea78-a7c3-466c-b1cc-00348fa4ec90"
+Path: /sitecore/templates/Feature/MH/Property/PropertyListing/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "074a55a9-c67b-434a-a5c9-9d2d60b71d81"
+      Hint: ShowMinorDiscoveryMember
+      Value: 1
+    - ID: "0f04c6da-d232-4561-b1fc-a2ce43387239"
+      Hint: ShowRefund
+      Value: 1
+    - ID: "14bea513-7b91-484b-909c-fe93e1be90d9"
+      Hint: SortByLabel
+      Value: SORT BY
+    - ID: "16bd82f9-10ee-40ac-bb5b-ee12d477fb46"
+      Hint: ShowBedType
+      Value: 1
+    - ID: "2160b6ad-90c5-4b74-99f6-52ccc1e1fccd"
+      Hint: RoomType
+      Value: |
+        {A93CD829-EA7A-444C-AEF7-BF69E9FDCECA}
+        {12F22349-7707-4CC2-A11E-30BABA01DDD4}
+        {5B58A5EE-D673-41F4-A6B4-429E96A2B77D}
+    - ID: "237c5dd7-1ca0-47f3-91dd-da2b7c47db68"
+      Hint: PropertyDetailUrl
+      Value: |
+        <link text="Property Detail Page" anchor="" linktype="internal" class="" title="" target="_blank" querystring="propertyId" id="{EA4DA943-B891-439D-BE34-262D06B5EB69}" />
+    - ID: "23f9478c-25b3-4250-8c53-05ec4b0c5df1"
+      Hint: BedType
+      Value: |
+        {656C3430-6AA7-479F-A883-41F85000AB67}
+        {1E4229A0-49C8-41CE-9E90-0324695E6A9C}
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T081526Z
+    - ID: "2654806b-6d98-4c7f-b2a0-796e5c3f72f2"
+      Hint: ChildrenLabel
+      Value: Child(ren)
+    - ID: "2eca1477-b851-443e-afb1-9e192a053464"
+      Hint: InfantHelpText
+      Value: UNDER 3
+    - ID: "3690a711-5dc4-4b45-9bdd-9b82d47c25d8"
+      Hint: MapViewLabel
+      Value: Map
+    - ID: "3c0aecef-0fe6-4e2d-8028-22e5ae1c263a"
+      Hint: RateType
+      Value: |
+        {E0EF34A0-ABA2-457F-A79B-85E60852F538}
+        {F7ED19DE-C835-41B0-9DF1-77DE18A73459}
+        {B877D6CB-0043-4678-8C14-AABD68A3AD0B}
+        {ED46EEFB-8808-43CD-808A-1F2581FA3959}
+    - ID: "3cee7e27-eb6a-44b0-a052-96b0e2499095"
+      Hint: ViewPropertyPageLabel
+      Value: View Property Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5450676f-b747-4f25-afae-fa6c6dbc6970"
+      Hint: PaymentTerm
+      Value: |
+        {ECDDA510-99FE-4BCC-A3FA-FC4A8A13666A}
+        {71EDDFA9-D22F-48D5-BE9E-61BACAC780D1}
+    - ID: "5478f9b0-8cd7-4ea7-9772-aeb1f0b61bd1"
+      Hint: ShowRateType
+      Value: 1
+    - ID: "54c981f5-b622-40f5-ad7e-f18414d46244"
+      Hint: TaxesFeesLabel
+      Value: Taxes and fees included.
+    - ID: "55109d12-9813-4def-98f7-df2bd0865e17"
+      Hint: ShowBrand
+      Value: 1
+    - ID: "5b53f380-4d1a-4d57-ba19-85c51e0e7dbb"
+      Hint: InfantLabel
+      Value: Infant(s)
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "6465a778-3817-4189-a618-aa4b0193d076"
+      Hint: FilterButtonLabel
+      Value: FILTERS
+    - ID: "6cbcba81-7cda-4ec9-96f9-a36ae343ff6e"
+      Hint: PropertyExperienceActivitiesTabLabel
+      Value: Experience & Activities
+    - ID: "6e29976b-24d7-45cb-a8f2-f35048b1f2e7"
+      Hint: MinorDiscoveryMember
+      Value: |
+        {468F3388-63BF-4642-B393-21487D5F7B53}
+        {F5D1BA4B-96D8-4874-AD13-5CFF78631991}
+    - ID: "7144e6e8-78c0-4d35-9826-ebb6f5e88bda"
+      Hint: DestinationLabel
+      Value: Destinations
+    - ID: "749a6f61-377d-4c42-8804-0bd6543c4947"
+      Hint: RatesFromLabel
+      Value: Rates from
+    - ID: "79be014b-b087-4d84-b86e-ad656e40aad9"
+      Hint: PropertyOverviewTabLabel
+      Value: Overview
+    - ID: "7c13e961-fbdb-4e38-b904-6d182939ac8a"
+      Hint: ShowPaymentTerm
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b55f1d87-bbb6-4df0-aaab-0bbd6741a0dc"
+    - ID: "8cdc98a7-467f-493a-bc73-182e75bdb9dd"
+      Hint: ExplorePropertyLabel
+      Value: EXPLORE PROPERTY
+    - ID: "96e01c89-1cb5-4755-80d8-932f3ead9b70"
+      Hint: DatesLabel
+      Value: Dates
+    - ID: "a1a6ec83-04c4-4a21-8334-a15c675454f0"
+      Hint: RoomsLabel
+      Value: Rooms
+    - ID: "af80c51c-3a20-4356-b270-ce8328471058"
+      Hint: PropertiesLabel
+      Value: Properties
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c9159936-7be9-41b0-b0a8-c03490973852"
+      Hint: ListViewLabel
+      Value: List
+    - ID: "c9bce188-b9c0-482d-bec2-c6ab66054982"
+      Hint: PerNightLabel
+      Value: / night
+    - ID: "cb08d7d1-6510-4fe3-b60b-7128beddef4b"
+      Hint: RoomLabel
+      Value: Room
+    - ID: "d6d566ad-b6e5-4982-a5cc-5ecaa8173302"
+      Hint: ShowRoomType
+      Value: 1
+    - ID: "d8f8841b-0b28-4ebc-b1e0-a969d922a78f"
+      Hint: ViewRoomRatesLabel
+      Value: View Room Rates
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260714T082228Z
+    - ID: "dc01c384-22c2-4d40-876e-28e0859b204a"
+      Hint: PromoCodeLink
+      Value: |
+        <link text="HAVE A PROMO CODE?" linktype="external" url="http://www.promocode.com" anchor="" target="" />
+    - ID: "dd7950e4-41c8-4a5d-abbf-59a73f25edfe"
+      Hint: ViewRoomRateLabel
+      Value: VIEW ROOM RATE
+    - ID: "e233c08b-2d7d-40c6-bcc4-6d75fa1d324b"
+      Hint: TotalLabel
+      Value: "Total for {0} nights:"
+    - ID: "e8f3d555-5d49-4384-9da1-19e34344d828"
+      Hint: ChildrenHelpText
+      Value: "AGES 3-12"
+    - ID: "ea4b4557-e3d1-4155-80ce-152e262696fc"
+      Hint: AdultLabel
+      Value: Adult(s)
+    - ID: "eb574f94-1896-4a3b-8b86-5fc525c618ea"
+      Hint: SearchPanelButtonLabel
+      Value: UPDATE
+    - ID: "efbe4918-e4bd-42fe-a8c8-3907ffc225be"
+      Hint: PropertyAmenitiesTabLabel
+      Value: Amenities
+    - ID: "f35c5b8c-1771-4f3f-a32e-8dcec4bbee05"
+      Hint: Brand
+      Value: |
+        {DBB5790A-A094-4774-AE55-6778148394DF}
+        {C81D9558-A025-4DC5-B8DB-83FC242E6D6A}
+        {F3D4143D-752B-4564-B19C-6556B5B63248}
+        {995E27D0-4E5A-4934-BA56-5287A102A86D}
+        {FD1D680E-0BF3-4D13-96A9-033CBD64C01A}
+        {F75364AA-AC3E-4319-8639-061F94B5AFD6}
+    - ID: "f4941941-2bca-49db-9b48-4b363bfb292f"
+      Hint: PropertyAccommodationTabLabel
+      Value: Accommodation
+    - ID: "fd551159-f07e-445b-8988-ff48cf09b470"
+      Hint: Refund
+      Value: |
+        {9CC364B9-9BFF-4A7B-BE0A-57D78227C56B}
+        {0D45C095-7DAB-42FC-83DB-BC3DF300930F}
+    - ID: "fee38fd9-f192-43ad-aced-bd82fcf27c6d"
+      Hint: SortValues
+      Value: |
+        {742A5C08-B7EB-4133-85A3-A13CB3744346}
+        {A343BF89-5EF7-48F5-9352-90A0381850D7}
+        {13B27F09-740F-420F-A37B-04250D0A1E07}
+        {16E4C509-5982-4BCF-9231-98D50113EA91}
+        {243068C0-B18D-40AD-AB64-F2AC97B9588A}

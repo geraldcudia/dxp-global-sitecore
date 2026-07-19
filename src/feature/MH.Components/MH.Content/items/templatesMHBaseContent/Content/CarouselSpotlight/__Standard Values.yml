@@ -1,0 +1,33 @@
+﻿---
+ID: "b43bfc30-ed85-4aed-8cd1-bc03aacf7818"
+Parent: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{9A70FEE4-D2E4-43FA-A09A-0627D665C620}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "908f1928-2ae3-4624-826f-9f6edb22d3b9"
+- ID: "f7b94d8c-a842-49f8-ab7a-2169d00426b0"
+  Hint: __Should Not Organize In Bucket
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20111206T092520Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8530ca5a-afc8-4275-928d-96ce7e231a51"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260708T072755Z

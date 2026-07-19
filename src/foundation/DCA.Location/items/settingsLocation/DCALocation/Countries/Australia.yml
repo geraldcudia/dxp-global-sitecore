@@ -1,0 +1,29 @@
+﻿---
+ID: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Parent: "5f41617a-d311-4b09-bb5f-31b7144cfa45"
+Template: "a1b25c98-ce3f-4e68-aae9-8b7635542a30"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240617T073422Z
+    - ID: "2f0fa46f-b019-4650-819e-892f04e5dcfa"
+      Hint: CountryName
+      Value: Australia
+    - ID: "8b927c36-3f03-4646-944b-94118c23fd59"
+      Hint: CountryCode
+      Value: AU
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2d6cf9b4-b8e8-483f-a7eb-a0cda6dfb7d5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240617T073429Z

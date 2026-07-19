@@ -1,0 +1,632 @@
+"use client";
+
+/* eslint-disable @next/next/no-img-element -- Internal UI Kit components utilize standard HTML img elements for maximum portability and standard CMS field bindings */
+
+import React, { useState, useId, useCallback } from "react";
+import useEmblaCarousel from "embla-carousel-react";
+import { cn } from "../../../lib/utils";
+import mhLogo from "../../../assets/mh-logo.svg";
+import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
+import { Modal } from "../Modal/modal";
+import { Typography } from "../Typography/typography";
+import type {
+  FieldLike,
+  PropertyDetailSummaryProps,
+} from "./property-detail-summary.types";
+
+const MAX_VISIBLE_AMENITIES = 4;
+
+function resolveValue(value: FieldLike<string> | undefined): string {
+  const raw = typeof value === "string" ? value : value?.value;
+  return typeof raw === "string" ? raw.trim() : "";
+}
+
+export function PropertyDetailSummary({
+  fields,
+  heroImages,
+  hotelStarRating,
+  amenities,
+  moreAmenities,
+  features,
+  policies,
+  layout = "horizontal",
+  brandLogoAlt = "Minor Hotels",
+  prevSlideAriaLabel = "Previous slide",
+  nextSlideAriaLabel = "Next slide",
+  onLocationClick,
+  onPhotoLibraryClick,
+  onView360Click,
+  onShareClick,
+}: PropertyDetailSummaryProps) {
+  const [expanded, setExpanded] = useState(false);
+  const [amenitiesModalOpen, setAmenitiesModalOpen] = useState(false);
+  const expandableId = useId();
+
+  const hasHeroImages = heroImages.length > 0;
+  const isMultipleHeroImages = heroImages.length > 1;
+  const isVertical = layout === "vertical";
+
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    loop: true,
+    align: "center",
+    containScroll: false,
+    skipSnaps: false,
+  });
+
+  const scrollPrev = useCallback(
+    () => emblaApi && emblaApi.scrollPrev(),
+    [emblaApi],
+  );
+  const scrollNext = useCallback(
+    () => emblaApi && emblaApi.scrollNext(),
+    [emblaApi],
+  );
+
+  const hasAmenities = amenities.length > 0;
+  const visibleAmenities = amenities.slice(0, MAX_VISIBLE_AMENITIES);
+  const hasMoreAmenities = amenities.length > MAX_VISIBLE_AMENITIES;
+  const hasMoreAmenitiesList = moreAmenities && moreAmenities.length > 0;
+  const hasRating = Boolean(
+    fields.rating?.value && resolveValue(fields.rating.value),
+  );
+  const hasDescription = Boolean(resolveValue(fields.description));
+  const hasFeatures = features.length > 0;
+  const hasPolicies = Boolean(
+    resolveValue(policies.checkInTime) || resolveValue(policies.checkOutTime),
+  );
+  const hasExpandableContent = hasFeatures || hasPolicies;
+  const showReadMore = hasExpandableContent;
+
+  return (
+    <div className={cn(isVertical ? "flex flex-row" : "flex flex-col")}>
+      {/* Hero image slider section */}
+      {hasHeroImages && (
+        <div
+          className={cn(
+            "relative overflow-clip bg-[#13213c]",
+            isVertical
+              ? "flex-[1_0_0] min-w-0 aspect-[720/480]"
+              : "h-[400px] w-full",
+          )}
+        >
+          {/* Carousel viewport */}
+          <div className="h-full w-full overflow-hidden" ref={emblaRef}>
+            <div className="flex h-full">
+              {heroImages.map((image, index) => (
+                <div
+                  key={index}
+                  className="relative h-full min-w-0 flex-[0_0_100%]"
+                >
+                  <img
+                    src={image.src}
+                    alt={resolveValue(image.alt)}
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Gradient overlay */}
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[rgba(0,0,0,0.3)] from-50% to-black to-[70.2%] opacity-60" />
+
+          {/* MH brand logo — positioned at top */}
+          <img
+            src={mhLogo.src}
+            alt={brandLogoAlt}
+            className="absolute top-[29px] left-1/2 h-[50px] w-[100px] -translate-x-1/2 object-contain"
+          />
+
+          {/* Centered content: hotel name + stars */}
+          <div className="absolute inset-0 flex flex-col items-center justify-center px-[48px]">
+            <div className="flex flex-col items-center gap-[12px]">
+              {/* Hotel name */}
+              <h1 className="text-center text-[30px] font-bold leading-[64px] text-white">
+                <Typography variant="h3">
+                  {resolveValue(fields.hero.hotelName)}
+                </Typography>
+              </h1>
+
+              {/* Hotel star rating */}
+              {hotelStarRating && hotelStarRating > 0 && (
+                <div className="flex items-center gap-[4px]">
+                  {Array.from({ length: hotelStarRating }).map((_, idx) => (
+                    <DynamicIcon
+                      key={idx}
+                      name="star-fill"
+                      className="size-[13px] text-white"
+                      aria-hidden
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+
+          {/* Bottom action row */}
+          <div className="absolute bottom-0 left-0 right-0 flex items-center justify-between px-[48px] py-[16px]">
+            {/* Left group: photo-library + 360 view */}
+            <div className="flex items-center gap-[8px]">
+              <button
+                type="button"
+                onClick={onPhotoLibraryClick}
+                className="flex items-center justify-center bg-[rgba(0,0,0,0.6)] p-[8px]"
+                aria-label={resolveValue(fields.hero.photoLibraryLabel)}
+              >
+                <DynamicIcon
+                  name="gallery"
+                  className="size-[24px] text-white"
+                  aria-hidden
+                />
+              </button>
+              <button
+                type="button"
+                onClick={onView360Click}
+                className="flex items-center justify-center bg-[rgba(0,0,0,0.6)] p-[8px]"
+                aria-label={resolveValue(fields.hero.view360Label)}
+              >
+                <DynamicIcon
+                  name="view-360"
+                  className="size-[24px] text-white"
+                  aria-hidden
+                />
+              </button>
+            </div>
+
+            {/* Right group: share */}
+            <button
+              type="button"
+              onClick={onShareClick}
+              className="flex items-center justify-center bg-[rgba(0,0,0,0.6)] p-[8px]"
+              aria-label={resolveValue(fields.hero.shareLabel)}
+            >
+              <DynamicIcon
+                name="share"
+                className="size-[24px] text-white"
+                aria-hidden
+              />
+            </button>
+          </div>
+
+          {/* Prev/Next arrows */}
+          {isMultipleHeroImages && (
+            <>
+              <button
+                type="button"
+                aria-label={prevSlideAriaLabel}
+                onClick={scrollPrev}
+                className={cn(
+                  "absolute left-4 top-1/2 z-20 -translate-y-1/2",
+                  "inline-flex size-12 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs transition-all hover:bg-white/30 focus-visible:outline-none focus-visible:ring-2 cursor-pointer",
+                )}
+              >
+                <DynamicIcon name="arrow-left" className="size-6" />
+              </button>
+              <button
+                type="button"
+                aria-label={nextSlideAriaLabel}
+                onClick={scrollNext}
+                className={cn(
+                  "absolute right-4 top-1/2 z-20 -translate-y-1/2",
+                  "inline-flex size-12 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs transition-all hover:bg-white/30 focus-visible:outline-none focus-visible:ring-2 cursor-pointer",
+                )}
+              >
+                <DynamicIcon name="arrow-right" className="size-6" />
+              </button>
+            </>
+          )}
+        </div>
+      )}
+
+      {/* Summary content */}
+      <div
+        className={cn(
+          "bg-white",
+          isVertical
+            ? "flex flex-1 flex-col gap-[24px] p-[48px] justify-center min-w-0"
+            : "flex gap-[48px] px-[48px] py-[32px]",
+        )}
+      >
+        {isVertical ? (
+          <>
+            {/* Vertical: single stacked column */}
+            {/* Location */}
+            <div className="flex items-start gap-[8px]">
+              <DynamicIcon
+                name="marker-pin-01"
+                className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
+                aria-hidden
+              />
+              <button
+                type="button"
+                onClick={onLocationClick}
+                className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
+              >
+                {resolveValue(fields.location.addressLabel)}
+              </button>
+            </div>
+
+            {/* Rating */}
+            {hasRating && fields.rating && (
+              <div className="flex items-center gap-[8px]">
+                <DynamicIcon
+                  name="trip-advisory"
+                  className="size-[24px] shrink-0"
+                  aria-hidden
+                />
+                <div className="flex items-center gap-[8px]">
+                  <div className="rounded-[4px] bg-lagoon px-[4px] py-[4px]">
+                    <span className="text-[16px] font-bold leading-[20px] text-[#13213c]">
+                      {resolveValue(fields.rating.value)}
+                    </span>
+                  </div>
+                  <span className="whitespace-nowrap text-[16px] font-normal leading-[24px] text-[#323d5e]">
+                    ({resolveValue(fields.rating.reviewsCount)}{" "}
+                    {resolveValue(fields.rating.reviewsLabel)})
+                  </span>
+                </div>
+              </div>
+            )}
+
+            {/* Horizontal divider */}
+            <div className="h-px w-full bg-[#d4d4d4]" />
+
+            {/* Amenities row */}
+            {hasAmenities && (
+              <div className="flex items-start justify-between gap-[12px]">
+                <div className="flex items-start gap-[12px]">
+                  {visibleAmenities.map((amenity, idx) => (
+                    <div
+                      key={idx}
+                      className="flex flex-col items-center gap-[4px]"
+                    >
+                      <DynamicIcon
+                        name={amenity.icon}
+                        className="size-[32px] text-[#13213c]"
+                        aria-hidden
+                      />
+                      <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
+                        {resolveValue(amenity.label)}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+
+                {hasMoreAmenities && (
+                  <button
+                    type="button"
+                    onClick={() => setAmenitiesModalOpen(true)}
+                    className="flex items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
+                  >
+                    <span>{resolveValue(fields.allAmenitiesLabel)}</span>
+                    <DynamicIcon
+                      name="chevron-right"
+                      className="size-[16px] text-[#13213c]"
+                      aria-hidden
+                    />
+                  </button>
+                )}
+              </div>
+            )}
+
+            {/* Description — truncated in vertical */}
+            {hasDescription && (
+              <p className="h-[60px] overflow-hidden text-[14px] font-normal leading-[20px] text-[#13213c] text-ellipsis">
+                {resolveValue(fields.description)}
+              </p>
+            )}
+
+            {/* Expand/collapse section */}
+            {showReadMore && !expanded && (
+              <button
+                type="button"
+                onClick={() => setExpanded(true)}
+                className="self-start text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] cursor-pointer pointer-events-auto underline underline-offset-[3px]"
+              >
+                {resolveValue(fields.readMoreLabel)}
+              </button>
+            )}
+
+            {expanded && (
+              <div id={expandableId} className="flex flex-col gap-[24px]">
+                {hasFeatures && (
+                  <div className="flex flex-col gap-[12px]">
+                    <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                      {resolveValue(fields.featuresTitleLabel)}
+                    </h4>
+                    <ul className="flex flex-col gap-[8px]">
+                      {features.map((feature, idx) => (
+                        <li
+                          key={idx}
+                          className="flex items-center gap-[8px] text-[14px] font-normal leading-[20px] text-[#13213c]"
+                        >
+                          <span className="inline-block size-[4px] rounded-full bg-[#13213c]" />
+                          {resolveValue(feature.label)}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {hasPolicies && (
+                  <div className="flex flex-col gap-[12px]">
+                    <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                      {resolveValue(fields.policiesTitleLabel)}
+                    </h4>
+                    <div className="flex gap-[48px]">
+                      <div className="flex flex-col gap-[4px]">
+                        <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                          {resolveValue(fields.checkInLabel)}
+                        </span>
+                        <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                          {resolveValue(policies.checkInTime)}
+                        </span>
+                      </div>
+                      <div className="flex flex-col gap-[4px]">
+                        <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                          {resolveValue(fields.checkOutLabel)}
+                        </span>
+                        <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                          {resolveValue(policies.checkOutTime)}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                <button
+                  type="button"
+                  onClick={() => setExpanded(false)}
+                  className="self-start cursor-pointer text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] underline underline-offset-[3px]"
+                >
+                  {resolveValue(fields.readLessLabel)}
+                </button>
+              </div>
+            )}
+          </>
+        ) : (
+          <>
+            {/* Horizontal: Left column / Divider / Right column */}
+            <div className="flex w-[327px] shrink-0 flex-col gap-[24px]">
+              {/* Location */}
+              <div className="flex items-start gap-[8px]">
+                <DynamicIcon
+                  name="marker-pin-01"
+                  className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
+                  aria-hidden
+                />
+                <button
+                  type="button"
+                  onClick={onLocationClick}
+                  className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
+                >
+                  {resolveValue(fields.location.addressLabel)}
+                </button>
+              </div>
+
+              {/* Rating */}
+              {hasRating && fields.rating && (
+                <div className="flex items-center gap-[8px]">
+                  <DynamicIcon
+                    name="trip-advisory"
+                    className="size-[24px] shrink-0"
+                    aria-hidden
+                  />
+                  <div className="flex items-center gap-[8px]">
+                    <div className="rounded-[4px] bg-lagoon px-[4px] py-[4px]">
+                      <span className="text-[16px] font-bold leading-[20px] text-[#13213c]">
+                        {resolveValue(fields.rating.value)}
+                      </span>
+                    </div>
+                    <span className="whitespace-nowrap text-[16px] font-normal leading-[24px] text-[#323d5e]">
+                      ({resolveValue(fields.rating.reviewsCount)}{" "}
+                      {resolveValue(fields.rating.reviewsLabel)})
+                    </span>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Divider */}
+            <div className="flex shrink-0 items-center self-stretch">
+              <div className="h-3/4 w-px bg-[#d4d4d4]" />
+            </div>
+
+            {/* Right column */}
+            <div className="flex min-w-px flex-1 flex-col gap-[16px]">
+              {/* Amenities row */}
+              {hasAmenities && (
+                <div className="flex items-start justify-between gap-[24px]">
+                  <div className="flex items-start gap-[24px]">
+                    {visibleAmenities.map((amenity, idx) => (
+                      <div
+                        key={idx}
+                        className="flex flex-col items-center gap-[4px]"
+                      >
+                        <DynamicIcon
+                          name={amenity.icon}
+                          className="size-[32px] text-[#13213c]"
+                          aria-hidden
+                        />
+                        <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
+                          {resolveValue(amenity.label)}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+
+                  {hasMoreAmenities && (
+                    <button
+                      type="button"
+                      onClick={() => setAmenitiesModalOpen(true)}
+                      className="flex cursor-pointer items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
+                    >
+                      <span>{resolveValue(fields.allAmenitiesLabel)}</span>
+                      <DynamicIcon
+                        name="chevron-right"
+                        className="size-[16px] text-[#13213c]"
+                        aria-hidden
+                      />
+                    </button>
+                  )}
+                </div>
+              )}
+
+              {/* Description */}
+              {hasDescription && (
+                <p className="text-[14px] font-normal leading-[20px] text-[#13213c]">
+                  {resolveValue(fields.description)}
+                </p>
+              )}
+
+              {/* Expand/collapse section */}
+              {showReadMore && !expanded && (
+                <button
+                  type="button"
+                  onClick={() => setExpanded(true)}
+                  className="self-start cursor-pointer text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] underline underline-offset-[3px]"
+                >
+                  {resolveValue(fields.readMoreLabel)}
+                </button>
+              )}
+
+              {expanded && (
+                <div id={expandableId} className="flex flex-col gap-[24px]">
+                  {/* Features */}
+                  {hasFeatures && (
+                    <div className="flex flex-col gap-[12px]">
+                      <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                        {resolveValue(fields.featuresTitleLabel)}
+                      </h4>
+                      <ul className="flex flex-col gap-[8px]">
+                        {features.map((feature, idx) => (
+                          <li
+                            key={idx}
+                            className="flex items-center gap-[8px] text-[14px] font-normal leading-[20px] text-[#13213c]"
+                          >
+                            <span className="inline-block size-[4px] rounded-full bg-[#13213c]" />
+                            {resolveValue(feature.label)}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+
+                  {/* Policies */}
+                  {hasPolicies && (
+                    <div className="flex flex-col gap-[12px]">
+                      <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                        {resolveValue(fields.policiesTitleLabel)}
+                      </h4>
+                      <div className="flex gap-[48px]">
+                        <div className="flex flex-col gap-[4px]">
+                          <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                            {resolveValue(fields.checkInLabel)}
+                          </span>
+                          <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                            {resolveValue(policies.checkInTime)}
+                          </span>
+                        </div>
+                        <div className="flex flex-col gap-[4px]">
+                          <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                            {resolveValue(fields.checkOutLabel)}
+                          </span>
+                          <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                            {resolveValue(policies.checkOutTime)}
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  <button
+                    type="button"
+                    onClick={() => setExpanded(false)}
+                    className="self-start cursor-pointer pointer-events-auto text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] underline underline-offset-[3px]"
+                  >
+                    {resolveValue(fields.readLessLabel)}
+                  </button>
+                </div>
+              )}
+            </div>
+          </>
+        )}
+
+        {/* Amenities modal */}
+        <Modal
+          isOpen={amenitiesModalOpen}
+          onClose={() => setAmenitiesModalOpen(false)}
+          backdropBgColor="bg-[#13213c]/60"
+          backdropBlur="backdrop-blur-[4px]"
+          showCloseButton={false}
+        >
+          <div className="relative mx-auto flex h-full w-full flex-col overflow-hidden bg-white md:my-8 md:h-[auto] md:max-h-[85vh] md:max-w-[666px] md:border md:border-gray-100 md:shadow-2xl">
+            <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] px-8">
+              <div className="size-[44px]" />
+              <Typography variant="h4" className="text-text-primary">
+                {resolveValue(fields.modalTitle)}
+              </Typography>
+              <button
+                onClick={() => setAmenitiesModalOpen(false)}
+                className="flex size-[44px] cursor-pointer items-center justify-center border-0 border-none outline-none transition-colors duration-200 hover:bg-gray-100 focus:ring-2 focus:ring-[#13213c]/30"
+                aria-label={resolveValue(fields.closeLabel)}
+              >
+                <DynamicIcon name="close" className="size-6" aria-hidden />
+              </button>
+            </div>
+
+            <div className="flex flex-1 flex-col gap-6 overflow-y-auto px-8 pb-50 pt-6 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+              <div className="flex flex-col gap-3">
+                <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
+                  {resolveValue(fields.amenitiesYoullEnjoyTitleLabel)}
+                </h4>
+                <div className="flex flex-wrap gap-3">
+                  {visibleAmenities.map((amenity, idx) => (
+                    <div
+                      key={idx}
+                      className="flex min-w-px flex-[1_0_0] flex-col items-center gap-1"
+                    >
+                      <DynamicIcon
+                        name={amenity.icon}
+                        className="size-8 shrink-0 text-text-primary"
+                        aria-hidden
+                      />
+                      <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
+                        {resolveValue(amenity.label)}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {hasMoreAmenitiesList && (
+                <>
+                  <hr className="border-0 border-b border-[#e8e8e8]" />
+                  <div className="flex flex-col gap-3">
+                    <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
+                      {resolveValue(fields.moreAmenitiesTitleLabel)}
+                    </h4>
+                    <div className="grid grid-cols-4 gap-x-[24px] gap-y-[16px]">
+                      {moreAmenities.map((amenity, idx) => (
+                        <div key={idx} className="flex items-center gap-1">
+                          <DynamicIcon
+                            name={amenity.icon}
+                            className="size-6 shrink-0 text-text-primary"
+                            aria-hidden
+                          />
+                          <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">
+                            {resolveValue(amenity.label)}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </>
+              )}
+            </div>
+          </div>
+        </Modal>
+      </div>
+    </div>
+  );
+}

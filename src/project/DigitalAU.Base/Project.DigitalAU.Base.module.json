@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.DigitalAU.Base",
+  "references": ["Foundation.*", "Feature.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "renderingsDigitalAU",
+        "path": "/sitecore/layout/Renderings/Project/DigitalAU",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "BucketSettingsItem",
+        "path": "/sitecore/system/Settings/Buckets/Item Buckets Settings",
+        "scope": "singleItem",
+        "allowedPushOperations": "CreateAndUpdate"
+      }
+    ]
+  }
+}

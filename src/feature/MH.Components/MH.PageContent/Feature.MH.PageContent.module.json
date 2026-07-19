@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.MH.PageContent",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "renderingsPageContent",
+        "path": "/sitecore/layout/Renderings/Feature/MH/PageContent",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "systemPageContent",
+        "path": "/sitecore/system/Settings/Feature/MH/PageContent",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesPageContent",
+        "path": "/sitecore/templates/Feature/MH/PageContent",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesPageContent",
+        "path": "/sitecore/templates/Branches/Feature/MH/PageContent",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

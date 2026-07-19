@@ -1,0 +1,68 @@
+﻿---
+ID: "315deac1-d968-4ece-b87c-c8c050b88156"
+Parent: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Template: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/__Standard Values
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "aaa5fd30-8fd8-49df-959b-89809b0caca9"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260127T051223Z
+    - ID: "2d921c41-0939-49f4-9344-f7cc99e43556"
+      Hint: Loop
+      Value: 1
+    - ID: "2e00e164-7aa1-4fc1-95f1-9a091576ccbc"
+      Hint: AutoPlay
+      Value: 1
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Image
+    - ID: "708a8b82-4d5c-4b53-b988-22b6fd614d6b"
+      Hint: SecondaryCTA
+      Value: |
+        <link text="Secondary" linktype="external" url="#" anchor="" target="" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "62af2dac-a89f-4b96-b9de-35a6cf263523"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="{04F8D236-5E0A-4A5B-94FF-C9AA093168AD}" />
+    - ID: "c908db69-7447-4fec-bd97-525cba011bd6"
+      Hint: PrimaryCTA
+      Value: |
+        <link text="Primary CTA" linktype="external" url="#" anchor="" target="" />
+    - ID: "d1da1ee0-4fd8-4edc-8d23-c7dc6dee9ea6"
+      Hint: Mute
+      Value: 1
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T061551Z
+    - ID: "df3b6e0a-3a8d-4e63-8bf5-56aa9296885a"
+      Hint: SubTitle
+      Value: This is the subtitle
+    - ID: "e14ff6e3-c62c-4b4f-bcdd-d517e51396f8"
+      Hint: Title
+      Value: $name

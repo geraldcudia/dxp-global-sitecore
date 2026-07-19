@@ -1,0 +1,40 @@
+﻿---
+ID: "01ec7418-4431-4ed7-a3d5-6974c039554a"
+Parent: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c49c0f5-64bc-4e3d-8e4b-16190234632a"
+      Hint: Number
+      Value: $name
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260709T024526Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "7b56f89c-312d-4ffe-a3a5-0220632203a5"
+      Hint: Description
+      Value: Instant savings on each booking worldwide.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "09313b93-944c-4085-89b1-74ca68569407"
+    - ID: "ac21484d-09b2-499a-9e22-daebffbdd87f"
+      Hint: Heading
+      Value: EXTRA 10% OFF
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T024622Z

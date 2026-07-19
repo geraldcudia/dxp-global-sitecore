@@ -1,0 +1,31 @@
+﻿---
+ID: "a285ade5-69f4-4cc0-b293-85bc827763f7"
+Parent: "74af2de2-0e00-45ac-9285-161b813e16b3"
+Template: "66e58dcc-2812-4e64-a4b3-02b9343fdc58"
+Path: /sitecore/templates/Branches/Feature/DCA/DCANavigation/DCALinkListFolder/$name
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240321T043632Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7c895ba0-7a87-4f46-bf25-e10cba5ebd91"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240321T043632Z

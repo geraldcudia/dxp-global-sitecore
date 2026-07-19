@@ -1,0 +1,337 @@
+"use client";
+
+import React from "react";
+import { ComponentProps } from "lib/component-props";
+import { Field, LinkField } from "@sitecore-content-sdk/nextjs";
+import { PropertyListingContainer } from "@mhadm/ui-kit/components/molecules";
+import { usePropertyListing } from "../../app/[site]/[locale]/property-listing/_state/usePropertyListingState";
+import { PropertyListingStateProvider } from "../../app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider";
+import { PropertyListingRouteSync } from "../../app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync";
+
+export interface RateType {
+  id: string;
+  name: string;
+  description: string;
+  tags: string[];
+  breakfastPrice: number;
+  earnDiscovery: string;
+  payDiscovery: string;
+  originalPrice: number;
+  discountedPrice: number;
+  nights: number;
+  isDiscoveryRate: boolean;
+}
+
+export interface PropertyDetailsType {
+  description: string;
+  images: string[];
+  accommodations: {
+    title: string;
+    desc: string;
+    size: string;
+    beds: string;
+    image: string;
+  }[];
+  experiences: { title: string; desc: string; image: string }[];
+  amenities: { name: string; icon: string }[];
+}
+
+export interface Property {
+  id: string;
+  title: string;
+  imageUrl: string;
+  rating: number;
+  reviewCount: number;
+  tags: string[];
+  location: string;
+  currency: string;
+  pricePerNight: number;
+  totalNights: number;
+  totalPrice: number;
+  exploreUrl: string;
+  bookingUrl: string;
+  sizeSqm: number;
+  beds: string[];
+  amenities: string[];
+  mapX: number;
+  mapY: number;
+  rates?: RateType[];
+  details?: PropertyDetailsType;
+}
+
+export interface SortValueItem {
+  name: string;
+  displayName: string;
+  fields: {
+    Value: Field<string>;
+  };
+}
+
+export interface FilterItems {
+  name: string;
+  displayName: string;
+  fields: {
+    Value: Field<string>;
+  };
+}
+
+export interface PropertyListingFields {
+  ViewRoomRateLabel: Field<string>;
+  RatesFromLabel: Field<string>;
+  PerNightLabel: Field<string>;
+
+  // Search & Filter Panel Labels
+  DestinationLabel: Field<string>;
+  FilterButtonLabel: Field<string>;
+  DatesLabel: Field<string>;
+  ListViewLabel: Field<string>;
+  MapViewLabel: Field<string>;
+  RoomsLabel: Field<string>;
+  SearchPanelButtonLabel: Field<string>;
+  PriceRangeMin: Field<number>;
+  PriceRangeMax: Field<number>;
+  ModalTitleLabel: Field<string>;
+  PriceRangeLabel: Field<string>;
+  MinPriceLabel: Field<string>;
+  MaxPriceLabel: Field<string>;
+  StarRatingSectionLabel: Field<string>;
+  BrandsSectionLabel: Field<string>;
+  ShowMoreBrandsLabel: Field<string>;
+  AmenitiesSectionLabel: Field<string>;
+  PropertyTypeSectionLabel: Field<string>;
+  ClearAllLabel: Field<string>;
+  ApplyLabel: Field<string>;
+
+  // Occupancy Picker Labels & Help Texts
+  RoomLabel: Field<string>;
+  AdultLabel: Field<string>;
+  ChildrenLabel: Field<string>;
+  InfantLabel: Field<string>;
+  AdultHelpText: Field<string>;
+  ChildrenHelpText: Field<string>;
+  InfantHelpText: Field<string>;
+
+  // Complex Sitecore Fields
+  PromoCodeLink: LinkField; // Maps to the nested jsonValue link object structure
+
+  // Filter Options Fields
+  Brand: FilterItems[];
+  ShowBrand: Field<boolean>;
+  Amenities: FilterItems[];
+  ShowAmenities: Field<boolean>;
+  PropertyType: FilterItems[];
+  ShowPropertyType: Field<boolean>;
+
+  PropertyDetailUrl: LinkField;
+}
+
+export interface PropertyListingProps extends ComponentProps {
+  fields: PropertyListingFields;
+}
+
+// ─── FALLBACK CONSTANTS ──────────────────────────────────────────────────────
+const FALLBACKS = {
+  viewRoomRateLabel: { value: "VIEW ROOM RATE" },
+  ratesFromLabel: { value: "Rates from" },
+  perNightLabel: { value: "/ night" },
+
+  // Search & Filter Panel Labels
+  destinationLabel: { value: "Destination" },
+  filterButtonLabel: { value: "Filters" },
+  datesLabel: { value: "Check-In & Out" },
+  listViewLabel: { value: "List View" },
+  mapViewLabel: { value: "Map View" },
+  roomsLabel: { value: "Rooms & Guests" },
+  searchPanelButtonLabel: { value: "Find Hotels" },
+  priceRangeMin: { value: 0 },
+  priceRangeMax: { value: 10000 },
+  modalTitleLabel: { value: "Filters" },
+  priceRangeLabel: { value: "Price Range" },
+  minPriceLabel: { value: "Min" },
+  maxPriceLabel: { value: "Max" },
+  starRatingSectionLabel: { value: "Star Rating" },
+  brandsSectionLabel: { value: "Brands" },
+  showMoreBrandsLabel: { value: "Show More" },
+  amenitiesSectionLabel: { value: "Amenities" },
+  propertyTypeSectionLabel: { value: "Property Type" },
+  clearAllLabel: { value: "Clear All" },
+  applyLabel: { value: "Apply" },
+
+  // Occupancy Picker Labels & Help Texts
+  roomLabel: { value: "Rooms" },
+  adultLabel: { value: "Adults" },
+  childrenLabel: { value: "Children" },
+  infantLabel: { value: "Infants" },
+  adultHelpText: { value: "Ages 12 and above" },
+  childrenHelpText: { value: "Ages 0 to 11" },
+  infantHelpText: { value: "Ages under 2" },
+
+  promoCodeLink: { value: { href: "#", text: "Have a Promo Code?" } },
+  propertyDetailUrl: {
+    value: {
+      href: "/property-details/{propertyId}",
+      text: "View Property Details",
+    },
+  },
+};
+
+const PropertyListingContent = (props: PropertyListingProps) => {
+  const { fields } = props;
+
+  // ─── FIELD GUARDS (RIGHT BEFORE THE RENDERING BLOCK) ───────────────────────
+  const viewRoomRateLabel =
+    fields?.ViewRoomRateLabel ?? FALLBACKS.viewRoomRateLabel;
+  const ratesFromLabel = fields?.RatesFromLabel ?? FALLBACKS.ratesFromLabel;
+  const perNightLabel = fields?.PerNightLabel ?? FALLBACKS.perNightLabel;
+
+  const destinationLabel =
+    fields?.DestinationLabel ?? FALLBACKS.destinationLabel;
+  const filterButtonLabel =
+    fields?.FilterButtonLabel ?? FALLBACKS.filterButtonLabel;
+  const datesLabel = fields?.DatesLabel ?? FALLBACKS.datesLabel;
+  const listViewLabel = fields?.ListViewLabel ?? FALLBACKS.listViewLabel;
+  const mapViewLabel = fields?.MapViewLabel ?? FALLBACKS.mapViewLabel;
+  const roomsLabel = fields?.RoomsLabel ?? FALLBACKS.roomsLabel;
+  const searchPanelButtonLabel =
+    fields?.SearchPanelButtonLabel ?? FALLBACKS.searchPanelButtonLabel;
+  const priceRangeMin = fields?.PriceRangeMin ?? FALLBACKS.priceRangeMin;
+  const priceRangeMax = fields?.PriceRangeMax ?? FALLBACKS.priceRangeMax;
+  const modalTitleLabel = fields?.ModalTitleLabel ?? FALLBACKS.modalTitleLabel;
+  const priceRangeLabel = fields?.PriceRangeLabel ?? FALLBACKS.priceRangeLabel;
+  const minPriceLabel = fields?.MinPriceLabel ?? FALLBACKS.minPriceLabel;
+  const maxPriceLabel = fields?.MaxPriceLabel ?? FALLBACKS.maxPriceLabel;
+  const starRatingSectionLabel =
+    fields?.StarRatingSectionLabel ?? FALLBACKS.starRatingSectionLabel;
+  const brandsSectionLabel =
+    fields?.BrandsSectionLabel ?? FALLBACKS.brandsSectionLabel;
+  const showMoreBrandsLabel =
+    fields?.ShowMoreBrandsLabel ?? FALLBACKS.showMoreBrandsLabel;
+  const amenitiesSectionLabel =
+    fields?.AmenitiesSectionLabel ?? FALLBACKS.amenitiesSectionLabel;
+  const propertyTypeSectionLabel =
+    fields?.PropertyTypeSectionLabel ?? FALLBACKS.propertyTypeSectionLabel;
+  const clearAllLabel = fields?.ClearAllLabel ?? FALLBACKS.clearAllLabel;
+  const applyLabel = fields?.ApplyLabel ?? FALLBACKS.applyLabel;
+
+  const roomLabel = fields?.RoomLabel ?? FALLBACKS.roomLabel;
+  const adultLabel = fields?.AdultLabel ?? FALLBACKS.adultLabel;
+  const childrenLabel = fields?.ChildrenLabel ?? FALLBACKS.childrenLabel;
+  const infantLabel = fields?.InfantLabel ?? FALLBACKS.infantLabel;
+  const adultHelpText = fields?.AdultHelpText ?? FALLBACKS.adultHelpText;
+  const childrenHelpText =
+    fields?.ChildrenHelpText ?? FALLBACKS.childrenHelpText;
+  const infantHelpText = fields?.InfantHelpText ?? FALLBACKS.infantHelpText;
+
+  const promoCodeLink = fields?.PromoCodeLink ?? FALLBACKS.promoCodeLink;
+  const propertyDetailUrl =
+    fields?.PropertyDetailUrl ?? FALLBACKS.propertyDetailUrl;
+  const brand = fields?.Brand ?? [];
+  const showBrand = fields?.ShowBrand ?? { value: false };
+  const amenities = fields?.Amenities ?? [];
+  const showAmenities = fields?.ShowAmenities ?? { value: false };
+  const propertyType = fields?.PropertyType ?? [];
+  const showPropertyType = fields?.ShowPropertyType ?? { value: false };
+  const guardedFields: PropertyListingFields = {
+    ViewRoomRateLabel: viewRoomRateLabel,
+    RatesFromLabel: ratesFromLabel,
+    PerNightLabel: perNightLabel,
+
+    DestinationLabel: destinationLabel,
+    FilterButtonLabel: filterButtonLabel,
+    DatesLabel: datesLabel,
+    ListViewLabel: listViewLabel,
+    MapViewLabel: mapViewLabel,
+    RoomsLabel: roomsLabel,
+    SearchPanelButtonLabel: searchPanelButtonLabel,
+    PriceRangeMin: priceRangeMin,
+    PriceRangeMax: priceRangeMax,
+    ModalTitleLabel: modalTitleLabel,
+    PriceRangeLabel: priceRangeLabel,
+    MinPriceLabel: minPriceLabel,
+    MaxPriceLabel: maxPriceLabel,
+    StarRatingSectionLabel: starRatingSectionLabel,
+    BrandsSectionLabel: brandsSectionLabel,
+    ShowMoreBrandsLabel: showMoreBrandsLabel,
+    AmenitiesSectionLabel: amenitiesSectionLabel,
+    PropertyTypeSectionLabel: propertyTypeSectionLabel,
+    ClearAllLabel: clearAllLabel,
+    ApplyLabel: applyLabel,
+
+    RoomLabel: roomLabel,
+    AdultLabel: adultLabel,
+    ChildrenLabel: childrenLabel,
+    InfantLabel: infantLabel,
+    AdultHelpText: adultHelpText,
+    ChildrenHelpText: childrenHelpText,
+    InfantHelpText: infantHelpText,
+
+    PromoCodeLink: promoCodeLink,
+    PropertyDetailUrl: propertyDetailUrl,
+    Brand: brand,
+    ShowBrand: showBrand,
+    Amenities: amenities,
+    ShowAmenities: showAmenities,
+    PropertyType: propertyType,
+    ShowPropertyType: showPropertyType,
+  };
+
+  const { data: properties, status, error } = usePropertyListing();
+
+  // Convert brand FilterItems array to BrandOption[] expected by the child component
+  const brandOptions = brand?.map((item) => ({
+    id: item.fields?.Value?.value || item.name,
+    name: item.displayName || item.name,
+  }));
+
+  if (status === "loading") {
+    return (
+      <div className="flex flex-col items-center justify-center py-40 select-none">
+        <div className="size-10 border-4 border-[#13213c] border-t-transparent rounded-full animate-spin"></div>
+        <span className="text-sm text-gray-500 mt-4 font-sans font-medium uppercase tracking-[1.2px]">
+          Loading Properties...
+        </span>
+      </div>
+    );
+  }
+
+  if (status === "error") {
+    return (
+      <div className="max-w-md mx-auto my-20 p-6 bg-white border border-gray-100 text-center shadow-sm rounded">
+        <span className="text-5xl">⚠️</span>
+        <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+          Error Loading Catalog
+        </h3>
+        <p className="text-sm text-gray-500 mt-2">{error}</p>
+      </div>
+    );
+  }
+  const rawPropertyDetailUrl =
+    guardedFields.PropertyDetailUrl?.value?.href ||
+    guardedFields.PropertyDetailUrl?.value?.url;
+  const propertyDetailUrlString =
+    typeof rawPropertyDetailUrl === "string" ? rawPropertyDetailUrl : undefined;
+
+  return (
+    <PropertyListingContainer
+      properties={properties}
+      bookingLabel={guardedFields.ViewRoomRateLabel?.value}
+      ratesFromLabel={guardedFields.RatesFromLabel?.value}
+      perNightLabel={guardedFields.PerNightLabel?.value}
+      filtersLabel={guardedFields.FilterButtonLabel?.value}
+      listLabel={guardedFields.ListViewLabel?.value}
+      mapLabel={guardedFields.MapViewLabel?.value}
+      brandOptions={brandOptions}
+      showBrand={guardedFields.ShowBrand?.value}
+      propertyDetailUrl={propertyDetailUrlString}
+    />
+  );
+};
+
+export const Default = (props: PropertyListingProps) => {
+  return (
+    <PropertyListingStateProvider>
+      <PropertyListingRouteSync />
+      <PropertyListingContent {...props} />
+    </PropertyListingStateProvider>
+  );
+};

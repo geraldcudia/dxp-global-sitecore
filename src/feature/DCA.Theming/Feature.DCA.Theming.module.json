@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.DCA.Theming",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "settingsTheming",
+        "path": "/sitecore/system/Settings/Feature/DCA/DCATheming",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesTheming",
+        "path": "/sitecore/templates/Feature/DCA/DCATheming",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesTheming",
+        "path": "/sitecore/templates/Branches/Feature/DCA/DCATheming",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "renderingsTheming",
+        "path": "/sitecore/layout/Renderings/Feature/DCA/DCATheming",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

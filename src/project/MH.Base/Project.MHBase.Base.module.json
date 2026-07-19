@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.MH.Base",
+  "references": ["Foundation.*", "Feature.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "mediaMh",
+        "path": "/sitecore/media library/Project/mh/mh-base",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesMHBase",
+        "path": "/sitecore/templates/Project/mh-base",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "siteMHBase",
+        "path": "/sitecore/content/mh/mh-base",
+        "scope": "ItemAndDescendants",
+        "rules": [
+          {
+            "path": "/Home",
+            "scope": "SingleItem",
+            "allowedPushOperations": "CreateOnly"
+          },
+          {
+            "path": "/Media",
+            "scope": "SingleItem",
+            "allowedPushOperations": "CreateOnly"
+          },
+          {
+            "path": "/Data",
+            "scope": "SingleItem",
+            "allowedPushOperations": "CreateOnly"
+          },
+          {
+            "path": "/Settings",
+            "scope": "ItemAndChildren",
+            "allowedPushOperations": "CreateOnly"
+          },
+          {
+            "path": "/Presentation",
+            "scope": "SingleItem",
+            "allowedPushOperations": "CreateOnly"
+          },
+          {
+            "path": "*",
+            "scope": "ignored"
+          }
+        ]
+      },
+      {
+        "name": "dataHeaderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Header",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataFooterMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Footer",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataFooterLinksMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Footer Links",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataBenefitsHighlightsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Benefits Highlights",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataBookingMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Booking",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataCarouselMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Carousel",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataPropertyListingMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/PropertyListing",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataContainerFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Container Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataContentImageFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/ContentImage Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataHeroBannerFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/HeroBanner Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataHeroSliderFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/HeroSlider",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataPropertyFilterFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/PropertyFilter Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataPropertyOverviewMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/PropertyOverview",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataSearchPanelFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/SearchPanel Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataTitleFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Title Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataCarouselSpotlightFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dataConfirmationCardFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/ConfirmationCard Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "availableRenderingsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Presentation/Available Renderings",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "pageBranchesMHBase",
+        "path": "/sitecore/content/mh/mh-base/Presentation/Page Branches",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "pageDesignsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Presentation/Page Designs",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "partialDesignsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Presentation/Partial Designs",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "placeholderSettingsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "siteSettingsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Settings/Site Grouping/mh-base",
+        "scope": "SingleItem",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+﻿---
+ID: "cda70cbc-0b86-41e1-b5d7-3c9d2619e368"
+Parent: "f606cbc2-02d8-4a68-bb5b-a26f8e945c46"
+Template: "f606cbc2-02d8-4a68-bb5b-a26f8e945c46"
+Path: "/sitecore/templates/Project/mh-base/Property Listing Page/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {147451BA-3F34-44B2-8F52-C3CB8CCC2BD2}
+    {C14B6289-8AC2-439C-9E5B-40DE9F820C3F}
+    {5FDA836E-1C67-4995-B1CE-21F8F004FD1D}
+    {C80DA1EA-49FD-4EF9-9F8B-B052D3DB9AFE}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "0e420596-1491-434c-a873-5d251480fd22"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T031822Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "414108f5-c955-430d-8d6f-a13a3cd2d7e8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T050007Z

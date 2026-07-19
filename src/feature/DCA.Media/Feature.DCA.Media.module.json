@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.DCA.Media",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+          "name": "settingsMedia",
+          "path": "/sitecore/system/Settings/Feature/DCA/DCAMedia",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "renderingsMedia",
+          "path": "/sitecore/layout/Renderings/Feature/DCA/DCAMedia",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "templatesMedia",
+          "path": "/sitecore/templates/Feature/DCA/DCAMedia",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "branchesMedia",
+          "path": "/sitecore/templates/Branches/Feature/DCA/DCAMedia",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "placeholderSettingsMedia",
+          "path": "/sitecore/layout/Placeholder Settings/Feature/DCA/DCAMedia",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "layoutsMedia",
+          "path": "/sitecore/layout/Layouts/Feature/DCA/DCAMedia",
+          "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

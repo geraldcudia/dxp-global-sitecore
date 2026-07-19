@@ -1,0 +1,64 @@
+﻿---
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Data/HeroSlider 1/HeroSliderItem1.yml
+ID: "2b863702-f6f0-4032-a50d-880447b5cec8"
+Parent: "f7016a15-88a3-4456-86a7-fb6b48febe7b"
+Template: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Path: "/sitecore/content/mh/mh-base/Home/Property Listing Page/Property Detail Page/Data/HeroSlider 1/HeroSliderItem1"
+========
+ID: "fbf85fe2-ed7e-4f53-ad62-d8eb3ad401a4"
+Parent: "f85f91a1-0b1d-4967-bf53-b5d9bcd51f4b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Global/Footer/Connect Section
+>>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section.yml
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Data/HeroSlider 1/HeroSliderItem1.yml
+  Value: "c7e0e1e4-f0fe-4aa8-a2d7-bed24129ad85"
+========
+  Value: "4881a800-1bc2-4435-8b9d-efe79f199e6f"
+>>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section.yml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Data/HeroSlider 1/HeroSliderItem1.yml
+      Value: 20260626T023446Z
+    - ID: "51e7fe6d-f378-4975-910b-6dd350b62c24"
+      Hint: Title
+      Value: HeroSliderItem1
+========
+      Value: 20260708T040112Z
+>>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section.yml
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Data/HeroSlider 1/HeroSliderItem1.yml
+      Value: "211a04c3-257e-4b65-a361-ab9b2efbf26c"
+========
+      Value: "50e925fe-0bd4-4c87-b279-750190b53a75"
+>>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section.yml
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Data/HeroSlider 1/HeroSliderItem1.yml
+      Value: 20260626T023453Z
+========
+      Value: 20260708T042950Z
+>>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section.yml

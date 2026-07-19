@@ -1,0 +1,49 @@
+﻿---
+ID: "459f4cab-ec5b-4ed7-a48a-ad94eba26204"
+Parent: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Template: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260709T082535Z
+    - ID: "2e87f124-704a-4dbf-b072-7e0f859d1ff0"
+      Hint: Currency
+      Value: THB
+    - ID: "3adb7c2e-1ef5-406f-a766-ea1781d66717"
+      Hint: Title
+      Value: $name
+    - ID: "47ee302b-a1dd-4da8-9e19-87117f087f16"
+      Hint: PriceLabelPrefix
+      Value: From
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "6207d79a-6db9-4f03-8d13-bb6c3e2d7239"
+      Hint: Price
+      Value: 6200
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1d156954-0e2a-4d0f-a63e-ed3c029b8ad2"
+    - ID: "a382adff-2dbf-444c-a311-f748d94b195c"
+      Hint: PriceLabelSuffix
+      Value: / night
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d7f50bbe-9e87-41f1-bee7-0ada5dc5caa9"
+      Hint: Eyebrow
+      Value: 99 properties
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T082810Z

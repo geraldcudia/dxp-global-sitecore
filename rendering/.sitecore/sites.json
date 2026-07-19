@@ -1,0 +1,17 @@
+[
+  {
+    "name": "mh-base",
+    "hostName": "*",
+    "language": "en"
+  },
+  {
+    "name": "minor-hotels",
+    "hostName": "",
+    "language": "en"
+  },
+  {
+    "name": "mh-base",
+    "hostName": "*|xmc-dbgckoseednw5jlfkimum-eh.sitecorecloud.io",
+    "language": "en"
+  }
+]

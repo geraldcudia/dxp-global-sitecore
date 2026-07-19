@@ -1,0 +1,23 @@
+﻿---
+ID: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Parent: "34568ce1-3021-4f53-a7af-c7da468cba05"
+Template: "8e763796-f586-443f-8cba-a5feb5c950e4"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241002T044314Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "21de9d50-56e1-4aa3-9158-29b94cc325fc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ridelemios@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20241002T044314Z

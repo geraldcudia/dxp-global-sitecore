@@ -1,0 +1,77 @@
+﻿---
+ID: "e00a4deb-1d0b-47b5-8e43-78efa78c07a9"
+Parent: "94499a58-b2a7-4cff-8b60-75145527d1ce"
+Template: "94499a58-b2a7-4cff-8b60-75145527d1ce"
+Path: /sitecore/templates/Feature/Global/Header/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{FAD6CDC5-7786-4867-8955-85B80086187F}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "34f4bc23-5819-4eb0-819b-d9b020fc319c"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T022011Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6c9f7170-0cea-4ef8-835b-bfd48d95a8d6"
+    - ID: "92dfd9da-0def-4ab6-97d0-3b09551f7e9f"
+      Hint: LoginLink
+      Value: |
+        <link text="Login" linktype="external" url="https://secure.minorhotels.com/privilege-account.aspx?bc=MN&amp;language=en&amp;tab=login&amp;reurl=https%3A%2F%2Fwww.minorhotels.com%2Fen%2Fabout-us&amp;_gl=1*f45dxt*_gcl_au*MTAxNDkyNDQxNi4xNzgwMzkwNzMy*_ga*Njk1ODk0NzU0LjE3ODAzOTA3MzE.*_ga_3YQC39M8ZK*czE3ODMwNDc2MzYkbzE0JGcxJHQxNzgzMDQ4MDMzJGo1MyRsMCRoMjEyOTg1Mjk4NA.." anchor="" target="" />
+    - ID: "9c10e223-2215-4835-a4d5-3c2f260a4c26"
+      Hint: MyBookingLink
+      Value: |
+        <link text="My Booking" linktype="external" url="http://www.booking.com" anchor="" target="" />
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: |
+        {1E0E2B46-F45E-42FE-8CE6-86DD1BBA6F41}
+        {8AD066BE-78DD-4625-AC1A-175D23F9CA36}
+        {C49FAB31-F173-4E76-ABE2-3B546F3447D2}
+        {AF584191-45C9-4201-8740-5409F4CF8BDD}
+        {7F02899F-972B-4359-9482-6F49C039251D}
+        {459F0DE0-9EEA-4218-B336-6C49DF8A3F62}
+        {2076D51E-F9C8-4600-B993-B5BFC2419843}
+        {00021BB9-9E20-40D8-BDDF-1B1BFBBD62AE}
+        {5DD1BA76-AEAD-480E-8917-0F9A0D955F5C}
+        {8A57E8AF-36AA-4240-A611-AC6575DEC9A2}
+        {758CA54E-8BCE-4BCA-AA0E-40734FA73EC8}
+        {80420858-99AD-4209-B89D-83649B8F8077}
+        {CA70DAA3-A330-4275-9177-2DE4B9A58515}
+        {CF84EB9E-87AF-442F-82B0-913543D5863F}
+        {EA50150A-E192-4453-8C60-2DC70AD38D03}
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T033503Z

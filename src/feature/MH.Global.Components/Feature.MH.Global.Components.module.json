@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.MH.Global.Components",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "renderingsGlobal",
+        "path": "/sitecore/layout/Renderings/Feature/Global",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "systemGlobal",
+        "path": "/sitecore/system/Settings/Feature/Global",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesGlobal",
+        "path": "/sitecore/templates/Feature/Global",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesBranchesGlobal",
+        "path": "/sitecore/templates/branches/Feature/Global",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

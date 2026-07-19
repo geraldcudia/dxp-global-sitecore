@@ -1,0 +1,37 @@
+﻿---
+ID: "25451f83-5501-4dae-b0a2-4a422b967487"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner Folder
+SharedFields:
+  - ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+    Hint: __Icon
+    Value: Office/32x32/film_cartridge.png
+  - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+    Hint: __Shared revision
+    Value: "91342974-9964-4cac-a7ce-94615ae32281"
+  - ID: "f7d48a55-2158-4f02-9356-756654404f73"
+    Hint: __Standard values
+    Value: "{4725B7B3-8DFE-4E18-996E-2497A59980C9}"
+Languages:
+  - Language: en
+    Versions:
+      - Version: 1
+        Fields:
+          - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+            Hint: __Created
+            Value: 20120620T142504Z
+          - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+            Hint: __Created by
+            Value: |
+              sitecore\admin
+          - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+            Hint: __Revision
+            Value: "f300cf53-64e2-45d3-bf2e-7724550f6e57"
+          - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+            Hint: __Updated by
+            Value: |
+              sitecore\lumali@deloitte.com
+          - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+            Hint: __Updated
+            Value: 20260630T084449Z

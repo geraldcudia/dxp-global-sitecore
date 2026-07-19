@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.MH.Base",
+  "items": {
+    "includes": [
+      {
+        "name": "settingsFeature",
+        "path": "/sitecore/system/Settings/Feature/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "settingsGlobal",
+        "path": "/sitecore/system/Settings/Feature/Global",
+        "scope": "singleItem"
+      },
+      {
+        "name": "settingsFoundation",
+        "path": "/sitecore/system/Settings/Foundation/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "renderingsFeature",
+        "path": "/sitecore/layout/Renderings/Feature/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "renderingsGlobal",
+        "path": "/sitecore/layout/Renderings/Feature/Global",
+        "scope": "singleItem"
+      },
+      {
+        "name": "templatesFeature",
+        "path": "/sitecore/templates/Feature/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "templatesGlobal",
+        "path": "/sitecore/templates/Feature/Global",
+        "scope": "singleItem"
+      },
+      {
+        "name": "templatesFoundation",
+        "path": "/sitecore/templates/Foundation/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesFeature",
+        "path": "/sitecore/templates/Branches/Feature/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesGlobal",
+        "path": "/sitecore/templates/Branches/Feature/Global",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesFoundation",
+        "path": "/sitecore/templates/Branches/Foundation/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "layoutsFeature",
+        "path": "/sitecore/layout/Layouts/Feature/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "layoutsGlobal",
+        "path": "/sitecore/layout/Layouts/Feature/Global",
+        "scope": "singleItem"
+      },
+      {
+        "name": "placeholderSettingsFeature",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "settingsProject",
+        "path": "/sitecore/system/Settings/Project/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "layoutsProject",
+        "path": "/sitecore/layout/Layouts/Project/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesProject",
+        "path": "/sitecore/templates/Branches/Project/MH",
+        "scope": "singleItem"
+      },
+      {
+        "name": "scriptsMH",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/MH",
+        "scope": "SingleItem"
+      }
+    ]
+  }
+}

@@ -1,0 +1,393 @@
+"use client";
+
+import React, { useState, useEffect, useMemo, useCallback } from "react";
+import { cn } from "../../../lib/utils";
+import {
+  PropertyListingFilter,
+  PropertyListingFilterValues,
+  StarRatingOption,
+  BrandOption,
+  AmenityOption,
+  PropertyTypeOption,
+} from "../../atoms/PropertyListingFilter/property-listing-filter";
+import { PropertyCard } from "../../atoms/PropertyCard/property-card";
+import { Maps } from "../../atoms/Maps/maps";
+import type { MarkerData } from "../../atoms/Maps/maps.types";
+
+import type { PropertyListItem } from "./property-listing-container.types";
+
+export type { PropertyListItem };
+
+export interface PropertyListingContainerProps {
+  className?: string;
+  properties?: PropertyListItem[];
+  defaultViewMode?: "list" | "map";
+  priceRangeLimit?: {
+    min: number;
+    max: number;
+    currency: string;
+  };
+
+  // PropertyListingFilter options
+  starRatingOptions?: StarRatingOption[];
+  brandOptions?: BrandOption[];
+  amenityOptions?: AmenityOption[];
+  propertyTypeOptions?: PropertyTypeOption[];
+
+  // PropertyListingFilter labels
+  filtersLabel?: string;
+  listLabel?: string;
+  mapLabel?: string;
+  modalTitleLabel?: string;
+  priceRangeLabel?: string;
+  minPriceLabel?: string;
+  maxPriceLabel?: string;
+  starRatingSectionLabel?: string;
+  brandSectionLabel?: string;
+  showMoreBrandsLabel?: string;
+  showLessBrandsLabel?: string;
+  amenitiesSectionLabel?: string;
+  propertyTypeSectionLabel?: string;
+  clearAllLabel?: string;
+  applyLabel?: string;
+
+  // PropertyCard labels passed down
+  bookingLabel?: string;
+  ratesFromLabel?: string;
+  perNightLabel?: string;
+
+  propertyDetailUrl?: string;
+
+  showBrand?: boolean;
+
+  // Maps integrations
+  googleMapsApiKey?: string;
+  googleMapId?: string;
+  mapCenter?: { lat: number; lng: number };
+
+  // Internal component labels
+  noPropertiesMatchedLabel?: string;
+  noPropertiesMatchedDescription?: string;
+  resetAllFiltersLabel?: string;
+  noMatchingPropertiesLabel?: string;
+  noMatchingPropertiesDescription?: string;
+  interactiveMapLabel?: string;
+  interactiveMapDescription?: string;
+  propertiesTrackedTemplate?: string;
+}
+
+const formatPrice = (amount: number, currency: string): string => {
+  try {
+    return new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency,
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 0,
+    }).format(amount);
+  } catch {
+    return `${currency} ${amount.toLocaleString("en-US")}`;
+  }
+};
+
+const defaultMapCenter = {
+  lat: 13.7563,
+  lng: 100.5018,
+};
+
+export const PropertyListingContainer: React.FC<
+  PropertyListingContainerProps
+> = ({
+  className,
+  properties = [],
+  defaultViewMode = "list",
+  priceRangeLimit = { min: 1500, max: 38000, currency: "THB" },
+
+  // PropertyListingFilter options
+  starRatingOptions,
+  brandOptions,
+  amenityOptions,
+  propertyTypeOptions,
+
+  // PropertyListingFilter labels
+  filtersLabel,
+  listLabel,
+  mapLabel,
+  modalTitleLabel,
+  priceRangeLabel,
+  minPriceLabel,
+  maxPriceLabel,
+  starRatingSectionLabel,
+  brandSectionLabel,
+  showMoreBrandsLabel,
+  showLessBrandsLabel,
+  amenitiesSectionLabel,
+  propertyTypeSectionLabel,
+  clearAllLabel,
+  applyLabel,
+
+  // PropertyCard labels
+  bookingLabel,
+  ratesFromLabel,
+  perNightLabel,
+
+  propertyDetailUrl,
+
+  showBrand,
+
+  // Maps integration
+  googleMapsApiKey,
+  googleMapId,
+  mapCenter = defaultMapCenter,
+
+  // Internal/container labels
+  noPropertiesMatchedLabel = "No Properties Matched Your Filters",
+  noPropertiesMatchedDescription = "Try widening your price range, toggling ratings, or checking other hotel brands.",
+  resetAllFiltersLabel = "Reset All Filters",
+  noMatchingPropertiesLabel = "No Matching Properties",
+  noMatchingPropertiesDescription = "Try widening your price range or other filter categories.",
+}) => {
+  const [viewMode, setViewMode] = useState<"list" | "map">(defaultViewMode);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [mapMounted, setMapMounted] = useState(false);
+
+  useEffect(() => {
+    setMapMounted(true);
+  }, []);
+
+  const [filters, setFilters] = useState<PropertyListingFilterValues>(() => ({
+    priceRange: [priceRangeLimit.min, priceRangeLimit.max],
+    starRatings: [],
+    brands: [],
+    amenities: [],
+    propertyTypes: [],
+  }));
+
+  // Sync state if priceRangeLimit prop changes
+  useEffect(() => {
+    setFilters((prev) => ({
+      ...prev,
+      priceRange: [priceRangeLimit.min, priceRangeLimit.max],
+    }));
+  }, [priceRangeLimit.min, priceRangeLimit.max]);
+
+  const filteredProperties = properties;
+
+  const getBookingUrl = useCallback(
+    (property: PropertyListItem) => {
+      const propertyId = property.propertyId || "";
+      if (!propertyDetailUrl) {
+        return `#rates-${propertyId}`;
+      }
+      let baseUrl: string;
+      if (propertyDetailUrl.includes("{propertyId}")) {
+        baseUrl = propertyDetailUrl.replace("{propertyId}", propertyId);
+      } else {
+        const base = propertyDetailUrl.endsWith("/")
+          ? propertyDetailUrl.slice(0, -1)
+          : propertyDetailUrl;
+        baseUrl = `${base}/${propertyId}`;
+      }
+
+      if (typeof window !== "undefined") {
+        const currentParams = new URLSearchParams(window.location.search);
+        const qs = currentParams.toString();
+        if (qs) return `${baseUrl}?${qs}`;
+      }
+      return baseUrl;
+    },
+    [propertyDetailUrl],
+  );
+
+  const markers = useMemo<MarkerData[]>(
+    () =>
+      filteredProperties
+        .filter(
+          (p) =>
+            typeof p.location?.coordinates?.latitude === "number" &&
+            typeof p.location?.coordinates?.longitude === "number",
+        )
+        .map((p) => ({
+          id: p.propertyId || p.propertyCode || p.searchId,
+          latitude: p.location!.coordinates!.latitude,
+          longitude: p.location!.coordinates!.longitude,
+          variant: "compact" as const,
+          rate: formatPrice(p.pricePerNight, p.currency),
+          currency: p.currency,
+          hotelName: p.title || "",
+          images:
+            p.media?.gallery?.map((img) => ({
+              id: img.id,
+              url: img.url,
+              alt: img.altText,
+            })) || [],
+          bookingUrl: getBookingUrl(p),
+        })),
+    [filteredProperties, getBookingUrl],
+  );
+
+  const handleClearFilters = () => {
+    setFilters({
+      priceRange: [priceRangeLimit.min, priceRangeLimit.max],
+      starRatings: [],
+      brands: [],
+      amenities: [],
+      propertyTypes: [],
+    });
+  };
+
+  return (
+    <div className={className}>
+      <div
+        className={cn(
+          "w-full flex flex-col gap-6 py-10 px-4 md:py-8 md:px-12 bg-[#F5F5F5]",
+        )}
+      >
+        <PropertyListingFilter
+          viewMode={viewMode}
+          onViewModeChange={setViewMode}
+          isModalOpen={isModalOpen}
+          onModalOpenChange={setIsModalOpen}
+          selectedValues={filters}
+          onSelectedValuesChange={setFilters}
+          priceRangeLimit={priceRangeLimit}
+          filtersLabel={filtersLabel}
+          starRatingOptions={starRatingOptions}
+          brandOptions={brandOptions}
+          amenityOptions={amenityOptions}
+          propertyTypeOptions={propertyTypeOptions}
+          showBrand={showBrand}
+          listLabel={listLabel}
+          mapLabel={mapLabel}
+          modalTitleLabel={modalTitleLabel}
+          priceRangeLabel={priceRangeLabel}
+          minPriceLabel={minPriceLabel}
+          maxPriceLabel={maxPriceLabel}
+          starRatingSectionLabel={starRatingSectionLabel}
+          brandSectionLabel={brandSectionLabel}
+          showMoreBrandsLabel={showMoreBrandsLabel}
+          showLessBrandsLabel={showLessBrandsLabel}
+          amenitiesSectionLabel={amenitiesSectionLabel}
+          propertyTypeSectionLabel={propertyTypeSectionLabel}
+          clearAllLabel={clearAllLabel}
+          applyLabel={applyLabel}
+        />
+
+        {viewMode === "map" ? (
+          <div className="w-full flex flex-col lg:flex-row gap-4 items-start justify-between">
+            {/* Left Column: Stack of Vertical Property Cards (440px wide on desktop) */}
+            <div className="hidden md:block md:w-[440px] flex flex-col gap-4 shrink-0">
+              {filteredProperties.length > 0 ? (
+                filteredProperties.map((property) => (
+                  <PropertyCard
+                    key={
+                      property.propertyId ||
+                      property.propertyCode ||
+                      property.searchId
+                    }
+                    title={property.title || ""}
+                    rating={property.tripadvisorReviewScore || 4.5}
+                    reviewCount={120}
+                    stars={property.hotelStars || 5}
+                    brandIcon={property.brandIcon}
+                    location={property.locationName || property.cityName || ""}
+                    images={
+                      property.media?.gallery?.map((img) => img.url) || []
+                    }
+                    currency={property.currency}
+                    pricePerNight={property.pricePerNight}
+                    tags={
+                      (property.tags || [])
+                        .map((t) => t.label)
+                        .filter(Boolean) as string[]
+                    }
+                    bookingUrl={getBookingUrl(property)}
+                    variant="vertical"
+                    bookingLabel={bookingLabel}
+                    ratesFromLabel={ratesFromLabel}
+                    perNightLabel={perNightLabel}
+                  />
+                ))
+              ) : (
+                <div className="w-full bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
+                  <span className="text-5xl">🔍</span>
+                  <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+                    {noMatchingPropertiesLabel}
+                  </h3>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {noMatchingPropertiesDescription}
+                  </p>
+                </div>
+              )}
+            </div>
+
+            {/* Right Column: Google Maps */}
+            <div className="grow min-w-0 min-h-[460px] h-[600px] lg:h-[786px] w-full sticky top-4">
+              {mapMounted && (
+                <Maps
+                  apiKey={googleMapsApiKey}
+                  mapId={googleMapId}
+                  center={mapCenter}
+                  zoom={12}
+                  variant="light"
+                  markers={markers}
+                  className="h-full w-full"
+                />
+              )}
+            </div>
+          </div>
+        ) : (
+          <div className="flex flex-col gap-6 w-full">
+            {filteredProperties.length > 0 ? (
+              filteredProperties.map((property) => (
+                <PropertyCard
+                  key={
+                    property.propertyId ||
+                    property.propertyCode ||
+                    property.searchId
+                  }
+                  title={property.title || ""}
+                  rating={property.tripadvisorReviewScore || 4.5}
+                  reviewCount={120}
+                  stars={property.hotelStars || 5}
+                  brandIcon={property.brandIcon}
+                  location={property.locationName || property.cityName || ""}
+                  images={property.media?.gallery?.map((img) => img.url) || []}
+                  currency={property.currency}
+                  pricePerNight={property.pricePerNight}
+                  tags={
+                    (property.tags || [])
+                      .map((t) => t.label)
+                      .filter(Boolean) as string[]
+                  }
+                  bookingUrl={getBookingUrl(property)}
+                  variant="horizontal"
+                  bookingLabel={bookingLabel}
+                  ratesFromLabel={ratesFromLabel}
+                  perNightLabel={perNightLabel}
+                />
+              ))
+            ) : (
+              <div className="w-full bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
+                <span className="text-5xl">🔍</span>
+                <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+                  {noPropertiesMatchedLabel}
+                </h3>
+                <p className="text-sm text-gray-500 mt-2 max-w-sm mx-auto">
+                  {noPropertiesMatchedDescription}
+                </p>
+                <button
+                  onClick={handleClearFilters}
+                  className="mt-6 bg-[#13213c] hover:bg-[#202b47] text-white text-[14px] font-sans font-medium uppercase tracking-[1.2px] py-2.5 px-6 transition-colors duration-200 cursor-pointer outline-none border-0"
+                >
+                  {resetAllFiltersLabel}
+                </button>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
+export default PropertyListingContainer;

@@ -1,0 +1,74 @@
+﻿---
+<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Accordion/accordion-item.yml
+ID: "61ab8383-d770-43f1-b8c7-cb09d1dd83ce"
+Parent: "da24b748-8d9f-497b-89f8-389345018e08"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Accordion/accordion-item"
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: "accordion-item"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6d0e8977-343e-48a5-941c-800c35e593cc"
+========
+ID: "55109d12-9813-4def-98f7-df2bd0865e17"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowBrand
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Checkbox
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 150
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "138c72b6-a85e-4d36-a7bb-e60fa4c0e5bf"
+>>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBrand.yml
+Languages:
+- Language: en
+  Fields:
+  - ID: "19a69332-a23e-4e70-8d16-b2640cb24cc8"
+    Hint: Title
+    Value: "Show Brand?"
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "7553b0d0-67f9-4b60-9ef0-71e01d932ae3"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Accordion/accordion-item.yml
+      Value: 20260226T104409Z
+========
+      Value: 20260707T074504Z
+>>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBrand.yml
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Accordion/accordion-item.yml
+      Value: "e4c69bac-faca-4ce7-8f59-be6c27cc8f38"
+========
+      Value: "a469f4c9-2109-4b72-9506-ff3c2e68096c"
+>>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBrand.yml
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Accordion/accordion-item.yml
+      Value: 20260226T104409Z
+========
+      Value: 20260708T040427Z
+>>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBrand.yml

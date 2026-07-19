@@ -1,0 +1,88 @@
+﻿---
+ID: "6cd61e18-de67-471e-bef6-424621100c0b"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Feature/MH/Booking/Your Stay - Special Request"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: MHBookingYourStaySpecialRequest
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/add_field.png
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    # Write your query or mutation here
+    query MHBookingYourStaySpecialRequestQuery($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        id
+        specialRequestType: field(name: "SpecialRequestType") {
+          ... on TextField { jsonValue }
+        }
+        title: field(name: "Title") {
+          ... on TextField { jsonValue }
+        }
+        placeholderText: field(name: "PlaceholderText") {
+          ... on TextField { jsonValue }
+        }
+        maxLength: field(name: "MaxLength") {
+          ... on IntegerField { jsonValue }
+        }
+        items: children {
+          results {
+            id
+            ... on SpecialRequestItem {
+              icon: field(name: "Icon") {
+                ... on ImageField { jsonValue }
+              }
+              label: field(name: "Label") {
+                ... on TextField { jsonValue }
+              }
+            }
+          }
+        }
+      }
+    }
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: /sitecore/templates/Feature/MH/Booking/Your Stay/Special Requests
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "/sitecore/content/mh/mh-base/Data/MH Booking/Your Stay"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1a7ed21e-3dbc-448e-9e00-cd8f1c00f0a9"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: IsAutoDatasourceRendering=false
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "91ee3b9c-c357-482e-8eda-645491021d2a"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260326T031930Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "010a581e-1e7b-41c9-aa58-a8e9859d55e5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260326T064612Z

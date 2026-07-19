@@ -1,0 +1,46 @@
+﻿---
+ID: "03868da5-595f-4e3c-a8a8-c4bea8727233"
+Parent: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Template: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "07158ba5-e779-439c-b5b1-e5d494ce2212"
+      Hint: BookingRefLabel
+      Value: "Booking ref:"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260713T064442Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "677ba0b8-2be3-444c-9d95-455f0c26dc0c"
+      Hint: MainLabelAfter
+      Value: Countdown Starts Now.
+    - ID: "67ee8502-3ed0-4503-8eaf-8af443bf544d"
+      Hint: MainLabelBefore
+      Value: Your
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0ab7e699-2735-4a78-9fb9-d3c217477949"
+    - ID: "a6c2f6d2-158a-46d2-a053-4e4f69815627"
+      Hint: ConfirmationSentToLabel
+      Value: Confirmation sent to
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260713T064927Z
+    - ID: "ff63d4ae-92e1-488d-bd01-b18acc6bf2ff"
+      Hint: ConfirmationLabel
+      Value: Booking Confirmed

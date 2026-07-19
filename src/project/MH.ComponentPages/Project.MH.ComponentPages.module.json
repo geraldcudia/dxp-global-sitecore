@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Dev.Project.MH.ComponentPages",
+  "references": [
+    "Foundation.*",
+    "Feature.MH.*"
+  ],
+  "items": {
+    "includes": [
+      {
+        "name": "componentPages",
+        "path": "/sitecore/content/mh/mh-base/Home/Components",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

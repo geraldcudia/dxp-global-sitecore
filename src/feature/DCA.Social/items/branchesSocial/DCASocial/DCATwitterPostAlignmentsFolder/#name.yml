@@ -1,0 +1,23 @@
+﻿---
+ID: "26a0c91d-d54d-42ce-a3c4-f6b560f5a1d3"
+Parent: "e817fdd5-74e9-4420-9651-388f99d0b97b"
+Template: "ac959a40-8992-44a5-843c-b01d6dc19246"
+Path: /sitecore/templates/Branches/Feature/DCA/DCASocial/DCATwitterPostAlignmentsFolder/$name
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240222T032013Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "43a06d9d-89d9-4267-9432-0d628929b1ab"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240222T032013Z

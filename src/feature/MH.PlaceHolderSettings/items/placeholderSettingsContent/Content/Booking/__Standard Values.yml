@@ -1,0 +1,278 @@
+﻿---
+ID: "a8324443-a338-4eae-a62e-09c955e97dde"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0236ffca-6015-4415-b3ab-755cdc4f5267"
+      Hint: PayAtHotelSubLabel
+      Value: Pay city tax on arrival
+    - ID: "04bcde2e-9d8a-4cfb-b8eb-f0d2c3dfb8a9"
+      Hint: FirstNameLabel
+      Value: First Name*
+    - ID: "05ed60be-7033-4271-bb5e-554215b60ae0"
+      Hint: RoomLocationNonSmokingLabel
+      Value: "Non-smoking room"
+    - ID: "064f0141-85e9-432c-8747-2082931e6bab"
+      Hint: DisclaimerLabel
+      Value: The price shown is an estimate. You’ll be charged in the hotel’s local currency, based on today’s exchange rate.
+    - ID: "0b188594-b7c7-448e-94e5-3f10452fb204"
+      Hint: AmenityCotLabel
+      Value: Baby cot
+    - ID: "0f411765-5ff4-4d4a-a261-d206f3b8d98e"
+      Hint: ExpectedTimeTitle
+      Value: "When Should We Expect You?"
+    - ID: "135f8356-9865-4fa8-9b52-e324b547ad66"
+      Hint: TotalCostHeaderLabel
+      Value: Total cost of stay
+    - ID: "19b176bc-d525-4f58-ae8b-d9fbb79b5cfa"
+      Hint: BedTypeKingLabel
+      Value: King Bed
+    - ID: "1e565e20-d0a5-477d-85cb-65bfa78b10be"
+      Hint: AmenityIronLabel
+      Value: Iron & ironing board
+    - ID: "259db0fc-4cb9-4a0b-9321-c42b08362d85"
+      Hint: CheckInLabel
+      Value: "Check-in"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260708T103845Z
+    - ID: "28ac039b-e85d-4af6-bbcd-90db20cfc34d"
+      Hint: GuestDetailsHeading
+      Value: Guest details
+    - ID: "29851073-5188-485d-a259-801b3c5205f6"
+      Hint: BedTypeTitle
+      Value: BED TYPE
+    - ID: "307ffe3e-b86b-40cc-887d-5cda564742a2"
+      Hint: PriceSummaryTitleLabel
+      Value: Price Summary
+    - ID: "31fd8731-000d-4920-93e9-30d170fbf271"
+      Hint: SpecialOccasionTitle
+      Value: "Is it a special occasion?"
+    - ID: "36337db6-3c06-420e-bcb6-08ecb1bf4b16"
+      Hint: DiscoveryModalTitleLabel
+      Value: Use Discovery Dollars
+    - ID: "3a8bde7c-9cbd-4efc-8bda-cbda30eb2cd4"
+      Hint: CheckOutLabel
+      Value: "Check-out"
+    - ID: "4bc092fc-edba-4bc2-ba8e-ebfda30ecbe8"
+      Hint: RoomsLabel
+      Value: Rooms
+    - ID: "4bcbfe25-8509-4aa5-84c4-80534abef1ab"
+      Hint: RoomsHeaderLabel
+      Value: Rooms
+    - ID: "51c107be-a1c0-4ef3-b4cd-8fae6398f6d1"
+      Hint: FreeCancellationNotice
+      Value: "Free cancellation until 11 June 2026 at 11:59 PM local time."
+    - ID: "521cbd45-990b-4686-b64b-d4267b82e5dd"
+      Hint: PayTodayHeaderLabel
+      Value: Pay Today
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "54040196-eee8-4325-abb5-15e7023617b5"
+      Hint: ExpectedTimeAfter9Label
+      Value: "After 9:00 PM"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+      Hint: PaymentTermsLabel
+      Value: Payment terms
+    - ID: "60ca51d1-0141-4ba8-a4b8-d178ef74779b"
+      Hint: DiscoveryModalApplyButtonLabel
+      Value: Apply
+    - ID: "678a0bdf-c9bc-4fc1-bbde-ffba3c90df1a"
+      Hint: EditButtonLabel
+      Value: Edit
+    - ID: "678e0dfa-8bc2-4ef5-bda1-78df3c9ee4bd"
+      Hint: RoomPreferencesHeading
+      Value: Room preferences
+    - ID: "6a458518-7752-487a-8ebc-f161ac0b669d"
+      Hint: DiscoveryModalSelectAmountLabel
+      Value: Select Amount
+    - ID: "6af132f0-08e1-4e6b-a10d-4f854784cc1c"
+      Hint: RoomLocationHighFloorLabel
+      Value: High floor
+    - ID: "6cde83bf-7cf2-4bc1-9ebd-bcda30db2099"
+      Hint: NoStepLabel
+      Value: "Step-free room access"
+    - ID: "6f504120-7b9e-41f2-a64a-65771bde09ff"
+      Hint: ExpectedTime12To3Label
+      Value: "12:00 PM - 3:00 PM"
+    - ID: "7249536e-d7c4-4509-b30e-beedc1751791"
+      Hint: ExpectedTime3To6Label
+      Value: "3:00 PM - 6:00 PM"
+    - ID: "72679cde-b61b-4f8d-b17d-a270d72ec7b0"
+      Hint: BreakfastLabel
+      Value: Breakfast included
+    - ID: "7519784d-2674-4576-ae72-d0a0b889caff"
+      Hint: ExpectedTimeBefore12Label
+      Value: "Before 12:00 PM"
+    - ID: "767d13ed-0678-4b88-a5f5-89fd16bfc284"
+      Hint: TotalCostSubLabel
+      Value: Taxes and fees included
+    - ID: "7a8bcde2-df82-4afc-bbde-ee9f83a20bf1"
+      Hint: NearLiftLabel
+      Value: Request room near lift
+    - ID: "7a8bd9cf-fcda-4fb1-acbd-ecda39bf2223"
+      Hint: PaymentOptionsHeading
+      Value: Payment options
+    - ID: "7aefa170-fab4-4005-a37a-d1821d3fe385"
+      Hint: AmenityRollawayLabel
+      Value: Rollaway bed
+    - ID: "7cc5aa21-9307-45dd-9d62-0e28f3f5d41f"
+      Hint: RoomLocationPreferenceTitle
+      Value: "Where would you like your room?"
+    - ID: "87a0bdfc-9bc2-4fc1-bbde-ffba3c90df1a"
+      Hint: PromoCodeHeading
+      Value: Promo code
+    - ID: "8952cbed-64c9-471e-b4a4-bf295ed8b38f"
+      Hint: TaxesAndFeesHeaderLabel
+      Value: Taxes and fees
+    - ID: "89ab039f-cbdf-4ac1-92be-ebda30cbe833"
+      Hint: UseDiscoveryDollarsHeading
+      Value: Use discovery dollars
+    - ID: "8bcd09e8-782a-4bc1-8dbd-0e9f82dbe0cf"
+      Hint: HighFloorLabel
+      Value: Request high floor
+    - ID: "8bcdefab-e9f2-4bc1-8fbd-9cbe30dbe11a"
+      Hint: FamilyBeddingTitle
+      Value: Family & Bedding options
+    - ID: "8cbe02de-efda-4fc1-ba7d-cbfa30dbb29a"
+      Hint: PaymentRedirectNotice
+      Value: To complete your reservation, you'll be redirected to a secure payment page.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c8f06a69-8647-4c96-ab5d-517b10b09cd7"
+    - ID: "8fbcde4a-3fb2-4bf5-b8eb-9dbe637dbf22"
+      Hint: CountryCodeLabel
+      Value: Country/Region code
+    - ID: "980abf3c-ef02-4bf1-bbcd-90db137ebdf0"
+      Hint: ConnectingRoomsLabel
+      Value: Request connecting rooms
+    - ID: "98fa0dfc-91bc-40bc-abda-08dfc2049e22"
+      Hint: WheelchairAccessLabel
+      Value: Wheelchair accessible room
+    - ID: "99064ae4-3fd0-45e7-b6f8-70aea12d0475"
+      Hint: DiscoveryModalCustomAmountLabel
+      Value: Custom
+    - ID: "9a0cbd2f-cbda-4ff1-abda-0ecdf2b39fe2"
+      Hint: PriceBreakdownLinkLabel
+      Value: Price Breakdown
+    - ID: "a1d11680-ff7c-4c66-81a5-a248275c8812"
+      Hint: ExpectedTimeNotSureLabel
+      Value: Not sure
+    - ID: "a23d9bbf-80bc-48ba-ac77-92ef6cd2d5df"
+      Hint: PayTodaySubLabel
+      Value: Charged today
+    - ID: "a6f1676e-bc8d-4ad0-ba54-12cfb64470cf"
+      Hint: BedTypeTwinLabel
+      Value: Twin Bed
+    - ID: "a7c80598-0039-4adf-9a4c-363b30252ebf"
+      Hint: VatLabel
+      Value: VAT
+    - ID: "ab2cde9f-3fd1-4bc1-bbcd-ee2d49cfab33"
+      Hint: AddGuestsLabel
+      Value: ADD MORE GUESTS
+    - ID: "ab38de7c-9cbd-4efc-8bda-cbda30eb2cd4"
+      Hint: SelectAmountLabel
+      Value: Select amount
+    - ID: "b1b6eb75-9d12-47d2-adda-602670139c8e"
+      Hint: FeesLabel
+      Value: Fees
+    - ID: "ba9e0cfd-8ab1-4cf5-9988-cb940e7df5d4"
+      Hint: NationalityLabel
+      Value: Nationality*
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "bc0928fc-edba-4bc2-ba8e-ebfda30ecbe8"
+      Hint: PayTodayLabel
+      Value: Pay today
+    - ID: "c07a05fd-30d7-470d-8cd7-8820d354f303"
+      Hint: AmenityPillowsLabel
+      Value: Extra pillows
+    - ID: "c46bd2e9-4e78-40af-b98a-784d0cb3e200"
+      Hint: EmailLabel
+      Value: Email Address*
+    - ID: "c5b73d42-6945-4cff-99e8-9af97ce0a8e8"
+      Hint: AmenitySlippersLabel
+      Value: Extra slippers
+    - ID: "cba928fe-bcda-4fe2-921c-cbdf3029fe8c"
+      Hint: PromoCodeLabel
+      Value: Promo Code
+    - ID: "cde09fb7-c812-4bf2-abda-bcda30de1a9f"
+      Hint: QuieterRoomLabel
+      Value: Request quieter room
+    - ID: "cde4ab9f-7bc1-49cf-8ebd-bcde9301abfe"
+      Hint: AccessibilityTitle
+      Value: Accessibility options
+    - ID: "d2c7dbbf-c095-4a84-99c0-15efa8107a50"
+      Hint: AdditionalRequestPlaceholder
+      Value: Anything others request
+    - ID: "d37809be-91c2-4bc1-8ebd-78bdf1c2d3ef"
+      Hint: ExtraBedLabel
+      Value: Request extra bed for child
+    - ID: "d7da7626-09e8-4fe6-82c5-5e53b0a09c7c"
+      Hint: AmenityBlanketsLabel
+      Value: Extra blankets
+    - ID: "d8ce70f7-9230-4e7c-8723-c416305f10a4"
+      Hint: RoomLocationNearGymLabel
+      Value: Near gym
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T034259Z
+    - ID: "da1c07eb-be1c-40bc-abde-089c74ab3fd0"
+      Hint: LastNameLabel
+      Value: Last Name*
+    - ID: "db9a029c-ef12-4fb3-8dfd-0cbd39b2cf4a"
+      Hint: PromoCodeApplyLabel
+      Value: Apply
+    - ID: "e226ce5b-9c59-49ca-b83b-dd38ba92f467"
+      Hint: AdditionalRequestTitle
+      Value: "Additional Request If Any?"
+    - ID: "e2e91d24-9cfe-47a9-be0a-be99f8d7ec38"
+      Hint: AmenityBathrobeLabel
+      Value: Extra bathrobe
+    - ID: "eab039fc-ef1b-4cfc-b8eb-9abde20cf3bf"
+      Hint: PromoCodeDesc
+      Value: Enter your special offer code to update pricing.
+    - ID: "ee5d7d2f-011c-4809-a7a0-366771af5b5f"
+      Hint: PayAtHotelHeaderLabel
+      Value: Pay at Hotel
+    - ID: "ef1cd9ab-ee3b-48af-9ebd-59cb20adbf23"
+      Hint: PhoneNumberLabel
+      Value: Phone Number
+    - ID: "ef4a166e-dbe2-4a57-89ee-57a1b31cbf63"
+      Hint: BookingConfirmationUrl
+      Value: |
+        <link class="" id="{5D547971-0571-4502-AB35-3C2C2C6C36F8}" querystring="confirmationId" anchor="" target="_blank" title="" linktype="internal" text="Booking Confirmation Dynamic Page" url="/mh/mh-base/Home/confirmation" />
+    - ID: "f0777a71-a8b9-4af7-a7fb-d100eef7ff50"
+      Hint: RoomLocationNearElevatorLabel
+      Value: Near elevator
+    - ID: "f278ef24-9230-451f-9bb5-4be8c242059f"
+      Hint: BedTypeAnyLabel
+      Value: Any
+    - ID: "f5bdc956-12e0-4364-9055-f9c4668adfc7"
+      Hint: RoomAmenitiesTitle
+      Value: "Anything else for your room?"
+    - ID: "f8ca5b09-c16a-4935-bfd7-ff4b9f87b9a8"
+      Hint: AmenityTowelsLabel
+      Value: Extra towels
+    - ID: "fa3bcde2-fa32-4fb1-bbcd-ee2df39cbeef"
+      Hint: PayNowLabel
+      Value: Pay now
+    - ID: "fa7e06fd-e8bc-4bc1-ba7d-cbda93c20db2"
+      Hint: RoomLocationTitle
+      Value: Room location options
+    - ID: "fdd6324f-bf86-4cc9-826c-2f173a1c35f2"
+      Hint: DiscountsAppliedLabel
+      Value: D$ Discounts Applied

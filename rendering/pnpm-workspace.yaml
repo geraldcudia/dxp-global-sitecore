@@ -1,0 +1,12 @@
+packages:
+  - "."
+
+# XM Cloud detects pnpm-lock.yaml and installs with pnpm 11. Keep dependency
+# build approvals here because package.json#pnpm is ignored by pnpm 11.
+allowBuilds:
+  "@parcel/watcher": true
+  "@swc/core": true
+  core-js-pure: true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true

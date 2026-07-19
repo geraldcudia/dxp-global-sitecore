@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Web.config XDT transform applied during SitecoreAI deployment.
+  Adds a Content-Security-Policy header to the /sitecore path to allow
+  the DAM connector (Content Hub) to function in the Content Editor and
+  Page Builder media item picker.
+
+  Content Hub instance: https://msl-q-001.sitecorecontenthub.cloud
+  Okta SSO:            https://externalsitecore.okta.com
+
+  If additional delivery hostnames are configured via AssetExtensionDataConfigurationSetting
+  in Content Hub, add them to img-src, child-src, frame-src, and connect-src.
+
+  Reference:
+  https://doc.sitecore.com/sai/en/developers/sitecoreai/enable-the-dam-connector-in-an-environment-deployed-to-sitecoreai.html
+-->
+<configuration xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <location path="sitecore">
+    <system.webServer>
+      <httpProtocol>
+        <customHeaders>
+          <add
+            xdt:Transform="SetAttributes"
+            xdt:Locator="Match(name)"
+            name="Content-Security-Policy"
+            value="default-src 'self' https://*.sitecorecloud.io https://*.sitecore.io; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.sitecorecloud.io https://*.sitecore.io; style-src 'self' 'unsafe-inline' https://*.sitecorecloud.io https://*.sitecore.io; img-src 'self' data: blob: https://*.sitecorecloud.io https://*.sitecore.io https://msl-q-001.sitecorecontenthub.cloud; child-src 'self' https://*.sitecorecloud.io https://*.sitecore.io https://msl-q-001.sitecorecontenthub.cloud https://externalsitecore.okta.com; frame-src 'self' https://*.sitecorecloud.io https://*.sitecore.io https://msl-q-001.sitecorecontenthub.cloud https://externalsitecore.okta.com; connect-src 'self' https://*.sitecorecloud.io https://*.sitecore.io https://msl-q-001.sitecorecontenthub.cloud https://externalsitecore.okta.com; font-src 'self' data: https://*.sitecorecloud.io https://*.sitecore.io; object-src 'none';"
+          />
+        </customHeaders>
+      </httpProtocol>
+    </system.webServer>
+  </location>
+</configuration>

@@ -1,0 +1,44 @@
+﻿---
+ID: "a9feb131-9e8d-4177-a058-603b42eb22c6"
+Parent: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Template: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{46A40CC3-FC60-4A2F-9156-7F626FA94E08}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "21c50079-5a11-4709-a490-384773802d28"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260625T033607Z
+    - ID: "43378c38-584d-4978-b084-1a91173e47f6"
+      Hint: Headline
+      Value: $name
+    - ID: "4e8c5093-4488-41e7-bc45-7fd8d486345e"
+      Hint: Subheadline
+      Value: This is a subheadline
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c9bf42ab-cd89-48b1-8880-7620cab4eb33"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T061623Z

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.MH.PlaceHolderSettings",
+  "items": {
+    "includes": [
+      {
+        "name": "placeholderSettingsGlobal",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/Global",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsContent",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH/Content",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsPageContent",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH/PageContent",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsPageStructure",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH/Page Structure",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsNavigation",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH/Navigation",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsProperty",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH/Property",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettingsSearch",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/MH/Search",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

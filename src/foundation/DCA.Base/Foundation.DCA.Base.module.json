@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Base",
+  "items": {
+    "includes": [
+      {
+        "name": "settingsFeature",
+        "path": "/sitecore/system/Settings/Feature/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "settingsFoundation",
+        "path": "/sitecore/system/Settings/Foundation/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "renderingsFeature",
+        "path": "/sitecore/layout/Renderings/Feature/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "templatesFeature",
+        "path": "/sitecore/templates/Feature/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "templatesFoundation",
+        "path": "/sitecore/templates/Foundation/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesFeature",
+        "path": "/sitecore/templates/Branches/Feature/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesFoundation",
+        "path": "/sitecore/templates/Branches/Foundation/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "layoutsFeature",
+        "path": "/sitecore/layout/Layouts/Feature/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "placeholderSettingsFeature",
+        "path": "/sitecore/layout/Placeholder Settings/Feature/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "settingsProject",
+        "path": "/sitecore/system/Settings/Project/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "layoutsProject",
+        "path": "/sitecore/layout/Layouts/Project/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "branchesProject",
+        "path": "/sitecore/templates/Branches/Project/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "renderingsProject",
+        "path": "/sitecore/layout/Renderings/Project/DCA",
+        "scope": "SingleItem"
+      },
+      {
+        "name": "templatesProject",
+        "path": "/sitecore/templates/Project/DCA",
+        "scope": "singleItem"
+      },
+      {
+        "name": "scriptsDCA",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/DCA",
+        "scope": "SingleItem"
+      }
+    ]
+  }
+}

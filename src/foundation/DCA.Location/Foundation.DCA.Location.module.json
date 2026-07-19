@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Location",
+  "items": {
+    "includes": [
+      {
+        "name": "templatesLocation",
+        "path": "/sitecore/templates/Foundation/DCA/DCALocation",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "settingsLocation",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCALocation",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesLocation",
+        "path": "/sitecore/templates/Branches/Foundation/DCA/DCALocation",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

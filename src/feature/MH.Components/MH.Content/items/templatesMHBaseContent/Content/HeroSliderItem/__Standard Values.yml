@@ -1,0 +1,68 @@
+﻿---
+ID: "ddcc3f49-2ad9-4c14-8153-4034851719a9"
+Parent: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Template: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/__Standard Values
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "aaa5fd30-8fd8-49df-959b-89809b0caca9"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1b3769ac-8858-4975-a97d-13dd131deed7"
+      Hint: AutoPlay
+      Value: 1
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260127T051223Z
+    - ID: "266ac76b-9548-484d-abfa-32c4769abdac"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="{359253AC-FE98-4A57-9883-64E363D9465D}" />
+    - ID: "29361f46-941e-4c10-9412-a5773a59a185"
+      Hint: Loop
+      Value: 1
+    - ID: "4392ecca-d065-44ce-8347-f69746db1dab"
+      Hint: SubTitle
+      Value: This is a subtitle
+    - ID: "51e7fe6d-f378-4975-910b-6dd350b62c24"
+      Hint: Title
+      Value: $name
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0d3f42d2-f604-43aa-9527-d227a6cf366d"
+    - ID: "a0e2fceb-39cb-454c-bdf2-bdec9132238d"
+      Hint: PrimaryCTA
+      Value: |
+        <link text="Primary" linktype="external" url="#" anchor="" target="" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c35a35f2-55fa-421f-b032-6a5e8a338e5b"
+      Hint: Mute
+      Value: 1
+    - ID: "d76f94fc-8fe2-438b-aefc-b8c4dfd15e4d"
+      Hint: MediaType
+      Value: Image
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T061728Z
+    - ID: "f5e68170-9347-4a44-8e0c-99aadc7ae789"
+      Hint: SecondaryCTA
+      Value: |
+        <link text="Secondary" linktype="external" url="#" anchor="" target="" />

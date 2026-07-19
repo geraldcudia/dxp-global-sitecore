@@ -1,0 +1,37 @@
+﻿---
+ID: "7dbd6dc7-21a0-4232-abf7-df81a54faa6d"
+Parent: "2b416982-bda5-483e-b787-6d9eda6fde6d"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/Property/Available Headless Property Renderings/$name
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {28937760-D3D8-4367-B186-500CE10A330A}
+    {2F01D7AC-5B0C-4866-8787-88F1AD39E8CE}
+    {DF1F89E7-D38F-429F-8B24-D62A5B95F845}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "c1fd3f87-faa6-4742-830f-230554fcbd83"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171113T104335Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a9387eae-fc51-42c9-bc10-0fb328f062da"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260626T053640Z

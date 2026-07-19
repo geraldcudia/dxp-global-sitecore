@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.MH.Components",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+          "name": "templatesComponents",
+          "path": "/sitecore/templates/Feature/MH/Components",
+           "scope": "singleItem"
+      }
+    ]
+  }
+}

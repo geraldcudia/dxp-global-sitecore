@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Metadata",
+  "items": {
+    "includes": [
+      {
+        "name": "templatesMetadata",
+        "path": "/sitecore/templates/Foundation/DCA/DCAMetadata",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "settingsMetadata",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCAMetadata",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesMetadata",
+        "path": "/sitecore/templates/Branches/Foundation/DCA/DCAMetadata",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

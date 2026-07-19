@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Theming",
+  "items": {
+    "includes": [
+      {
+        "name": "settingsTheming",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCATheming",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesTheming",
+        "path": "/sitecore/templates/Foundation/DCA/DCATheming",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+﻿---
+ID: "6f789b72-86a0-430b-b365-2b7db91a6faa"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/USD
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "0e4319f8-f531-4065-a05a-d6525bd837b2"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: United States Dollar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T022939Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "be03c92a-7027-4463-892c-fc580916674d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "bbe749a1-c6f3-4ed9-b2b3-e9f55709a578"
+      Hint: CurrencyCode
+      Value: USD
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260622T023025Z

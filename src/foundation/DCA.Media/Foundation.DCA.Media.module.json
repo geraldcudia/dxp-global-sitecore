@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Media",
+  "items": {
+    "includes": [
+      {
+        "name": "settingsMedia",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCAMedia",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesMedia",
+        "path": "/sitecore/templates/Foundation/DCA/DCAMedia",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesMedia",
+        "path": "/sitecore/templates/Branches/Foundation/DCA/DCAMedia",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

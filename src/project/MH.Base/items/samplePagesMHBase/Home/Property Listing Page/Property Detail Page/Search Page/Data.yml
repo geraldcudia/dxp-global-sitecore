@@ -1,0 +1,50 @@
+﻿---
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Search Page/Data.yml
+ID: "8827fb2f-f8eb-422b-bd60-3c8f8e0bbc50"
+Parent: "c18e01dd-27d1-4e27-9f88-677743a35c2c"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Home/Property Listing Page/Property Detail Page/Search Page/Data"
+========
+ID: "fe65d854-a124-46c6-8623-60fba461df43"
+Parent: "8c47f270-fa9f-419a-9336-538f6d095608"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Forms/Booking Form/Data"
+>>>>>>>> develop:src/project/MH.Base/items/partialDesignsMHBase/Partial Designs/Forms/Booking Form/Data.yml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Search Page/Data.yml
+      Value: 20260629T062210Z
+========
+      Value: 20260710T014136Z
+>>>>>>>> develop:src/project/MH.Base/items/partialDesignsMHBase/Partial Designs/Forms/Booking Form/Data.yml
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Search Page/Data.yml
+      Value: "28690607-6564-4295-b2bb-14f17c10169c"
+========
+      Value: "59dcde0b-ce1c-4df4-af74-8821af9fe113"
+>>>>>>>> develop:src/project/MH.Base/items/partialDesignsMHBase/Partial Designs/Forms/Booking Form/Data.yml
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+<<<<<<<< HEAD:src/project/MH.Base/items/samplePagesMHBase/Home/Property Listing Page/Property Detail Page/Search Page/Data.yml
+      Value: 20260629T062210Z
+========
+      Value: 20260710T014136Z
+>>>>>>>> develop:src/project/MH.Base/items/partialDesignsMHBase/Partial Designs/Forms/Booking Form/Data.yml

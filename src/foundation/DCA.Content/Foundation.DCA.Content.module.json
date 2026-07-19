@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Content",
+  "references": ["Foundation.DCA.Theming"],
+  "items": {
+    "includes": [
+      {
+        "name": "settingsContent",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCAContent",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesContent",
+        "path": "/sitecore/templates/Foundation/DCA/DCAContent",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesContent",
+        "path": "/sitecore/templates/Branches/Foundation/DCA/DCAContent",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

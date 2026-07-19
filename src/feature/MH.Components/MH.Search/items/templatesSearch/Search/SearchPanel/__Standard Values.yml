@@ -1,0 +1,68 @@
+﻿---
+ID: "a85aafa2-5370-4ef8-8c2b-9fe9c5c78166"
+Parent: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Template: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "13884eaa-24db-4819-a37c-677aa3ee1d10"
+      Hint: InfantLabel
+      Value: Infant(s)
+    - ID: "16a97186-06db-43c8-962b-e6507c40eac2"
+      Hint: ChildLabel
+      Value: Child(ren)
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where to next?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260204T081405Z
+    - ID: "3cd12648-c01a-4a13-8a79-ade1d48b0787"
+      Hint: ChildHelpText
+      Value: "Ages 3-12"
+    - ID: "4c642dc5-ac6c-44cc-9a16-617486203c54"
+      Hint: AdultLabel
+      Value: Adult(s)
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ecanete@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "6432310c-55a1-4ed5-b41e-6010e7cae12f"
+      Hint: PropertyListingUrl
+      Value: |
+        <link text="Property Listing Dynamic Page" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{027FE8EC-D8A1-403C-A98A-C2B537863DDA}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "049f7956-be5e-4cf1-b5db-9dcd1360e172"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a Promo Code?"
+    - ID: "b8c44f46-c290-440a-9b42-987db2018283"
+      Hint: InfantHelpText
+      Value: Under 3
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T034249Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: DestinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: CheckInCheckOutLabel
+      Value: Dates

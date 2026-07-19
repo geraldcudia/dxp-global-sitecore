@@ -1,0 +1,27 @@
+﻿---
+ID: "97755bb0-6741-4383-a544-72f70c5b2b07"
+Parent: "5668cf40-b11e-4c27-86e4-e26273658876"
+Template: "5668cf40-b11e-4c27-86e4-e26273658876"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/CarouselSpotlight Parameters/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211012T120926Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JssImport
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "65bd5e27-45e3-4288-9518-f4ff21625bfc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260708T072751Z

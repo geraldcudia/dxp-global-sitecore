@@ -1,0 +1,88 @@
+﻿---
+ID: "6c76cfae-0d69-4ddf-b4c4-d6a317525064"
+Parent: "59ca9abe-bf2b-42d3-91ae-2f8067677851"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Data/New Booking"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "0236ffca-6015-4415-b3ab-755cdc4f5267"
+      Hint: PayAtHotelSubLabel
+      Value: Pay city tax on arrival XXX
+    - ID: "064f0141-85e9-432c-8747-2082931e6bab"
+      Hint: DisclaimerLabel
+      Value: The price shown is an estimate. You’ll be charged in the hotel’s local currency, based on today’s exchange rate. XXX
+    - ID: "135f8356-9865-4fa8-9b52-e324b547ad66"
+      Hint: TotalCostHeaderLabel
+      Value: Total cost of stay XXX
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260708T103538Z
+    - ID: "307ffe3e-b86b-40cc-887d-5cda564742a2"
+      Hint: PriceSummaryTitleLabel
+      Value: Price Summary XXX
+    - ID: "36337db6-3c06-420e-bcb6-08ecb1bf4b16"
+      Hint: DiscoveryModalTitleLabel
+      Value: Use Discovery Dollars XXX
+    - ID: "4bcbfe25-8509-4aa5-84c4-80534abef1ab"
+      Hint: RoomsHeaderLabel
+      Value: Rooms XXX
+    - ID: "521cbd45-990b-4686-b64b-d4267b82e5dd"
+      Hint: PayTodayHeaderLabel
+      Value: Pay Today XXX
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "60ca51d1-0141-4ba8-a4b8-d178ef74779b"
+      Hint: DiscoveryModalApplyButtonLabel
+      Value: Apply
+    - ID: "6a458518-7752-487a-8ebc-f161ac0b669d"
+      Hint: DiscoveryModalSelectAmountLabel
+      Value: Select Amount
+    - ID: "72679cde-b61b-4f8d-b17d-a270d72ec7b0"
+      Hint: BreakfastLabel
+      Value: Breakfast included XXX
+    - ID: "767d13ed-0678-4b88-a5f5-89fd16bfc284"
+      Hint: TotalCostSubLabel
+      Value: Taxes and fees included XXX
+    - ID: "8952cbed-64c9-471e-b4a4-bf295ed8b38f"
+      Hint: TaxesAndFeesHeaderLabel
+      Value: Taxes and fees XXX
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "25bd5542-bd04-490b-bf1f-f4c7a7d78ca6"
+    - ID: "99064ae4-3fd0-45e7-b6f8-70aea12d0475"
+      Hint: DiscoveryModalCustomAmountLabel
+      Value: Custom
+    - ID: "a23d9bbf-80bc-48ba-ac77-92ef6cd2d5df"
+      Hint: PayTodaySubLabel
+      Value: Charged today XXX
+    - ID: "a7c80598-0039-4adf-9a4c-363b30252ebf"
+      Hint: VatLabel
+      Value: VAT XXX
+    - ID: "b1b6eb75-9d12-47d2-adda-602670139c8e"
+      Hint: FeesLabel
+      Value: Fees XXX
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T073008Z
+    - ID: "ee5d7d2f-011c-4809-a7a0-366771af5b5f"
+      Hint: PayAtHotelHeaderLabel
+      Value: Pay at Hotel XXX
+    - ID: "fdd6324f-bf86-4cc9-826c-2f173a1c35f2"
+      Hint: DiscountsAppliedLabel
+      Value: D$ Discounts Applied XXX

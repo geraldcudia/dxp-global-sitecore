@@ -1,0 +1,31 @@
+﻿---
+ID: "a2496d60-2c0e-4ce5-9768-c5394f06fb32"
+Parent: "989dc6a5-d32b-4504-b609-c9a87ffd2fac"
+Template: "989dc6a5-d32b-4504-b609-c9a87ffd2fac"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCATwitterPost/__Standard Values
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211012T120926Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JssImport
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9c9367a1-a38c-4b57-a5a7-e2647fa53bbe"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ridelemios@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240917T232822Z

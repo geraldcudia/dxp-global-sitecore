@@ -1,0 +1,35 @@
+﻿---
+ID: "30ffa222-c2ae-46d0-9a55-b6bc92bbc508"
+Parent: "0f08f091-1c51-44f3-b6f9-565d6174a2f0"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/DCA/DCASocial/Available Headless DCASocial Renderings/$name
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {F3EDBA61-F7D7-4345-9222-A6A654F9B0F4}
+    {63AF3E99-034F-42A9-AB69-F173B2423482}
+    {BC904C21-8525-4FB7-A35B-C0DFCD034142}
+    {9CA704CA-3294-4C4C-B368-4E23DAF4C5B8}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171113T104335Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1c6aa43c-0be0-4760-8b39-3a6b9ea45ac4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mejolly@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240822T223632Z

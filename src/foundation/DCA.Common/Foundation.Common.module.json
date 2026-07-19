@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.Common",
+  "items": {
+    "includes": [
+      {
+        "name": "LocalRenderingHost",
+        "path": "/sitecore/system/Settings/Services/Rendering Hosts/Local",
+        "scope": "singleItem"
+      },
+      {
+        "name": "HeadlessSiteStyles",
+        "path": "/sitecore/templates/Branches/Foundation/JSS Experience Accelerator/Scaffolding/JSS Tenant Folder/JSS Tenant Folder/JSS Tenant/JSS Site/Presentation/Styles",
+        "scope": "singleItem"
+      },
+      {
+        "name": "SystemStyles",
+        "path": "/sitecore/system/Settings/Foundation/JSS Experience Accelerator/Presentation/Presentation Settings Site Setup/Add Styles Folder",
+        "scope": "singleItem"
+      },      
+      {
+        "name": "settingsLanguages",
+        "path": "/sitecore/system/Languages",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "ValidationRules",
+        "path": "/sitecore/system/Settings/Validation Rules/Field Rules/DCA",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

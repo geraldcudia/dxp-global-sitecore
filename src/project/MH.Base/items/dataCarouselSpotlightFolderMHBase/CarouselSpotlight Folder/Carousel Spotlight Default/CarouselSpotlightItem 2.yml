@@ -1,0 +1,58 @@
+﻿---
+ID: "4d293e6c-dfba-4fac-b2cf-c435972ffd6a"
+Parent: "6127c906-137c-4a32-820d-5c586198f724"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default/CarouselSpotlightItem 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "baed18ba-a470-405a-88e4-527867308b7d"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260708T115804Z
+    - ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+      Hint: Title
+      Value: Slide 2
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+      Hint: Description
+      Value: Description 2
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6b37c18e-40ba-4ad2-b2b0-b6698808bd58"
+    - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+      Hint: CTALink
+      Value: |
+        <link linktype="external" url="https://www.google.com/?safe=active&amp;ssui=on" target="" text="Text" title="" class=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+      Hint: Image
+      Value: |
+        <image mediaid="c1807df0-5a13-4693-988c-b891891042a8" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T035902Z
+    - ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
+      Hint: SubTitle
+      Value: Subtitle Slide 2

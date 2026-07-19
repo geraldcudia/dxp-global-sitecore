@@ -1,0 +1,37 @@
+﻿---
+ID: "5c63103f-9006-49d5-8a73-7b15e8d82182"
+Parent: "ad50083e-18a4-4228-9dff-060c0b8f4271"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/Booking/Available Headless Booking Renderings/$name
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {FA7E068D-8FB3-4E20-928E-EBDA30C8FD82}
+    {BA38FBD7-AAD7-4869-BAF8-112BA81721B9}
+    {3D29DE0E-9E91-469D-BB70-E2D4BDF2A461}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "0c738560-c4ae-411f-8776-ec40413efac8"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171113T104335Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f2d05758-5102-40dc-8bfb-b23f0825bf6f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260713T022139Z

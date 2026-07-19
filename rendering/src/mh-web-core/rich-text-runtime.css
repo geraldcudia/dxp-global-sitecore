@@ -1,0 +1,126 @@
+.rich-text {
+  color: var(--text-primary);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-text-md);
+  line-height: var(--line-height-text-md);
+  overflow-wrap: anywhere;
+}
+
+.rich-text :where(*) {
+  max-width: 100%;
+}
+
+.rich-text :where(p, ul, ol, blockquote, table) {
+  margin-block: 0 1rem;
+}
+
+.rich-text :where(ul, ol) {
+  padding-left: 1.5rem;
+}
+
+.rich-text :where(li) {
+  margin-block: 0.25rem;
+}
+
+.rich-text :where(h1, h2, h3, h4, h5, h6) {
+  color: var(--text-primary);
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0;
+  margin-block: 0 1rem;
+  overflow-wrap: anywhere;
+}
+
+.rich-text :where(h1) {
+  font-size: var(--font-size-display-2xl);
+  line-height: var(--line-height-display-2xl);
+}
+
+.rich-text :where(h2) {
+  font-size: var(--font-size-display-xl);
+  line-height: var(--line-height-display-xl);
+}
+
+.rich-text :where(h3) {
+  font-size: var(--font-size-display-lg);
+  line-height: var(--line-height-display-lg);
+}
+
+.rich-text :where(h4) {
+  font-size: var(--font-size-display-md);
+  line-height: var(--line-height-display-md);
+}
+
+.rich-text :where(h5) {
+  font-size: var(--font-size-display-sm);
+  line-height: var(--line-height-display-sm);
+}
+
+.rich-text :where(h6) {
+  font-size: var(--font-size-display-xs);
+  line-height: var(--line-height-display-xs);
+}
+
+.rich-text :where(.text-tiny) {
+  font-size: var(--font-size-text-xs);
+  line-height: var(--line-height-text-xs);
+}
+
+.rich-text :where(.text-small) {
+  font-size: var(--font-size-text-sm);
+  line-height: var(--line-height-text-sm);
+}
+
+.rich-text :where(.text-default) {
+  font-size: var(--font-size-text-md);
+  line-height: var(--line-height-text-md);
+}
+
+.rich-text :where(.text-big) {
+  font-size: var(--font-size-text-lg);
+  line-height: var(--line-height-text-lg);
+}
+
+.rich-text :where(.text-huge) {
+  font-size: var(--font-size-text-xl);
+  line-height: var(--line-height-text-xl);
+}
+
+.rich-text :where(.handwriting, .text-handwriting, .text-cursive) {
+  font-family: var(--font-family-secondary);
+  font-weight: var(--font-weight-regular);
+}
+
+.rich-text
+  :where(
+    .handwriting-underline,
+    .text-handwriting-underline,
+    .text-cursive-underlined,
+    .cursive-underlined,
+    .text-bended-underline,
+    .bended-underline
+  ) {
+  display: inline-block;
+  position: relative;
+  text-decoration: none;
+}
+
+.rich-text
+  :where(
+    .handwriting-underline,
+    .text-handwriting-underline,
+    .text-cursive-underlined,
+    .cursive-underlined,
+    .text-bended-underline,
+    .bended-underline
+  )::after {
+  border-bottom: 0.1em solid currentColor;
+  border-radius: 50%;
+  bottom: -0.08em;
+  content: "";
+  left: 0;
+  opacity: 0.45;
+  position: absolute;
+  right: 0;
+  transform: rotate(-1deg);
+}

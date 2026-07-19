@@ -1,0 +1,38 @@
+﻿---
+ID: "078a5a36-50eb-4933-a322-adc841f2952f"
+Parent: "c8ed3c07-58c9-47b5-9647-22913934e235"
+Template: "c8ed3c07-58c9-47b5-9647-22913934e235"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinks/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{3AE5BAAF-E32B-4E06-AB45-7CEC8160BC31}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d7c1cd7-54a5-4a0c-a815-82a5fe59b71c"
+      Hint: Title
+      Value: Follow Us
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20231128T000917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\kefoster@deloitte.com.au
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\kefoster@deloitte.com.au
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9228b974-d813-468c-8ebc-86acf18dae9f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240319T102233Z

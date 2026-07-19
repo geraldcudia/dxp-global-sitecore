@@ -1,0 +1,37 @@
+﻿---
+ID: "d52d39d9-5b76-4dec-9a18-ba8b7219df81"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/SA
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "137dba56-865f-4469-b65c-20a556f52af8"
+      Hint: StateCode
+      Value: SA
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240617T073520Z
+    - ID: "3353039e-63bb-4907-a906-f381b49e4312"
+      Hint: StateName
+      Value: South Australia
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "954682a2-45c0-4aa9-95a4-d52d0001e628"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240617T073529Z

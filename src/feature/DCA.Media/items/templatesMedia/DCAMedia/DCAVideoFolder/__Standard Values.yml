@@ -1,0 +1,33 @@
+﻿---
+ID: "2cec442d-9a8c-41e3-bb59-56e96edcfa74"
+Parent: "cb35f1b9-1664-4c3a-b880-74514ef44822"
+Template: "cb35f1b9-1664-4c3a-b880-74514ef44822"
+Path: /sitecore/templates/Feature/DCA/DCAMedia/DCAVideoFolder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {817817BC-3B7F-491A-8C27-DCA197CA2D8B}
+    {CB35F1B9-1664-4C3A-B880-74514EF44822}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20120621T071605Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7f54f33f-f298-48d0-872d-cfb7bf76a973"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mejolly@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240328T022508Z

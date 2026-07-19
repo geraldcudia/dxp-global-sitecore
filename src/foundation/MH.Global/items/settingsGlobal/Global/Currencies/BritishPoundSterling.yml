@@ -1,0 +1,33 @@
+﻿---
+ID: "dd1be761-be09-42ba-b8e2-128ccd62b2b6"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/BritishPoundSterling
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "d0ae6901-90f4-4b44-bc68-0068adbd1a10"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: British Pound Sterling
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T023142Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0c7194e2-63f4-49ed-b339-a987aa347cf4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "bbe749a1-c6f3-4ed9-b2b3-e9f55709a578"
+      Hint: CurrencyCode
+      Value: GBP
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260622T023225Z

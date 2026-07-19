@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Taxonomy",
+  "items": {
+    "includes": [
+      {
+        "name": "settingsTaxonomy",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCATaxonomy",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "templatesTaxonomy",
+        "path": "/sitecore/templates/Foundation/DCA/DCATaxonomy",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesTaxonomy",
+        "path": "/sitecore/templates/Branches/Foundation/DCA/DCATaxonomy",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

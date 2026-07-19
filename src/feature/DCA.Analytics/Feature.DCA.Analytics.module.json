@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.DCA.Analytics",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "templatesAnalytics",
+        "path": "/sitecore/templates/Feature/DCA/DCAAnalytics",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "settingsAnalytics",
+        "path": "/sitecore/system/Settings/Feature/DCA/DCAAnalytics",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesAnalytics",
+        "path": "/sitecore/templates/Branches/Feature/DCA/DCAAnalytics",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "renderingsAnalytics",
+        "path": "/sitecore/layout/Renderings/Feature/DCA/DCAAnalytics",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

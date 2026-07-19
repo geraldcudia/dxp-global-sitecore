@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.MH.Global",
+  "items": {
+    "includes": [
+      {
+        "name": "settingsGlobal",
+        "path": "/sitecore/system/Settings/Foundation/Global",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

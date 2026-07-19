@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Foundation.DCA.Search",
+  "references": ["Foundation.DCA.Theming"],
+  "items": {
+    "includes": [
+      {
+        "name": "templatesSearch",
+        "path": "/sitecore/templates/Foundation/DCA/DCASearch",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "branchesSearch",
+        "path": "/sitecore/templates/Branches/Foundation/DCA/DCASearch",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "settingsSearch",
+        "path": "/sitecore/system/Settings/Foundation/DCA/DCASearch",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

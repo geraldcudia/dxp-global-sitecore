@@ -1,0 +1,134 @@
+{
+  "banner": {
+    "fields": {
+      "backgroundImage": {
+        "src": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Tropical resort pool at sunset"
+      },
+      "eyebrow": { "value": "BOOKING CONFIRMED" },
+      "title": { "value": "Your Phuket Countdown Starts Now." },
+      "bookingRefLabel": { "value": "Booking Ref: " },
+      "confirmationEmailLabel": { "value": "Confirmation sent to " }
+    },
+    "data": {
+      "bookingRefNo": "MH8823412",
+      "memberEmail": "j.titanium@member.com"
+    }
+  },
+  "summary": {
+    "fields": {
+      "sectionLabel": { "value": "Your Stay" },
+      "hotelName": { "value": "Anantara Koh Yao Yai Resort & Villas" },
+      "locationLabel": {
+        "value": "88, 8, Koh Yao Yai, Ko Yao District, Phang Nga 82160, Thailand"
+      },
+      "modifyBookingLabel": { "value": "Modify Booking" }
+    },
+    "data": {
+      "location": "88, 8, Koh Yao Yai, Ko Yao District, Phang Nga 82160, Thailand",
+      "checkIn": {
+        "label": { "value": "Check-in" },
+        "value": { "value": "Wed 1 Jul" },
+        "subtitle": { "value": "03:00 pm" }
+      },
+      "checkOut": {
+        "label": { "value": "Check-out" },
+        "value": { "value": "Sat 4 Jul" },
+        "subtitle": { "value": "12:00 pm, 3 Nights" }
+      },
+      "rooms": {
+        "label": { "value": "Rooms" },
+        "value": { "value": "Deluxe Pool Villa x 1" },
+        "subtitle": { "value": "2 adults, with breakfast" }
+      }
+    }
+  },
+  "paymentSummary": {
+    "fields": {
+      "title": { "value": "Price Summary" },
+      "paidTodayLabel": { "value": "You've paid today" },
+      "infoLabel": {
+        "value": "Price shown is approximate. You'll be charged in the hotel's local currency based on today's exchange rate."
+      },
+      "payAtHotelLabel": { "value": "Pay at Hotel" },
+      "cityTaxLabel": { "value": "City tax" },
+      "downloadInvoiceLabel": { "value": "Download Invoice" }
+    },
+    "data": {
+      "paidTodayAmount": "32,400",
+      "paidTodayCurrency": "THB",
+      "cityTaxAmount": "720",
+      "cityTaxCurrency": "THB",
+      "paymentMethod": {
+        "icon": "visa",
+        "label": "Paid via VISA ending in 4412"
+      },
+      "invoiceUrl": "#"
+    }
+  },
+  "loyaltySummary": {
+    "fields": {
+      "savedLabel": { "value": "You saved" },
+      "earnedLabel": { "value": "You earned" },
+      "ctaLabel": { "value": "800 D$ to Gold" }
+    },
+    "data": {
+      "logo": {
+        "src": "https://via.placeholder.com/201x30?text=Minor+Discovery",
+        "alt": "Minor Discovery Logo"
+      },
+      "currentPoints": 891,
+      "savedAmount": "4,500",
+      "savedCurrency": "THB",
+      "earnedAmount": "D$68",
+      "tiers": [
+        { "name": "Silver", "minPoints": 0 },
+        { "name": "Gold", "minPoints": 1000 },
+        { "name": "Platinum", "minPoints": 5000 },
+        { "name": "Titanium", "minPoints": 15000 }
+      ],
+      "membershipCardsImage": {
+        "src": "https://via.placeholder.com/31x20?text=Cards",
+        "alt": "Membership Cards"
+      }
+    }
+  },
+  "thingsToDo": {
+    "eyebrow": "EXPLORE PHUKET",
+    "title": "Things To Do",
+    "items": [
+      {
+        "id": "td-1",
+        "title": "Phang Nga Bay",
+        "description": "Famous limestone cliffs",
+        "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80",
+        "tag": "Nature",
+        "rating": "4.9/5"
+      },
+      {
+        "id": "td-2",
+        "title": "Phi Phi Islands",
+        "description": "Crystal clear waters and white sand beaches",
+        "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+        "tag": "Island",
+        "rating": "4.8/5"
+      },
+      {
+        "id": "td-3",
+        "title": "Old Phuket Town",
+        "description": "Historic Sino-Portuguese architecture",
+        "imageUrl": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+        "tag": "Culture",
+        "rating": "4.7/5"
+      },
+      {
+        "id": "td-4",
+        "title": "Big Buddha",
+        "description": "Iconic 45-metre marble statue",
+        "imageUrl": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80",
+        "tag": "Landmark",
+        "rating": "4.6/5"
+      }
+    ]
+  }
+}

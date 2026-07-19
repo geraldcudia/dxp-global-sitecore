@@ -1,0 +1,92 @@
+﻿---
+ID: "58780c0c-ae01-4f97-807b-1afe4513ee6a"
+Parent: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Template: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "072bc91d-d75a-473c-96c8-3f9d2636abdf"
+      Hint: CheckOutLabel
+      Value: "Check-Out"
+    - ID: "0de0be43-f228-419d-98d3-942795fef76a"
+      Hint: CityTaxLabel
+      Value: Local City Tax
+    - ID: "11cccce8-076c-4f38-84ff-4892e36172bb"
+      Hint: PriceDisclaimerText
+      Value: "<p>Prices exclude local city tax of EUR 4.00 per person per night, payable directly at the hotel check-out.</p>"
+    - ID: "16b53ec9-7119-4364-a2a2-ca46fa082d5a"
+      Hint: YouEarnedLabel
+      Value: You Earned
+    - ID: "204ac051-17ef-4844-bad1-67ee1185654a"
+      Hint: DownloadInvoiceLabel
+      Value: Download Invoice
+    - ID: "2389c059-a99b-44b7-b833-1cbfdf7d0420"
+      Hint: ModifyBookingLabel
+      Value: Modify Booking
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260713T014102Z
+    - ID: "28b07dea-17a1-449c-861e-5c355679c171"
+      Hint: PointsUnitLabel
+      Value: DISCOVERY Points
+    - ID: "36901db2-e32c-467e-bb42-e13c16f4266b"
+      Hint: YouHavePaidTodayLabel
+      Value: You Have Paid Today
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "6793db0a-f35e-45dc-a8d6-30d052ac0014"
+      Hint: TierStatusTitaniumLabel
+      Value: Titanium
+    - ID: "6e20ec7c-857a-4f5b-b9e1-95c12cea589c"
+      Hint: YourStayLabel
+      Value: YOUR STAY
+    - ID: "7ef78507-735c-4046-9921-a97bafa1334d"
+      Hint: MinorDiscoveryLogo
+      Value: |
+        <image mediaid="{CC0656A4-2B99-4C26-AB23-FD2316301C25}" />
+    - ID: "845db129-2724-43a8-93f7-15364813f5fa"
+      Hint: PayAtHotelLabel
+      Value: Pay At Hotel
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "68aa06f6-732a-4394-8bda-b1ee359689c4"
+    - ID: "8fc5e7c6-2a6d-473f-ba54-94833cf53a60"
+      Hint: YouSavedLabel
+      Value: You saved
+    - ID: "a8b3aa82-dedc-41cc-a64a-3d0e1d47ba46"
+      Hint: TierProgressTextLabel
+      Value: 800 D$ to Gold
+    - ID: "ab96d5e5-1002-4a77-a8b6-7d94b0117be1"
+      Hint: PriceSummaryTitle
+      Value: Price Summary
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c267bc39-59e0-4e0c-ad2d-4ba4372443e1"
+      Hint: TierStatusSilverLabel
+      Value: Silver
+    - ID: "c3e4077c-8973-4820-b1cb-70b98f655555"
+      Hint: TierStatusPlatinumLabel
+      Value: Platinum
+    - ID: "c9cc2eee-a079-47ab-8431-61c0dee89ec5"
+      Hint: TierStatusGoldLabel
+      Value: Gold
+    - ID: "cf4fe115-c9b8-4ffa-b18f-e83ed73f1253"
+      Hint: CheckInLabel
+      Value: "Check-In"
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260713T023623Z
+    - ID: "dc2edced-c1e1-438a-b279-ab164c5c9c65"
+      Hint: RoomsLabel
+      Value: Rooms & Guests

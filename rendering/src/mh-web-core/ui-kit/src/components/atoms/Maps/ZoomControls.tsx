@@ -1,0 +1,55 @@
+"use client";
+
+import React from "react";
+import { useMap } from "@vis.gl/react-google-maps";
+
+import { DynamicIcon } from "@mhadm/ui-kit/assets/icons/DynamicIcon";
+
+export const ZoomControls = React.memo(function ZoomControls() {
+  const map = useMap();
+
+  const handleZoomIn = () => {
+    if (map) {
+      map.setZoom((map.getZoom() ?? 10) + 1);
+    }
+  };
+
+  const handleZoomOut = () => {
+    if (map) {
+      map.setZoom((map.getZoom() ?? 10) - 1);
+    }
+  };
+
+  return (
+    <div
+      className="flex flex-col items-center gap-1.5 rounded-full bg-ink px-1.5 py-2"
+      role="group"
+      aria-label="Map zoom controls"
+    >
+      <button
+        type="button"
+        onClick={handleZoomIn}
+        aria-label="Zoom in"
+        className="flex h-7 w-7 items-center justify-center rounded-full bg-white transition-colors hover:bg-gray-neutral-100 active:bg-gray-neutral-200 focus:outline-none focus:ring-2 focus:ring-white/50"
+      >
+        <DynamicIcon
+          name="plus"
+          className="h-3 w-3 text-ink"
+          aria-hidden="true"
+        />
+      </button>
+      <button
+        type="button"
+        onClick={handleZoomOut}
+        aria-label="Zoom out"
+        className="flex h-7 w-7 items-center justify-center rounded-full bg-white transition-colors hover:bg-gray-neutral-100 active:bg-gray-neutral-200 focus:outline-none focus:ring-2 focus:ring-white/50"
+      >
+        <DynamicIcon
+          name="minus"
+          className="h-3 w-3 text-ink"
+          aria-hidden="true"
+        />
+      </button>
+    </div>
+  );
+});

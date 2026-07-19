@@ -1,0 +1,33 @@
+﻿---
+ID: "bdc8a08f-d76d-4c4e-850e-ddb0b3b61287"
+Parent: "65fe9dbc-921d-4ee1-98fe-6e403da9717d"
+Template: "65fe9dbc-921d-4ee1-98fe-6e403da9717d"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPostFolder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {F44F3302-1CB9-463E-80B3-E651997042FC}
+    {65FE9DBC-921D-4EE1-98FE-6E403DA9717D}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20120621T071605Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4c188fac-5635-4581-812e-153b5d0fccdf"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\brodtaylor@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240221T023629Z

@@ -1,0 +1,31 @@
+﻿---
+ID: "aaab5e22-9f3e-4179-89ae-017ee6fc4f5a"
+Parent: "7408da87-d420-46ba-9b60-50777bdc69a0"
+Template: "a04522dd-43ac-4428-a438-7d11542a8524"
+Path: /sitecore/templates/Branches/Foundation/DCA/DCASearch/DCASearchSettings/$name
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240708T064833Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\pmanchana@deloitte.com.au
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\pmanchana@deloitte.com.au
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2e6408e2-c6dc-47ce-8168-195bae2882b6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\pmanchana@deloitte.com.au
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240708T064833Z

@@ -1,0 +1,64 @@
+﻿---
+<<<<<<<< HEAD:src/feature/MH.Components/MH.Content/items/systemContent/Content/Content Headless Site Setup.yml
+ID: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Parent: "1dcf1baa-a55e-47b0-bf83-2ac8e04725e8"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup
+========
+ID: "72679cde-b61b-4f8d-b17d-a270d72ec7b0"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/BreakfastLabel
+>>>>>>>> develop:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Booking/Price Summary Modal/BreakfastLabel.yml
+SharedFields:
+- ID: "40deee2f-7595-40bd-b2c9-51f9e2346100"
+  Hint: Dependencies
+  Value: "{24EC97FA-F22A-404E-BC39-9B0673D46271}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+<<<<<<<< HEAD:src/feature/MH.Components/MH.Content/items/systemContent/Content/Content Headless Site Setup.yml
+  Value: "da06f2c9-09fa-487c-ad71-a0cec02afe12"
+========
+  Value: "085b243b-f22f-4c25-96e8-1a296ee320d8"
+>>>>>>>> develop:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Booking/Price Summary Modal/BreakfastLabel.yml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+<<<<<<<< HEAD:src/feature/MH.Components/MH.Content/items/systemContent/Content/Content Headless Site Setup.yml
+      Value: 20260625T031653Z
+========
+      Value: 20260709T040202Z
+>>>>>>>> develop:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Booking/Price Summary Modal/BreakfastLabel.yml
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+<<<<<<<< HEAD:src/feature/MH.Components/MH.Content/items/systemContent/Content/Content Headless Site Setup.yml
+      Value: "4578a677-edd0-491d-9a22-299278428e6d"
+========
+      Value: "7a0a0c4c-ebde-446e-b76d-564eb5c772a4"
+>>>>>>>> develop:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Booking/Price Summary Modal/BreakfastLabel.yml
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c202067e-7fab-4606-afb4-e76df2185ddc"
+      Hint: Name
+      Value: Content
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+<<<<<<<< HEAD:src/feature/MH.Components/MH.Content/items/systemContent/Content/Content Headless Site Setup.yml
+      Value: 20260625T031832Z
+========
+      Value: 20260709T040640Z
+>>>>>>>> develop:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Booking/Price Summary Modal/BreakfastLabel.yml
