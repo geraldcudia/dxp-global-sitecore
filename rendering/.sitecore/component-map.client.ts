@@ -4,7 +4,6 @@ import { BYOCClientWrapper, NextjsContentSdkComponent, FEaaSClientWrapper } from
 import { Form } from '@sitecore-content-sdk/nextjs';
 
 import * as CloudSDKInit from 'src/components/CloudSDKInit';
-import * as SearchPanel from 'src/components/search-panel/SearchPanel';
 import * as RichText from 'src/components/rich-text/RichText';
 import * as PropertyShared from 'src/components/property-shared/PropertyShared';
 import * as PropertyListing from 'src/components/property-listing/PropertyListing';
@@ -38,7 +37,6 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['FEaaSWrapper', FEaaSClientWrapper],
   ['Form', Form],
   ['CloudSDKInit', { ...CloudSDKInit }],
-  ['SearchPanel', { ...SearchPanel }],
   ['RichText', { ...RichText }],
   ['PropertyShared', { ...PropertyShared }],
   ['PropertyListing', { ...PropertyListing }],

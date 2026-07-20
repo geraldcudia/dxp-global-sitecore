@@ -12,8 +12,8 @@ const meta = {
     docs: {
       description: {
         component:
-          "Composited layout molecule for the Property Detail page. Combines SearchBar, PropertyDetailSummary (with hero image carousel), RoomListingFilter, and a list of RoomCards with integrated RoomDetail modal and RoomRate overlay.\n\n" +
-          "**Architecture:** Reuses existing atoms — SearchBar, PropertyDetailSummary, RoomListingFilter, RoomCards, RoomDetail, RoomRate — without rebuilding any logic. PropertyDetailSummary renders the hero image carousel, hotel name, star rating, and property info in horizontal layout.\n\n" +
+          "Composited layout molecule for the Property Detail page. Combines PropertyDetailSummary (with hero image carousel), RoomListingFilter, and a list of RoomCards with integrated RoomDetail modal and RoomRate overlay.\n\n" +
+          "**Architecture:** Reuses existing atoms — PropertyDetailSummary, RoomListingFilter, RoomCards, RoomDetail, RoomRate — without rebuilding any logic. PropertyDetailSummary renders the hero image carousel, hotel name, star rating, and property info in horizontal layout.\n\n" +
           "**State Management:** One RoomDetail modal and one RoomRate overlay can be open at a time. Filter state is managed locally within the container.\n\n" +
           "**Sitecore Integration:** Accepts all labels as optional props with defaults, making it fully localizable from Sitecore datasource fields. Property data and room listings would come from BFF/API calls in production.",
       },
@@ -58,17 +58,6 @@ export const EmptyRooms: Story = {
         story:
           "Empty state when no rooms are provided or all rooms are filtered out. Displays a centered message so users understand there are no results.",
       },
-    },
-  },
-};
-
-export const WithSearchBarCustomization: Story = {
-  args: {
-    searchBarProps: {
-      destinationLabel: "Destination",
-      destinationPlaceholder: "Search destinations...",
-      checkInCheckOutLabel: "Check-in / Check-out",
-      roomsGuestsLabel: "Rooms & Guests",
     },
   },
 };

@@ -8,7 +8,6 @@ import * as CloudSDKInit from 'src/components/CloudSDKInit';
 import * as button from 'src/components/ui/button';
 import * as Title from 'src/components/title-sxa/Title';
 import * as Title_2 from 'src/components/title/Title';
-import * as SearchPanel from 'src/components/search-panel/SearchPanel';
 import * as RowSplitter from 'src/components/row-splitter/RowSplitter';
 import * as RichText from 'src/components/rich-text/RichText';
 import * as PropertyShared from 'src/components/property-shared/PropertyShared';
@@ -80,7 +79,6 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['button', { ...button }],
   ['Title', { ...Title }],
   ['Title', { ...Title_2 }],
-  ['SearchPanel', { ...SearchPanel, componentType: 'client' }],
   ['RowSplitter', { ...RowSplitter }],
   ['RichText', { ...RichText, componentType: 'client' }],
   ['PropertyShared', { ...PropertyShared, componentType: 'client' }],

@@ -2,7 +2,6 @@
 
 import { Header } from "@mhadm/ui-kit/components/layout/Header";
 import { ensureDevLandingEnabled } from "../_utils";
-import { SearchBar } from "@mhadm/ui-kit/components/atoms/SearchBar/search-bar";
 import { Hero } from "@mhadm/ui-kit";
 
 export default function MinorHotelPage() {
@@ -30,15 +29,9 @@ export default function MinorHotelPage() {
   return (
     <main>
       <Header theme="dark" position="overlay" navItems={MOCK_NAV_ITEMS} />
-      <Hero items={items}>
-        <div className="w-full h-full flex flex-col justify-end">
-          <SearchBar variant="dark" />
-        </div>
-      </Hero>
+      <Hero items={items} />
 
       <div className="p-8 background-gray-100 flex flex-col gap-8">
-        <SearchBar variant="light" />
-
         <h2 className="text-2xl font-bold mb-4">Welcome to Minor Hotel</h2>
         <p className="mb-4">
           The standard Lorem Ipsum passage, used since 1966 &quot;Lorem ipsum
