@@ -3,7 +3,6 @@
 This file is the short entry point for AI agents working in this repository. Treat the docs and verification scripts it links to as the source of truth.
 
 ## Repository Shape
-
 - Active runtime app: `rendering/`
 - Sitecore authoring/deployment assets: `authoring/`
 - Local Sitecore container setup: `local-containers/`
