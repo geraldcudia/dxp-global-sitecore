@@ -1,4 +1,4 @@
-﻿# AGENTS.md
+# AGENTS.md
 
 This file is the short entry point for AI agents working in this repository. Treat the docs and verification scripts it links to as the source of truth.
 
@@ -22,6 +22,7 @@ Project-level guidance:
 - `docs/ai/environment-quirks.md` for local quirks plus known dev/UAT/production web and Content Hub host context
 
 When working in `rendering/`, also read:
+
 
 - `rendering/AGENTS.md`
 - `rendering/docs/specs/index.md`
