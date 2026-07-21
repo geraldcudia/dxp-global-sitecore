@@ -261,6 +261,9 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
   const background = params?.Background || "";
   const titleColor = params?.TitleColor || "";
 
+  // Parse ShowCounter flag from Sitecore checkbox/toggle parameter
+  const showCounter = params?.ShowCounter === "1";
+
   // Parse isDynamic flag from Sitecore checkbox/toggle field (placeholder for future BFF integration)
   const isDynamic = datasourceFields?.IsDynamic?.jsonValue?.value === "1";
 
@@ -526,6 +529,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
             previousLabel={previousLabel}
             nextLabel={nextLabel}
             isDynamic={isDynamic}
+            showCounter={showCounter}
           />
         </div>
       </div>
@@ -549,6 +553,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
         previousLabel={previousLabel}
         nextLabel={nextLabel}
         isDynamic={isDynamic}
+        showCounter={showCounter}
       />
     </div>
   );

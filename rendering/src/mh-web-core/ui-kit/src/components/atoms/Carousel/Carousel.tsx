@@ -24,8 +24,8 @@ function OverlayCard({ item }: { item: CarouselItem }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
       {item.eyebrow && (
-        <p className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center font-sans text-[14px] font-semibold uppercase tracking-[1.2px] text-white sm:top-[48px] sm:text-[16px] sm:tracking-[1.6px]">
-          <Typography variant="sh4">{item.eyebrow}</Typography>
+        <p className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
+          <Typography variant="sh4-responsive">{item.eyebrow}</Typography>
         </p>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center px-4 py-6 sm:px-6 sm:py-8">
@@ -56,8 +56,8 @@ function BadgeCard({ item }: { item: CarouselItem }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
       {item.badgeLabel && (
-        <p className="absolute left-1/2 top-[12px] -translate-x-1/2 text-center font-sans text-[14px] font-semibold uppercase tracking-[1.2px] text-white sm:top-[35px] sm:text-[16px] sm:tracking-[1.6px]">
-          <Typography variant="sh4">{item.badgeLabel}</Typography>
+        <p className="absolute left-1/2 top-[12px] -translate-x-1/2 text-center text-white sm:top-[35px]">
+          <Typography variant="sh4-responsive">{item.badgeLabel}</Typography>
         </p>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-2 px-4 py-6 sm:px-6 sm:py-8">
@@ -94,8 +94,8 @@ function VariableCard({ item }: { item: CarouselItem }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-1/2 to-black/60 to-[70%]" />
       {item.eyebrow && (
-        <p className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center font-sans text-[14px] font-semibold uppercase tracking-[1.2px] text-white sm:top-[48px] sm:text-[16px] sm:tracking-[1.6px]">
-          <Typography variant="sh3">{item.eyebrow}</Typography>
+        <p className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
+          <Typography variant="sh4-responsive">{item.eyebrow}</Typography>
         </p>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-3 px-4 py-6 text-center sm:px-6 sm:py-8">
@@ -209,6 +209,7 @@ export function Carousel({
   onItemClick,
   onAutoplayPause,
   onAutoplayResume,
+  showCounter = false,
 }: CarouselProps) {
   // Determine effective slider mode (prop override or variant default)
   const defaultMode =
@@ -465,6 +466,16 @@ export function Carousel({
               aria-hidden="true"
             />
           </button>
+          {showCounter && (
+            <span
+              className="font-sans text-sm font-medium text-brand-1000 dark:text-white"
+              aria-live="polite"
+            >
+              <Typography variant="body-m">
+                {currentSlide + 1} / {items.length}
+              </Typography>
+            </span>
+          )}
           <button
             type="button"
             onClick={scrollNext}

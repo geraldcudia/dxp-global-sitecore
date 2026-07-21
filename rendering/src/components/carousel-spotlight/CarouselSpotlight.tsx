@@ -59,14 +59,14 @@ const CarouselSpotlightBase = (
   // Parse isDynamic flag from Sitecore checkbox/toggle field (placeholder for future BFF integration)
   const isDynamic = datasource?.IsDynamic?.jsonValue?.value === "1";
 
-  // Resolve Sitecore label fields
-  const splitAriaLabel = datasource.SplitAriaLabel?.jsonValue?.value;
+  // Resolve Sitecore label fields with fallbacks
+  const splitAriaLabel = datasource.SplitAriaLabel?.jsonValue?.value || "Property showcase";
   const spotlightAriaLabel = datasource.SpotlightAriaLabel?.jsonValue?.value;
-  const emptyStateText = datasource.EmptyStateText?.jsonValue?.value;
-  const previousLabel = datasource.PreviousLabel?.jsonValue?.value;
-  const nextLabel = datasource.NextLabel?.jsonValue?.value;
-  const defaultCtaLabel = datasource.DefaultCtaLabel?.jsonValue?.value;
-  const exploreMoreLabel = datasource.ExploreMoreLabel?.jsonValue?.value;
+  const emptyStateText = datasource.EmptyStateText?.jsonValue?.value || "No items to display.";
+  const previousLabel = datasource.PreviousLabel?.jsonValue?.value || "Previous item";
+  const nextLabel = datasource.NextLabel?.jsonValue?.value || "Next item";
+  const defaultCtaLabel = datasource.DefaultCtaLabel?.jsonValue?.value || "discover more";
+  const exploreMoreLabel = datasource.ExploreMoreLabel?.jsonValue?.value || "Explore more";
   const viewAllOffersLabel = datasource.ViewAllOffersLabel?.jsonValue?.value;
   const viewAllOffersHref =
     datasource.ViewAllOffersLink?.jsonValue?.value?.href;

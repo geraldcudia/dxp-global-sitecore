@@ -85,6 +85,7 @@ export interface CarouselParams {
   CSSStyles?: string;
   Background?: string;
   TitleColor?: string;
+  ShowCounter?: string;
   ComponentID?: string;
   PropertyID?: string;
   ExperienceID?: string;

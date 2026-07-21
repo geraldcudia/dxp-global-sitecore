@@ -49,8 +49,8 @@ function Navigation({
   onNext,
   isFirst,
   isLast,
-  previousLabel = "Previous item",
-  nextLabel = "Next item",
+  previousLabel,
+  nextLabel,
   textWhite = false,
   showCounter = true,
 }: {
@@ -127,10 +127,10 @@ function SplitLayout({
   items,
   backgroundImage,
   leftRatio = 50,
-  splitAriaLabel = "Property showcase",
+  splitAriaLabel,
   previousLabel,
   nextLabel,
-  defaultCtaLabel = "discover more",
+  defaultCtaLabel,
   showCounter,
   viewAllOffersLabel,
   viewAllOffersHref,
@@ -227,7 +227,7 @@ function SplitLayout({
                   href={current.href}
                   onClick={() => onItemClick?.(current, nav.currentIndex)}
                   className={cn(
-                    "flex flex-col items-center gap-0.5 text-center font-sans text-[14px] font-medium uppercase tracking-[1.4px] underline-offset-2 hover:underline",
+                    "flex flex-col items-center gap-0.5 text-center font-sans text-[14px] font-medium uppercase tracking-[1.4px] underline underline-offset-2 hover:underline",
                     textColor,
                   )}
                 >
@@ -253,7 +253,7 @@ function SplitLayout({
               <a
                 href={viewAllOffersHref}
                 className={cn(
-                  "font-sans text-[14px] font-medium uppercase tracking-[1.4px] underline-offset-4 hover:underline",
+                  "inline-flex items-center justify-center w-[180px] min-w-[150px] h-12 rounded-md border border-current px-3 py-2 font-sans text-[14px] font-medium uppercase tracking-[1.4px] transition-colors hover:bg-white/10",
                   textColor,
                 )}
               >
@@ -294,7 +294,7 @@ function SplitLayout({
 function SpotlightCard({
   item,
   isActive,
-  exploreMoreLabel = "Explore more",
+  exploreMoreLabel,
   onClick,
 }: {
   item: CarouselSpotlightItem;
@@ -383,8 +383,8 @@ function SpotlightCard({
               {exploreMoreLabel}
             </p>
             <DynamicIcon
-              name="chevron-up"
-              className="size-4 text-brand-1000 dark:text-white"
+              name="chevron-right"
+              className="size-4 rotate-90 text-brand-1000 dark:text-white"
               aria-hidden="true"
             />
           </div>
@@ -402,7 +402,7 @@ function SpotlightLayout({
   spotlightAriaLabel,
   previousLabel,
   nextLabel,
-  exploreMoreLabel = "Explore more",
+  exploreMoreLabel,
   onSlideChange,
   onItemClick,
 }: {
@@ -542,7 +542,7 @@ export function CarouselSpotlight({
   leftRatio,
   splitAriaLabel,
   spotlightAriaLabel,
-  emptyStateText = "No items to display.",
+  emptyStateText,
   previousLabel,
   nextLabel,
   defaultCtaLabel,

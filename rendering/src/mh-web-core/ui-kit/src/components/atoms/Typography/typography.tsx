@@ -23,6 +23,8 @@ const typographyVariants = cva(
         sh2: "font-sans text-xl font-medium tracking-wider uppercase",
         sh3: "font-sans text-lg font-medium tracking-wider uppercase",
         sh4: "font-sans text-md font-medium tracking-wider uppercase",
+        "sh4-responsive":
+          "font-sans text-[clamp(10px,3vw,16px)] font-medium tracking-wider uppercase",
 
         // Body styles (Plus Jakarta Sans, regular)
         "body-l": "font-sans text-lg font-regular tracking-normal",

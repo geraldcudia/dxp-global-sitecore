@@ -87,6 +87,7 @@ The \`sliderMode\` prop controls the navigation UI. Each variant has a default m
 | \`onItemClick\` | \`(item: CarouselItem, index: number) => void\` | — | Fires when an item is clicked. |
 | \`onAutoplayPause\` | \`() => void\` | — | Fires when autoplay is paused. |
 | \`onAutoplayResume\` | \`() => void\` | — | Fires when autoplay resumes. |
+| \`showCounter\` | \`boolean\` | \`false\` | Show slide counter text (e.g. "1 / 4") next to arrow navigation. |
 
 ### CarouselItem
 
@@ -226,6 +227,11 @@ All content is passed via props — component is stateless with respect to busin
       control: "boolean",
       description: "Placeholder flag for future BFF dynamic data integration.",
     },
+    showCounter: {
+      control: "boolean",
+      description:
+        "Show slide counter text (e.g. '1 / 4') next to arrow navigation.",
+    },
   },
 } satisfies Meta<typeof Carousel>;
 
@@ -242,6 +248,7 @@ export const DiscoveryCarousel: Story = {
     background: "#ffffff",
     titleColor: "#13213C",
     sliderMode: "arrows",
+    showCounter: false
   },
 };
 
@@ -368,5 +375,17 @@ export const OffersWithDots: Story = {
     items: badgePriceItems,
     background: "#FFFFFF",
     titleColor: "#13213C",
+  },
+};
+
+export const DestinationWithCounter: Story = {
+  name: "Destination — With Counter",
+  args: {
+    variant: "destination-showcase",
+    sliderMode: "arrows",
+    showCounter: true,
+    title: "Stay Somewhere Extraordinary",
+    eyebrow: "Places to Discover",
+    items: variableWidthItems,
   },
 };

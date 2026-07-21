@@ -63,4 +63,7 @@ export type CarouselProps = {
   onAutoplayPause?: () => void;
   /** Fires when autoplay resumes after user interaction. */
   onAutoplayResume?: () => void;
+
+  /** Show slide counter text (e.g. "1 / 4") next to arrow navigation. Default false. */
+  showCounter?: boolean;
 };
