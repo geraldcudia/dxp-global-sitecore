@@ -1,11 +1,4 @@
 ﻿---
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Room Categories.yml
-ID: "5cb7fd80-d89b-4bfa-8ae0-cf83cf1952ee"
-Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
-Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
-Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Room Categories
-SharedFields:
-========
 ID: "902ab428-420c-4763-a95a-368229797661"
 Parent: "fbf85fe2-ed7e-4f53-ad62-d8eb3ad401a4"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
@@ -17,36 +10,20 @@ SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
   Value: Multilist
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section/ConnectLinks.yml
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: 200
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Room Categories.yml
-  Value: "afb102a0-6dc5-47ba-a4b0-96d201ddc500"
-========
   Value: "cbb4e6c2-130d-470f-9e57-cafa98d280d2"
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section/ConnectLinks.yml
 Languages:
 - Language: en
-  Fields:
-  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
-    Hint: __Unversioned revision
-    Value: "13a7bccf-4a59-4100-919c-ce6bb298ca06"
-  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
-    Hint: __Display name
-    Value: 
   Versions:
   - Version: 1
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Room Categories.yml
-      Value: 20260622T023816Z
-========
       Value: 20260708T040119Z
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section/ConnectLinks.yml
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -57,19 +34,11 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Room Categories.yml
-      Value: "fac49c4e-eb58-40a7-a7ad-4ce7285b42ed"
-========
-      Value: "82723b30-3982-4422-a14b-3b4480b39bf2"
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section/ConnectLinks.yml
+      Value: "cd2ebbd5-d802-4c5b-ab5f-8f3769301fc6"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\gcudia@deloitte.com
+        sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Room Categories.yml
-      Value: 20260707T061628Z
-========
-      Value: 20260708T042950Z
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Connect Section/ConnectLinks.yml
+      Value: 20260708T070501Z

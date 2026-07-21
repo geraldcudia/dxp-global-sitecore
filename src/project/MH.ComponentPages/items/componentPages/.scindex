@@ -1,0 +1,127 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Carousel.yml
+ID: "45f0ee62-95a3-4f72-9e71-7faf7f405c3a"
+Parent: "3676c8cf-e06d-4826-8ac6-5e935ce77313"
+Template: "147451ba-3f34-44b2-8f52-c3cb8ccc2bd2"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Carousel"
+Signature: 9b8LNpX1uQ5KSmT4/akieHU5lIzIhnhHWE+Opz6d2wc=
+Modified: 639201916983986953
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Confirmation Card.yml
+ID: "e3eefa6f-53ec-4c76-9f08-d6a26c1fa353"
+Parent: "3676c8cf-e06d-4826-8ac6-5e935ce77313"
+Template: "147451ba-3f34-44b2-8f52-c3cb8ccc2bd2"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Confirmation Card"
+Signature: uYP+6Jt2Rn1+ApC+Zm1aJlyuqoelSsXt4IeCBujId5M=
+Modified: 639201916983986953
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Data.yml
+ID: "59ca9abe-bf2b-42d3-91ae-2f8067677851"
+Parent: "3676c8cf-e06d-4826-8ac6-5e935ce77313"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Data"
+Signature: KkHnolCeddbNR61xRh3zkfJKNrGkgvVPjsyLTnrXn/8=
+Modified: 639201916984089395
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Benefits Highlights\Data.yml
+ID: "7118aad1-0429-4755-a8ed-747996341be0"
+Parent: "8acba4ec-d27c-4dc2-9d54-9956341ff27b"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Benefits Highlights/Data"
+Signature: uKVMDgW6aSytKczMD817QCn9ZN0NxRZpfuKf3/ljgNk=
+Modified: 639201916983905182
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Carousel\Data.yml
+ID: "393800f1-2071-4997-add3-27247c29d935"
+Parent: "45f0ee62-95a3-4f72-9e71-7faf7f405c3a"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Carousel/Data"
+Signature: NAJ6Yi0WNP0u4zLF/httuuvsSiIUj0HLt6tuljSkKms=
+Modified: 639201916983986953
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Carousel Spotlight\Data.yml
+ID: "3b89c764-dabf-415a-838a-056271bfe545"
+Parent: "c287c358-6e34-49e8-ab2b-24e92d09abc3"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Carousel Spotlight/Data"
+Signature: r7aEBt7ENJ7UKmhv0fud2aMdVKyoESn+IQunRqZLvXo=
+Modified: 639201916983986953
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Confirmation Card\Data.yml
+ID: "07ceb119-e78a-4bbe-88ec-add430ef660f"
+Parent: "e3eefa6f-53ec-4c76-9f08-d6a26c1fa353"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Confirmation Card/Data"
+Signature: dZD5anuoU/I1a/atBcXUbHQnNW9ZWdxkDqMG1G/2t/c=
+Modified: 639201916984067242
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Data\Booking 1.yml
+ID: "01590471-43a4-4549-8c41-60b59ed4cb57"
+Parent: "59ca9abe-bf2b-42d3-91ae-2f8067677851"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Data/Booking 1"
+Signature: dHQU3idyC2fFayelCXd7SQhGKtWaoBJeHl4o+WHIOHY=
+Modified: 639201916984125369
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Data\New Booking Datasource.yml
+ID: "7cf63f2f-fe2a-4fb1-9e84-5f44946e42f1"
+Parent: "59ca9abe-bf2b-42d3-91ae-2f8067677851"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Data/New Booking Datasource"
+Signature: DT++u6C9ndZEP73BVQrKIfqocIV26yOQMhIjm5SWz+U=
+Modified: 639201916984151079
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Data\New Booking Datasource1.yml
+ID: "3e0ab22c-4918-4f65-995a-3bf595a49397"
+Parent: "59ca9abe-bf2b-42d3-91ae-2f8067677851"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Data/New Booking Datasource1"
+Signature: WqhpmYMbMPqCDKJyZmBlLIpW+1q4yohFvA+y8kckS+k=
+Modified: 639201916984151079
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Data\New Booking.yml
+ID: "6c76cfae-0d69-4ddf-b4c4-d6a317525064"
+Parent: "59ca9abe-bf2b-42d3-91ae-2f8067677851"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Data/New Booking"
+Signature: dSsvZt3keBnvn9su/od+8GiK0PnkXs8lTu/sqxXCrDM=
+Modified: 639201916984151079
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components.yml
+ID: "3676c8cf-e06d-4826-8ac6-5e935ce77313"
+Parent: "de774711-cec1-4bdf-859c-57e578d2cb03"
+Template: "147451ba-3f34-44b2-8f52-c3cb8ccc2bd2"
+Path: "/sitecore/content/mh/mh-base/Home/Components"
+Signature: 3Saigy+g0oEF5vUUNhEYtHeM3nY10YjU4G52SEUFRvs=
+Modified: 639201916983824495
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Benefits Highlights.yml
+ID: "8acba4ec-d27c-4dc2-9d54-9956341ff27b"
+Parent: "3676c8cf-e06d-4826-8ac6-5e935ce77313"
+Template: "147451ba-3f34-44b2-8f52-c3cb8ccc2bd2"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Benefits Highlights"
+Signature: aS7FzZ+efaSw1T58l3iL8JiA2Z8cRMWro05OM+o7xmo=
+Modified: 639201916983905182
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.ComponentPages\items\componentPages\Components\Carousel Spotlight.yml
+ID: "c287c358-6e34-49e8-ab2b-24e92d09abc3"
+Parent: "3676c8cf-e06d-4826-8ac6-5e935ce77313"
+Template: "147451ba-3f34-44b2-8f52-c3cb8ccc2bd2"
+Path: "/sitecore/content/mh/mh-base/Home/Components/Carousel Spotlight"
+Signature: Mrl0tzOWDUheSfznHetWL3xKNLQHT/chieNUjlJ4KVo=
+Modified: 639201944861204832

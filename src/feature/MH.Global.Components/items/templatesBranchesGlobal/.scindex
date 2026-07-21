@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Global.Components\items\templatesBranchesGlobal\Global.yml
+ID: "81cf40e0-d6c6-4449-80bf-43209cce4b8f"
+Parent: "ad71facc-3c23-4df8-a427-672020db5612"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/Global
+Signature: uddPBH5xr9rSPDTEFKg8g9pXfrhxumMRPEpnwaveOCM=
+Modified: 639201916939615430
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Global.Components\items\templatesBranchesGlobal\Global\Available Headless Global Renderings.yml
+ID: "1b52454c-a59e-471e-b741-7b7a30a8bcae"
+Parent: "81cf40e0-d6c6-4449-80bf-43209cce4b8f"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/Global/Available Headless Global Renderings
+Signature: cN9eru+Wrv9Ydyn5e+sa71hs57vY6xFcFlTPYU5OI7c=
+Modified: 639201916939674874
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Global.Components\items\templatesBranchesGlobal\Global\Available Headless Global Renderings\#name.yml
+ID: "e5d6f173-64dc-4eab-bc0c-334db8568f35"
+Parent: "1b52454c-a59e-471e-b741-7b7a30a8bcae"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/Global/Available Headless Global Renderings/$name
+Signature: dA3n4SgL+kGfXb5OFKJdKyNfkE0oFwWJPG6S2EfhwcI=
+Modified: 639201916939697887

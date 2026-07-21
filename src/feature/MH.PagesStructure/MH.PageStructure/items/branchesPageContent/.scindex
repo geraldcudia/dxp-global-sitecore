@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\branchesPageContent\Page Structure.yml
+ID: "503d575e-2912-4888-b349-ffc81e2b2cc6"
+Parent: "d0337d1a-ec54-4725-b5ad-ce90a29ad887"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/MH/Page Structure
+Signature: g4u9j48xwjHnIC28/frdCA4F1IOiX8etZN5UJM8fao8=
+Modified: 639201916942018253
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\branchesPageContent\Page Structure\Available Headless Page Structure Renderings.yml
+ID: "8a576018-3182-4ccd-9755-010671ac910f"
+Parent: "503d575e-2912-4888-b349-ffc81e2b2cc6"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/Page Structure/Available Headless Page Structure Renderings
+Signature: cN9eru+Wrv9Ydyn5e+sa71hs57vY6xFcFlTPYU5OI7c=
+Modified: 639201916942018253
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\branchesPageContent\Page Structure\Available Headless Page Structure Renderings\#name.yml
+ID: "e40aea90-4996-44a0-80b5-51dd9c27a481"
+Parent: "8a576018-3182-4ccd-9755-010671ac910f"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/Page Structure/Available Headless Page Structure Renderings/$name
+Signature: R7g7WGoyMvfzc5BFd5svxIOP45baTl0DM51eKsvfcL4=
+Modified: 639201916942110951

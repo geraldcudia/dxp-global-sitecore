@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataConfirmationCardFolderMHBase\ConfirmationCard Folder\Confirmation.yml
+ID: "24561384-4be9-445a-b0aa-664da29829c5"
+Parent: "003bbde9-b6bb-46e0-be0d-b31d7511409c"
+Template: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Path: "/sitecore/content/mh/mh-base/Data/ConfirmationCard Folder/Confirmation"
+Signature: NxAYA02l6TBQ7abiTl3R9UOgqSQRSqlktAlqU5iUrgY=
+Modified: 639201916966041457
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataConfirmationCardFolderMHBase\ConfirmationCard Folder.yml
+ID: "003bbde9-b6bb-46e0-be0d-b31d7511409c"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "0c63f859-f109-45f2-8ffa-330233edf546"
+Path: "/sitecore/content/mh/mh-base/Data/ConfirmationCard Folder"
+Signature: 6WS91mgm7+cVn+UQRNC9gsQHIKwFjjXjShaQV/IXxmY=
+Modified: 639201916966041457

@@ -1,0 +1,33 @@
+﻿---
+ID: "acaba20a-51bf-47c1-a37c-b57bd8aece96"
+Parent: "847497a8-2fd8-4d48-b3c6-2f71020845a4"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Highlights/02"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "48a8894b-371e-4491-807a-7b50e617769d"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c49c0f5-64bc-4e3d-8e4b-16190234632a"
+      Hint: Number
+      Value: 02
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260709T093901Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "301ed59f-67a1-473f-9f0a-8be9e0f642b4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T093902Z

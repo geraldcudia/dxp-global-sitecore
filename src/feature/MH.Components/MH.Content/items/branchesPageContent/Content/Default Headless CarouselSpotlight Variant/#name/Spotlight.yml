@@ -1,15 +1,8 @@
 ﻿---
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form.yml
-ID: "1ecb9a1b-f82d-4508-8a5c-e72746046f04"
-Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
-Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
-Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Form
-========
 ID: "5c551a69-27c7-4844-8991-d3366ee1b475"
 Parent: "3e3fd2e6-8420-4c3f-90e2-2e9c87192ba3"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
 Path: /sitecore/templates/Branches/Feature/MH/Content/Default Headless CarouselSpotlight Variant/$name/Spotlight
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/branchesPageContent/Content/Default Headless CarouselSpotlight Variant/#name/Spotlight.yml
 Languages:
 - Language: en
   Versions:
@@ -17,11 +10,7 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form.yml
-      Value: 20260317T015050Z
-========
       Value: 20260709T040325Z
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/branchesPageContent/Content/Default Headless CarouselSpotlight Variant/#name/Spotlight.yml
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -32,19 +21,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form.yml
-      Value: "1d95268f-2745-4a3d-8229-aca46a9a56f0"
-========
       Value: "ed89772d-9880-4c87-8bb6-8af63b90f40d"
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/branchesPageContent/Content/Default Headless CarouselSpotlight Variant/#name/Spotlight.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form.yml
-      Value: 20260317T015050Z
-========
       Value: 20260709T040325Z
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/branchesPageContent/Content/Default Headless CarouselSpotlight Variant/#name/Spotlight.yml

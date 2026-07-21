@@ -1,0 +1,118 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking.yml
+ID: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Parent: "b58a5ad4-1939-4ce7-afaa-3af3dbb72821"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking
+Signature: NuEppxYUrtKg9uY52SRdwTHHf6VeqjYpLRWpdcM9aR0=
+Modified: 639201944737166756
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\My Vouchers.yml
+ID: "b7ba2f62-f48b-41d0-b037-6493d1fcdc31"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/My Vouchers
+Signature: pDm3QUaZ0DElv0wnWlqRrvwloQrxBQVxWn5w87oR/ZY=
+Modified: 639201944737269454
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Booking Confirmation.yml
+ID: "ed2f60a9-a9d2-42c6-994a-3cabca0bcdd4"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/Booking Confirmation
+Signature: mOOuiy9lAj0pCCpaOSNMmbwO87rBKgtSCWXt26iFZn8=
+Modified: 639201944737166756
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Booking Your Stay.yml
+ID: "ef69309d-8414-4658-bc86-510617eaab72"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/Booking Your Stay
+Signature: m9SKtKzkP4yjoYVx9pjy00h0uD1JVn89bsRK32UWPUM=
+Modified: 639201944737211473
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Booking.yml
+ID: "fa7e068d-8fb3-4e20-928e-ebda30c8fd82"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/Booking
+Signature: OSB5YvtIs+fWtgjDap8ef/fGfqZeBGTbw2747yHh/gs=
+Modified: 639201944737166756
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Enhance Your Trip.yml
+ID: "38dc78d4-6718-4bdd-b81f-9889d8c3a4f6"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/Enhance Your Trip
+Signature: Nf+wmcLUvIVmVI0l28UH1vAab79jerMXVvrxdUrdtV4=
+Modified: 639201944737269454
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Your Stay - Special Request.yml
+ID: "6cd61e18-de67-471e-bef6-424621100c0b"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Feature/MH/Booking/Your Stay - Special Request"
+Signature: o1WN61QmGhlrTFbGdnQr20d65Y/DEyGgGECeHuwUuiQ=
+Modified: 639201944737289517
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Booking-Summary.yml
+ID: "f0a90f07-e5da-4635-94f3-555b1e82e40a"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Feature/MH/Booking/Booking-Summary"
+Signature: Co6wqDmYgVs0SXtN6N9JQ2/Ueek0wevlZqCxRUgHKrU=
+Modified: 639201944737211473
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\ConfirmationCard.yml
+ID: "3d29de0e-9e91-469d-bb70-e2d4bdf2a461"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/ConfirmationCard
+Signature: sXltkRGY1oSxE4heJufN1LU+YB30fYKT4GfjintWlwM=
+Modified: 639201944737211473
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\ConfirmationDetails.yml
+ID: "ba38fbd7-aad7-4869-baf8-112ba81721b9"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/ConfirmationDetails
+Signature: 6j23kSVlVq1O5onkvipLUbAhjSSWo0ZkGphIc1jbnEs=
+Modified: 639201944737211473
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Review-Your-Trip.yml
+ID: "5f1f6282-7714-4f49-ad13-374b6597ff7b"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Feature/MH/Booking/Review-Your-Trip"
+Signature: lbtv7gpEU9u4q+7cQ43+8RDTE7XuF5kMuTGy5JA6qdQ=
+Modified: 639201944737289517
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Thank You Page.yml
+ID: "2ed2d30d-8b29-494b-bd6e-168cc4b93534"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/Thank You Page
+Signature: dir1uay/SNRHkLwpZXbpT1uqHw7OgUr/AfgRQV2JHWQ=
+Modified: 639201944737289517
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\renderingsBooking\Booking\Trip Summary.yml
+ID: "04f69810-c49c-4133-9f74-9937a84fa0e5"
+Parent: "d1daca03-8305-4d3d-9d22-0f7802fbcbc0"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Booking/Trip Summary
+Signature: lAHBPRHVsIbCBsRfvcGbQBO4ff9zcs2Ig7U+uTC6Bqg=
+Modified: 639201944737289517

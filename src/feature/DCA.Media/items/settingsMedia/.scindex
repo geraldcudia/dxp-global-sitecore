@@ -1,0 +1,118 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Collection Setup.yml
+ID: "7e659b05-2a44-4118-b962-4b7079418129"
+Parent: "7bc40d5b-6f0a-46f2-9839-246b8c8c581f"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Collection Setup
+Signature: BMRvlsWFv4i5E6z/MV43sny9SsWKAcDlrWQFCnUwiYk=
+Modified: 639201916914510102
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Add DCAVideoTypes Data Item.yml
+ID: "9f5c3c8d-d9dc-4d79-b1c9-571083c2c8e8"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Add DCAVideoTypes Data Item
+Signature: KOyBYrG7pgWs0JtR9EpZbujFa5qfL70f657sDBTKsAo=
+Modified: 639201916914673262
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia.yml
+ID: "7bc40d5b-6f0a-46f2-9839-246b8c8c581f"
+Parent: "aa5b9428-9647-48ea-b4f5-080529748ddb"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia
+Signature: DRuf5r+ZNwilaEjR45mFE7Ax1jUqNiwy2uJPxCYGX6M=
+Modified: 639201916914441172
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup.yml
+ID: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Parent: "7bc40d5b-6f0a-46f2-9839-246b8c8c581f"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup
+Signature: W8Cy/fPnVqg/HmK1Q3su/Afg8amuu8dbz3wVNiGT8iE=
+Modified: 639201916914537128
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Add Available Renderings.yml
+ID: "79804768-576a-4489-8dac-6762b3d33a41"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Add Available Renderings
+Signature: P8DwuJ489g5McRdL7jVogv281ylRZj8uV9en3TfdlTQ=
+Modified: 639201916914592630
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Add DCAImages Data Item.yml
+ID: "35bb3b76-61da-4770-b447-b69782760225"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Add DCAImages Data Item
+Signature: hHpuMY5iehe795pQgtZp2q/ErwcKCzCiGqVG4V4eEjw=
+Modified: 639201916914620247
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Add DCAVideoCards Data Item.yml
+ID: "187168d3-7ed6-4e8e-b54e-61132cf082a5"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Add DCAVideoCards Data Item
+Signature: ejJxZkgQWK6DtSeT1HgS7Y4gYIHUUH4V7VztCMkY1lk=
+Modified: 639201916914658513
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Add DCAVideos Data Item.yml
+ID: "17255f3c-6d1a-442a-bfd5-cc7658f40ccb"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Add DCAVideos Data Item
+Signature: sVWQTVMR8+syx+nDiBS0s9DjExH7JSz8qsdRIvrTYVI=
+Modified: 639201916914713454
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Add Styles Folder.yml
+ID: "7be8286d-baca-48fe-a111-fcde32d5779f"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Add Styles Folder
+Signature: 3LqNylxFUgib3QmtuVkVOXLL75lpIl0G69hp6NL4DH4=
+Modified: 639201916914733550
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Rendering Variants\DCAVideo.yml
+ID: "5af6eabb-b6dd-4c46-bee7-12050a64957b"
+Parent: "fae4f453-600f-4204-a3a0-48b9bb405741"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Rendering Variants/DCAVideo
+Signature: M82tWUzVurOSeoLtv7+mJTLgGTvvcB8AVuJuh2z5VK4=
+Modified: 639201916914837812
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Rendering Variants.yml
+ID: "fae4f453-600f-4204-a3a0-48b9bb405741"
+Parent: "8c0c2d51-4e40-4b1f-90a4-79f6bd5a705e"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Rendering Variants
+Signature: ECQLlvmgwPZGv10/H4ZY7wjcSrm2sFLqcqcUMv2wBy4=
+Modified: 639201916914771182
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Rendering Variants\DCAImage.yml
+ID: "cd7a2479-7b3f-49ef-b95e-73f44ed087e3"
+Parent: "fae4f453-600f-4204-a3a0-48b9bb405741"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Rendering Variants/DCAImage
+Signature: omkYBptxZbNui6Y/djd+uAN8e/UwlggEem7dKhVsxho=
+Modified: 639201916914812641
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup\Rendering Variants\DCAVideoCard.yml
+ID: "1eac05fe-53b9-4775-bbed-278b092ae6aa"
+Parent: "fae4f453-600f-4204-a3a0-48b9bb405741"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAMedia/DCAMedia Headless Site Setup/Rendering Variants/DCAVideoCard
+Signature: bcpen5csFnCnPj2Tz49ILEiLUQqZc93R3eZZbRbVz+s=
+Modified: 639201916914862374

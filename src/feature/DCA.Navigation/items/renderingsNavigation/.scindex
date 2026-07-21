@@ -1,0 +1,37 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\renderingsNavigation\DCANavigation\DCABreadcrumbs.yml
+ID: "b8bc79da-dfd5-4f98-912a-b7bc40c120f5"
+Parent: "1f543e90-51fa-46d6-8ebe-97a8888a3fe9"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCANavigation/DCABreadcrumbs
+Signature: qq0ulOPw8KD/vR6Agp+KgL7K0ffeJjQT4Gdx0jCvnzE=
+Modified: 639201916918364328
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\renderingsNavigation\DCANavigation\DCAButton.yml
+ID: "dc99d02c-c450-4322-9907-64827e365260"
+Parent: "1f543e90-51fa-46d6-8ebe-97a8888a3fe9"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCANavigation/DCAButton
+Signature: KGj9EgxUGgH59t9iNXh6ofOp5Fri9bfnElZI/laGokc=
+Modified: 639201916918440659
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\renderingsNavigation\DCANavigation\DCALinkList.yml
+ID: "65f6b88c-d802-4b55-b069-8d99e7bf982a"
+Parent: "1f543e90-51fa-46d6-8ebe-97a8888a3fe9"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCANavigation/DCALinkList
+Signature: wuu6ibssc0VrUwaO8BOdUonfkykVYtNBLL720FSdRzE=
+Modified: 639201916918477391
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\renderingsNavigation\DCANavigation.yml
+ID: "1f543e90-51fa-46d6-8ebe-97a8888a3fe9"
+Parent: "a9d733a9-7b9f-49fa-a043-080e8f6b8666"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCANavigation
+Signature: w8vzO7gSpFd2GPoTowHf6iAQyTp+QCVj35rKUTX3Ihk=
+Modified: 639201916918353214

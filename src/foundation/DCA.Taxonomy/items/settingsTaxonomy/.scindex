@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\settingsTaxonomy\DCATaxonomy.yml
+ID: "36cfde94-a189-493b-b09c-5db3153f72b9"
+Parent: "855a3820-af20-447e-9e13-6bf39e56db7f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATaxonomy
+Signature: Pom/If8oZrAfX4glaq2nxb9PSKJU8CjT0M9/B3LJcQk=
+Modified: 639201916959347922
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\settingsTaxonomy\DCATaxonomy\DCATaxonomy Headless Site Collection Setup.yml
+ID: "c9a5b98d-5380-4c4f-8588-e77cb98631ac"
+Parent: "36cfde94-a189-493b-b09c-5db3153f72b9"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATaxonomy/DCATaxonomy Headless Site Collection Setup
+Signature: FITO74rhFfTVASMVp354478X+OKSMX/1NlHDNSEcxKg=
+Modified: 639201916959347922
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\settingsTaxonomy\DCATaxonomy\DCATaxonomy Headless Site Setup.yml
+ID: "763dfe5e-279a-4965-a0f1-6bc6715f6c3e"
+Parent: "36cfde94-a189-493b-b09c-5db3153f72b9"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATaxonomy/DCATaxonomy Headless Site Setup
+Signature: HY5fBlxY/VBoA1wfql/rrUBa7sk+Ly/WZ9AniYbG+rU=
+Modified: 639201916959347922
