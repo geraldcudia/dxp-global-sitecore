@@ -1,0 +1,100 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Default With Background Image\CarouselSpotlightItem.yml
+ID: "35d9182d-a514-46d9-bbb1-d11d909718da"
+Parent: "5253526a-42e4-40cc-9ec3-522fa98e6b36"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default With Background Image/CarouselSpotlightItem"
+Signature: zjmVysRLWCc94aGNvLuCTT/CAdO/TlYWJNIp/fAnhg0=
+Modified: 639201916965799604
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Dining\Azure Beach.yml
+ID: "b8b7b7f1-c2d1-43cf-907b-9e66bb860d91"
+Parent: "d4e16ae0-833a-4645-9108-33e159c47297"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Dining/Azure Beach"
+Signature: 4UkFe6izwYD4NiKvQBD4ditEGG5uzvSYpFYrMHlfoZs=
+Modified: 639201916965961069
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Dining\Seen Rooftop.yml
+ID: "4d0d3d25-1d8d-4b60-8a2a-1cab4b88f729"
+Parent: "d4e16ae0-833a-4645-9108-33e159c47297"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Dining/Seen Rooftop"
+Signature: SGCiA9mCZNn2Rch9aeLKRSf1RcYFO85JIt4HvmBPtvM=
+Modified: 639201916965961069
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Dining\The Delaunay.yml
+ID: "2edff0f9-c344-410a-900b-ce2b1d322f10"
+Parent: "d4e16ae0-833a-4645-9108-33e159c47297"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Dining/The Delaunay"
+Signature: 9kT9oX+KUXjZgJrQ1tXKsj5fLLWHvBiuGEMDDUB4o6Y=
+Modified: 639201916965961069
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder.yml
+ID: "c0052c36-4a1e-4825-9e43-bb6ab7cccd83"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "e5ddb454-2f23-4426-8b57-166f30799b52"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder"
+Signature: lWBKT/Odr4oWyKeMldtVPCg9PiFUn6XB3WelzNk7lYc=
+Modified: 639201916965718788
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Default With Background Image.yml
+ID: "5253526a-42e4-40cc-9ec3-522fa98e6b36"
+Parent: "c0052c36-4a1e-4825-9e43-bb6ab7cccd83"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default With Background Image"
+Signature: DcKGVQTvnJq8PVvLCjbkdoZD7IpDh9JmFPrxRkFyZMc=
+Modified: 639201916965799604
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Default\CarouselSpotlightItem 2.yml
+ID: "4d293e6c-dfba-4fac-b2cf-c435972ffd6a"
+Parent: "6127c906-137c-4a32-820d-5c586198f724"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default/CarouselSpotlightItem 2"
+Signature: cgHw6hfU7uRp5k1DIZKpQhHmSG5fFoskaW899BTc19M=
+Modified: 639201944861204832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Default.yml
+ID: "6127c906-137c-4a32-820d-5c586198f724"
+Parent: "c0052c36-4a1e-4825-9e43-bb6ab7cccd83"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default"
+Signature: 3bMI30odYOjsrwsShEdGNKhBGqGFTXTSicLkltQvd4g=
+Modified: 639201916965799604
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Dining.yml
+ID: "d4e16ae0-833a-4645-9108-33e159c47297"
+Parent: "c0052c36-4a1e-4825-9e43-bb6ab7cccd83"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Dining"
+Signature: YBkeaCUKWCeXUG2CRpdyQWrJ2XsJO6uxswEjjQ6VC0M=
+Modified: 639201916965942705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Default\CarouselSpotlightItem 1.yml
+ID: "8ba9c291-ca12-4fd7-938d-bb04ec02f87d"
+Parent: "6127c906-137c-4a32-820d-5c586198f724"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default/CarouselSpotlightItem 1"
+Signature: cZLrketStnJUqYzH1gPSBBH0oPM5RW0jBeT87CoPepQ=
+Modified: 639201944861204832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataCarouselSpotlightFolderMHBase\CarouselSpotlight Folder\Carousel Spotlight Default\CarouselSpotlightItem 3.yml
+ID: "91b30423-670d-4d9e-bb8b-cd2e012a95a3"
+Parent: "6127c906-137c-4a32-820d-5c586198f724"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default/CarouselSpotlightItem 3"
+Signature: F5nfyKTiuj+i3GSwS0IxvPVcjseiA/DUpdAWX1qh3w8=
+Modified: 639201944861204832

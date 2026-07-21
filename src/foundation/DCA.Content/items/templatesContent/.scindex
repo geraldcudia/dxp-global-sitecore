@@ -1,0 +1,136 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup.yml
+ID: "62189b47-eded-464f-ba7f-cc0bb419768d"
+Parent: "8293db57-f792-46e8-87f0-ad0b29ff82d0"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup
+Signature: vijoNg3jTOOD3jS6qr6qLwr28m2lCjDvMZlSPo0XVNg=
+Modified: 639201916955260854
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent.yml
+ID: "8293db57-f792-46e8-87f0-ad0b29ff82d0"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCAContent
+Signature: kC4frZNMPW/Eg5xNqo10gBAOdfDXP9Rl75CWJByUIAQ=
+Modified: 639201916955180072
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\_BasePageData\__Standard Values.yml
+ID: "3f07dd5d-7d79-4648-8731-7447607f51a5"
+Parent: "8480e311-bf96-4192-a75a-1b8c163a7ceb"
+Template: "8480e311-bf96-4192-a75a-1b8c163a7ceb"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/_BasePageData/__Standard Values
+Signature: hjnpiE2SSFvIX23ppry6i0js32I1Unwq2ymOxCG8yvc=
+Modified: 639201916955606697
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\__Standard Values.yml
+ID: "bcb93c18-5064-40c1-bf05-0ffa30e699ec"
+Parent: "62189b47-eded-464f-ba7f-cc0bb419768d"
+Template: "62189b47-eded-464f-ba7f-cc0bb419768d"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/__Standard Values
+Signature: 3ms7M9ykZ8+t0z/n2eaNQhXfo+WbKxQN/pMtxxmlTUo=
+Modified: 639201916955502836
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style\Button2IsIconLeft.yml
+ID: "d27c5b22-10f0-47a6-be0a-58f61ce21fde"
+Parent: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style/Button2IsIconLeft
+Signature: avJf3YwcLOJtjwa2BMtl33VtkvEOOy8tsY6VvYbtvs4=
+Modified: 639201916955422537
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style\Button1Variant.yml
+ID: "32cb21d0-1e5d-41fc-8adb-1e4531fa4e4b"
+Parent: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style/Button1Variant
+Signature: Bd9jnj0bjOFyzUwNGmlJcR1LBtBs0EYLeDcdX0Kyct4=
+Modified: 639201916955341901
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\_BasePageData.yml
+ID: "8480e311-bf96-4192-a75a-1b8c163a7ceb"
+Parent: "8293db57-f792-46e8-87f0-ad0b29ff82d0"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/_BasePageData
+Signature: ecURET6Pjg3ukmizWKU2Lidqc2slp8wscJmWXfugwIo=
+Modified: 639201916955606697
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style\Button1Icon.yml
+ID: "4ed88922-f05e-4c9d-b9ef-df6fb5ab6c86"
+Parent: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style/Button1Icon
+Signature: aGw74o4vNkPuiyPiAM+a4d4q6Ud0eOg1gfs5KDbDxBQ=
+Modified: 639201916955341901
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style\Button2Variant.yml
+ID: "8e7b72ce-8eb2-4170-8710-41e681295e95"
+Parent: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style/Button2Variant
+Signature: Az11L9p3AEquOEjgWSPM/fKUyUpZcaQsE0Ql9x7cIa8=
+Modified: 639201916955422537
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style.yml
+ID: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Parent: "62189b47-eded-464f-ba7f-cc0bb419768d"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style
+Signature: KCm69EZQ4NFZmhtTmKaDdiEU8Ji90EAIVnB7GaGB+40=
+Modified: 639201916955275941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style\Button1IsIconLeft.yml
+ID: "4fc5d7dc-a929-4208-bf93-859951403119"
+Parent: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style/Button1IsIconLeft
+Signature: e68v+Kw4r7ylHQBqp+EMVMXLfGzvya++CU9NH2WfKqI=
+Modified: 639201916955341901
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAListItem\DCAListItem\Content.yml
+ID: "cb7d7b2f-064a-4507-a20d-909a24a72d36"
+Parent: "7817542a-91ea-4728-a8e4-f95ace21e0cf"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAListItem/DCAListItem/Content
+Signature: ZESLnXLJBpuEEW3EuPBuM/rca+h1EmuUtGXpeOLvW6E=
+Modified: 639201916955508225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAListItem.yml
+ID: "f417aeba-7a87-4796-a4d0-2014475ad70e"
+Parent: "8293db57-f792-46e8-87f0-ad0b29ff82d0"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAListItem
+Signature: Sv7w8cDZC/NeVyGQNxXlA1nOqEhnwhXk/NBbwOa+eXU=
+Modified: 639201916955508225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAListItem\DCAListItem.yml
+ID: "7817542a-91ea-4728-a8e4-f95ace21e0cf"
+Parent: "f417aeba-7a87-4796-a4d0-2014475ad70e"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAListItem/DCAListItem
+Signature: c7QJpIOWLIrI2eBorK7+i8mrMpnws7ShyVz/e9gLDVo=
+Modified: 639201916955508225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\templatesContent\DCAContent\DCAButtonGroup\Style\Button2Icon.yml
+ID: "f344ba4d-bcb6-458a-9efd-17e485ba9177"
+Parent: "c4d90d11-1657-4d0b-9a9a-0b68c48ee1d6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAContent/DCAButtonGroup/Style/Button2Icon
+Signature: RNSpNAHOd9ivQ0Qe1S37D1bywlJG1x4kMu+IlRXRLGI=
+Modified: 639201916955422537

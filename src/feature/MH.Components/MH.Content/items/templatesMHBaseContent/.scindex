@@ -1,0 +1,1126 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel Folder.yml
+ID: "095d8971-0ff0-45dd-bdb0-4bb8658516ce"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Carousel Folder
+Signature: viwLhZRA0TVHQgcaS1S65okgEJO3dBiBhG3nQa0g+2g=
+Modified: 639201916930283475
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroBanner Parameters\Layout Settings.yml
+ID: "4b3d9f28-ba1c-4c3e-b420-57bed25b6864"
+Parent: "958f5f8c-0abc-423b-9da0-a165695ec201"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroBanner Parameters/Layout Settings
+Signature: ySC4PVMxE+xHmWnvrlLhPCPMErt65ixwUkfjLUYbxVs=
+Modified: 639201916934362579
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel.yml
+ID: "627f167e-9279-49f8-901e-a7d2c1693f4b"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Carousel
+Signature: zKuLaFgPaXr73z73G+Qe7k4fnhKKJ1oFZjXrsuScFss=
+Modified: 639201916930339460
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroBanner Parameters\__Standard Values.yml
+ID: "3fe8c26d-79d8-4d47-9ea7-cd5d6cedb827"
+Parent: "958f5f8c-0abc-423b-9da0-a165695ec201"
+Template: "958f5f8c-0abc-423b-9da0-a165695ec201"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroBanner Parameters/__Standard Values
+Signature: CVcNoJdhKw5bRyZcVhoO0K8x1BG5VKRVZtHFIVjf4SI=
+Modified: 639201916934464969
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content.yml
+ID: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Content
+Signature: U6nsQaOeAUwoTLj9SUZtUc7WgcOWBTfOwr1BFU6d4Z4=
+Modified: 639201916929867172
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem.yml
+ID: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem
+Signature: BHlgZlp+ldVnURuwU7gQapnq3sEckd1736gze/7WsQw=
+Modified: 639201916930507000
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights Folder.yml
+ID: "d1fd5ae8-a00c-4ae4-84cc-023aa864f1d0"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights Folder
+Signature: TRdkhJB5iGrEr7XAGJmKfx+yZcNltS+dXlhAm43lsB8=
+Modified: 639201916929944124
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider.yml
+ID: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider
+Signature: yNo/Ru8TQwu0izJ7ooZpdTLp/MlQXklWLriU4W8DODM=
+Modified: 639201916932299609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights.yml
+ID: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights
+Signature: v+dip+r/tjbO/u8NS5lO5c40u766CUegacRIjaLM7dk=
+Modified: 639201916930025089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem.yml
+ID: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem
+Signature: pguxTQEqsedXQuMyEXsgCBQmdcffVqCl4TMyq+XlgRw=
+Modified: 639201916932634105
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight Folder.yml
+ID: "e5ddb454-2f23-4426-8b57-166f30799b52"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight Folder
+Signature: 7XsWmPTsJ9G1zA1O7yPM/ZjvvfEUPtf+lr+ZINqljnk=
+Modified: 639201916930935740
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\Carousel Parameters.yml
+ID: "59a0394f-69ee-4f55-a56c-cd189c845128"
+Parent: "9182760f-268a-4511-915a-def05717dbb1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters
+Signature: N5XnrcPBMPBOLtSu5tv/eTt628/QWyyTZIJOW4aVOPU=
+Modified: 639201916933856921
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\KeypointItem.yml
+ID: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem
+Signature: vNGF6R7/YqAnTISzupf+LBldwUizVgifUToqS1hZz7o=
+Modified: 639201916933275639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\CarouselSpotlight Parameters.yml
+ID: "5668cf40-b11e-4c27-86e4-e26273658876"
+Parent: "9182760f-268a-4511-915a-def05717dbb1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/CarouselSpotlight Parameters
+Signature: dkuzQ5zPt7/aKsWa2h1k7NC6KlM1o1bpQjjjKdu+J2E=
+Modified: 639201916934107596
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\NavMenuItem.yml
+ID: "376b2d0e-5b8b-410e-a17c-3b949335d612"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/NavMenuItem
+Signature: j/ZslOJ0tC/YczanqC/Ho0hktWFmnr/m1U5x/9jffeM=
+Modified: 639201944742768884
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroBanner Parameters.yml
+ID: "958f5f8c-0abc-423b-9da0-a165695ec201"
+Parent: "9182760f-268a-4511-915a-def05717dbb1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroBanner Parameters
+Signature: husUaWJSfW4drm0qImbRphIiPdL3Dg/iD+mqz9ALj3U=
+Modified: 639201916934302235
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel\__Standard Values.yml
+ID: "a6c1af43-e0c5-4bf4-b6e0-9763420150d4"
+Parent: "627f167e-9279-49f8-901e-a7d2c1693f4b"
+Template: "627f167e-9279-49f8-901e-a7d2c1693f4b"
+Path: /sitecore/templates/Feature/MH/Content/Carousel/__Standard Values
+Signature: D3MeZDBVRsXkgT7sGReFmW9MjDTE73tRXpXisDI199E=
+Modified: 639201916930507000
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroSlider Parameters.yml
+ID: "5a833200-0237-42cd-8e42-c53fea2ebfd3"
+Parent: "9182760f-268a-4511-915a-def05717dbb1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroSlider Parameters
+Signature: gbW2sT9Al1UEnNYUWHwz0TuUlE4IGZ1bLqx39Xx9QfE=
+Modified: 639201916934548258
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel Folder\__Standard Values.yml
+ID: "f05d79da-1fd8-4df3-80f6-c0663284c104"
+Parent: "095d8971-0ff0-45dd-bdb0-4bb8658516ce"
+Template: "095d8971-0ff0-45dd-bdb0-4bb8658516ce"
+Path: /sitecore/templates/Feature/MH/Content/Carousel Folder/__Standard Values
+Signature: tdycEPI/aNwH/NtpBvbK+2mneOojfwWbHLcZKrt7N2E=
+Modified: 639201916930339460
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\Content\CTA.yml
+ID: "39513d0f-ac6e-4670-b1c1-f6aadbbd3822"
+Parent: "c067c750-5159-42d1-a357-877661829b76"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/Content/CTA
+Signature: kHWOyVx/PkgyYkOAC2yD4YvSbOuTpRTRc8ddV2MSkRQ=
+Modified: 639201916930101676
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content.yml
+ID: "85edc19a-e7b1-4271-9373-221e247f405d"
+Parent: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content
+Signature: qM5AGXamq/a5+84DIVoijS9k50g8SPa51DS2oVGMsJw=
+Modified: 639201916930607732
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\Content\Description.yml
+ID: "6decd1af-710d-490d-96bf-535076be5ee4"
+Parent: "c067c750-5159-42d1-a357-877661829b76"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/Content/Description
+Signature: 4k16mccX+xO98MIl9uL+MUvHrl0rsl4xNKcZkw21Ju0=
+Modified: 639201916930123712
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\__Standard Values.yml
+ID: "459f4cab-ec5b-4ed7-a48a-ad94eba26204"
+Parent: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Template: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/__Standard Values
+Signature: 5c6baQ2oifMDcCFEg2v/2ZklKwFqVZOv2ktYlaOyX+s=
+Modified: 639201916930935740
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\Content\Eyebrow.yml
+ID: "ba421a00-7628-4e37-9288-8512783984c8"
+Parent: "c067c750-5159-42d1-a357-877661829b76"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/Content/Eyebrow
+Signature: fr1oevPbTrkPYx0jFpkh9Hf2/jSm1Ta1Kyly3DvD7D0=
+Modified: 639201916930123712
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight\Content.yml
+ID: "1a6e7167-03c6-4724-8668-5e40d429b7e2"
+Parent: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/Content
+Signature: CFPBQhRUMsHb72ZqpuRYNthongAUsck2Scdui8chY1I=
+Modified: 639201916931017007
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\Content\Image.yml
+ID: "24fb265d-e840-4e59-a44a-577d1b3fbbab"
+Parent: "c067c750-5159-42d1-a357-877661829b76"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/Content/Image
+Signature: gym9EjoxuBCqEsQJoqTQhEcZ9czi64hXprmEcTWfRdc=
+Modified: 639201916930186125
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight\__Standard Values.yml
+ID: "b43bfc30-ed85-4aed-8cd1-bc03aacf7818"
+Parent: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/__Standard Values
+Signature: vIQsqP+RI/x17WAwBTV95ulXi5JFG9GQLfAv63uKBh4=
+Modified: 639201916931174474
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\Content\Title.yml
+ID: "27abc1df-8a74-488d-92d3-99edc8dc49a3"
+Parent: "c067c750-5159-42d1-a357-877661829b76"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/Content/Title
+Signature: ErtB7xDpROG42gedfPRTZg1P19aFTue5DxKm+bvUfSo=
+Modified: 639201916930222241
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight Folder\__Standard Values.yml
+ID: "1e27887c-f081-4c59-ac24-1dbe17c025a6"
+Parent: "e5ddb454-2f23-4426-8b57-166f30799b52"
+Template: "e5ddb454-2f23-4426-8b57-166f30799b52"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight Folder/__Standard Values
+Signature: 2pA5nw+SMbfdSLgzr4wZCz2WqHAowuS5K7WaEUJft7o=
+Modified: 639201916931017007
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel\Content\Eyebrow.yml
+ID: "54f3a575-42d3-4e41-8cd8-a8a86288f28d"
+Parent: "83c095be-aa41-46e8-b97a-97a2ba66570d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Carousel/Content/Eyebrow
+Signature: 6jXsce+M1Iko/Fv/y87pURmf94/34/f0EvzQCMB/zmo=
+Modified: 639201916930411718
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem\Content.yml
+ID: "6730de51-e605-4d12-baef-18f95b686055"
+Parent: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem/Content
+Signature: qM5AGXamq/a5+84DIVoijS9k50g8SPa51DS2oVGMsJw=
+Modified: 639201916931333652
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel\Content\Title.yml
+ID: "c85a6772-0da2-4f5a-8283-54020b8720d8"
+Parent: "83c095be-aa41-46e8-b97a-97a2ba66570d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Carousel/Content/Title
+Signature: o2MR6tyoxBm9z1hfk27o/9X7ZJUQKfroeBXrj9wTNdM=
+Modified: 639201916930507000
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Content.yml
+ID: "84c50b7c-a773-45e8-a78f-c261dba059a1"
+Parent: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Content
+Signature: XG+JulprZIVPpe/lwa41vlI6ObQZtIC0EPEupE4TeyE=
+Modified: 639201916931733290
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\BadgeLabel.yml
+ID: "6f15e8f7-195c-45c6-a34a-e43014f8639c"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/BadgeLabel
+Signature: XS8Govh4/8fdazXmbvquPw32DYoYFQpCoEHuoCILNd4=
+Modified: 639201916930680609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Media Configuration.yml
+ID: "75dfeed3-f077-49a6-89e4-a0a86b7a6918"
+Parent: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Media Configuration
+Signature: 2q/pcvFLJ6bzI1IJ0eDJNbvzs5jgtpEnOTvwp6B4myA=
+Modified: 639201916931943020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\Currency.yml
+ID: "2e87f124-704a-4dbf-b072-7e0f859d1ff0"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/Currency
+Signature: QubeU04+ooQrVDJwGkvv3TbVTvorav5VgtfU19vktc0=
+Modified: 639201916930710865
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Video Settings.yml
+ID: "3cb43274-0bc2-4504-b9fc-6f7d459321ea"
+Parent: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Video Settings
+Signature: oUaQtoxzZz83pKg1fH6iRsk8UYWflrR61Ly0Pg6pz5I=
+Modified: 639201916932141628
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\Eyebrow.yml
+ID: "d7f50bbe-9e87-41f1-bee7-0ada5dc5caa9"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/Eyebrow
+Signature: TQaHA3EwINN5RMrf9TCf9NMAR6ZC6TDAmwmrIXWEng0=
+Modified: 639201916930730993
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\__Standard Values.yml
+ID: "315deac1-d968-4ece-b87c-c8c050b88156"
+Parent: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Template: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/__Standard Values
+Signature: 4BT+Y2J/0OPSAT+K+TvDRFYhBuMuJN4OHnroFKQdIYw=
+Modified: 639201916932299609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\Image.yml
+ID: "071e20bc-97a7-4402-926b-8b384b384281"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/Image
+Signature: +UQPh4xDu88mb70eBwgPgefyznOPC9wVvdJwGSFnCbs=
+Modified: 639201916930771274
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner Folder\__Standard Values.yml
+ID: "4725b7b3-8dfe-4e18-996e-2497a59980c9"
+Parent: "25451f83-5501-4dae-b0a2-4a422b967487"
+Template: "25451f83-5501-4dae-b0a2-4a422b967487"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner Folder/__Standard Values
+Signature: 5eRqgN24eFnDYIB8W7HkWcDKheJEjySHNm6S7jfKzHI=
+Modified: 639201916931647834
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\Link.yml
+ID: "4e2277d9-ac36-4fc5-a0e5-9831b7672dc9"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/Link
+Signature: 5IEZhv19XFlOWI/qqmo8TIHmEbItCFByOSn9MY0IHdM=
+Modified: 639201916930776871
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider\Content.yml
+ID: "77d05c61-2915-4593-8f7d-2d68a5fdc3a3"
+Parent: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider/Content
+Signature: 3xwd1ev3yTcKNCooId5aAhPXjQV+sWeyYhNAoYMKbfU=
+Modified: 639201916932462559
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\Price.yml
+ID: "6207d79a-6db9-4f03-8d13-bb6c3e2d7239"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/Price
+Signature: aSGzE1PFHdJrKUXejFg663P4g8EAclBHICn4VefbwTw=
+Modified: 639201916930839284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider\__Standard Values.yml
+ID: "a9feb131-9e8d-4177-a058-603b42eb22c6"
+Parent: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Template: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider/__Standard Values
+Signature: V0+MCi6IBt7YZd+hQHAV4KkJRetUpeUjSEt3F6r12GI=
+Modified: 639201916932610392
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\PriceLabelPrefix.yml
+ID: "47ee302b-a1dd-4da8-9e19-87117f087f16"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/PriceLabelPrefix
+Signature: ER74tMcCQGtLI0CA9RukfAsuoWfUzYN3Zd7VJxVuf7c=
+Modified: 639201916930854427
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider Folder\__Standard Values.yml
+ID: "a84a566a-5f68-4764-984f-7c446a0fcca5"
+Parent: "3276a74d-e4a0-41cb-ac43-745ef12a6403"
+Template: "3276a74d-e4a0-41cb-ac43-745ef12a6403"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider Folder/__Standard Values
+Signature: NJMbvuVOi8mGSkF7mwjI9x4ytyK3RcZ1KoddV7kJGcY=
+Modified: 639201916932299609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\PriceLabelSuffix.yml
+ID: "a382adff-2dbf-444c-a311-f748d94b195c"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/PriceLabelSuffix
+Signature: 7ydkH7COl/lapWl7C3hsBji2ZRaJldgy5XJ1ASoOHag=
+Modified: 639201916930894688
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Content.yml
+ID: "74234d33-126c-4de8-a074-4a730ebc5859"
+Parent: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Content
+Signature: XG+JulprZIVPpe/lwa41vlI6ObQZtIC0EPEupE4TeyE=
+Modified: 639201916932649214
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\Carousel Parameters\Params.yml
+ID: "141ae440-bafa-4573-bae6-c4cc064c930c"
+Parent: "59a0394f-69ee-4f55-a56c-cd189c845128"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters/Params
+Signature: 3suVgC7GlKzy+ltDHPeYIX1Cq0tSCtvednC67lhIcpI=
+Modified: 639201916933920359
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Media Configuration.yml
+ID: "1fc48d8c-d6c6-41c9-b2b1-1705e78358e1"
+Parent: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Media Configuration
+Signature: 2q/pcvFLJ6bzI1IJ0eDJNbvzs5jgtpEnOTvwp6B4myA=
+Modified: 639201916932856523
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\Carousel Parameters\__Standard Values.yml
+ID: "c2232441-b1ef-493f-8a04-91cd9a0c3c37"
+Parent: "59a0394f-69ee-4f55-a56c-cd189c845128"
+Template: "59a0394f-69ee-4f55-a56c-cd189c845128"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters/__Standard Values
+Signature: SRUaxnt8rvnbgDcNdBGk423FGz1aoRX+3gGc4SvSc8k=
+Modified: 639201916934077950
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Video Settings.yml
+ID: "ad562f72-b4d2-45a0-873b-293c50c503fe"
+Parent: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Video Settings
+Signature: oUaQtoxzZz83pKg1fH6iRsk8UYWflrR61Ly0Pg6pz5I=
+Modified: 639201916933107245
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\CarouselSpotlight Parameters\Params.yml
+ID: "6743564b-0d9d-4c19-9f30-6051449e8670"
+Parent: "5668cf40-b11e-4c27-86e4-e26273658876"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/CarouselSpotlight Parameters/Params
+Signature: 3suVgC7GlKzy+ltDHPeYIX1Cq0tSCtvednC67lhIcpI=
+Modified: 639201916934161330
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\__Standard Values.yml
+ID: "ddcc3f49-2ad9-4c14-8153-4034851719a9"
+Parent: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Template: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/__Standard Values
+Signature: xwDKaOJkrR2MpgZW9QHR9+37x6Yd6I0x/wKKVNd3vqU=
+Modified: 639201916933256072
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\CarouselSpotlight Parameters\__Standard Values.yml
+ID: "97755bb0-6741-4383-a544-72f70c5b2b07"
+Parent: "5668cf40-b11e-4c27-86e4-e26273658876"
+Template: "5668cf40-b11e-4c27-86e4-e26273658876"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/CarouselSpotlight Parameters/__Standard Values
+Signature: Dk77rD8+KLpiK3peLPK12BMTR4KTlKA77eoa9cy63NI=
+Modified: 639201916934274535
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\KeypointItem\Content.yml
+ID: "56d1f9c9-2334-4d36-97b9-4d75c9e5bd15"
+Parent: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem/Content
+Signature: CLObfViypmSEoWQ0PL0U21Ad556z92o9KB5LoDU9JSU=
+Modified: 639201916933337995
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\KeypointItem\__Standard Values.yml
+ID: "01ec7418-4431-4ed7-a3d5-6974c039554a"
+Parent: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem/__Standard Values
+Signature: fLQRm5FbbP1pxQC/7NLVprlYEYNTjwRU+gxowe809Vg=
+Modified: 639201916933480655
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\NavMenuItem\Data.yml
+ID: "a1390a44-9ed4-4952-86ca-a4797a1e9633"
+Parent: "376b2d0e-5b8b-410e-a17c-3b949335d612"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/NavMenuItem/Data
+Signature: 4prsPW+10A2bPynvgCybW4uDniwiinbfE+irbsxtFt4=
+Modified: 639201944742768884
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\NavMenuItem\__Standard Values.yml
+ID: "4bf2c6e0-efcd-4cff-842e-610691ff4321"
+Parent: "376b2d0e-5b8b-410e-a17c-3b949335d612"
+Template: "376b2d0e-5b8b-410e-a17c-3b949335d612"
+Path: /sitecore/templates/Feature/MH/Content/NavMenuItem/__Standard Values
+Signature: fwvnzLZWl9EpGAbr67eCHXyKPqRoJ9QSCuTh0E+1fCE=
+Modified: 639201944742840365
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\BenefitsHighlights Parameters.yml
+ID: "be618c08-c11a-4373-85d3-fe627cfd34fa"
+Parent: "9182760f-268a-4511-915a-def05717dbb1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/BenefitsHighlights Parameters
+Signature: Q55/KLxG8Kt4EZBP3Ri3kMRZrlY4C10U7TkLMNkfV2U=
+Modified: 639201916933576783
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\Carousel Parameters\Params\AutoplayInterval.yml
+ID: "b3fbf7c3-a41b-4aaf-8ae9-108c73808324"
+Parent: "141ae440-bafa-4573-bae6-c4cc064c930c"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters/Params/AutoplayInterval
+Signature: TZVlqzLxOaNg3KTGcNrCp7AuUB860XzHj5V30AOqp8M=
+Modified: 639201916933993861
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\Carousel Parameters\Params\isDynamic.yml
+ID: "3e59d19c-648f-4655-8112-c18dbc5cedbc"
+Parent: "141ae440-bafa-4573-bae6-c4cc064c930c"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters/Params/isDynamic
+Signature: GnO9zk3RldBFlg72vwG66/supWKpCAi+CcLeb+5Ymhk=
+Modified: 639201916934057853
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\Carousel Parameters\Params\Variant.yml
+ID: "2848daf3-6115-4019-8e9a-4cc5c961718a"
+Parent: "141ae440-bafa-4573-bae6-c4cc064c930c"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/Carousel Parameters/Params/Variant
+Signature: hokd3dMw2W29xZIZmu+D2U1XVyrh48i5ZFIiva3oSVM=
+Modified: 639201916934021893
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\CarouselSpotlight Parameters\Params\isDynamic.yml
+ID: "f090fd8a-0fd5-4288-a63c-9dc600fcdd8b"
+Parent: "6743564b-0d9d-4c19-9f30-6051449e8670"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/CarouselSpotlight Parameters/Params/isDynamic
+Signature: GnO9zk3RldBFlg72vwG66/supWKpCAi+CcLeb+5Ymhk=
+Modified: 639201916934219038
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\CarouselSpotlight Parameters\Params\leftRatio.yml
+ID: "454c27b5-ce3a-478d-9005-ad28432bad7c"
+Parent: "6743564b-0d9d-4c19-9f30-6051449e8670"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/CarouselSpotlight Parameters/Params/leftRatio
+Signature: DhPbC+d1yRFTptA2VmV0qz1KZQFIRwG7wfI9vWN+okU=
+Modified: 639201916934239158
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroBanner Parameters\Layout Settings\ContainerHeight.yml
+ID: "8685b148-6762-4833-90d2-43fc19eec335"
+Parent: "4b3d9f28-ba1c-4c3e-b420-57bed25b6864"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroBanner Parameters/Layout Settings/ContainerHeight
+Signature: uVEIZQ4he8azBCMYx0H5QglZEwAkR6N6LBPsReKyCuU=
+Modified: 639201916934402774
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroBanner Parameters\Layout Settings\ContainerWidth.yml
+ID: "c8aa8080-e41a-4884-88c5-01d5e1467393"
+Parent: "4b3d9f28-ba1c-4c3e-b420-57bed25b6864"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroBanner Parameters/Layout Settings/ContainerWidth
+Signature: GtwTSX2hNKKAVERi4uMZ7lF2xj8PZbK160Mp/6C342o=
+Modified: 639201916934442980
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroBanner Parameters\Layout Settings\ContentAlignment.yml
+ID: "042ce1af-5d7c-4209-9efe-97d9a2485c68"
+Parent: "4b3d9f28-ba1c-4c3e-b420-57bed25b6864"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroBanner Parameters/Layout Settings/ContentAlignment
+Signature: s6mmPf8VYkA6sC/CeMIYM5hzErlTxXDW5Zsw+BsmNck=
+Modified: 639201916934464969
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselItem\Content\Title.yml
+ID: "3adb7c2e-1ef5-406f-a766-ea1781d66717"
+Parent: "85edc19a-e7b1-4271-9373-221e247f405d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselItem/Content/Title
+Signature: XLBtEQKXz+3ebk86hr1y5E+xX3YAUzwx9zr1fxH3UNk=
+Modified: 639201916930915641
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight\Content\BackgroundImage.yml
+ID: "d9c38231-a7a6-43b7-a043-f6ecf3fcb2c3"
+Parent: "1a6e7167-03c6-4724-8668-5e40d429b7e2"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/Content/BackgroundImage
+Signature: RXpZobv3TuTa7yYawmKlgKgpMD77Bq9cDqZPKBeVhUE=
+Modified: 639201916931174474
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight\Content\CTALink.yml
+ID: "e9c8e164-9a20-4b5d-8c3c-440462fab72d"
+Parent: "1a6e7167-03c6-4724-8668-5e40d429b7e2"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/Content/CTALink
+Signature: VlPkHIecDezhkdmW/c7S7YimsHJyqsFXTu/D5/047Ho=
+Modified: 639201916931174474
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight\Content\SubTitle.yml
+ID: "a8583d09-47e8-4928-bd48-2f23c8cb8a81"
+Parent: "1a6e7167-03c6-4724-8668-5e40d429b7e2"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/Content/SubTitle
+Signature: ++ptagIKz5MtwCsOTOtC0ocgZKzp922k0uRZNUVoWCo=
+Modified: 639201916931174474
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight\Content\Title.yml
+ID: "fc677899-52ba-4a22-a5f5-7c868053b141"
+Parent: "1a6e7167-03c6-4724-8668-5e40d429b7e2"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight/Content/Title
+Signature: o2MR6tyoxBm9z1hfk27o/9X7ZJUQKfroeBXrj9wTNdM=
+Modified: 639201916931174474
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem\Content\CTALink.yml
+ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+Parent: "6730de51-e605-4d12-baef-18f95b686055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem/Content/CTALink
+Signature: aBgKSOYRP5thvXxI3bHThqwhZ74rCG7HRKW0pcYBUS4=
+Modified: 639201916931333652
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem\Content\Description.yml
+ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+Parent: "6730de51-e605-4d12-baef-18f95b686055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem/Content/Description
+Signature: RzhrnKbM6I2xY0WO6ooNwZwm0u42/30exeef/D+VsPI=
+Modified: 639201916931490950
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem\Content\Image.yml
+ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+Parent: "6730de51-e605-4d12-baef-18f95b686055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem/Content/Image
+Signature: +UQPh4xDu88mb70eBwgPgefyznOPC9wVvdJwGSFnCbs=
+Modified: 639201916931497438
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem\Content\SubTitle.yml
+ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
+Parent: "6730de51-e605-4d12-baef-18f95b686055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem/Content/SubTitle
+Signature: mRD0HUAR3Wk3HFk0nQ3Ygu5OeXxTuxaGfqNB9t4kL4M=
+Modified: 639201916931497438
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem\Content\Title.yml
+ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+Parent: "6730de51-e605-4d12-baef-18f95b686055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem/Content/Title
+Signature: XLBtEQKXz+3ebk86hr1y5E+xX3YAUzwx9zr1fxH3UNk=
+Modified: 639201916931575228
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Content\PrimaryCTA.yml
+ID: "c908db69-7447-4fec-bd97-525cba011bd6"
+Parent: "84c50b7c-a773-45e8-a78f-c261dba059a1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Content/PrimaryCTA
+Signature: UfxS6B2kU0NWt17zx+9884HL4tuLguENqoq5ZnVlSl0=
+Modified: 639201916931814622
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Content\SecondaryCTA.yml
+ID: "708a8b82-4d5c-4b53-b988-22b6fd614d6b"
+Parent: "84c50b7c-a773-45e8-a78f-c261dba059a1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Content/SecondaryCTA
+Signature: dSehgEw9xiD6uzbFeFaF2EuPk1PyFkgiAW3hVcaNMoE=
+Modified: 639201916931814622
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Content\SubTitle.yml
+ID: "df3b6e0a-3a8d-4e63-8bf5-56aa9296885a"
+Parent: "84c50b7c-a773-45e8-a78f-c261dba059a1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Content/SubTitle
+Signature: Adiy9DKFOZ2t/lg2ebuJ6DsUwDuxkh38K1TdDYPT0lw=
+Modified: 639201916931814622
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Content\Title.yml
+ID: "e14ff6e3-c62c-4b4f-bcdd-d517e51396f8"
+Parent: "84c50b7c-a773-45e8-a78f-c261dba059a1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Content/Title
+Signature: tyHDVJakFsQD/qA+sUC4liuQx+Zy7t4RTSsZ9FNdfXI=
+Modified: 639201916931895008
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Media Configuration\HeroGIF.yml
+ID: "faf9db3a-32cc-49cf-a58f-caddef127986"
+Parent: "75dfeed3-f077-49a6-89e4-a0a86b7a6918"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Media Configuration/HeroGIF
+Signature: Ua8X+v3xQC7qzF7Jx8uNxgzcKq5AC4OusXSwp3asNXk=
+Modified: 639201916931980124
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Media Configuration\HeroImage.yml
+ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+Parent: "75dfeed3-f077-49a6-89e4-a0a86b7a6918"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Media Configuration/HeroImage
+Signature: 1fKdpvlFGzeB7vVuqm3/O2j8MI8p5x5lg06YQlM98U0=
+Modified: 639201916931980124
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Media Configuration\HeroVideo.yml
+ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+Parent: "75dfeed3-f077-49a6-89e4-a0a86b7a6918"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Media Configuration/HeroVideo
+Signature: 1NWCBNhrl7P8hZvqlXz+S/hy9sKQavfw2dZq7NCUfoo=
+Modified: 639201916932060453
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Media Configuration\MediaType.yml
+ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+Parent: "75dfeed3-f077-49a6-89e4-a0a86b7a6918"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Media Configuration/MediaType
+Signature: SxPbBZ+TnNhL+YWsHiABVO305UlSvIeyS+3Z0lbW17s=
+Modified: 639201916932060453
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Media Configuration\VideoPosterImage.yml
+ID: "e9e3b88a-50c2-4b49-83f6-b0f453f82776"
+Parent: "75dfeed3-f077-49a6-89e4-a0a86b7a6918"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Media Configuration/VideoPosterImage
+Signature: 6cnNDtp0ItWHt4ZP8TX8zB1Z2O7/ZsAUxwEQA8O/emA=
+Modified: 639201916932060453
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Video Settings\AutoPlay.yml
+ID: "2e00e164-7aa1-4fc1-95f1-9a091576ccbc"
+Parent: "3cb43274-0bc2-4504-b9fc-6f7d459321ea"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Video Settings/AutoPlay
+Signature: yz+b7CtvBJzaXDq/X9Ffn8it75n5Rx2GrGj9y3swSCM=
+Modified: 639201916932141628
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Video Settings\Loop.yml
+ID: "2d921c41-0939-49f4-9344-f7cc99e43556"
+Parent: "3cb43274-0bc2-4504-b9fc-6f7d459321ea"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Video Settings/Loop
+Signature: bPDmcI7STgSDhDIDY2abB9Mlhm7L/ktl/yW0Jw4ycmo=
+Modified: 639201916932141628
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Video Settings\Mute.yml
+ID: "d1da1ee0-4fd8-4edc-8d23-c7dc6dee9ea6"
+Parent: "3cb43274-0bc2-4504-b9fc-6f7d459321ea"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Video Settings/Mute
+Signature: WL6C+CW76RgwsEriKfz0Wc42PoyL7CoDPVh31Vr7cgI=
+Modified: 639201916932141628
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner\Video Settings\ShowControls.yml
+ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+Parent: "3cb43274-0bc2-4504-b9fc-6f7d459321ea"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner/Video Settings/ShowControls
+Signature: Qj20Y5uL5uI+bTBG2joB5ofJDttNVkKnvINS0hk6mjo=
+Modified: 639201916932299609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider\Content\Headline.yml
+ID: "43378c38-584d-4978-b084-1a91173e47f6"
+Parent: "77d05c61-2915-4593-8f7d-2d68a5fdc3a3"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider/Content/Headline
+Signature: WPzesNZRgV2zBw+AGdokIAAi/SZYNvKLXLfP0re/qX8=
+Modified: 639201916932537891
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider\Content\Subheadline.yml
+ID: "4e8c5093-4488-41e7-bc45-7fd8d486345e"
+Parent: "77d05c61-2915-4593-8f7d-2d68a5fdc3a3"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider/Content/Subheadline
+Signature: i3AJa/nAlSZxuNg/uwNGpSJcn1R+B0nrNOt44W0imUQ=
+Modified: 639201916932537891
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Content\PrimaryCTA.yml
+ID: "a0e2fceb-39cb-454c-bdf2-bdec9132238d"
+Parent: "74234d33-126c-4de8-a074-4a730ebc5859"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Content/PrimaryCTA
+Signature: UfxS6B2kU0NWt17zx+9884HL4tuLguENqoq5ZnVlSl0=
+Modified: 639201916932698833
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Content\SecondaryCTA.yml
+ID: "f5e68170-9347-4a44-8e0c-99aadc7ae789"
+Parent: "74234d33-126c-4de8-a074-4a730ebc5859"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Content/SecondaryCTA
+Signature: dSehgEw9xiD6uzbFeFaF2EuPk1PyFkgiAW3hVcaNMoE=
+Modified: 639201916932774150
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Content\SubTitle.yml
+ID: "4392ecca-d065-44ce-8347-f69746db1dab"
+Parent: "74234d33-126c-4de8-a074-4a730ebc5859"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Content/SubTitle
+Signature: Adiy9DKFOZ2t/lg2ebuJ6DsUwDuxkh38K1TdDYPT0lw=
+Modified: 639201916932774150
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Content\Title.yml
+ID: "51e7fe6d-f378-4975-910b-6dd350b62c24"
+Parent: "74234d33-126c-4de8-a074-4a730ebc5859"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Content/Title
+Signature: tyHDVJakFsQD/qA+sUC4liuQx+Zy7t4RTSsZ9FNdfXI=
+Modified: 639201916932856523
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Media Configuration\HeroGIF.yml
+ID: "75d870bc-416e-4e02-b18c-ab7d1b94fc32"
+Parent: "1fc48d8c-d6c6-41c9-b2b1-1705e78358e1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Media Configuration/HeroGIF
+Signature: Ua8X+v3xQC7qzF7Jx8uNxgzcKq5AC4OusXSwp3asNXk=
+Modified: 639201916932954943
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Media Configuration\HeroImage.yml
+ID: "266ac76b-9548-484d-abfa-32c4769abdac"
+Parent: "1fc48d8c-d6c6-41c9-b2b1-1705e78358e1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Media Configuration/HeroImage
+Signature: 1fKdpvlFGzeB7vVuqm3/O2j8MI8p5x5lg06YQlM98U0=
+Modified: 639201916932954943
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Media Configuration\HeroVideo.yml
+ID: "6e24308f-2915-4c95-ae79-8d3554b57471"
+Parent: "1fc48d8c-d6c6-41c9-b2b1-1705e78358e1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Media Configuration/HeroVideo
+Signature: 1NWCBNhrl7P8hZvqlXz+S/hy9sKQavfw2dZq7NCUfoo=
+Modified: 639201916932954943
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Media Configuration\MediaType.yml
+ID: "d76f94fc-8fe2-438b-aefc-b8c4dfd15e4d"
+Parent: "1fc48d8c-d6c6-41c9-b2b1-1705e78358e1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Media Configuration/MediaType
+Signature: SxPbBZ+TnNhL+YWsHiABVO305UlSvIeyS+3Z0lbW17s=
+Modified: 639201916932954943
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Media Configuration\VideoPosterImage.yml
+ID: "046420c9-8348-46ee-8a0f-98d8552cd44f"
+Parent: "1fc48d8c-d6c6-41c9-b2b1-1705e78358e1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Media Configuration/VideoPosterImage
+Signature: 6cnNDtp0ItWHt4ZP8TX8zB1Z2O7/ZsAUxwEQA8O/emA=
+Modified: 639201916933095646
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Video Settings\AutoPlay.yml
+ID: "1b3769ac-8858-4975-a97d-13dd131deed7"
+Parent: "ad562f72-b4d2-45a0-873b-293c50c503fe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Video Settings/AutoPlay
+Signature: yz+b7CtvBJzaXDq/X9Ffn8it75n5Rx2GrGj9y3swSCM=
+Modified: 639201916933107245
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Video Settings\Loop.yml
+ID: "29361f46-941e-4c10-9412-a5773a59a185"
+Parent: "ad562f72-b4d2-45a0-873b-293c50c503fe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Video Settings/Loop
+Signature: bPDmcI7STgSDhDIDY2abB9Mlhm7L/ktl/yW0Jw4ycmo=
+Modified: 639201916933195803
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Video Settings\Mute.yml
+ID: "c35a35f2-55fa-421f-b032-6a5e8a338e5b"
+Parent: "ad562f72-b4d2-45a0-873b-293c50c503fe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Video Settings/Mute
+Signature: WL6C+CW76RgwsEriKfz0Wc42PoyL7CoDPVh31Vr7cgI=
+Modified: 639201916933215880
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSliderItem\Video Settings\ShowControls.yml
+ID: "1e3523e3-1b28-481a-a563-20ec9c86ab86"
+Parent: "ad562f72-b4d2-45a0-873b-293c50c503fe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/HeroSliderItem/Video Settings/ShowControls
+Signature: Qj20Y5uL5uI+bTBG2joB5ofJDttNVkKnvINS0hk6mjo=
+Modified: 639201916933235954
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\KeypointItem\Content\Description.yml
+ID: "7b56f89c-312d-4ffe-a3a5-0220632203a5"
+Parent: "56d1f9c9-2334-4d36-97b9-4d75c9e5bd15"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem/Content/Description
+Signature: RNBP+yqNk3126l4KrekIs2ieB3JB+8li3xelT+ZEdB4=
+Modified: 639201916933369111
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\KeypointItem\Content\Heading.yml
+ID: "ac21484d-09b2-499a-9e22-daebffbdd87f"
+Parent: "56d1f9c9-2334-4d36-97b9-4d75c9e5bd15"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem/Content/Heading
+Signature: quyu92Jdv0jJXnRuSDZVBltKsO1YbBmtm2BiHvg8Z1w=
+Modified: 639201916933418185
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\KeypointItem\Content\Number.yml
+ID: "0c49c0f5-64bc-4e3d-8e4b-16190234632a"
+Parent: "56d1f9c9-2334-4d36-97b9-4d75c9e5bd15"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/KeypointItem/Content/Number
+Signature: +c1qM5hg/Gp4azs4gbKPcR16p822+BPXtw6cncYYgb4=
+Modified: 639201916933418185
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\NavMenuItem\Data\MenuItemLink.yml
+ID: "3f40f667-e134-40c3-9783-6284cc5863fd"
+Parent: "a1390a44-9ed4-4952-86ca-a4797a1e9633"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/NavMenuItem/Data/MenuItemLink
+Signature: ptV+4xlqgPpGgci6JFqeXfwoJgHCZ8+1eztwlqeR+l8=
+Modified: 639201944742799102
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\BenefitsHighlights Parameters\Component Styling.yml
+ID: "aa5a45c2-3d23-4db9-850f-ad6b00cfdc27"
+Parent: "be618c08-c11a-4373-85d3-fe627cfd34fa"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling
+Signature: uajN2+PUTuNl5QxTA1QRHY6dddYhB+i70pd5TF33hyY=
+Modified: 639201944742799102
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\BenefitsHighlights Parameters\__Standard Values.yml
+ID: "c997fc9c-30fc-405f-8f03-6c17aea21e39"
+Parent: "be618c08-c11a-4373-85d3-fe627cfd34fa"
+Template: "be618c08-c11a-4373-85d3-fe627cfd34fa"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/BenefitsHighlights Parameters/__Standard Values
+Signature: /mqiriCdX2G3oWaefPbN1LgPRDs3Cl7AG0cc8ttyxuo=
+Modified: 639201916933816754
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlight.yml
+ID: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlight
+Signature: Tf1xmWb+K5kznc7xe9+wY/EiO9vQRToIH6SIMuMW134=
+Modified: 639201916931017007
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\CarouselSpotlightItem.yml
+ID: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/CarouselSpotlightItem
+Signature: TuNYhRRss5Q1PL9uKLSpdfVRPw4L1j0trsPfzBf7vs8=
+Modified: 639201916931333652
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner Folder.yml
+ID: "25451f83-5501-4dae-b0a2-4a422b967487"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner Folder
+Signature: Fn6mYjQHXPiw4CKFqQdE9dqVeRFniIa5BcBp87GAXGg=
+Modified: 639201916931613468
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroBanner.yml
+ID: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/HeroBanner
+Signature: 788O3kBFLZvACW2+s5CFnUQwkoaAlics0dvtPa+pHhQ=
+Modified: 639201916931647834
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\HeroSlider Folder.yml
+ID: "3276a74d-e4a0-41cb-ac43-745ef12a6403"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Content/HeroSlider Folder
+Signature: 0tzUzcLCSLS+0fcm2mUNX226TVvCN5BvqZBrxQcIpJI=
+Modified: 639201916932299609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters.yml
+ID: "9182760f-268a-4511-915a-def05717dbb1"
+Parent: "f829d7bf-fb9b-4b75-8ce9-7e3f13cb3f33"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters
+Signature: sRMXGpE1TwtgecoCj01FG/C3o7xaSmzPttQHbrCjna0=
+Modified: 639201916933486392
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\Content.yml
+ID: "c067c750-5159-42d1-a357-877661829b76"
+Parent: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/Content
+Signature: neyVSw1cpAKYqxKtZvdWei21cQZfZa1YEhGhustQedo=
+Modified: 639201916930025089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights\__Standard Values.yml
+ID: "5690579f-cc06-4ba7-8047-3c2da7244157"
+Parent: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Template: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights/__Standard Values
+Signature: ANnIyxRBEEr0jGflL1YIJ7kCTk60EkyrY4r2UBdTFa8=
+Modified: 639201916930263334
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\BenefitsHighlights Folder\__Standard Values.yml
+ID: "98d84966-8b7c-4269-a15e-a9bff6b00046"
+Parent: "d1fd5ae8-a00c-4ae4-84cc-023aa864f1d0"
+Template: "d1fd5ae8-a00c-4ae4-84cc-023aa864f1d0"
+Path: /sitecore/templates/Feature/MH/Content/BenefitsHighlights Folder/__Standard Values
+Signature: KjhMsXm8ntL9I/XvxI5RS517QwNsTTg6ofzJ+w+ivM0=
+Modified: 639201916929985945
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Carousel\Content.yml
+ID: "83c095be-aa41-46e8-b97a-97a2ba66570d"
+Parent: "627f167e-9279-49f8-901e-a7d2c1693f4b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Content/Carousel/Content
+Signature: CFPBQhRUMsHb72ZqpuRYNthongAUsck2Scdui8chY1I=
+Modified: 639201916930411718
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\HeroSlider Parameters\__Standard Values.yml
+ID: "c57bfbc9-4a0e-4d32-a343-7d4d4361825d"
+Parent: "5a833200-0237-42cd-8e42-c53fea2ebfd3"
+Template: "5a833200-0237-42cd-8e42-c53fea2ebfd3"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/HeroSlider Parameters/__Standard Values
+Signature: ys/OcvBE8/BPXXkAJ+6L3tLcK0fYdRy/8yaQREcl51Y=
+Modified: 639201916934587886
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\templatesMHBaseContent\Content\Rendering Parameters\BenefitsHighlights Parameters\Component Styling\Theme.yml
+ID: "58c0ab39-703a-4749-a515-2cead7727e98"
+Parent: "aa5a45c2-3d23-4db9-850f-ad6b00cfdc27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling/Theme
+Signature: ZhJYlCJwF+TVR/0F0+c981pXLxoeOr0rJr1gKMv8i4g=
+Modified: 639201944742819153

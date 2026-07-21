@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataContentImageFolderMHBase\ContentImage Folder\ContentImage.yml
+ID: "efddf0b9-f8b1-4c69-81a2-3de2f46e442a"
+Parent: "51c4a677-fb28-4be1-b7e5-3dd2eff45866"
+Template: "8615e988-0596-44fe-911f-a62b8570bd74"
+Path: "/sitecore/content/mh/mh-base/Data/ContentImage Folder/ContentImage"
+Signature: 85asqCu1ojRChq0sUT5nNFWUJVlw0BrqxnHpim/Qj5s=
+Modified: 639201916966123059
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataContentImageFolderMHBase\ContentImage Folder.yml
+ID: "51c4a677-fb28-4be1-b7e5-3dd2eff45866"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "1ae5a8b4-c7a6-4f55-a423-00e20622fba0"
+Path: "/sitecore/content/mh/mh-base/Data/ContentImage Folder"
+Signature: WcMch4rraVHwWer7kV17Geq0I5PuPjjFZO/Z2E+kZzg=
+Modified: 639201916966123059

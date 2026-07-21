@@ -11,7 +11,7 @@
       },
       {
         "name": "templatesProperty",
-        "path": "/sitecore/templates/Feature/MH/Components/Property",
+        "path": "/sitecore/templates/Feature/MH/Property",
         "scope": "ItemAndDescendants"
       },
       {

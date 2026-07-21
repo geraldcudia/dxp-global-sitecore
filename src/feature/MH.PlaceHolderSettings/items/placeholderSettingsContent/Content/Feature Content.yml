@@ -1,15 +1,8 @@
 ﻿---
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Feature Content.yml
 ID: "eeb7abf2-52a5-4aa0-822b-510301e9f76e"
 Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
 Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
 Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Feature Content
-========
-ID: "aa5a45c2-3d23-4db9-850f-ad6b00cfdc27"
-Parent: "be618c08-c11a-4373-85d3-fe627cfd34fa"
-Template: "e269fbb5-3750-427a-9149-7aa950b49301"
-Path: /sitecore/templates/Feature/MH/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling.yml
 Languages:
 - Language: en
   Versions:
@@ -17,34 +10,22 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Feature Content.yml
       Value: 20260209T031313Z
-========
-      Value: 20260622T021918Z
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling.yml
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\mkaikubad@deloitte.com
     - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
       Hint: __Created by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\mkaikubad@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Feature Content.yml
       Value: "6ddc1e3a-0f50-4cf7-ac91-721fb87566e1"
-========
-      Value: "5ec7e963-5868-475f-895a-0e4f50865a6a"
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\mkaikubad@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Feature Content.yml
       Value: 20260209T031313Z
-========
-      Value: 20260624T014532Z
->>>>>>>> develop:src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Rendering Parameters/BenefitsHighlights Parameters/Component Styling.yml

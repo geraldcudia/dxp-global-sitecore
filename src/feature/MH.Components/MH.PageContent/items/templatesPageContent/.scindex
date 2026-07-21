@@ -1,0 +1,208 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Rendering Parameters.yml
+ID: "6b33ca5d-4e47-4e19-8b97-84394bbb5b45"
+Parent: "aa70be1e-54cb-441c-a4d0-ac86b8a54e98"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/PageContent/Rendering Parameters
+Signature: GqC5Sl7kc9RIzVwNLrOSCtRiWkCFHGhHjTV3YSWxmrk=
+Modified: 639201916936297676
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage Folder\__Standard Values.yml
+ID: "8b78f64e-bcec-4090-87c5-68b2b1020f20"
+Parent: "1ae5a8b4-c7a6-4f55-a423-00e20622fba0"
+Template: "1ae5a8b4-c7a6-4f55-a423-00e20622fba0"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage Folder/__Standard Values
+Signature: T7dRa6Fuxy/AGEc6EAvBh8SwfyHpcC3CBuaFDxD+LRw=
+Modified: 639201916935998837
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Rendering Parameters\MHTitle Parameters.yml
+ID: "4528f657-07d1-4f19-9b55-ae61f9c05b38"
+Parent: "6b33ca5d-4e47-4e19-8b97-84394bbb5b45"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/PageContent/Rendering Parameters/MHTitle Parameters
+Signature: EJJhyGNolpUlf3MPyWfqIdI/C4ypw9+Zy1vNW3W3KbM=
+Modified: 639201916936435900
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent.yml
+ID: "aa70be1e-54cb-441c-a4d0-ac86b8a54e98"
+Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/PageContent
+Signature: qfDDVHS1emKmyP5v8Vgs6n3ugL+UMrySayIE/MBjOU4=
+Modified: 639201916935897085
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Rendering Parameters\MHContentImage Parameters\__Standard Values.yml
+ID: "f2dda7cc-5286-454c-9193-f0129c287902"
+Parent: "2f57d285-9550-4c74-8f0d-69ab9443e4ae"
+Template: "2f57d285-9550-4c74-8f0d-69ab9443e4ae"
+Path: /sitecore/templates/Feature/MH/PageContent/Rendering Parameters/MHContentImage Parameters/__Standard Values
+Signature: ldffbGp43ZTlJBs33Ct44MNzgY02KYNGmCOT0hKaE2Q=
+Modified: 639201916936395706
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title Folder\__Standard Values.yml
+ID: "500fca75-84ec-4885-b69d-3be24f3e1d57"
+Parent: "ff7b7458-428b-4b3a-83e3-30c2de0e56ca"
+Template: "ff7b7458-428b-4b3a-83e3-30c2de0e56ca"
+Path: /sitecore/templates/Feature/MH/PageContent/Title Folder/__Standard Values
+Signature: nff3dzODLqO1DcJE+1x0MmMlGz749LDudEi+Y1TDMEE=
+Modified: 639201916936553166
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title.yml
+ID: "85cde764-1395-4d0c-8ec2-06c9069732f9"
+Parent: "aa70be1e-54cb-441c-a4d0-ac86b8a54e98"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/PageContent/Title
+Signature: rF1DbqlopmLmtC3o6oEeGJWDxri2HmyA13RyFcUAwZc=
+Modified: 639201916936611251
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Rendering Parameters\MHTitle Parameters\__Standard Values.yml
+ID: "1ad66651-33e9-4e04-ac2b-d02a5c86b69b"
+Parent: "4528f657-07d1-4f19-9b55-ae61f9c05b38"
+Template: "4528f657-07d1-4f19-9b55-ae61f9c05b38"
+Path: /sitecore/templates/Feature/MH/PageContent/Rendering Parameters/MHTitle Parameters/__Standard Values
+Signature: aPH8pE0Jjktk/CMYGeIAbGfsaTfAqSI/vCfjyyRjRUg=
+Modified: 639201916936435900
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage\Content\Content.yml
+ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+Parent: "b252916d-2209-4ba0-b42a-371fe036884d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage/Content/Content
+Signature: cv/r888zwHbVUnRyEEssxbk0+0f+02g5Ys94/bUdz4w=
+Modified: 639201916936080509
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage Folder.yml
+ID: "1ae5a8b4-c7a6-4f55-a423-00e20622fba0"
+Parent: "aa70be1e-54cb-441c-a4d0-ac86b8a54e98"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage Folder
+Signature: eRz6iBIgA/jDw8FHtHn9PWWgobYWpPBztcYMGWDGuus=
+Modified: 639201916935939411
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage.yml
+ID: "8615e988-0596-44fe-911f-a62b8570bd74"
+Parent: "aa70be1e-54cb-441c-a4d0-ac86b8a54e98"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage
+Signature: r3+gU4Lu8/aC6QVorP69jGGJW3DLXz4f4+6aIKKZrmo=
+Modified: 639201916936039398
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage\Content\CTALink.yml
+ID: "500b3c11-ee95-4f7b-a9d5-1407acb7074a"
+Parent: "b252916d-2209-4ba0-b42a-371fe036884d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage/Content/CTALink
+Signature: 8z+mFhY4YdQGrjV3go9N4ABN/fL2X2jjYm7y00STkIQ=
+Modified: 639201916936080509
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage\Content\Image.yml
+ID: "4c4af3d3-f92d-4676-813d-2e518b5afd23"
+Parent: "b252916d-2209-4ba0-b42a-371fe036884d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage/Content/Image
+Signature: 9zvgZT99igotVtt4Y3t33wH6QkTpzx1k2Ys2yWtAZ38=
+Modified: 639201916936237301
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Rendering Parameters\MHContentImage Parameters.yml
+ID: "2f57d285-9550-4c74-8f0d-69ab9443e4ae"
+Parent: "6b33ca5d-4e47-4e19-8b97-84394bbb5b45"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/PageContent/Rendering Parameters/MHContentImage Parameters
+Signature: zsGs+jzyHZpX3DU5eIpDEu5d/l7zQNY915IA8jePQ4U=
+Modified: 639201916936358057
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage\Content\Headline.yml
+ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+Parent: "b252916d-2209-4ba0-b42a-371fe036884d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage/Content/Headline
+Signature: pDF5ih1QA9VuH+5VtIPyZ9SbmZvRDwhayC7PwNOamg0=
+Modified: 639201916936217178
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage\__Standard Values.yml
+ID: "45ed5067-dddc-4038-8d7e-71108b9a322d"
+Parent: "8615e988-0596-44fe-911f-a62b8570bd74"
+Template: "8615e988-0596-44fe-911f-a62b8570bd74"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage/__Standard Values
+Signature: bm4Dtiug6o308yQ6Bvp28O/MRo/5dSfu+kG+XfW/U9E=
+Modified: 639201916936257416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title\Content.yml
+ID: "f4a10f8c-e94c-4340-b299-3a28db362db4"
+Parent: "85cde764-1395-4d0c-8ec2-06c9069732f9"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/PageContent/Title/Content
+Signature: j+4/l8yZ+rjSZAqTsB2vAH1HBs/n19L+rmkFvaW4bJU=
+Modified: 639201916936653042
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title\Content\TitleText.yml
+ID: "4771a778-1371-4ef4-8b4d-11017b6177eb"
+Parent: "f4a10f8c-e94c-4340-b299-3a28db362db4"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/Title/Content/TitleText
+Signature: eeLOw4ouDIMKIBdrYRYouP3eU6v/sZW4LfaYUGv9hMQ=
+Modified: 639201916936774566
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title\Content\Color.yml
+ID: "37bba22a-7f37-4e7c-b2b0-c2c4b96170bf"
+Parent: "f4a10f8c-e94c-4340-b299-3a28db362db4"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/Title/Content/Color
+Signature: SKzjs8bt1V/BfXODzCIZQPgRBYf7ydLqoT01Q2LvHmU=
+Modified: 639201916936708419
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title Folder.yml
+ID: "ff7b7458-428b-4b3a-83e3-30c2de0e56ca"
+Parent: "aa70be1e-54cb-441c-a4d0-ac86b8a54e98"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/PageContent/Title Folder
+Signature: w6BNwMEECH9IAc806a+PuWchai071qc6p4Rr4NKuI6s=
+Modified: 639201916936435900
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title\Content\As.yml
+ID: "5e0dda31-f24a-4ceb-829b-681a0b4835f2"
+Parent: "f4a10f8c-e94c-4340-b299-3a28db362db4"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/Title/Content/As
+Signature: z8tdud7KchQ/NATkeSoVXzSN4RVpqi3EJ1TqBqKGZpg=
+Modified: 639201916936708419
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\ContentImage\Content.yml
+ID: "b252916d-2209-4ba0-b42a-371fe036884d"
+Parent: "8615e988-0596-44fe-911f-a62b8570bd74"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/PageContent/ContentImage/Content
+Signature: 7iYiuXq61dFDWUbPWz6odJyISsHEH6Nff58ZYcdNGdg=
+Modified: 639201916936080509
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\templatesPageContent\PageContent\Title\Content\isItalic.yml
+ID: "60b109b6-2408-4981-b477-0d155a2dbb45"
+Parent: "f4a10f8c-e94c-4340-b299-3a28db362db4"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/PageContent/Title/Content/isItalic
+Signature: kgBcvRSkXDU0eVEjp2r7985zgRFUVO7xGvSNpw3mgjc=
+Modified: 639201916936791965

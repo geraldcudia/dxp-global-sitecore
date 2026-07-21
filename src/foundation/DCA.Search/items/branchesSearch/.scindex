@@ -1,0 +1,46 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\branchesSearch\DCASearch.yml
+ID: "abc1c23a-502d-47eb-8676-de0717b220a0"
+Parent: "a536b96f-d772-4710-ac9b-1cb7b52c4cea"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Foundation/DCA/DCASearch
+Signature: OUPztDKZ2ydka5SU2s3aVyDZJVULpdI1qs4EPQlDsgg=
+Modified: 639201916958452063
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\branchesSearch\DCASearch\DCASearchSettings.yml
+ID: "7408da87-d420-46ba-9b60-50777bdc69a0"
+Parent: "abc1c23a-502d-47eb-8676-de0717b220a0"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Foundation/DCA/DCASearch/DCASearchSettings
+Signature: 1gJ9UXPoCY4GlHgocm5G3g22n0UTsqSn952fHwoBUEo=
+Modified: 639201916958452063
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\branchesSearch\DCASearch\DCASearchSettings\#name.yml
+ID: "aaab5e22-9f3e-4179-89ae-017ee6fc4f5a"
+Parent: "7408da87-d420-46ba-9b60-50777bdc69a0"
+Template: "a04522dd-43ac-4428-a438-7d11542a8524"
+Path: /sitecore/templates/Branches/Foundation/DCA/DCASearch/DCASearchSettings/$name
+Signature: eIGchmfrN7hh5fCNPt9UPtvdRyz79xaU+H6bLjWS8VU=
+Modified: 639201916958537148
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\branchesSearch\DCASearch\DCASearchSettings\#name\SearchWidgets.yml
+ID: "5b3253a6-b697-4168-8bbe-444c0c6dde10"
+Parent: "aaab5e22-9f3e-4179-89ae-017ee6fc4f5a"
+Template: "07e79846-f677-49bc-9aed-a9ee46d80ed0"
+Path: /sitecore/templates/Branches/Foundation/DCA/DCASearch/DCASearchSettings/$name/SearchWidgets
+Signature: gfnpV40VkptlIVX9bSD04+MjyHgiNofwKqCwmgkEbso=
+Modified: 639201916958621095
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\branchesSearch\DCASearch\DCASearchSettings\#name\SearchSources.yml
+ID: "d03ad103-5218-40ec-a33f-0dc629076af4"
+Parent: "aaab5e22-9f3e-4179-89ae-017ee6fc4f5a"
+Template: "43afc649-c46c-4390-b401-a5a6af15152a"
+Path: /sitecore/templates/Branches/Foundation/DCA/DCASearch/DCASearchSettings/$name/SearchSources
+Signature: RKSDh19hSbd1f4sFxxQuAXHzxxn8HDLvicc6ZMTRecg=
+Modified: 639201916958605978

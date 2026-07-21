@@ -1,0 +1,307 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder.yml
+ID: "34568ce1-3021-4f53-a7af-c7da468cba05"
+Parent: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder
+Signature: VWSlh/WCtpprZqzmxejInFtbY9ts/aBNIReVG3uH84c=
+Modified: 639201916912743119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Available Headless DCAMedia Renderings.yml
+ID: "1208f176-ad0c-44b9-905b-c0ec3f62d214"
+Parent: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Available Headless DCAMedia Renderings
+Signature: E7CxeK8uLKYbdqBkrae/Is0+zRYiBfvtyKUErskK6eY=
+Modified: 639201916912619545
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant.yml
+ID: "d00bdf44-d968-461f-913d-d59da5550f6a"
+Parent: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant
+Signature: zZBxI46p1gOEykeIIf4oi2mwXjIwGO2gXmq2N5U4iM0=
+Modified: 639201916912990385
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia.yml
+ID: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Parent: "de108c45-3f0d-4557-89fb-d076cdf93da5"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia
+Signature: 9IcKDxDNnf3IfInJcXX7gayccHzqO9gZTNqdeaf4JMg=
+Modified: 639201916912619545
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder\#name.yml
+ID: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Parent: "34568ce1-3021-4f53-a7af-c7da468cba05"
+Template: "8e763796-f586-443f-8cba-a5feb5c950e4"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name
+Signature: 8ngQDRzQ+hi0kB/Xw3wYmmXs4HYKt/b8X+kLNQEBm2E=
+Modified: 639201916912775014
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder\#name\Media Library.yml
+ID: "2abf588d-cc4b-4f5c-843d-03822ff9aac1"
+Parent: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name/Media Library
+Signature: e1bVI/uOXHdasfvlC3g5wFd/nb3K/Z23i+hakJ2syt0=
+Modified: 639201916912910082
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideoCard Variant\#name.yml
+ID: "161b094a-1a2a-4504-a245-fda96918544d"
+Parent: "be0bfbaa-228e-437e-9314-79648260d973"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideoCard Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916913610459
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder\#name\Brightcove.yml
+ID: "9a686538-d171-4c33-a663-657f184a665e"
+Parent: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name/Brightcove
+Signature: QZah3BL/OGWPR1pQzZyBqtZaTT8xZaiP8Ra9zMOfY2U=
+Modified: 639201916912827076
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder\#name\Youtube.yml
+ID: "abd4a7b2-1e15-481e-adde-aea6eecaca22"
+Parent: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name/Youtube
+Signature: wlERIBn7OGAvnVVn4pWft30+B64CupKF6KyYsEz09JY=
+Modified: 639201916912944304
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\TwoToThree.yml
+ID: "32818369-172f-4365-9a26-ad3e7f86823e"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/TwoToThree
+Signature: IEMfHy26T7TeXq6r6w3HuLbc/SvY91J/rOftc5bm18M=
+Modified: 639201916913391484
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\FooterLogo.yml
+ID: "4f090dd0-67db-4e10-9708-04ec24cc311f"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/FooterLogo
+Signature: MCnTr+AhGVvTpNZSSLhePsEHC6sagKsU8lb5xGHeZDo=
+Modified: 639201916913155472
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\FourToThree.yml
+ID: "39d693e1-53ec-49dd-a429-51b1deef893f"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/FourToThree
+Signature: SjT07K/0SMglW9gCD3rn6pI8Jy7/Sd+Z/v8jzyY1sw4=
+Modified: 639201916913155472
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\OneToOne.yml
+ID: "b77beab8-9668-4d9e-b016-f2e67fd8927d"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/OneToOne
+Signature: 3wJUbIT87k0AjaUz2NmFHaLMrDbTSle2dl6jaxY/yjk=
+Modified: 639201916913206803
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideo Variant\#name\Default.yml
+ID: "2f290296-b6c8-4a16-84e8-4b6b03c0f137"
+Parent: "adb25167-c2c4-4911-9334-69c4a0f6a3fa"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideo Variant/$name/Default
+Signature: GbVQFWIAFdyarjFJ4aF515inyzVxi6Tx9XF7Aa0oclc=
+Modified: 639201916913515613
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\TwoToOne.yml
+ID: "f533b44e-5ff7-4dac-a080-c9f7928e60e8"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/TwoToOne
+Signature: YWApbXF8UwZ2NXi5TD1dbydulN75v/dWXZ4BGekzwVo=
+Modified: 639201916913371369
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideoCard Variant.yml
+ID: "be0bfbaa-228e-437e-9314-79648260d973"
+Parent: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideoCard Variant
+Signature: zZBxI46p1gOEykeIIf4oi2mwXjIwGO2gXmq2N5U4iM0=
+Modified: 639201916913553292
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Styles.yml
+ID: "eefe5b2a-4fbe-422f-a0d4-001fd08a888e"
+Parent: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Styles
+Signature: 2Su4Rblgf8f59dA5HTq/6527UcPxJEgHzg2Ryl/McFs=
+Modified: 639201916913730278
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name.yml
+ID: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Parent: "d00bdf44-d968-461f-913d-d59da5550f6a"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916912990385
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder\#name\Content Hub.yml
+ID: "60e0c3c4-c69f-471c-94ee-39bd9e74cf53"
+Parent: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name/Content Hub
+Signature: Z9pFzI2tLLSrRBqLp0T3HHIn2gVsK7iILU1E7puIwMg=
+Modified: 639201916912827076
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideo Variant\#name.yml
+ID: "adb25167-c2c4-4911-9334-69c4a0f6a3fa"
+Parent: "4ce2e970-c6e4-44c2-a876-d6a9ce301c56"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideo Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916913472190
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Styles\DCAImage.yml
+ID: "014df30e-5c5f-44f1-8b10-a8beee5559c7"
+Parent: "eefe5b2a-4fbe-422f-a0d4-001fd08a888e"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Styles/DCAImage
+Signature: 05wBPseUDHAz4uODUJLUUQgbvKiE8yKm80/JkHWDlNY=
+Modified: 639201916913851581
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\ThreeToFour.yml
+ID: "9b6fe5af-1bd5-466b-a1a4-cf65b5f1d80d"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/ThreeToFour
+Signature: K7klj1tRJa3ZFxNtURNJQ7EU8DRJrITMUZF2QaKswZU=
+Modified: 639201916913311892
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\FiveToThree.yml
+ID: "b3b4ed49-2769-4001-9d40-cbcc080b3002"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/FiveToThree
+Signature: 2i5ZbqKNRasUEOK96WC1BOG0hFxllyo1EVKKDHMCuI0=
+Modified: 639201916913070630
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\Default.yml
+ID: "85bd36f4-dde3-4d16-9c8a-684e2f389729"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/Default
+Signature: WFassSb5+qFJkhtW8kWIb+S8SpLe8banyjGWz2Tuqxo=
+Modified: 639201916913070630
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideoCard Variant\#name\NoDescription.yml
+ID: "ea99e44d-7119-4733-852a-ad6673cfefb3"
+Parent: "161b094a-1a2a-4504-a245-fda96918544d"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideoCard Variant/$name/NoDescription
+Signature: Be0gWny7tk7hgKHUQjB/vgpnFKvFQjJ0RfKQXZigw9g=
+Modified: 639201916913617068
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\SixteenToNine.yml
+ID: "8c09dd39-ebaa-4f8a-981f-4e5142f4dd27"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/SixteenToNine
+Signature: 1eSzQbdr3CsnWXiPl5K836Zi2PvSt1E/zMjRJX9rX0Y=
+Modified: 639201916913206803
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\OneToOnePointSix.yml
+ID: "17f7143f-a543-4a2d-a491-f0b8d13a238c"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/OneToOnePointSix
+Signature: jbEZdcwY4KIl3B8LwwmMG4t6ZSG477guWFNUfwpNA6w=
+Modified: 639201916913206803
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideoCard Variant\#name\Default.yml
+ID: "65fa746b-271f-4b55-a059-d7cd0af615a2"
+Parent: "161b094a-1a2a-4504-a245-fda96918544d"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideoCard Variant/$name/Default
+Signature: GbVQFWIAFdyarjFJ4aF515inyzVxi6Tx9XF7Aa0oclc=
+Modified: 639201916913617068
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Styles\DCAImage\Caption\CaptionIndented.yml
+ID: "e0add505-ea2a-4be6-b2a6-2eba7f267ea4"
+Parent: "b67a425b-0f21-46af-b367-e1190bf6fe5c"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Styles/DCAImage/Caption/CaptionIndented
+Signature: WNS1o5hEN8CXtR7WhdH4jicpDYLesmfT8ZYp3taq5/Q=
+Modified: 639201916914076209
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAVideo Variant.yml
+ID: "4ce2e970-c6e4-44c2-a876-d6a9ce301c56"
+Parent: "b1d897b5-13ae-4dd9-8e8c-4397eb334093"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAVideo Variant
+Signature: zZBxI46p1gOEykeIIf4oi2mwXjIwGO2gXmq2N5U4iM0=
+Modified: 639201916913411622
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Available Headless DCAMedia Renderings\#name.yml
+ID: "e7938d4b-523d-4449-95e4-aca423d99525"
+Parent: "1208f176-ad0c-44b9-905b-c0ec3f62d214"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Available Headless DCAMedia Renderings/$name
+Signature: 3/o+2UxFsD2jSzHLlcMDB1+q0k6mh/FGe7OVMuD1UbI=
+Modified: 639201916912619545
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\DCAVideoTypeFolder\#name\Vimeo.yml
+ID: "4196447c-4eed-4919-a5e3-ac2add6e2a3d"
+Parent: "1a165eb3-6134-475b-ad15-ce304d793b48"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/DCAVideoTypeFolder/$name/Vimeo
+Signature: vJk0mILfLBkG6UywYK7Vj2OzzkFRQVSzTXFXeFOstGo=
+Modified: 639201916912944304
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Default DCAImage Variant\#name\ThreeToOne.yml
+ID: "3cf1b082-7704-4f2e-bde7-c2b4c99e50a2"
+Parent: "fc85317c-0070-483a-b6f8-ffba51c94037"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Default DCAImage Variant/$name/ThreeToOne
+Signature: H6aSgyWN9/IepzLK7TRiFo/d9JLtp7AiLFymqKHet8Q=
+Modified: 639201916913334453
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\branchesMedia\DCAMedia\Styles\DCAImage\Caption.yml
+ID: "b67a425b-0f21-46af-b367-e1190bf6fe5c"
+Parent: "014df30e-5c5f-44f1-8b10-a8beee5559c7"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/templates/Branches/Feature/DCA/DCAMedia/Styles/DCAImage/Caption
+Signature: yg8n6R0g+0GKBVhLnW2NFJTECsh5KMKHDXK/oBePa2A=
+Modified: 639201916914018392

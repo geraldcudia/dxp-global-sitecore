@@ -1,0 +1,154 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Accordion\accordion-item.yml
+ID: "61ab8383-d770-43f1-b8c7-cb09d1dd83ce"
+Parent: "da24b748-8d9f-497b-89f8-389345018e08"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Accordion/accordion-item"
+Signature: mbGg9fqUU4aUL5W36D78oPcaXB7vp0g7pbZ1cJX8uBs=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Feature Content\feature-list.yml
+ID: "6bb12675-b72e-4277-9a6e-9a0337ffc457"
+Parent: "eeb7abf2-52a5-4aa0-822b-510301e9f76e"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Feature Content/feature-list"
+Signature: PVjR1w0MZgd7l4dRlj0JC4daZ3uxQ2Nbu2mtv33fzxg=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Tabs.yml
+ID: "c15c7576-da47-4ad6-8f77-2c30f463ecc0"
+Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Tabs
+Signature: Mp7Zh0kdhBMr7pnP718l4Snq30lkLMamKs3Ubow82EY=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Card Listing\card-items.yml
+ID: "f7f1f897-f0b1-49d7-a4e8-525f86868987"
+Parent: "e5312188-a12a-45f3-b2ef-dbcdd2e92ba4"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Card Listing/card-items"
+Signature: 7tGCHKNJ/AKExVJ4k+qKSyQfJhV7nwg5WZyWzk3Tp8E=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Hero Banner.yml
+ID: "d51d7d95-cc76-4290-9daa-90c9ef2f15ba"
+Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Hero Banner
+Signature: RfwDIXx3/zRjLhNrFwtGoh+xSWB9oRk0dtr4m/RF1pk=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Card Listing.yml
+ID: "e5312188-a12a-45f3-b2ef-dbcdd2e92ba4"
+Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Card Listing
+Signature: EsT+fSFxPiVw3LbkVVkt8EeprI8/TJsFBs9v3bCaKYw=
+Modified: 639201944736172676
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Tabs\tab-item-content.yml
+ID: "7962d9e0-9b7c-492b-a282-9ca040e9358a"
+Parent: "c15c7576-da47-4ad6-8f77-2c30f463ecc0"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Tabs/tab-item-content"
+Signature: K6NWDSsbLPCVovowB/C63yi2653h4TnHfXAoBSedp+I=
+Modified: 639201944736479105
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Hero Banner\hero-banner-search.yml
+ID: "c8ec0253-8cdb-4458-b5c4-8651b7ea83f7"
+Parent: "d51d7d95-cc76-4290-9daa-90c9ef2f15ba"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Hero Banner/hero-banner-search"
+Signature: DyoKkV9W/ALNk+cQuw8zs4nn4yYarjBdXTENPpuHIXM=
+Modified: 639201944736443034
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Accordion.yml
+ID: "da24b748-8d9f-497b-89f8-389345018e08"
+Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Accordion
+Signature: fDVyeCnoA3NPcvHKIMKaxL1xgGMDsctxuWrxJqjAjgw=
+Modified: 639201944736172676
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Accordion\accordion.yml
+ID: "7492f5e3-8174-480a-89fe-5b376d47c3fe"
+Parent: "da24b748-8d9f-497b-89f8-389345018e08"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Accordion/accordion
+Signature: mrrXSrTHUeA1sEmHm/mQHMigV66ENWAkQzxHt3hhhGk=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Tabs\tab-item.yml
+ID: "6156e552-2606-4c81-9fc9-0424c5b38735"
+Parent: "c15c7576-da47-4ad6-8f77-2c30f463ecc0"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Tabs/tab-item"
+Signature: hVteqYQGE3fvvwFSZNxOOsHfuvV/Dd3+UONsVUtAHWE=
+Modified: 639201944736479105
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Feature Content.yml
+ID: "eeb7abf2-52a5-4aa0-822b-510301e9f76e"
+Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Feature Content
+Signature: bOWKnKRI0sqRD0SSHeX76XrJLav9cVhZTXWlSZlw3vA=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Form\form-elements.yml
+ID: "d2bbb5f6-0e3a-44ce-8e4c-0b51b2e521c5"
+Parent: "1ecb9a1b-f82d-4508-8a5c-e72746046f04"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Form/form-elements"
+Signature: UydwVyJh3fyvPMtN7U35CFjIYrTa2OtQQ5d6gguidIg=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Form.yml
+ID: "1ecb9a1b-f82d-4508-8a5c-e72746046f04"
+Parent: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Form
+Signature: YHQa8fB3QFWo+5B0Bg/VygDhGz54lKiol0W0EN9Nq6g=
+Modified: 639201944736263667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Form\headless-main.yml
+ID: "d29dd13d-10f5-43df-bb18-c9a8df2f6c63"
+Parent: "1ecb9a1b-f82d-4508-8a5c-e72746046f04"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Form/headless-main"
+Signature: CwSI3iVE/zV6uZkpwo1Z9hTmxFy7SUFNlQMw0RtpeEI=
+Modified: 639201944736424410
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content.yml
+ID: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
+Parent: "f682c9e6-1f3b-4787-86ef-9136d8a80f38"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content
+Signature: FfLhe2SsNwlhVHYWAQ/YnvGzJwAm6d+nBnH1eCXP9gw=
+Modified: 639201944736157843
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsContent\Content\Form\radios.yml
+ID: "067fc936-c43d-4bfc-bce2-dc0b86670a3c"
+Parent: "1ecb9a1b-f82d-4508-8a5c-e72746046f04"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content/Form/radios
+Signature: Wih/H/njKtzOMU2BhRe1Qgx7Qu7j0CTykIsXoxh0GsA=
+Modified: 639201944736443034

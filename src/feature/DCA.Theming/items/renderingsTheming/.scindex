@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\renderingsTheming\DCATheming\DCAOveridableThemes.yml
+ID: "95b33571-d13a-4c2d-9e07-c78d087f685f"
+Parent: "d52853cc-08f4-4074-9563-5fc57819ba79"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCATheming/DCAOveridableThemes
+Signature: hVA14qBZdnyjFL77WM5oZYaN8hctFtG7TJUfUcCKANQ=
+Modified: 639201916924628333
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\renderingsTheming\DCATheming.yml
+ID: "d52853cc-08f4-4074-9563-5fc57819ba79"
+Parent: "a9d733a9-7b9f-49fa-a043-080e8f6b8666"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCATheming
+Signature: FBhyrgxnesquAJgFjSHiLubIzAuAxWKrcHX8p6r59oA=
+Modified: 639201916924573840

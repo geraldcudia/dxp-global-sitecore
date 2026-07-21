@@ -1,0 +1,109 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings.yml
+ID: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Parent: "d5d11a4d-33f0-42bb-9847-503ced7ff9d7"
+Template: "26ec1d18-11b2-4dd9-8326-f6115f4fd7eb"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings"
+Signature: e0bpGGRV1y5IKjBqw/TXJE7E1wq3I3pZ7EPq5H9h3JI=
+Modified: 639201916964941837
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Global.yml
+ID: "712c6b1d-e07f-4331-abc5-e309a89b40c4"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Global"
+Signature: IQz4v32Gypnb72osheBUR46EAEod/axdhqQea5A4Pq4=
+Modified: 639201916965002729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Media.yml
+ID: "60bd02b9-9230-4324-a6eb-11a357562b24"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Media"
+Signature: tylvdA15ZMMT24IMsskDid/Rd7LXZt5OEv9uz3DRAP4=
+Modified: 639201916965082989
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\MHPageContent.yml
+ID: "e4388be8-6fd9-40c0-8ada-9313f67a30ca"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/MHPageContent"
+Signature: ormxS+J1pdaF0Ob6394AwpcuWVisnly2gj7L9528T0s=
+Modified: 639201916965002729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Navigation.yml
+ID: "0420aee7-9a27-4483-b20d-ec532bb0bbc7"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Navigation"
+Signature: 0SdCsoLWbgEHuzZcAZomc+HPnO+M79vdagns+zOqVSM=
+Modified: 639201916965082989
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Page Content.yml
+ID: "dab50cf3-a2c9-44d9-a2c4-38bbdd4abd74"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Page Content"
+Signature: 7RmapWzvoz0ONpZ24A8cp2CCCszGbXIP7IWVxRhKFMk=
+Modified: 639201916965082989
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Page Structure.yml
+ID: "1411dcd2-66cd-4576-9326-7b956c89c17a"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Page Structure"
+Signature: Tc0vw7bTeL58WdxAMsbR+WSsIt5D46lIL5hZm1afHlc=
+Modified: 639201916965082989
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Property.yml
+ID: "65865cca-c17c-4563-98b8-26d3f8322fbf"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Property"
+Signature: QQZL6Hch/Db2bl7U3rbEKIgGzBmIMRDHUOWMMn+mi9I=
+Modified: 639201916965164257
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Booking.yml
+ID: "90396925-82bb-44b9-b398-f01589bea50f"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Booking"
+Signature: m4pWLucqRo+JUtBybyJJwT/isOOagvwBRzo/r37zB4c=
+Modified: 639201916964941837
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Content.yml
+ID: "2717b46e-c81e-4585-81ef-57a6269ff660"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Content"
+Signature: wjYJGH81sKXN/2LU5sPwTDoND3sOJlIRBFqCQKQEsUc=
+Modified: 639201916965002729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\FEaaS.yml
+ID: "f5fab78d-4d63-44cb-9f56-123ef9e070cd"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/FEaaS"
+Signature: oMr1dW1gHTPHLIyBiQTsL6KUi5C0sXrmf2gJ8/vkUG4=
+Modified: 639201916965002729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\availableRenderingsMHBase\Available Renderings\Forms.yml
+ID: "86f59e53-c944-4a62-93a5-cfc72b149e25"
+Parent: "dc24d241-7936-457c-83e3-0dc2d220edf7"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/mh/mh-base/Presentation/Available Renderings/Forms"
+Signature: VjVI2HbECXiWe8NTfEZFfMdDwDL4mhd0DpeS86ITUsY=
+Modified: 639201916965002729

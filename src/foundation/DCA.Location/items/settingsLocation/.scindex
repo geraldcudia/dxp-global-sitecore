@@ -1,0 +1,118 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation.yml
+ID: "97cf7578-4cb1-464d-be63-4d930925ea81"
+Parent: "855a3820-af20-447e-9e13-6bf39e56db7f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation
+Signature: DO8Kv7cJhsQEHAktDCbikwxdOazuMdl3d6np3Hy8dXM=
+Modified: 639201916955856426
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\DCALocation Headless Site Setup.yml
+ID: "cfe74621-6fa2-4b56-9b00-b8b030be39ff"
+Parent: "97cf7578-4cb1-464d-be63-4d930925ea81"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/DCALocation Headless Site Setup
+Signature: 9hyaUrMa5WLmWuaen0uIFsZvH3BiJWG/JyuU4zejYOQ=
+Modified: 639201916956180259
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia.yml
+ID: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Parent: "5f41617a-d311-4b09-bb5f-31b7144cfa45"
+Template: "a1b25c98-ce3f-4e68-aae9-8b7635542a30"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia
+Signature: yqIbI1kR0ioblpFIgWQx2NXU7A/129vEhxkniaWPpXc=
+Modified: 639201916955940302
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\NSW.yml
+ID: "c427150d-aac4-4a9c-a35a-712f4365fe8d"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/NSW
+Signature: CazrhdETAbbSTQlsbY2EPSE6S7oejg5cHcCp7lRz7WQ=
+Modified: 639201916956022405
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\NT.yml
+ID: "003672c9-42c7-4383-bb6e-95cd746da97e"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/NT
+Signature: 8rTBRxoDLRrI+spB2HSrFNm5/TCtfSxc9G++OWNqga4=
+Modified: 639201916956022405
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\QLD.yml
+ID: "0bc5c992-3aa8-49a3-832b-4276c1db55ef"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/QLD
+Signature: bhwAH3oJrmLldMj0KZiFGybDdMecTuOdCkglNBsQDrU=
+Modified: 639201916956022405
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\TAS.yml
+ID: "f5723017-f15e-473b-9d7e-e45ef730d8fe"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/TAS
+Signature: j6g3X3lEHU35IPxY0hrt1js77wgLxEtz8FgkVsja0z0=
+Modified: 639201916956022405
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries.yml
+ID: "5f41617a-d311-4b09-bb5f-31b7144cfa45"
+Parent: "97cf7578-4cb1-464d-be63-4d930925ea81"
+Template: "90cf6a06-8e3d-437d-8b63-5b3ac847f3ae"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries
+Signature: 1XPGNdpfESYGa4u8yxXNEU58+ke5QYuFn7x5N56UwO8=
+Modified: 639201916955856426
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\DCALocation Headless Site Collection Setup.yml
+ID: "3c505039-26c9-49f0-a10d-ad210d84d7a7"
+Parent: "97cf7578-4cb1-464d-be63-4d930925ea81"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/DCALocation Headless Site Collection Setup
+Signature: BDEumHsP2Ky9a/W4eVMj6JLgF9Fl/HESvFxy65dbt+8=
+Modified: 639201916956180259
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\DCALocation Headless Site Setup\Add DCA Locations Data.yml
+ID: "977f7cf9-6ce3-49f5-ac64-1e1bd2a82c9a"
+Parent: "cfe74621-6fa2-4b56-9b00-b8b030be39ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/DCALocation Headless Site Setup/Add DCA Locations Data
+Signature: AUrwhWCIQzGCT+z6rfvb87T777BHT6zH5+EuJhxOyPc=
+Modified: 639201916956180259
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\ACT.yml
+ID: "e1691057-6843-4f45-a57f-79f5d4fc2054"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/ACT
+Signature: Jk0glK7vPYYOOIw7Ky3o2NQ1UOb7pCt1HwRAHdKNLc8=
+Modified: 639201916955940302
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\SA.yml
+ID: "d52d39d9-5b76-4dec-9a18-ba8b7219df81"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/SA
+Signature: jX/OpvAo6J27lPNmYGgG968nDKr/ivaFkOtsTkfIOMY=
+Modified: 639201916956022405
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\settingsLocation\DCALocation\Countries\Australia\VIC.yml
+ID: "f822b892-cb4d-4830-8078-aead85b36a28"
+Parent: "3247fa0d-b645-438d-ac52-6ea506f1edf4"
+Template: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Path: /sitecore/system/Settings/Foundation/DCA/DCALocation/Countries/Australia/VIC
+Signature: ifKFKjvaUKXDGADu2ioAwTRWdwIcrJhHSD2j3l2x6fI=
+Modified: 639201916956022405
