@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { SearchData } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
@@ -104,6 +104,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       : searchData.selectedExperience || "",
   );
 
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      inputRef.current?.focus();
+    }, 100);
+    return () => clearTimeout(timer);
+  }, []);
+
   const handleTabChange = (tab: "destination" | "experience") => {
     setActiveTab(tab);
     const newVal =
@@ -111,6 +120,11 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
         ? searchData.destination || ""
         : searchData.selectedExperience || "";
     setInputValue(newVal);
+    
+    // Automatically re-focus input on tab switch
+    setTimeout(() => {
+      inputRef.current?.focus();
+    }, 50);
   };
 
   const handleInputChange = (val: string) => {
@@ -262,6 +276,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
             </span>
 
             <input
+              ref={inputRef}
               type="text"
               value={inputValue}
               onChange={(e) => handleInputChange(e.target.value)}

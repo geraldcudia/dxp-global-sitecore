@@ -16,14 +16,18 @@ interface DateStepProps {
   maxMonth?: number;
 }
 
-export const DateStep: React.FC<DateStepProps> = ({ searchData, onChange, maxMonth }) => {
+export const DateStep: React.FC<DateStepProps> = ({
+  searchData,
+  onChange,
+  maxMonth,
+}) => {
   const [activeTab, setActiveTab] = useState<"exact" | "flexible">("exact");
 
   const checkInDate = searchData.checkIn ? dayjs(searchData.checkIn) : null;
   const checkOutDate = searchData.checkOut ? dayjs(searchData.checkOut) : null;
 
   return (
-    <div className="flex flex-col items-center py-[32px] px-[50px] gap-[24px] select-none">
+    <div className="flex flex-col items-center py-[32px] px-[48px] gap-[24px] select-none">
       <div className="mx-6 inline-flex items-center rounded-[8px] bg-[#f5f5f5] p-1">
         {DATE_MODE_TABS.map((tab) => {
           const active = activeTab === tab.key;

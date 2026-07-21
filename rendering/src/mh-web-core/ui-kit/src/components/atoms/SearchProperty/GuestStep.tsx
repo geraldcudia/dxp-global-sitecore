@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { SearchData, RoomSelection } from "./types";
 import { GuestCounter } from "./GuestCounter";
-import { ChevronRightIcon } from "../../../assets/icons/generated";
+import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
 interface GuestStepProps {
   searchData: SearchData;
@@ -138,7 +138,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
   if (showCustomEditor) {
     return (
-      <div className="flex flex-col h-full bg-white p-6 select-none animate-fadeIn">
+      <div className="flex flex-col gap-6 py-8 px-6 w-full bg-white select-none animate-fadeIn h-full">
         {/* Editor Title and Back CTA */}
         <div className="flex justify-between items-center mb-6">
           <button
@@ -151,29 +151,29 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                 handlePresetSelect(twoOfUs);
               }
             }}
-            className="text-xs font-bold text-[#13213c] tracking-widest uppercase hover:text-amber-500 transition-colors flex items-center gap-1.5 focus:outline-none"
+            className="text-[12px] font-bold text-[#13213c] tracking-widest uppercase hover:text-amber-500 transition-colors flex items-center gap-1.5 focus:outline-none"
           >
             <svg
               className="w-4 h-4"
               fill="none"
               stroke="currentColor"
+              strokeWidth={2.5}
               viewBox="0 0 24 24"
             >
               <path
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                strokeWidth={2.5}
                 d="M15 19l-7-7 7-7"
               />
             </svg>
             Quick presets
           </button>
-          <span className="text-xs font-bold text-gray-neutral-400 uppercase tracking-widest">
+          <span className="text-[12px] font-bold text-neutral-400 uppercase tracking-widest">
             Custom setup
           </span>
         </div>
 
-        <div className="space-y-6 flex-1 overflow-y-auto max-h-[calc(100vh-280px)]">
+        <div className="space-y-6 flex-1 overflow-y-auto max-h-[calc(100vh-280px)] pr-1 -mr-1">
           {roomList.map((room, index) => (
             <div
               key={index}
@@ -181,14 +181,14 @@ export const GuestStep: React.FC<GuestStepProps> = ({
             >
               {/* Room Header with Optional Remove CTA */}
               <div className="flex justify-between items-center mb-4">
-                <h4 className="font-bold text-[#13213c] text-sm tracking-widest uppercase">
+                <h4 className="font-bold text-[#13213c] text-[14px] tracking-widest uppercase">
                   Room {index + 1}
                 </h4>
                 {roomList.length > 1 && (
                   <button
                     type="button"
                     onClick={() => handleRemoveRoom(index)}
-                    className="text-xs font-bold text-[#13213c] tracking-widest uppercase border-b border-[#13213c] hover:text-amber-600 hover:border-amber-600 transition-colors"
+                    className="text-[12px] font-bold text-[#13213c] tracking-widest uppercase border-b border-[#13213c] hover:text-amber-600 hover:border-amber-600 transition-colors"
                   >
                     Remove
                   </button>
@@ -222,18 +222,18 @@ export const GuestStep: React.FC<GuestStepProps> = ({
             <button
               type="button"
               onClick={handleAddRoom}
-              className="w-full py-4 border border-dashed border-neutral-300 hover:border-neutral-400 text-[#13213c] hover:text-amber-600 rounded-lg text-sm font-bold uppercase tracking-widest flex items-center justify-center gap-2 transition-colors focus:outline-none"
+              className="w-full py-4 border border-dashed border-neutral-300 hover:border-neutral-400 text-[#13213c] hover:text-amber-600 rounded-lg text-[14px] font-bold uppercase tracking-widest flex items-center justify-center gap-2 transition-colors focus:outline-none"
             >
               <svg
                 className="w-5 h-5"
                 fill="none"
                 stroke="currentColor"
+                strokeWidth={2}
                 viewBox="0 0 24 24"
               >
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  strokeWidth={2}
                   d="M12 6v6m0 0v6m0-6h6m-6 0H6"
                 />
               </svg>
@@ -245,19 +245,19 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         {/* Info notification */}
         <div className="mt-6 flex items-center gap-2 p-3 bg-neutral-50 rounded-lg border border-neutral-100">
           <svg
-            className="w-5 h-5 text-gray-neutral-400 shrink-0"
+            className="w-5 h-5 text-neutral-400 shrink-0"
             fill="none"
             stroke="currentColor"
+            strokeWidth={1.5}
             viewBox="0 0 24 24"
           >
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
-              strokeWidth={1.5}
               d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
             />
           </svg>
-          <span className="text-xs text-neutral-600 font-medium">
+          <span className="text-[12px] text-neutral-600 font-medium leading-normal">
             Age-based rates and promotions may be available for child guests.
           </span>
         </div>
@@ -265,21 +265,18 @@ export const GuestStep: React.FC<GuestStepProps> = ({
     );
   }
 
-  // Pre-sets View Mode (Figma node-id 2024:31513)
+  // Pre-sets View Mode (Figma node-id 2024:31514)
   return (
-    <div className="flex flex-col h-full bg-white p-6 select-none animate-fadeIn">
+    <div className="flex flex-col gap-[24px] py-[32px] px-[137px] w-full bg-white select-none animate-fadeIn h-full">
       {/* Title */}
-      <div className="text-center mb-6">
-        <h3 className="text-neutral-500 text-sm font-semibold tracking-wider uppercase mb-1">
-          Who&rsquo;s staying?
-        </h3>
-        <p className="text-gray-neutral-400 text-xs">
-          Select standard room selections or build a custom room configuration.
+      <div className="flex flex-col items-center w-full">
+        <p className="text-[16px] font-normal leading-[24px] text-[#13213c] text-center w-full">
+          Who’s staying?
         </p>
       </div>
 
       {/* Preset List */}
-      <div className="space-y-2 flex-1">
+      <div className="flex flex-col gap-[16px] w-full">
         {PRESETS.map((preset) => {
           const isSelected = selectedPreset === preset.id;
           return (
@@ -287,67 +284,63 @@ export const GuestStep: React.FC<GuestStepProps> = ({
               key={preset.id}
               type="button"
               onClick={() => handlePresetSelect(preset)}
-              className="w-full text-left py-4 px-5 rounded-xl border border-neutral-100 hover:bg-neutral-50 flex items-center justify-between gap-4 transition-all focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+              className="w-full text-left py-[12px] flex items-center justify-between gap-[12px] focus:outline-none rounded-lg hover:bg-neutral-50/50 transition-colors"
             >
-              <div>
-                <div className="font-semibold text-neutral-800 text-base">
+              <div className="flex flex-col items-start">
+                <p className="text-[16px] font-semibold leading-[24px] text-[#13213c] tracking-[0px]">
                   {preset.name}
-                </div>
-                <div className="text-sm text-neutral-500 mt-0.5">
+                </p>
+                <p className="text-[14px] font-normal leading-[20px] text-[#5c5c5c] tracking-[0px] mt-0.5">
                   {preset.subtitle}
-                </div>
+                </p>
               </div>
               <div
-                className={`w-6 h-6 rounded-full flex items-center justify-center transition-all ${
+                className={`w-6 h-6 rounded-full flex items-center justify-center shrink-0 border transition-all ${
                   isSelected
-                    ? "bg-[#13213c] text-white"
-                    : "border border-neutral-300 hover:border-neutral-400"
+                    ? "bg-[#13213c] border-[#13213c] text-white"
+                    : "border-[#13213c] bg-transparent"
                 }`}
               >
                 {isSelected && (
-                  <svg
-                    className="w-4 h-4 text-white"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={3}
-                      d="M5 13l4 4L19 7"
-                    />
-                  </svg>
+                  <DynamicIcon
+                    name="check"
+                    className="w-3.5 h-3.5 text-white"
+                  />
                 )}
               </div>
             </button>
           );
         })}
-
-        {/* OR Divider separator */}
-        <div className="flex items-center gap-4 py-4">
-          <div className="h-px bg-neutral-200 flex-1" />
-          <span className="text-[11px] font-bold text-gray-neutral-400 tracking-wider uppercase">
-            Or
-          </span>
-          <div className="h-px bg-neutral-200 flex-1" />
-        </div>
-
-        {/* Custom Navigation Button Option */}
-        <button
-          type="button"
-          onClick={handleCustomClick}
-          className="w-full text-left py-4 px-5 rounded-xl border border-neutral-100 hover:bg-neutral-50 flex items-center justify-between gap-4 transition-all focus:outline-none focus:ring-2 focus:ring-amber-500/20"
-        >
-          <div>
-            <div className="font-semibold text-[#13213c] text-base">Custom</div>
-            <div className="text-sm text-neutral-500 mt-0.5">
-              Set rooms, adults and children
-            </div>
-          </div>
-          <ChevronRightIcon className="w-5 h-5 text-neutral-500 shrink-0" />
-        </button>
       </div>
+
+      {/* OR Divider separator */}
+      <div className="flex items-center w-full">
+        <div className="h-px bg-[#d4d4d4] flex-1" />
+        <span className="px-[16px] text-[12px] font-normal leading-[18px] text-[#7a7a7a] uppercase tracking-wider whitespace-nowrap">
+          Or
+        </span>
+        <div className="h-px bg-[#d4d4d4] flex-1" />
+      </div>
+
+      {/* Custom Navigation Button Option */}
+      <button
+        type="button"
+        onClick={handleCustomClick}
+        className="w-full text-left py-[16px] flex items-center justify-between gap-[12px] focus:outline-none rounded-lg hover:bg-neutral-50/50 transition-colors"
+      >
+        <div className="flex flex-col items-start">
+          <p className="text-[16px] font-semibold leading-[24px] text-[#13213c] tracking-[0px]">
+            Custom
+          </p>
+          <p className="text-[14px] font-normal leading-[20px] text-[#5c5c5c] tracking-[0px] mt-0.5">
+            Set rooms, adults and children
+          </p>
+        </div>
+        <DynamicIcon
+          name="arrow-right"
+          className="w-6 h-6 text-[#13213c] shrink-0"
+        />
+      </button>
     </div>
   );
 };
