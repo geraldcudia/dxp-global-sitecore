@@ -1,11 +1,7 @@
+/* eslint-disable @next/next/no-img-element */
 import React, { useState } from "react";
 import { SearchData } from "./types";
-import {
-  MarkerPin_01Icon,
-  RecentIcon,
-  SearchIcon,
-  CloseIcon,
-} from "../../../assets/icons/generated";
+import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
 interface DestinationStepProps {
   searchData: SearchData;
@@ -26,38 +22,73 @@ const TRENDING_WORLDWIDE = [
   { name: "Sanya", country: "China" },
 ];
 
-const EXPERIENCES = [
-  { name: "Beach Escapes", desc: "Sunny shores & ocean breezes" },
-  { name: "Wellness Retreats", desc: "Rejuvenating spa & yoga journeys" },
-  { name: "Active Adventures", desc: "Hiking, diving & exploration" },
-  { name: "Family Getaways", desc: "Fun-filled resorts for all ages" },
-  { name: "City Breaks", desc: "Stylish urban discoveries" },
+const CURATED_EXPERIENCES = [
+  { name: "FIFA World Cup", country: "United States" },
+  { name: "Wimbledon Championships", country: "United Kingdom" },
+  { name: "Tennis", country: "Australia" },
+  { name: "Golf", country: "France" },
 ];
 
 const SUGGESTED_RESULTS = [
-  { name: "Phuket", type: "destination", subtitle: "Thailand, 14 properties" },
+  {
+    name: "Phuket",
+    type: "destination",
+    subtitle: "Thailand, 14 properties",
+    icon: "marker-pin-01",
+  },
   {
     name: "Phuket International Airport (HKT)",
     type: "destination",
     subtitle: "Thailand, Airport",
+    icon: "airport",
   },
   {
     name: "Anantara Mai Khao Phuket Villas",
     type: "property",
     subtitle: "Phuket, Thailand",
+    icon: "apartment",
   },
   {
     name: "Avani+ Patong Phuket",
     type: "property",
     subtitle: "Phuket, Thailand",
+    icon: "apartment",
   },
   {
     name: "Elephant Care Park Phuket",
     type: "poi",
     subtitle: "Phuket, Thailand",
+    icon: "things-to-do",
   },
-  { name: "Aquaria Phuket", type: "poi", subtitle: "Phuket, Thailand" },
+  {
+    name: "Aquaria Phuket",
+    type: "poi",
+    subtitle: "Phuket, Thailand",
+    icon: "things-to-do",
+  },
 ];
+
+// Beautiful high-resolution placeholder images from Unsplash for mockup data
+const TRENDING_IMGS: Record<string, string> = {
+  Sydney:
+    "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=600&q=80",
+  Paris:
+    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80",
+  Bangkok:
+    "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=600&q=80",
+  Sanya:
+    "https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=600&q=80",
+};
+
+const EXPERIENCES_IMGS: Record<string, string> = {
+  "FIFA World Cup":
+    "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=600&q=80",
+  "Wimbledon Championships":
+    "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=600&q=80",
+  Tennis:
+    "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=600&q=80",
+  Golf: "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?auto=format&fit=crop&w=600&q=80",
+};
 
 export const DestinationStep: React.FC<DestinationStepProps> = ({
   searchData,
@@ -65,21 +96,39 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
   onContinue,
 }) => {
   const [activeTab, setActiveTab] = useState<"destination" | "experience">(
-    "destination",
+    searchData.selectedExperience ? "experience" : "destination",
   );
-  const [inputValue, setInputValue] = useState(searchData.destination || "");
+  const [inputValue, setInputValue] = useState(
+    activeTab === "destination"
+      ? searchData.destination || ""
+      : searchData.selectedExperience || "",
+  );
+
+  const handleTabChange = (tab: "destination" | "experience") => {
+    setActiveTab(tab);
+    const newVal =
+      tab === "destination"
+        ? searchData.destination || ""
+        : searchData.selectedExperience || "";
+    setInputValue(newVal);
+  };
 
   const handleInputChange = (val: string) => {
     setInputValue(val);
-    onChange(
-      val,
-      activeTab === "experience" ? searchData.selectedExperience : undefined,
-    );
+    if (activeTab === "destination") {
+      onChange(val, undefined);
+    } else {
+      onChange("", val);
+    }
   };
 
   const handleClear = () => {
     setInputValue("");
-    onChange("", undefined);
+    if (activeTab === "destination") {
+      onChange("", undefined);
+    } else {
+      onChange("", "");
+    }
   };
 
   const handleOptionSelect = (name: string, isExperience = false) => {
@@ -92,6 +141,25 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     setTimeout(onContinue, 150);
   };
 
+  const renderHighlightedText = (text: string, query: string) => {
+    if (!query.trim()) return text;
+    const regex = new RegExp(`(${query})`, "gi");
+    const parts = text.split(regex);
+    return (
+      <>
+        {parts.map((part, i) =>
+          regex.test(part) ? (
+            <span key={i} className="text-[#2e7ede]">
+              {part}
+            </span>
+          ) : (
+            <span key={i}>{part}</span>
+          ),
+        )}
+      </>
+    );
+  };
+
   const filteredResults = inputValue
     ? SUGGESTED_RESULTS.filter(
         (item) =>
@@ -100,279 +168,317 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       )
     : [];
 
+  const filteredExperiences = inputValue
+    ? CURATED_EXPERIENCES.filter(
+        (item) =>
+          item.name.toLowerCase().includes(inputValue.toLowerCase()) ||
+          item.country.toLowerCase().includes(inputValue.toLowerCase()),
+      )
+    : CURATED_EXPERIENCES;
+
   return (
     <div className="flex flex-col h-full bg-white select-none">
       {/* Sub tabs */}
-      <div className="flex border-b border-neutral-100 px-6 pt-2">
+      <div
+        className="bg-[#13213c] flex items-center justify-center relative shrink-0 w-full"
+        data-name="Tabs"
+      >
         <button
           type="button"
-          onClick={() => setActiveTab("destination")}
-          className={`flex-1 text-center pb-3 text-sm font-bold tracking-wide transition-all border-b-2 focus:outline-none ${
-            activeTab === "destination"
-              ? "border-[#111111] text-[#111111]"
-              : "border-transparent text-gray-neutral-400 hover:text-neutral-600"
-          }`}
+          onClick={() => handleTabChange("destination")}
+          className="flex flex-col gap-[4px] items-center pt-[4px] relative shrink-0 w-[166px] focus:outline-none cursor-pointer"
         >
-          By Destination
+          <span
+            className={`[word-break:break-word] text-[16px] leading-[24px] text-center text-white transition-all ${
+              activeTab === "destination"
+                ? "font-medium opacity-100"
+                : "font-normal opacity-80"
+            }`}
+          >
+            By Destination
+          </span>
+          <div className="flex h-[9px] items-center justify-center relative shrink-0 w-[16px]">
+            {activeTab === "destination" && (
+              <svg
+                width="16"
+                height="9"
+                viewBox="0 0 16 9"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M0 9L8 0L16 9H0Z" fill="white" />
+              </svg>
+            )}
+          </div>
         </button>
+
         <button
           type="button"
-          onClick={() => setActiveTab("experience")}
-          className={`flex-1 text-center pb-3 text-sm font-bold tracking-wide transition-all border-b-2 focus:outline-none ${
-            activeTab === "experience"
-              ? "border-[#111111] text-[#111111]"
-              : "border-transparent text-gray-neutral-400 hover:text-neutral-600"
-          }`}
+          onClick={() => handleTabChange("experience")}
+          className="flex flex-col gap-[4px] items-center pt-[4px] relative shrink-0 w-[166px] focus:outline-none cursor-pointer"
         >
-          By Experience
+          <span
+            className={`[word-break:break-word] text-[16px] leading-[24px] text-center text-white transition-all ${
+              activeTab === "experience"
+                ? "font-medium opacity-100"
+                : "font-normal opacity-80"
+            }`}
+          >
+            By Experience
+          </span>
+          <div className="flex h-[9px] items-center justify-center relative shrink-0 w-[16px]">
+            {activeTab === "experience" && (
+              <svg
+                width="16"
+                height="9"
+                viewBox="0 0 16 9"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M0 9L8 0L16 9H0Z" fill="white" />
+              </svg>
+            )}
+          </div>
         </button>
       </div>
 
-      {/* Search Input Box */}
-      <div className="p-6 border-b border-neutral-50">
-        <div className="relative">
-          <div className="absolute inset-y-0 left-4 flex items-center pointer-events-none">
-            <SearchIcon className="h-5 h-5 text-gray-neutral-400" />
-          </div>
-          <input
-            type="text"
-            value={inputValue}
-            onChange={(e) => handleInputChange(e.target.value)}
-            placeholder={
-              activeTab === "destination"
-                ? "WHERE CAN WE TAKE YOU?"
-                : "FIND AN EXPERIENCE"
-            }
-            className="w-full bg-white border border-neutral-300 rounded-lg pl-12 pr-12 py-3.5 text-base font-medium text-neutral-800 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 transition-all uppercase tracking-wider"
+      {/* Main search and suggestion container */}
+      <div className="flex flex-col px-4 sm:px-[48px] py-6 sm:py-[32px] gap-[24px] w-full bg-white flex-1 overflow-y-auto">
+        {/* Search Field Container */}
+        <div
+          className="bg-white border border-[#202b47] flex gap-[12px] items-center px-[16px] py-[12px] rounded-[8px] shrink-0 w-full"
+          data-name="SearchField"
+        >
+          <DynamicIcon
+            name="search"
+            className="size-[24px] text-[#13213c] shrink-0"
           />
+
+          <div className="flex-1 min-w-0 flex flex-col gap-[4px] items-start">
+            <span className="font-sans font-medium text-[14px] leading-[20px] text-[#7a7a7a] tracking-[1.4px] uppercase w-full">
+              {activeTab === "destination"
+                ? "WHERE CAN WE TAKE YOU?"
+                : "FIND WHAT MOVES YOU"}
+            </span>
+
+            <input
+              type="text"
+              value={inputValue}
+              onChange={(e) => handleInputChange(e.target.value)}
+              className="w-full bg-transparent font-sans font-bold text-[16px] leading-[24px] text-[#13213c] tracking-[0px] placeholder:text-[#c4c4c4] focus:outline-none focus:ring-0 focus:border-none p-0 border-none select-text uppercase"
+            />
+          </div>
+
           {inputValue && (
             <button
               type="button"
               onClick={handleClear}
-              className="absolute inset-y-0 right-4 flex items-center text-gray-neutral-400 hover:text-neutral-600 focus:outline-none"
+              className="relative shrink-0 size-[24px] flex items-center justify-center text-[#13213c] hover:opacity-70 focus:outline-none"
             >
-              <CloseIcon className="w-5 h-5" />
+              <DynamicIcon name="close" className="size-[24px]" />
             </button>
           )}
         </div>
-      </div>
 
-      {/* Tab Contents */}
-      <div className="flex-1 p-6 space-y-6 overflow-y-auto max-h-[calc(100vh-270px)]">
-        {activeTab === "destination" ? (
-          <>
-            {/* Auto-suggest results */}
-            {inputValue ? (
-              <div className="space-y-4">
-                {filteredResults.length > 0 ? (
-                  <>
-                    {/* Destinations section */}
-                    {filteredResults.some((r) => r.type === "destination") && (
-                      <div>
-                        <div className="text-xs font-bold uppercase tracking-widest text-gray-neutral-400 mb-2">
-                          Destination
-                        </div>
-                        <div className="space-y-1">
-                          {filteredResults
-                            .filter((r) => r.type === "destination")
-                            .map((r) => (
-                              <button
-                                key={r.name}
-                                onClick={() => handleOptionSelect(r.name)}
-                                className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-neutral-50 flex items-center gap-3 transition-colors"
-                              >
-                                <MarkerPin_01Icon className="w-5 h-5 text-neutral-500 shrink-0" />
-                                <div>
-                                  <div className="font-semibold text-neutral-800 text-sm">
-                                    {r.name}
-                                  </div>
-                                  <div className="text-xs text-neutral-500">
-                                    {r.subtitle}
-                                  </div>
-                                </div>
-                              </button>
-                            ))}
-                        </div>
+        {/* Results List Container */}
+        <div
+          className="flex flex-col gap-[24px] w-full"
+          data-name="Results-List"
+        >
+          {activeTab === "destination" ? (
+            inputValue ? (
+              // Filled input destination tab results
+              filteredResults.length > 0 ? (
+                <div className="flex flex-col gap-[24px] w-full">
+                  {/* Categorized Suggestions */}
+                  {/* 1. DESTINATION */}
+                  {filteredResults.some((r) => r.type === "destination") && (
+                    <div className="flex flex-col gap-[8px] items-start w-full">
+                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                        DESTINATION
+                      </span>
+                      <div className="flex flex-col gap-[4px] w-full">
+                        {filteredResults
+                          .filter((r) => r.type === "destination")
+                          .map((r) => (
+                            <button
+                              key={r.name}
+                              onClick={() => handleOptionSelect(r.name)}
+                              className="p-[8px] hover:bg-neutral-50 rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
+                            >
+                              <DynamicIcon
+                                name={r.icon}
+                                className="size-[24px] text-[#13213c] shrink-0"
+                              />
+                              <div className="flex-1 min-w-0 flex flex-col">
+                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
+                                  {renderHighlightedText(r.name, inputValue)}
+                                </span>
+                                <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                                  {r.subtitle}
+                                </span>
+                              </div>
+                            </button>
+                          ))}
                       </div>
-                    )}
+                    </div>
+                  )}
 
-                    {/* Properties section */}
-                    {filteredResults.some((r) => r.type === "property") && (
-                      <div className="pt-2">
-                        <div className="text-xs font-bold uppercase tracking-widest text-gray-neutral-400 mb-2">
-                          Properties
-                        </div>
-                        <div className="space-y-1">
-                          {filteredResults
-                            .filter((r) => r.type === "property")
-                            .map((r) => (
-                              <button
-                                key={r.name}
-                                onClick={() => handleOptionSelect(r.name)}
-                                className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-neutral-50 flex items-center gap-3 transition-colors"
-                              >
-                                <svg
-                                  className="w-5 h-5 text-neutral-500 shrink-0"
-                                  fill="none"
-                                  stroke="currentColor"
-                                  viewBox="0 0 24 24"
-                                >
-                                  <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={1.5}
-                                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
-                                  />
-                                </svg>
-                                <div>
-                                  <div className="font-semibold text-neutral-800 text-sm">
-                                    {r.name}
-                                  </div>
-                                  <div className="text-xs text-neutral-500">
-                                    {r.subtitle}
-                                  </div>
-                                </div>
-                              </button>
-                            ))}
-                        </div>
+                  {/* 2. PROPERTIES */}
+                  {filteredResults.some((r) => r.type === "property") && (
+                    <div className="flex flex-col gap-[8px] items-start w-full">
+                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                        PROPERTIES
+                      </span>
+                      <div className="flex flex-col gap-[4px] w-full">
+                        {filteredResults
+                          .filter((r) => r.type === "property")
+                          .map((r) => (
+                            <button
+                              key={r.name}
+                              onClick={() => handleOptionSelect(r.name)}
+                              className="p-[8px] hover:bg-neutral-50 rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
+                            >
+                              <DynamicIcon
+                                name={r.icon}
+                                className="size-[24px] text-[#13213c] shrink-0"
+                              />
+                              <div className="flex-1 min-w-0 flex flex-col">
+                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
+                                  {renderHighlightedText(r.name, inputValue)}
+                                </span>
+                                <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                                  {r.subtitle}
+                                </span>
+                              </div>
+                            </button>
+                          ))}
                       </div>
-                    )}
+                    </div>
+                  )}
 
-                    {/* Points of Interest section */}
-                    {filteredResults.some((r) => r.type === "poi") && (
-                      <div className="pt-2">
-                        <div className="text-xs font-bold uppercase tracking-widest text-gray-neutral-400 mb-2">
-                          Points of Interest
-                        </div>
-                        <div className="space-y-1">
-                          {filteredResults
-                            .filter((r) => r.type === "poi")
-                            .map((r) => (
-                              <button
-                                key={r.name}
-                                onClick={() => handleOptionSelect(r.name)}
-                                className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-neutral-50 flex items-center gap-3 transition-colors"
-                              >
-                                <svg
-                                  className="w-5 h-5 text-neutral-500 shrink-0"
-                                  fill="none"
-                                  stroke="currentColor"
-                                  viewBox="0 0 24 24"
-                                >
-                                  <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={1.5}
-                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                                  />
-                                  <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={1.5}
-                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                                  />
-                                </svg>
-                                <div>
-                                  <div className="font-semibold text-neutral-800 text-sm">
-                                    {r.name}
-                                  </div>
-                                  <div className="text-xs text-neutral-500">
-                                    {r.subtitle}
-                                  </div>
-                                </div>
-                              </button>
-                            ))}
-                        </div>
+                  {/* 3. POINTS OF INTEREST */}
+                  {filteredResults.some((r) => r.type === "poi") && (
+                    <div className="flex flex-col gap-[8px] items-start w-full">
+                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                        POINTS OF INTEREST
+                      </span>
+                      <div className="flex flex-col gap-[4px] w-full">
+                        {filteredResults
+                          .filter((r) => r.type === "poi")
+                          .map((r) => (
+                            <button
+                              key={r.name}
+                              onClick={() => handleOptionSelect(r.name)}
+                              className="p-[8px] hover:bg-neutral-50 rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
+                            >
+                              <DynamicIcon
+                                name={r.icon}
+                                className="size-[24px] text-[#13213c] shrink-0"
+                              />
+                              <div className="flex-1 min-w-0 flex flex-col">
+                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
+                                  {renderHighlightedText(r.name, inputValue)}
+                                </span>
+                                <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                                  {r.subtitle}
+                                </span>
+                              </div>
+                            </button>
+                          ))}
                       </div>
-                    )}
-                  </>
-                ) : (
-                  <div className="text-center py-8 text-gray-neutral-400 text-sm">
-                    No matching destinations found.
-                  </div>
-                )}
-              </div>
+                    </div>
+                  )}
+                </div>
+              ) : (
+                <div className="text-center py-12 text-[#7a7a7a] text-[16px]">
+                  No matching destinations found.
+                </div>
+              )
             ) : (
-              <>
-                {/* Use Current Location */}
+              // Empty input destination tab defaults (Current location + Recent searches + Trending worldwide)
+              <div className="flex flex-col gap-[24px] w-full">
+                {/* Use my current location */}
                 <button
                   type="button"
                   onClick={() => handleOptionSelect("Bangkok, Thailand")}
-                  className="w-full text-left p-4 bg-neutral-50 hover:bg-neutral-100 transition-colors rounded-xl border border-neutral-100 flex items-center gap-4 group"
+                  className="flex flex-col items-start justify-center min-h-[60px] p-[8px] w-full hover:bg-neutral-50 rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
                 >
-                  <div className="p-2 bg-white rounded-full border border-neutral-200 group-hover:border-amber-400 transition-colors shrink-0">
-                    <svg
-                      className="w-5 h-5 text-neutral-500 group-hover:text-amber-500 transition-colors"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={1.5}
-                        d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4"
-                      />
-                    </svg>
-                  </div>
-                  <div>
-                    <div className="font-semibold text-neutral-800 text-sm group-hover:text-neutral-900">
-                      Use my current location
-                    </div>
-                    <div className="text-xs text-neutral-500 mt-0.5">
-                      Near Bangkok, Thailand
+                  <div className="flex gap-[8px] items-center min-h-[44px] w-full">
+                    <DynamicIcon
+                      name="current-location"
+                      className="size-[24px] text-[#13213c] shrink-0"
+                    />
+                    <div className="flex-1 min-w-0 flex flex-col justify-center">
+                      <span className="font-sans font-medium text-[16px] leading-[24px] text-[#13213c]">
+                        Use my current location
+                      </span>
+                      <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                        Near Bangkok, Thailand
+                      </span>
                     </div>
                   </div>
                 </button>
 
-                {/* Recent Searches */}
-                <div>
-                  <h4 className="text-xs font-bold uppercase tracking-widest text-gray-neutral-400 mb-3">
+                {/* RECENT SEARCHES */}
+                <div className="flex flex-col gap-[8px] items-start w-full">
+                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
                     RECENT SEARCHES
-                  </h4>
-                  <div className="space-y-1">
+                  </span>
+                  <div className="flex flex-col gap-[4px] w-full">
                     {RECENT_SEARCHES.map((item) => (
                       <button
                         key={item.name}
                         onClick={() => handleOptionSelect(item.name)}
-                        className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-neutral-50 flex items-center gap-3 transition-colors"
+                        className="p-[8px] hover:bg-neutral-50 rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
                       >
-                        <RecentIcon className="w-5 h-5 text-neutral-500 shrink-0" />
-                        <div>
-                          <div className="font-semibold text-neutral-800 text-sm">
+                        <DynamicIcon
+                          name="recent"
+                          className="size-[24px] text-[#13213c] shrink-0"
+                        />
+                        <div className="flex-1 min-w-0 flex flex-col">
+                          <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
                             {item.name}
-                          </div>
-                          <div className="text-xs text-neutral-500">
+                          </span>
+                          <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
                             {item.subtitle}
-                          </div>
+                          </span>
                         </div>
                       </button>
                     ))}
                   </div>
                 </div>
 
-                {/* Trending Worldwide Grid */}
-                <div>
-                  <h4 className="text-xs font-bold uppercase tracking-widest text-gray-neutral-400 mb-4">
+                {/* TRENDING WORLDWIDE */}
+                <div className="flex flex-col gap-[8px] items-start w-full">
+                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
                     TRENDING WORLDWIDE
-                  </h4>
-                  <div className="grid grid-cols-2 gap-4">
+                  </span>
+                  <div className="flex flex-wrap gap-[12px] w-full">
                     {TRENDING_WORLDWIDE.map((item) => (
                       <button
                         key={item.name}
+                        type="button"
                         onClick={() =>
                           handleOptionSelect(`${item.name}, ${item.country}`)
                         }
-                        className="relative h-28 rounded-xl overflow-hidden group text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-amber-500/30"
+                        className="bg-[#13213c] h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full sm:w-[303px] flex-1 min-w-[280px] text-left focus:outline-none"
                       >
-                        {/* Styled gradients instead of external image fetch */}
-                        <div className="absolute inset-0 bg-gradient-to-tr from-neutral-900/90 via-neutral-800/40 to-transparent z-10" />
-                        <div className="absolute inset-0 bg-[#222b40] group-hover:scale-105 transition-transform duration-500" />
-                        <div className="absolute bottom-3 left-3 z-25">
-                          <span className="block text-[10px] uppercase font-bold tracking-widest text-white/70">
+                        <img
+                          src={TRENDING_IMGS[item.name]}
+                          alt={item.name}
+                          className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-500 pointer-events-none"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(0,0,0,0.1)] from-[30%] to-[rgba(0,0,0,0.4)] to-[80%] pointer-events-none" />
+
+                        <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center pointer-events-none">
+                          <span className="font-sans font-semibold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-white">
                             {item.country}
                           </span>
-                          <span className="block font-bold text-white text-base tracking-wide mt-0.5">
+                        </div>
+
+                        <div className="absolute bottom-0 left-0 right-0 p-[24px] flex flex-col items-center justify-center text-center pointer-events-none">
+                          <span className="font-display font-bold text-[40px] leading-[36px] text-white uppercase tracking-normal">
                             {item.name}
                           </span>
                         </div>
@@ -380,43 +486,76 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                     ))}
                   </div>
                 </div>
-              </>
-            )}
-          </>
-        ) : (
-          /* Experiences Tab */
-          <div className="space-y-4">
-            {EXPERIENCES.map((item) => (
+              </div>
+            )
+          ) : (
+            // Experience Tab
+            <div className="flex flex-col gap-[24px] w-full">
+              {/* Use my current location (also shown on Experience tab in Figma) */}
               <button
-                key={item.name}
-                onClick={() => handleOptionSelect(item.name, true)}
-                className="w-full text-left p-4 bg-neutral-50 hover:bg-neutral-100 transition-colors rounded-xl border border-neutral-100 flex items-center justify-between group"
+                type="button"
+                onClick={() => handleOptionSelect("Bangkok, Thailand")}
+                className="flex flex-col items-start justify-center min-h-[60px] p-[8px] w-full hover:bg-neutral-50 rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
               >
-                <div>
-                  <div className="font-semibold text-neutral-800 text-base group-hover:text-amber-600 transition-colors">
-                    {item.name}
-                  </div>
-                  <div className="text-xs text-neutral-500 mt-1">
-                    {item.desc}
+                <div className="flex gap-[8px] items-center min-h-[44px] w-full">
+                  <DynamicIcon
+                    name="current-location"
+                    className="size-[24px] text-[#13213c] shrink-0"
+                  />
+                  <div className="flex-1 min-w-0 flex flex-col justify-center">
+                    <span className="font-sans font-medium text-[16px] leading-[24px] text-[#13213c]">
+                      Use my current location
+                    </span>
+                    <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                      Near Bangkok, Thailand
+                    </span>
                   </div>
                 </div>
-                <svg
-                  className="w-5 h-5 text-gray-neutral-400 group-hover:text-amber-500 group-hover:translate-x-1 transition-all"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M9 5l7 7-7 7"
-                  />
-                </svg>
               </button>
-            ))}
-          </div>
-        )}
+
+              {/* CURATED EXPERIENCES */}
+              {filteredExperiences.length > 0 && (
+                <div className="flex flex-col gap-[8px] items-start w-full">
+                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                    CURATED EXPERIENCES
+                  </span>
+
+                  <div className="flex flex-wrap gap-[12px] w-full">
+                    {filteredExperiences.map((item) => (
+                      <button
+                        key={item.name}
+                        type="button"
+                        onClick={() => handleOptionSelect(item.name, true)}
+                        className="bg-[#13213c] h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full sm:w-[303px] flex-1 min-w-[280px] text-left focus:outline-none"
+                      >
+                        <img
+                          src={
+                            EXPERIENCES_IMGS[item.name] || TRENDING_IMGS.Sydney
+                          }
+                          alt={item.name}
+                          className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-500 pointer-events-none"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(0,0,0,0.1)] from-[30%] to-[rgba(0,0,0,0.4)] to-[80%] pointer-events-none" />
+
+                        <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center pointer-events-none">
+                          <span className="font-sans font-semibold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-white">
+                            {item.country}
+                          </span>
+                        </div>
+
+                        <div className="absolute bottom-0 left-0 right-0 p-[24px] flex flex-col items-center justify-center text-center pointer-events-none">
+                          <span className="font-display font-bold text-[40px] leading-[36px] text-white uppercase tracking-normal">
+                            {item.name}
+                          </span>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );

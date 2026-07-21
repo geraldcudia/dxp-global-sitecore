@@ -2,6 +2,7 @@
 
 import type { ComponentType, SVGProps } from "react";
 
+import AirportIcon from "./generated/AirportIcon";
 import AlarmIcon from "./generated/AlarmIcon";
 import AlarmClockIcon from "./generated/AlarmClockIcon";
 import AnantaraLogoIcon from "./generated/AnantaraLogoIcon";
@@ -83,6 +84,7 @@ import StarIcon from "./generated/StarIcon";
 import StarFillIcon from "./generated/StarFillIcon";
 import SuccessIcon from "./generated/SuccessIcon";
 import SustainabilityIcon from "./generated/SustainabilityIcon";
+import ThingsToDoIcon from "./generated/ThingsToDoIcon";
 import TripAdvisoryIcon from "./generated/TripAdvisoryIcon";
 import ValetServiceIcon from "./generated/ValetServiceIcon";
 import VerifiedIcon from "./generated/VerifiedIcon";
@@ -99,7 +101,8 @@ export const generatedIconCategories = [
 
 export type GeneratedIconCategory = (typeof generatedIconCategories)[number];
 export type GeneratedIconName =
-  | "alarm" |
+  | "airport" |
+  "alarm" |
   "alarm-clock" |
   "anantara-logo" |
   "apartment" |
@@ -180,6 +183,7 @@ export type GeneratedIconName =
   "star-fill" |
   "success" |
   "sustainability" |
+  "things-to-do" |
   "trip-advisory" |
   "valet-service" |
   "verified" |
@@ -200,6 +204,7 @@ export type GeneratedIconMetadata = {
 };
 
 export const generatedIconRegistry = {
+  "airport": AirportIcon,
   "alarm": AlarmIcon,
   "alarm-clock": AlarmClockIcon,
   "anantara-logo": AnantaraLogoIcon,
@@ -281,6 +286,7 @@ export const generatedIconRegistry = {
   "star-fill": StarFillIcon,
   "success": SuccessIcon,
   "sustainability": SustainabilityIcon,
+  "things-to-do": ThingsToDoIcon,
   "trip-advisory": TripAdvisoryIcon,
   "valet-service": ValetServiceIcon,
   "verified": VerifiedIcon,
@@ -293,6 +299,13 @@ export const generatedIconRegistry = {
 } satisfies Record<GeneratedIconName, GeneratedIconComponent>;
 
 export const generatedIconMetadata = [
+  {
+    name: "airport",
+    category: "generals",
+    componentName: "AirportIcon",
+    sourceName: "airport",
+    sourcePath: "raw/generals/airport.svg",
+  },
   {
     name: "alarm",
     category: "generals",
@@ -859,6 +872,13 @@ export const generatedIconMetadata = [
     componentName: "SustainabilityIcon",
     sourceName: "sustainability",
     sourcePath: "raw/generals/sustainability.svg",
+  },
+  {
+    name: "things-to-do",
+    category: "generals",
+    componentName: "ThingsToDoIcon",
+    sourceName: "things-to-do",
+    sourcePath: "raw/generals/things-to-do.svg",
   },
   {
     name: "trip-advisory",

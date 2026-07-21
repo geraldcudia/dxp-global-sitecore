@@ -30,7 +30,7 @@ export default function MinorHotelPage() {
   return (
     <main>
       <Header theme="light" position="block" navItems={MOCK_NAV_ITEMS} />
-      <SearchProperty
+      {/* <SearchProperty
         initialSearchData={{
           adults: 2,
           children: 0,
@@ -45,9 +45,9 @@ export default function MinorHotelPage() {
         }}
         onSearch={() => {}}
         isEdit={true}
-      />
+      /> */}
       <Hero items={items}>
-        {/* <SearchProperty
+        <SearchProperty
           initialSearchData={{
             adults: 2,
             children: 0,
@@ -61,8 +61,7 @@ export default function MinorHotelPage() {
             rooms: 1,
           }}
           onSearch={() => {}}
-          isEdit={true}
-        /> */}
+        />
       </Hero>
 
       <div className="p-8 background-gray-100 flex flex-col gap-8">

@@ -150,15 +150,6 @@ export const SearchModal: React.FC<SearchModalProps> = ({
         </div>
 
         {/* Dynamic Step Footer */}
-        {currentStep === "destination" && (
-          <ModalFooter
-            onContinue={() => setCurrentStep("dates")}
-            isContinueDisabled={
-              !searchData.destination && !searchData.selectedExperience
-            }
-          />
-        )}
-
         {currentStep === "dates" && (
           <ModalFooter
             onContinue={() => setCurrentStep("guests")}
