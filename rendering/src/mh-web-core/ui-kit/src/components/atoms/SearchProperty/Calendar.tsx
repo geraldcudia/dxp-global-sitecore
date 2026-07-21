@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import dayjs from "dayjs";
-import { getDaysInMonth } from "./utils";
+import { getDaysInMonth, isOutOfRange } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import { Typography } from "../Typography/typography";
 
@@ -8,13 +8,16 @@ interface CalendarProps {
   checkIn: string;
   checkOut: string;
   onChange: (checkIn: string, checkOut: string) => void;
+  maxMonth?: number;
 }
 
 export const Calendar: React.FC<CalendarProps> = ({
   checkIn,
   checkOut,
   onChange,
+  maxMonth = 18,
 }) => {
+  const currentMonth = dayjs().startOf("month");
   const [baseMonth, setBaseMonth] = useState(dayjs().startOf("month"));
   const [hoverDate, setHoverDate] = useState<string | null>(null);
 
@@ -22,9 +25,9 @@ export const Calendar: React.FC<CalendarProps> = ({
   const activeMonthIndex = baseMonth.month();
 
   // Generate standard list of months surrounding the active month to construct the slider
-  const monthsSlider = Array.from({ length: 5 }).map((_, i) => {
-    return dayjs().month(activeMonthIndex - 2 + i);
-  });
+  const monthsSlider = Array.from({ length: 9 }, (_, i) =>
+    baseMonth.startOf("month").add(i - 4, "month"),
+  );
 
   const handleDateClick = (dateStr: string) => {
     if (!checkIn || (checkIn && checkOut)) {
@@ -65,10 +68,6 @@ export const Calendar: React.FC<CalendarProps> = ({
     return false;
   };
 
-  const isPast = (dateStr: string) => {
-    return dayjs(dateStr).isBefore(dayjs().startOf("day"));
-  };
-
   // Procedural mock fare pricing like Figma (e.g. 12.5K, with occasional lower fare gold highlight)
   const getMockFare = (dateStr: string) => {
     const d = dayjs(dateStr).date();
@@ -91,21 +90,27 @@ export const Calendar: React.FC<CalendarProps> = ({
         {/* Month Slider - centered */}
         <div className="flex items-center justify-center gap-6 overflow-x-auto scrollbar-none scroll-smooth">
           {monthsSlider.map((m, idx) => {
-            const isCurrent =
-              m.month() === activeMonthIndex && m.year() === activeYear;
+            const isCurrent = m.isSame(baseMonth, "month");
+            const isPastMonth = m.isBefore(currentMonth, "month");
+            const isFutureMonth = m.isAfter(currentMonth.add(maxMonth, "month"), "month");
+            const isDisabledMonth = isPastMonth || isFutureMonth;
 
             return (
               <button
                 key={idx}
                 type="button"
-                onClick={() => setBaseMonth(m.startOf("month"))}
+                disabled={isDisabledMonth}
+                onClick={() => !isDisabledMonth && setBaseMonth(m.startOf("month"))}
                 className={`relative shrink-0 pb-2 transition-all duration-300 ${
-                  isCurrent
-                    ? "scale-105 text-[30px] font-semibold text-ink"
-                    : "text-base text-gray-neutral-400 opacity-60 hover:opacity-90"
+                  isDisabledMonth
+                    ? "text-white pointer-events-none"
+                    : isCurrent
+                      ? "scale-105 text-[30px] font-semibold text-ink"
+                      : "text-base text-gray-neutral-400 opacity-60 hover:opacity-90"
                 }`}
               >
                 {m.format("MMM")}
+
                 {isCurrent && (
                   <DynamicIcon
                     name="chevron-right"
@@ -141,7 +146,7 @@ export const Calendar: React.FC<CalendarProps> = ({
             return <div key={`empty-${idx}`} className="h-full" />;
           }
 
-          const past = isPast(dateStr);
+          const disabled = isOutOfRange(dateStr, maxMonth);
           const selected = isSelected(dateStr);
           const range = isInRange(dateStr);
           const isStart = dateStr === checkIn;
@@ -161,7 +166,7 @@ export const Calendar: React.FC<CalendarProps> = ({
             cellClass += " text-[#13213c] hover:bg-neutral-50";
           }
 
-          if (past) {
+          if (disabled) {
             cellClass +=
               " opacity-30 cursor-not-allowed pointer-events-none text-sm font-medium";
           }
@@ -170,13 +175,13 @@ export const Calendar: React.FC<CalendarProps> = ({
             <div
               key={dateStr}
               className={cellClass}
-              onClick={() => !past && handleDateClick(dateStr)}
-              onMouseEnter={() => !past && setHoverDate(dateStr)}
+              onClick={() => !disabled && handleDateClick(dateStr)}
+              onMouseEnter={() => !disabled && setHoverDate(dateStr)}
               onMouseLeave={() => setHoverDate(null)}
             >
               <span className="font-semibold">{dayjs(dateStr).date()}</span>
 
-              {!past && (
+              {!disabled && (
                 <span
                   className={`text-xs px-[4px] uppercase self-center ${
                     selected

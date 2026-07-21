@@ -27,6 +27,11 @@ export const formatGuests = (rooms: number, adults: number, children: number): s
   return `${roomText}, ${guestText}`;
 };
 
+export const isOutOfRange = (dateStr: string, maxMonth: number = 18): boolean => {
+  const d = dayjs(dateStr);
+  return d.isBefore(dayjs().startOf("day")) || d.isAfter(dayjs().add(maxMonth, "month").endOf("day"));
+};
+
 export const getDaysInMonth = (year: number, month: number) => {
   const date = dayjs().year(year).month(month);
   const startDay = date.startOf("month").day();

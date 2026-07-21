@@ -30,7 +30,6 @@ import * as Carousel from 'src/components/carousel/Carousel';
 import * as Button from 'src/components/button/Button';
 import * as Booking from 'src/components/booking/Booking';
 import * as BenefitsHighlights from 'src/components/benefits-highlights/BenefitsHighlights';
-import * as SearchProperty from 'src/components/SearchProperty/SearchProperty';
 import * as ConfirmationCard from 'src/components/ConfirmationCard/ConfirmationCard';
 
 export const componentMap = new Map<string, NextjsContentSdkComponent>([
@@ -64,7 +63,6 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Button', { ...Button }],
   ['Booking', { ...Booking }],
   ['BenefitsHighlights', { ...BenefitsHighlights }],
-  ['SearchProperty', { ...SearchProperty }],
   ['ConfirmationCard', { ...ConfirmationCard }],
 ]);
 

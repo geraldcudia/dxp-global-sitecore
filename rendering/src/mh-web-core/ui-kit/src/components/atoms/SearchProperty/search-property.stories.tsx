@@ -9,7 +9,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "MH SearchProperty component utilizing a modular multi-step modal (Destination -> Dates -> Rooms & Guests -> Summary). Supports edit summary panel (`isEdit: true`) and placeholder-animating search input (`isEdit: false`). Figma: https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2151-53816",
+          "MH SearchProperty component utilizing a modular multi-step modal (Destination -> Dates -> Rooms & Guests -> Summary). Supports edit summary panel (`isEdit: true`), placeholder-animating search input (`isEdit: false`), and range restriction (`maxMonth`). Figma: https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2151-53816",
       },
     },
   },
@@ -26,6 +26,11 @@ const meta = {
     onSearch: {
       action: "searched",
       description: "Callback triggered when the multi-step search form is submitted with completed details.",
+    },
+    maxMonth: {
+      control: { type: "number", min: 1, max: 36 },
+      description: "Maximum number of months in the future allowed for date selection.",
+      defaultValue: 18,
     },
   },
 } satisfies Meta<typeof SearchProperty>;
@@ -58,8 +63,8 @@ export const EditSummaryBar: Story = {
     isEdit: true,
     initialSearchData: {
       destination: "Phuket, Thailand",
-      checkIn: "2026-06-24",
-      checkOut: "2026-06-25",
+      checkIn: "2026-08-24",
+      checkOut: "2026-08-25",
       rooms: 1,
       adults: 2,
       children: 0,
@@ -99,3 +104,27 @@ export const PreFilledMultiRoom: Story = {
     },
   },
 };
+
+export const RestrictedMonthsBooking: Story = {
+  args: {
+    isEdit: true,
+    maxMonth: 3,
+    initialSearchData: {
+      destination: "Bangkok, Thailand",
+      checkIn: "2026-08-01",
+      checkOut: "2026-08-05",
+      rooms: 1,
+      adults: 2,
+      children: 0,
+      roomList: [{ adults: 2, children: 0 }],
+    },
+  },
+  parameters: {
+    docs: {
+      description: {
+        story: "Restricted booking window demonstrating maxMonth prop (set to 3 months) which disables dates and month navigation beyond the allowed duration.",
+      },
+    },
+  },
+};
+

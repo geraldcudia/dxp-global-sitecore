@@ -13,9 +13,10 @@ const DATE_MODE_TABS = [
 interface DateStepProps {
   searchData: SearchData;
   onChange: (checkIn: string, checkOut: string) => void;
+  maxMonth?: number;
 }
 
-export const DateStep: React.FC<DateStepProps> = ({ searchData, onChange }) => {
+export const DateStep: React.FC<DateStepProps> = ({ searchData, onChange, maxMonth }) => {
   const [activeTab, setActiveTab] = useState<"exact" | "flexible">("exact");
 
   const checkInDate = searchData.checkIn ? dayjs(searchData.checkIn) : null;
@@ -93,6 +94,7 @@ export const DateStep: React.FC<DateStepProps> = ({ searchData, onChange }) => {
           checkIn={searchData.checkIn}
           checkOut={searchData.checkOut}
           onChange={onChange}
+          maxMonth={maxMonth}
         />
       </div>
     </div>

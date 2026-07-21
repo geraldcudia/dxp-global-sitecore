@@ -28,7 +28,7 @@ import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
 import { cn } from 'lib/utils';
 import { IconName } from 'src/enumerations/Icon.enum';
-import { Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel, SearchProperty } from '@mhadm/ui-kit';
+import { Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
 import componentMap from '.sitecore/component-map';
 import { useLocale } from 'next-intl';
 import client from 'src/lib/sitecore-client';
@@ -182,7 +182,6 @@ const importMap = [
       { name: 'Typography', value: Typography },
       { name: 'Button', value: Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4 },
       { name: 'Carousel', value: Carousel },
-      { name: 'SearchProperty', value: SearchProperty },
     ]
   },
   {

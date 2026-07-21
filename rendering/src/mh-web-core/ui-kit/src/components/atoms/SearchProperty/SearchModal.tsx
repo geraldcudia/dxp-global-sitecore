@@ -18,6 +18,7 @@ interface SearchModalProps {
   currentStep: SearchStep;
   setCurrentStep: (step: SearchStep) => void;
   onSearch: (data: SearchData) => void;
+  maxMonth?: number;
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({
@@ -28,6 +29,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   currentStep,
   setCurrentStep,
   onSearch,
+  maxMonth,
 }) => {
   const [mounted, setMounted] = useState(false);
   const modalRef = useClickOutside<HTMLDivElement>(onClose, isOpen);
@@ -111,6 +113,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                   checkOut: outDate,
                 }));
               }}
+              maxMonth={maxMonth}
             />
           )}
 
@@ -162,7 +165,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
             continueLabel={
               getNightsCount(searchData.checkIn, searchData.checkOut) > 0
                 ? `Select ${getNightsCount(searchData.checkIn, searchData.checkOut)} ${getNightsCount(searchData.checkIn, searchData.checkOut) === 1 ? "night" : "nights"}`
-                : "Select dates"
+                : "Choose dates"
             }
             isContinueDisabled={!searchData.checkIn || !searchData.checkOut}
           />

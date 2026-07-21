@@ -8,6 +8,7 @@ export interface SearchPropertyProps {
   isEdit?: boolean;
   initialSearchData?: Partial<SearchData>;
   onSearch?: (data: SearchData) => void;
+  maxMonth?: number;
 }
 
 const DEFAULT_SEARCH_DATA: SearchData = {
@@ -24,6 +25,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
   isEdit = false,
   initialSearchData,
   onSearch,
+  maxMonth = 18,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [currentStep, setCurrentStep] = useState<SearchStep>("destination");
@@ -68,6 +70,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
         currentStep={currentStep}
         setCurrentStep={setCurrentStep}
         onSearch={handleSearchSubmit}
+        maxMonth={maxMonth}
       />
     </div>
   );
