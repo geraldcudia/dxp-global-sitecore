@@ -1,0 +1,64 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics.yml
+ID: "3a0a1e2e-bdfd-4830-b765-78747f6e2536"
+Parent: "aa5b9428-9647-48ea-b4f5-080529748ddb"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics
+Signature: f1llIQ3PCwXoLVWYu1HHO4RgJomMAnSizob7+QyOdpU=
+Modified: 639201916911939250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics\DCAAnalyticsHeadlessSiteSetup.yml
+ID: "08b0f170-18f2-43b9-abc7-8abb3756abf9"
+Parent: "3a0a1e2e-bdfd-4830-b765-78747f6e2536"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics/DCAAnalyticsHeadlessSiteSetup
+Signature: uzSe7AHwaz9f4B1V8LQid7sVSP3AT+iDm6bfdS/tUmw=
+Modified: 639201916912020060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics\DCAAnalyticsHeadlessSiteSetup\Add Available Renderings.yml
+ID: "95ae2097-72af-4577-a10c-908719033250"
+Parent: "08b0f170-18f2-43b9-abc7-8abb3756abf9"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics/DCAAnalyticsHeadlessSiteSetup/Add Available Renderings
+Signature: KNDMcbVqaEk4q291VA/87iIq0G7PMnuvY1OwG28wd7I=
+Modified: 639201916912020060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics\DCAAnalyticsHeadlessSiteCollectionSetup.yml
+ID: "f2e4a437-da55-46bf-8f32-a8879acd6a3a"
+Parent: "3a0a1e2e-bdfd-4830-b765-78747f6e2536"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics/DCAAnalyticsHeadlessSiteCollectionSetup
+Signature: fpQqkgPndIZqMABh60Uxi/vlwPfnrGS15RzUIKLtHY0=
+Modified: 639201916912020060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics\DCAAnalyticsHeadlessSiteSetup\Rendering Variants.yml
+ID: "dbe74422-f008-4498-8886-a42edb6dfa58"
+Parent: "08b0f170-18f2-43b9-abc7-8abb3756abf9"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics/DCAAnalyticsHeadlessSiteSetup/Rendering Variants
+Signature: ZoMpU49RHUXXqUOkIVnvlg756Kjoe14/7SMkRMCrJrQ=
+Modified: 639201916912177824
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics\DCAAnalyticsHeadlessSiteSetup\Add GoogleAnalyticsSettings Item.yml
+ID: "25d712b5-d247-4773-8d75-ef08a2025841"
+Parent: "08b0f170-18f2-43b9-abc7-8abb3756abf9"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics/DCAAnalyticsHeadlessSiteSetup/Add GoogleAnalyticsSettings Item
+Signature: JcrkEFZeUH7T/rhR8BKIb/j8yKzLG8ypkYxLEnVZ1qg=
+Modified: 639201916912020060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\settingsAnalytics\DCAAnalytics\DCAAnalyticsHeadlessSiteSetup\Rendering Variants\DCAGoogleAnalytics.yml
+ID: "36faddb5-bda4-4a71-9721-ff9950ff7f7d"
+Parent: "dbe74422-f008-4498-8886-a42edb6dfa58"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCAAnalytics/DCAAnalyticsHeadlessSiteSetup/Rendering Variants/DCAGoogleAnalytics
+Signature: 0C6Ra+0mMWxt5SW0+iv1X1VR4m7Ss1DwBrIB9gi/dmQ=
+Modified: 639201916912225094

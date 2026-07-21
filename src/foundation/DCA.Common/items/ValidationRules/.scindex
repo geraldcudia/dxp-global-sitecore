@@ -1,0 +1,289 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\150 Character Limit.yml
+ID: "e322aa40-b1a8-4d6b-a769-70847414e99f"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/150 Character Limit
+Signature: aNuSclYPJyOMGEzbceFOcy3xGWloJNa9r+6QreGSR6U=
+Modified: 639201916951664341
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\28CharacterLimit.yml
+ID: "0779f94e-9996-4cc3-b682-5d8ab9435522"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/28CharacterLimit
+Signature: +4lMoS8rR/yodDM/4Lq3+mG0yOj1qoNsoQdcDKFt5J8=
+Modified: 639201916951775213
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\44CharacterLimit.yml
+ID: "bca04166-29df-4110-9a43-7a67b9568653"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/44CharacterLimit
+Signature: 8H159sZ7vEIwQrgx3orvALWCWH2yhWjYueptrYSpqp0=
+Modified: 639201916951928108
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\90CharacterLimit.yml
+ID: "88799d93-d4ec-46c9-b544-e33e2a02ef52"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/90CharacterLimit
+Signature: 4/+mgxxFXtsW8zOqz/BwDF7hGcPZnSpPyx+32+X7r8c=
+Modified: 639201916952008686
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit.yml
+ID: "8a811556-3c10-4385-bace-9fb549d8b656"
+Parent: "0e83f20c-f3b7-4966-91f1-30d6d2529661"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit
+Signature: r5v+LX0ZO+K+o607gG5P2LIhTRA23PGJRiOELqBIMQk=
+Modified: 639201916951450404
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\Url.yml
+ID: "78510e23-c7f1-4166-bb51-fe2d9d52c8dd"
+Parent: "0e83f20c-f3b7-4966-91f1-30d6d2529661"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/Url
+Signature: 8lopfbHWb5lg5JuXe61ALAMkvSY5au/8ck3qkDEgRgw=
+Modified: 639201916952250461
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\20 Character Limit.yml
+ID: "a190f2a6-0b48-4976-a742-634111c6ba55"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/20 Character Limit
+Signature: SBCWyjFZd3hGS2lO9fwzgxu7Pbo+34DalI/w9uHbFEI=
+Modified: 639201916951684510
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\32CharacterLimit.yml
+ID: "ec0285e6-8cab-4901-96cd-3ff0e6d01fcc"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/32CharacterLimit
+Signature: F2X9fe5lGoHyclV8ValMzZm6osfLZg/osuWApZetceY=
+Modified: 639201916951847157
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\74 Character Limit.yml
+ID: "93e2bca2-60e6-48a4-adbf-3c43e16af4d0"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/74 Character Limit
+Signature: HnBaIqEqSDmGeR08cQ9prxnJpopbG8e90GA9M+M2Q+Q=
+Modified: 639201916952008686
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\Multilist.yml
+ID: "a47aefef-2b45-4630-8e77-7cd5fe49cde0"
+Parent: "0e83f20c-f3b7-4966-91f1-30d6d2529661"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/Multilist
+Signature: LNJiMkT6/QcY2meJAv+lOubot/SqOVGtPdvifbcnydw=
+Modified: 639201916952204757
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\16CharacterLimit.yml
+ID: "7c1d4546-16c9-423b-b537-30a7977ee02a"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/16CharacterLimit
+Signature: 5nLGFo7ivisCqHDKRT1KTSdIlgmbf0hUDsho9XBFREY=
+Modified: 639201916951684510
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\300CharacterLimit.yml
+ID: "7c4086cb-9295-45ad-b386-aecc296cc8a3"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/300CharacterLimit
+Signature: qOx9z9HYzQVDGLhkBOHKNbjPIoLH7rhZYTUotGSP51Q=
+Modified: 639201916951775213
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\500CharacterLimit.yml
+ID: "16a0f88c-7e4c-4cd7-ad34-9868d19aebe9"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/500CharacterLimit
+Signature: vVZTk+I7P6Fmh71zBMBtH1eOc7IhrJMR14yfw+FxLxo=
+Modified: 639201916951928108
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\HexColour\HexColour.yml
+ID: "fcf58926-44c9-44b0-a5ea-70eccce9b289"
+Parent: "368cf26b-5743-47dd-b17e-729a3458f347"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/HexColour/HexColour
+Signature: 7uHp5o3lDVajey3m+bVcSSFy2PwuvdWCK65mAEW8aOg=
+Modified: 639201916952008686
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\MinimumCharacters.yml
+ID: "d9fb6efb-ef2c-4199-b1ef-5aa6c9982d36"
+Parent: "0e83f20c-f3b7-4966-91f1-30d6d2529661"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/MinimumCharacters
+Signature: 7AgWgcydbRxLsfIxeHgmfRoaNcyqQO+2p8jYYSSjmC8=
+Modified: 639201916952166492
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\136CharacterLimit.yml
+ID: "49818d96-6fcc-4457-a9c5-5030b1b96279"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/136CharacterLimit
+Signature: CG9EZXjfQXVCPHZvT7SGLUjLJRCWjcL95il0Lpc8eFQ=
+Modified: 639201916951607450
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\30CharacterLimit.yml
+ID: "aff8ded5-db57-47d0-b182-b901f00cd028"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/30CharacterLimit
+Signature: AUNtAKOFR+VmssjIxgU5VP6i5fpryNaQxYd+rEUKdSQ=
+Modified: 639201916951847157
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\50CharacterLimit.yml
+ID: "36159893-b8f8-430c-b678-68a5783d9f73"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/50CharacterLimit
+Signature: 46K5ROmj23O+ji+FbaIlD1tWkxfj1FpUDOmZTe5SGE0=
+Modified: 639201916951928108
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\MinimumCharacters\2CharacterMinimum.yml
+ID: "28b2b6d7-187c-41a9-9493-8cd6f2397559"
+Parent: "d9fb6efb-ef2c-4199-b1ef-5aa6c9982d36"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/MinimumCharacters/2CharacterMinimum
+Signature: G1GyBCiZsTZ6MOdYl0r8YatYtsFaQ3uJhgMFALnbPoI=
+Modified: 639201916952204757
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA.yml
+ID: "0e83f20c-f3b7-4966-91f1-30d6d2529661"
+Parent: "207b1f0d-fcf2-4f86-b270-a20fd012ceb8"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA
+Signature: tVHv5KSrwDerBOUMtvuBl7XgTZ1deKTvTTahG4S8MW0=
+Modified: 639201916951450404
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\HexColour.yml
+ID: "368cf26b-5743-47dd-b17e-729a3458f347"
+Parent: "0e83f20c-f3b7-4966-91f1-30d6d2529661"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/HexColour
+Signature: 2qr7zPtIXDulmmO2Nnq+5Fil5HRLFQTUs6VOKnWeBic=
+Modified: 639201916952008686
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\130CharacterLimit.yml
+ID: "e095d06c-b373-4e8f-9414-19e2415ba824"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/130CharacterLimit
+Signature: ava2LQKyPVCjAkUFfje/jm6ADFT2BJut8FQ9EUpluoA=
+Modified: 639201916951607450
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\10CharacterLimit.yml
+ID: "b516f9d9-09cf-4594-9759-11076b4521f7"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/10CharacterLimit
+Signature: P+xqwawBuKSlwo3Iltaia9y/+3ymq16yKTzFhIiH2Ao=
+Modified: 639201916951450404
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\27CharacterLimit.yml
+ID: "d14420f5-d852-45e7-8e16-27a4bf7e5aa3"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/27CharacterLimit
+Signature: NJEH3T5XUEhUC2j3+d3kn1j+jipGf36Unh536hXgdS4=
+Modified: 639201916951767010
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\200CharacterLimit.yml
+ID: "00b3a6cb-0bec-467c-801e-a2566b9e3413"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/200CharacterLimit
+Signature: rrUhlnFHWJ/NxsqwWWTZRTrt1xvRjUC0mjm4Io+7C5I=
+Modified: 639201916951684510
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\36CharacterLimit.yml
+ID: "b8946920-b0b4-44ad-9519-727453976139"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/36CharacterLimit
+Signature: SKqEv2hQFYGaVNKIzySMWXHui6OGl9OCUTzLAaS8z0w=
+Modified: 639201916951847157
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\40CharacterLimit.yml
+ID: "c97a33e1-fa17-4504-b1f4-02c467a6849f"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/40CharacterLimit
+Signature: rb+Rd8/LPGPD/w1WzSh9OD77yUg5UiQlY9/+dkOLdxA=
+Modified: 639201916951928108
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\46 Character Limit.yml
+ID: "8002ff5f-6976-4d89-8ecb-d7381392c5c1"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/46 Character Limit
+Signature: gAlpD+K0c9Zd1oqjFhS8rSerEt/HNp6XBT+gn5wGN2c=
+Modified: 639201916951928108
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\80CharacterLimit.yml
+ID: "17607278-139a-48f5-af4b-0a9f498cde56"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/80CharacterLimit
+Signature: TVlDsbtbVF6OV+yQ2DhM6bxqtjPsJhtFDx0/++QPayA=
+Modified: 639201916952008686
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\CharacterLimit\8CharacterLimit.yml
+ID: "128bfcae-d8e6-48ad-868b-a5ddf9acdaf8"
+Parent: "8a811556-3c10-4385-bace-9fb549d8b656"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/CharacterLimit/8CharacterLimit
+Signature: qFnnkmRaxpOBUuqgEQz+nZoDuS6pEjVRxsB1KWBBHws=
+Modified: 639201916952008686
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\Multilist\OneItemSelected.yml
+ID: "1b083332-d33f-4b9d-a5f0-416fec2d3708"
+Parent: "a47aefef-2b45-4630-8e77-7cd5fe49cde0"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/Multilist/OneItemSelected
+Signature: Me8UrKEY/N6ToiqUvCoi5DTJbIFmIG80Oiy8bBlVXUw=
+Modified: 639201916952250461
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\ValidationRules\DCA\Url\HttpsUrl.yml
+ID: "3ca50322-3d19-487f-a693-185b6d962849"
+Parent: "78510e23-c7f1-4166-bb51-fe2d9d52c8dd"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/DCA/Url/HttpsUrl
+Signature: iFoIuoQv7rAbmYh+ucBwwGL+w6EAkflG1xH+INg28PA=
+Modified: 639201916952285795

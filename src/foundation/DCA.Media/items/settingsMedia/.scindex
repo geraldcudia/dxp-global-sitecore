@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Setup.yml
+ID: "144aa687-feb5-4921-b83e-0b0afb9e9ba9"
+Parent: "f04d6aa8-24d8-4714-a4ed-f211be885078"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAMedia/DCAMedia Headless Site Setup
+Signature: af2P/ilRrmlh/JU+UcmHhlWbiUvPbK4Rdlt/598xxHY=
+Modified: 639201916957174671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Media\items\settingsMedia\DCAMedia\DCAMedia Headless Site Collection Setup.yml
+ID: "26b866b3-a0df-4f78-99a2-6dfbe24e620a"
+Parent: "f04d6aa8-24d8-4714-a4ed-f211be885078"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAMedia/DCAMedia Headless Site Collection Setup
+Signature: fLwVrjuFuKPSbJhzdxzAv7t53nzxgFb4P6c9/IRaVso=
+Modified: 639201916957174671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Media\items\settingsMedia\DCAMedia.yml
+ID: "f04d6aa8-24d8-4714-a4ed-f211be885078"
+Parent: "855a3820-af20-447e-9e13-6bf39e56db7f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAMedia
+Signature: oNZK4D6RQzMzZolOwocANjWzsJcZIgbLNdXD+VrWvG0=
+Modified: 639201916957016854

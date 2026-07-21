@@ -1,0 +1,55 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\pageDesignsMHBase\Page Designs\Landing Page.yml
+ID: "19f6687d-935e-41be-abb2-65cc10f2267f"
+Parent: "4e505851-aac5-42bb-ac5d-6a6da8fd6b45"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/mh/mh-base/Presentation/Page Designs/Landing Page"
+Signature: AtxuvgFnlzaKdmtaGNVPAKslmjtDE/XoxToBMFUG1No=
+Modified: 639201916981719387
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\pageDesignsMHBase\Page Designs\Property Listing Page.yml
+ID: "2110b3ed-88e2-49a8-a29a-ac7765bf70d8"
+Parent: "4e505851-aac5-42bb-ac5d-6a6da8fd6b45"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/mh/mh-base/Presentation/Page Designs/Property Listing Page"
+Signature: JBYDa2HrT1C6OTxHk03EEJpy1V2U16G+oiMeMjAG8/A=
+Modified: 639201916981794485
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\pageDesignsMHBase\Page Designs\Property Detail Page.yml
+ID: "2c6d8430-d395-4937-b5d4-b60addbc04f2"
+Parent: "4e505851-aac5-42bb-ac5d-6a6da8fd6b45"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/mh/mh-base/Presentation/Page Designs/Property Detail Page"
+Signature: OcosYz1Qh4cekyCg6UwT3DrKrzUfxoKxmysuTFu+5kU=
+Modified: 639201916981719387
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\pageDesignsMHBase\Page Designs\Generic Page.yml
+ID: "90701606-a9e4-4b33-bdab-0a057f81cd6f"
+Parent: "4e505851-aac5-42bb-ac5d-6a6da8fd6b45"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/mh/mh-base/Presentation/Page Designs/Generic Page"
+Signature: FAFA7nlQrS4vTAPaxVCOiqpvTCkvYTEgSThrPKobV78=
+Modified: 639201916981719387
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\pageDesignsMHBase\Page Designs\Booking Form Page.yml
+ID: "fe2150d0-b70d-48db-b0b5-4e6689cb967c"
+Parent: "4e505851-aac5-42bb-ac5d-6a6da8fd6b45"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/mh/mh-base/Presentation/Page Designs/Booking Form Page"
+Signature: HzTRjaLtyaE6hXHcX/fkUBqzPoGRriRIbIlCONUPiiM=
+Modified: 639201916981708652
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\pageDesignsMHBase\Page Designs.yml
+ID: "4e505851-aac5-42bb-ac5d-6a6da8fd6b45"
+Parent: "d5d11a4d-33f0-42bb-9847-503ced7ff9d7"
+Template: "72532e85-311b-435e-a99c-39526cb95c87"
+Path: "/sitecore/content/mh/mh-base/Presentation/Page Designs"
+Signature: H9XhazC+FTzlGVIDao2z1TExYSnYsUa/2GX2FbAB/OE=
+Modified: 639201916981609308

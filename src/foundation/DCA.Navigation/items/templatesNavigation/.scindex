@@ -1,0 +1,55 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Navigation\items\templatesNavigation\DCANavigation\_Navigation.yml
+ID: "67899fd7-b73d-4e4e-81c6-d8738cb2977c"
+Parent: "d98c153f-4050-4f2c-aabc-69c840dd4e51"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCANavigation/_Navigation
+Signature: uJjKYRLj5+IReIrb5gxdKH53MsH0ODnOrbDTcBOPfh4=
+Modified: 639201916958141067
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Navigation\items\templatesNavigation\DCANavigation\_Navigation\Navigation.yml
+ID: "56e98366-ebc2-47fd-adee-cd440e4baf1b"
+Parent: "67899fd7-b73d-4e4e-81c6-d8738cb2977c"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCANavigation/_Navigation/Navigation
+Signature: D5AJuNtKv5e1n+M0hvSgcoo/UDdSH+qYS7zrnpX7sRw=
+Modified: 639201916958298769
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Navigation\items\templatesNavigation\DCANavigation\_Navigation\__Standard Values.yml
+ID: "0a0bb289-164c-48bb-ad8d-88699b945470"
+Parent: "67899fd7-b73d-4e4e-81c6-d8738cb2977c"
+Template: "67899fd7-b73d-4e4e-81c6-d8738cb2977c"
+Path: /sitecore/templates/Foundation/DCA/DCANavigation/_Navigation/__Standard Values
+Signature: WoFp6Eo/kvZiTJT0Ac/K/sLdNfpCBipUNee2E6vvvKc=
+Modified: 639201916958379477
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Navigation\items\templatesNavigation\DCANavigation.yml
+ID: "d98c153f-4050-4f2c-aabc-69c840dd4e51"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCANavigation
+Signature: RrT5K39ylvQYTXvVLTKSSwngVOSXrbOE+TVY8ESwyrI=
+Modified: 639201916958141067
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Navigation\items\templatesNavigation\DCANavigation\_Navigation\Navigation\NavigationTitle.yml
+ID: "5d43afd4-32ad-42d5-b9db-e188ca173e33"
+Parent: "56e98366-ebc2-47fd-adee-cd440e4baf1b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCANavigation/_Navigation/Navigation/NavigationTitle
+Signature: 7Avz9DA8v2lG8X+mPs4yCJi9zWpeFUUxjPcmjvhtIjo=
+Modified: 639201916958353935
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Navigation\items\templatesNavigation\DCANavigation\_Navigation\Navigation\HideInBreadcrumbs.yml
+ID: "2e5fb657-0bc7-40c7-872c-ea0af7515033"
+Parent: "56e98366-ebc2-47fd-adee-cd440e4baf1b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCANavigation/_Navigation/Navigation/HideInBreadcrumbs
+Signature: N8FiTYhzhB5ZRMUiKxzgYrH8KaXcTuV11P4QNNXFWno=
+Modified: 639201916958353935

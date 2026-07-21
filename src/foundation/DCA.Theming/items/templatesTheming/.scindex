@@ -1,0 +1,118 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming.yml
+ID: "ab1d5a44-f380-462e-976a-eee0948b1554"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCATheming
+Signature: 2ZHiZLpOj8bhV+Le0/xnZzKsSq3HV5i1kQcyDrWaAcE=
+Modified: 639201916959847325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ThemeSettings.yml
+ID: "fb4a4f36-c630-47fc-a265-66aeb04f4e99"
+Parent: "ab1d5a44-f380-462e-976a-eee0948b1554"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ThemeSettings
+Signature: LsoJPcJDKK3+mREjIjcuQPLHVXxBJXhCosah9w3p2gk=
+Modified: 639201916960199877
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ApplicableOverrideThemes\ApplicableOverrideThemes.yml
+ID: "a7b18b2d-0ab7-41aa-9473-793c574de45d"
+Parent: "2a4cda90-d569-421f-b2dc-6b4d2a6e61e5"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ApplicableOverrideThemes/ApplicableOverrideThemes
+Signature: IQ8R7uq42U7G1VrPjWB19bWKZXcenNPNrk2Ky3hijII=
+Modified: 639201916959955658
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\DCAThemeFolder.yml
+ID: "c05050d7-61ad-45f5-ba44-ed0728cc0120"
+Parent: "ab1d5a44-f380-462e-976a-eee0948b1554"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/DCAThemeFolder
+Signature: vEqlpGyobw2doGKCaBDhz8ikPCp4RZKy2oo0yQACYZU=
+Modified: 639201916960011302
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ThemeSettings\__Standard Values.yml
+ID: "cc1f20bb-28e6-48ab-946a-10fb699950c5"
+Parent: "fb4a4f36-c630-47fc-a265-66aeb04f4e99"
+Template: "fb4a4f36-c630-47fc-a265-66aeb04f4e99"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ThemeSettings/__Standard Values
+Signature: nxCubEdstYHKAS4R51jCIkR0qxpa/j2SuTGEMZbkfhM=
+Modified: 639201916960273318
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ApplicableOverrideThemes\ApplicableOverrideThemes\ApplicableOverrideThemes.yml
+ID: "79f99861-55f4-47fd-89c6-05cf11887b49"
+Parent: "a7b18b2d-0ab7-41aa-9473-793c574de45d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ApplicableOverrideThemes/ApplicableOverrideThemes/ApplicableOverrideThemes
+Signature: Qg9Q//XcN272gl+FE611JFWyHVQGOTIdxoIZQZSDEEw=
+Modified: 639201916960011302
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ThemeSettings\ThemeSettings.yml
+ID: "be324e0a-2244-4e42-b972-fe76f1d1069a"
+Parent: "fb4a4f36-c630-47fc-a265-66aeb04f4e99"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ThemeSettings/ThemeSettings
+Signature: dpgKV9414ZRgr9J75MRJ0tf/bfIOxht7csMKG7QR+4k=
+Modified: 639201916960199877
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\OverridableTheme.yml
+ID: "824991a5-7999-469f-b651-a12284e45872"
+Parent: "ab1d5a44-f380-462e-976a-eee0948b1554"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/OverridableTheme
+Signature: gKWCc2opiGySER5PgOLVeBDGzME7q9JKNmIrxEkaQhQ=
+Modified: 639201916960129060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ApplicableOverrideThemes.yml
+ID: "2a4cda90-d569-421f-b2dc-6b4d2a6e61e5"
+Parent: "ab1d5a44-f380-462e-976a-eee0948b1554"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ApplicableOverrideThemes
+Signature: T6t1FgRTzAKSgqtYAu68/w73zH8hoM+amNDLBSdn5F0=
+Modified: 639201916959927606
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\OverridableTheme\OverridableTheme.yml
+ID: "777f00c8-dd21-4324-842a-7407a00bf6ae"
+Parent: "824991a5-7999-469f-b651-a12284e45872"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/OverridableTheme/OverridableTheme
+Signature: D6fPsKLXcvvKMsCGYoGkfmjQUjep4lWAVl0AR5VkuW0=
+Modified: 639201916960129060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\DCAThemeFolder\__Standard Values.yml
+ID: "1492c2ec-65f6-4daf-8dd8-2aea2d3a1e6e"
+Parent: "c05050d7-61ad-45f5-ba44-ed0728cc0120"
+Template: "c05050d7-61ad-45f5-ba44-ed0728cc0120"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/DCAThemeFolder/__Standard Values
+Signature: Gg6rV5w2iv8XQT7f5Pr1CoxhUteJscHJELjWKLnJv2c=
+Modified: 639201916960107965
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\ThemeSettings\ThemeSettings\SiteTheme.yml
+ID: "9f8a3b68-254c-4d8b-98da-5db7d4679f76"
+Parent: "be324e0a-2244-4e42-b972-fe76f1d1069a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/ThemeSettings/ThemeSettings/SiteTheme
+Signature: t0kTKP7tNofPXI9KywGG76+T0pd3GlaCoup/3bMPa4A=
+Modified: 639201916960273318
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\templatesTheming\DCATheming\OverridableTheme\OverridableTheme\ThemeOverride.yml
+ID: "d1ee1fe8-ddf6-4a24-bd64-eba5a246827a"
+Parent: "777f00c8-dd21-4324-842a-7407a00bf6ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCATheming/OverridableTheme/OverridableTheme/ThemeOverride
+Signature: EtuGFzUxjR2Yfe5DVAcEvKQ2vw17uxSy1PmCRK9Dioo=
+Modified: 639201916960180187

@@ -18,10 +18,10 @@ Languages:
   Fields:
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "73a8f2af-0112-46ad-8dd5-c5c53367d76d"
+    Value: "9d38f110-7a1e-477d-9772-5ec920b7d822"
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: Variable Width
+    Value: Destination Showcase
   Versions:
   - Version: 1
     Fields:
@@ -38,11 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "3bba6c50-cf17-40a7-a327-ceb22b79c106"
+      Value: "fa48a858-7d33-4922-8dac-4e16bb3dcccc"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T084400Z
+      Value: 20260716T092712Z

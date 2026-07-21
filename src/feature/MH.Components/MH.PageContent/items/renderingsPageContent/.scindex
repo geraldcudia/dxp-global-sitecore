@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\renderingsPageContent\PageContent.yml
+ID: "6a3f0c26-079d-4116-b1a1-a12dee5a8cbe"
+Parent: "b58a5ad4-1939-4ce7-afaa-3af3dbb72821"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/PageContent
+Signature: UfpuQlWYHfkh0vafnEx1mgLIobnNr2o2R/1m4L09Q/Q=
+Modified: 639201916935423386
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\renderingsPageContent\PageContent\ContentImage.yml
+ID: "06b03fd0-96ae-487f-a8f0-675e96fc7d0a"
+Parent: "6a3f0c26-079d-4116-b1a1-a12dee5a8cbe"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/PageContent/ContentImage
+Signature: 3eP4xb6YxXUWwOrQleohr/jHrfLhxr+ASG/O3khni/0=
+Modified: 639201916935433447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\renderingsPageContent\PageContent\Title.yml
+ID: "fc45f4b1-cf65-4c5c-bf8d-0d80126219e5"
+Parent: "6a3f0c26-079d-4116-b1a1-a12dee5a8cbe"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/PageContent/Title
+Signature: tHx7t9rCA2YAcOXJLUS12ENJQrmQv0aNAeA2chUxsqk=
+Modified: 639201916935433447

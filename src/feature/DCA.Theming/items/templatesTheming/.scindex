@@ -1,0 +1,37 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\templatesTheming\DCATheming.yml
+ID: "55033185-6baa-482a-b34b-67aa64c954cb"
+Parent: "79878bc1-6249-4b39-b069-4cd52f3fb080"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCATheming
+Signature: zl5CIFQ6RhQvAlWIbvuCDyLutKfhXPML+2r0ruHa++0=
+Modified: 639201916924945994
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\templatesTheming\DCATheming\Rendering Parameters.yml
+ID: "097e7636-13e7-49e8-b135-457fb6f05790"
+Parent: "55033185-6baa-482a-b34b-67aa64c954cb"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCATheming/Rendering Parameters
+Signature: SMyPi0chzWxeq0WeBZwtRuFV6ZlvLQezI/a+q/mPMEg=
+Modified: 639201916924999807
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\templatesTheming\DCATheming\Rendering Parameters\DCAOveridableThemes.yml
+ID: "f4c168a9-fbc0-44e7-ab98-fca6fd56d85d"
+Parent: "097e7636-13e7-49e8-b135-457fb6f05790"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCATheming/Rendering Parameters/DCAOveridableThemes
+Signature: xEDl8dXrmz//8UvoJMPSbiudg7Yd0K/ng6BgrU/yDes=
+Modified: 639201916924999807
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\templatesTheming\DCATheming\Rendering Parameters\DCAOveridableThemes\__Standard Values.yml
+ID: "c1521c4d-d74c-4bd2-964a-deca648670df"
+Parent: "f4c168a9-fbc0-44e7-ab98-fca6fd56d85d"
+Template: "f4c168a9-fbc0-44e7-ab98-fca6fd56d85d"
+Path: /sitecore/templates/Feature/DCA/DCATheming/Rendering Parameters/DCAOveridableThemes/__Standard Values
+Signature: E3BbStNvDlrpiRq2aLJQvm/zl/1a6lz9EiEkg9oDOIE=
+Modified: 639201916925131570

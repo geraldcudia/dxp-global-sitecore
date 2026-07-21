@@ -1,0 +1,424 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLink.yml
+ID: "3ae5baaf-e32b-4e06-ab45-7cec8160bc31"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLink
+Signature: q8imOBMFtmYIPFaGH2CRxeFp41LpwE3155VYbjyMjYA=
+Modified: 639201916922516279
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLinks.yml
+ID: "c8ed3c07-58c9-47b5-9647-22913934e235"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinks
+Signature: sTclLA62NoodoLuqwD7hidyqbklQkAeeWC2yNjo+tMc=
+Modified: 639201916922711114
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCAFacebookPost.yml
+ID: "f44f3302-1cb9-463e-80b3-e651997042fc"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPost
+Signature: 1xvP/a8+66a9k3/+tL68kaBJwF+29PkPJfqV9dD2bXE=
+Modified: 639201916922305056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLink\__Standard Values.yml
+ID: "46c4ac7d-17e7-43b9-9890-3da96b7bc6d2"
+Parent: "3ae5baaf-e32b-4e06-ab45-7cec8160bc31"
+Template: "3ae5baaf-e32b-4e06-ab45-7cec8160bc31"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLink/__Standard Values
+Signature: /cqd+lKPduPSwqa72gR7Z8IjVeYwQyurCo6lRpAf3qc=
+Modified: 639201916922711114
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLinks\Content.yml
+ID: "67408890-8cb1-4a6e-8a63-4354aa379318"
+Parent: "c8ed3c07-58c9-47b5-9647-22913934e235"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinks/Content
+Signature: WbBqVWiIXeBFm0FT1cHXSqUL/NqCsrhDsinq74vQuco=
+Modified: 639201916922798742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCAFacebookPostFolder\__Standard Values.yml
+ID: "bdc8a08f-d76d-4c4e-850e-ddb0b3b61287"
+Parent: "65fe9dbc-921d-4ee1-98fe-6e403da9717d"
+Template: "65fe9dbc-921d-4ee1-98fe-6e403da9717d"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPostFolder/__Standard Values
+Signature: b6IqNc/j57tYGkDx/6wpT5sMYYZWyqBgj0UVhL4YiC4=
+Modified: 639201916922516279
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCATwitterPost.yml
+ID: "989dc6a5-d32b-4504-b609-c9a87ffd2fac"
+Parent: "46a051b1-0d2b-4186-88e3-8aeed50de471"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCATwitterPost
+Signature: s5oPXuIKkQKG+cE/bfKMPEgxjJKxbdPRamaFsr5RueA=
+Modified: 639201916923981394
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPost\__Standard Values.yml
+ID: "e6412e50-76ba-4a03-a640-161e9ff8611a"
+Parent: "441e2461-0a33-4e7f-855a-a9f76d922e8f"
+Template: "441e2461-0a33-4e7f-855a-a9f76d922e8f"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPost/__Standard Values
+Signature: xT3wQ2mcIFF5FXrow3VZpAPBOan8RFMwg7pOuKziffo=
+Modified: 639201916923502779
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLinks\__Standard Values.yml
+ID: "078a5a36-50eb-4933-a322-adc841f2952f"
+Parent: "c8ed3c07-58c9-47b5-9647-22913934e235"
+Template: "c8ed3c07-58c9-47b5-9647-22913934e235"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinks/__Standard Values
+Signature: 1BzJe6dzhlF6hMhDGTZQ6ipSuuCxRmx5NfRVm6B7zqQ=
+Modified: 639201916922878726
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\Content\CopyCTALabel.yml
+ID: "b247ccd1-86df-44d6-9186-10ab28eae30a"
+Parent: "3b13cd23-e84c-44f3-99aa-c7ee6bde365d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/Content/CopyCTALabel
+Signature: oxzuoUo88dhjFHt8JU+mBlzZMiJf8AjUIa1O0WYBoM4=
+Modified: 639201916923097852
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\Content\CopyLabel.yml
+ID: "5c433154-59a7-48f5-a814-5e44bf68a9ad"
+Parent: "3b13cd23-e84c-44f3-99aa-c7ee6bde365d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/Content/CopyLabel
+Signature: u5G8OHO9IXOPgUHEkyuLEn4xIcgI64QFhhfdstIgwWo=
+Modified: 639201916923097852
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLink\Content\Link.yml
+ID: "4c40a09d-e89d-4711-b50f-e636f39acdc3"
+Parent: "f0fa10e7-7f2b-46fe-8c45-e4a4fb6a32d1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLink/Content/Link
+Signature: YLia75u3Vxu8OL0dG7t9gbztr18tYrgEsDv3HC8QHyo=
+Modified: 639201916922636044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters.yml
+ID: "46a051b1-0d2b-4186-88e3-8aeed50de471"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters
+Signature: S822tP8kKHGa+Dmjly9E6WcIKyTPhFZC55QKlw9B/2g=
+Modified: 639201916923656302
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShareFolder.yml
+ID: "2ac8087f-d328-4d6f-81e0-dfdcc07dc7ad"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShareFolder
+Signature: RUtYQRu9GObmILHL8HkMeXi7PP93dsdX+/D1YSONBX8=
+Modified: 639201916923278427
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPostFolder\__Standard Values.yml
+ID: "9f0f2591-e687-4074-a9d3-df0d9e702abb"
+Parent: "40d05327-0f09-493f-9491-85317bc447da"
+Template: "40d05327-0f09-493f-9491-85317bc447da"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPostFolder/__Standard Values
+Signature: nne7kP+Mmthy0x9l//dT0RFH0lE66t7hoZQcr1kWgxU=
+Modified: 639201916923656302
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\__Standard Values.yml
+ID: "af06f952-dfef-42b9-82e7-dd90ac863ddb"
+Parent: "53d8ca64-6394-40c1-bbaa-716f40d930e7"
+Template: "53d8ca64-6394-40c1-bbaa-716f40d930e7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/__Standard Values
+Signature: ZishmJXyWqUC0BTqyqkZLOypfsQ/+BTBmGXi250PlD0=
+Modified: 639201916923214226
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPost\Content\PostUrl.yml
+ID: "7b59bb9b-37a4-4a8b-bd51-635176c72a2e"
+Parent: "6599704f-a402-45f8-9ab3-231f7b6d2bde"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPost/Content/PostUrl
+Signature: TVxOUI0xXEpIT7OXOk2e3+WOD0Vhgxpw/K9KV9IgFeI=
+Modified: 639201916923415597
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\Content\CopiedLabel.yml
+ID: "76edc44c-f3db-4177-bcab-712946e78694"
+Parent: "3b13cd23-e84c-44f3-99aa-c7ee6bde365d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/Content/CopiedLabel
+Signature: UcCnhz75LVDSNHOVBmTR2M2QQsB+iqP25uDi5Hycnxw=
+Modified: 639201916923097852
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCAFacebookPostFolder.yml
+ID: "65fe9dbc-921d-4ee1-98fe-6e403da9717d"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPostFolder
+Signature: ifqa4O+nkdZ+3TxbEFAmlcGniGFVusH/raNVGTZ3xts=
+Modified: 639201916922470098
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLinksFolder.yml
+ID: "3e6d8bb4-2fc8-46f6-8963-ffda7ca9b645"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinksFolder
+Signature: 7HOMa3DW3AAem9LqSUTu9D28E0dRo8w3C7x4qHoL46U=
+Modified: 639201916922878726
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare.yml
+ID: "53d8ca64-6394-40c1-bbaa-716f40d930e7"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare
+Signature: Mgl+APvR96jLwDnPxO8NgKPRIBRkqyuO20tb7JZ5PYs=
+Modified: 639201916922985182
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPost.yml
+ID: "441e2461-0a33-4e7f-855a-a9f76d922e8f"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPost
+Signature: DD56tExRBTDUlfCOlMMhL2s+r8/5Q53gmc8FuxMTFlE=
+Modified: 639201916923278427
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\Content.yml
+ID: "3b13cd23-e84c-44f3-99aa-c7ee6bde365d"
+Parent: "53d8ca64-6394-40c1-bbaa-716f40d930e7"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/Content
+Signature: WbBqVWiIXeBFm0FT1cHXSqUL/NqCsrhDsinq74vQuco=
+Modified: 639201916922985182
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPostFolder.yml
+ID: "40d05327-0f09-493f-9491-85317bc447da"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPostFolder
+Signature: ob0ubFl2q19kxXtFhKm5bkZeXaojabCQTf66iV/QKok=
+Modified: 639201916923607985
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCAFacebookPost\__Standard Values.yml
+ID: "6ada47f0-5c4e-4ba6-9ccf-700d9b18ecb8"
+Parent: "f44f3302-1cb9-463e-80b3-e651997042fc"
+Template: "f44f3302-1cb9-463e-80b3-e651997042fc"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPost/__Standard Values
+Signature: PwQAhy80SjZU9vv+47pnRuRCsL4hKbtpclzq3GbWkZg=
+Modified: 639201916922470098
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLink\Content.yml
+ID: "f0fa10e7-7f2b-46fe-8c45-e4a4fb6a32d1"
+Parent: "3ae5baaf-e32b-4e06-ab45-7cec8160bc31"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLink/Content
+Signature: WbBqVWiIXeBFm0FT1cHXSqUL/NqCsrhDsinq74vQuco=
+Modified: 639201916922607465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLinksFolder\__Standard Values.yml
+ID: "0d36a6b3-29a2-4b80-866a-4ca52f6fea72"
+Parent: "3e6d8bb4-2fc8-46f6-8963-ffda7ca9b645"
+Template: "3e6d8bb4-2fc8-46f6-8963-ffda7ca9b645"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinksFolder/__Standard Values
+Signature: RF2vmZdAalCwB1EIjRyVgsDIb4aTh/ZzpmeGcWf39kg=
+Modified: 639201916922939432
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPostAlignmentsFolder.yml
+ID: "ac959a40-8992-44a5-843c-b01d6dc19246"
+Parent: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPostAlignmentsFolder
+Signature: AC3qjCRKfvgMJar8hC37VtOCYfzTVItGL0bdnCo2Dx0=
+Modified: 639201916923522897
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShareFolder\__Standard Values.yml
+ID: "e8f1f37c-3b87-40a2-97c0-2366ca374d86"
+Parent: "2ac8087f-d328-4d6f-81e0-dfdcc07dc7ad"
+Template: "2ac8087f-d328-4d6f-81e0-dfdcc07dc7ad"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShareFolder/__Standard Values
+Signature: 5svU6qF5BOTgP1oxrljsRYAevQgKq97k3o0DcDEYzio=
+Modified: 639201916923278427
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLinks\Content\Title.yml
+ID: "1d7c1cd7-54a5-4a0c-a815-82a5fe59b71c"
+Parent: "67408890-8cb1-4a6e-8a63-4354aa379318"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLinks/Content/Title
+Signature: xw0la9IIRl7GdUtcEXx7/Y5SeW8btbljiRZdYfR7KWk=
+Modified: 639201916922855434
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPostAlignmentsFolder\__Standard Values.yml
+ID: "e06e2d42-891e-4b33-ada7-d96ddfbb165d"
+Parent: "ac959a40-8992-44a5-843c-b01d6dc19246"
+Template: "ac959a40-8992-44a5-843c-b01d6dc19246"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPostAlignmentsFolder/__Standard Values
+Signature: CqigHpWQZkKMWpH/VPjBdZ6V62pCFc6K1vOAT0miY34=
+Modified: 639201916923578150
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCAFacebookPost.yml
+ID: "fec6262d-df8f-4a99-b3c1-a843731c429d"
+Parent: "46a051b1-0d2b-4186-88e3-8aeed50de471"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCAFacebookPost
+Signature: Duseo9ZuNmqljPnGD0V2dtxq8gX0g28WlaObMFESads=
+Modified: 639201916923736859
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCASocialShare.yml
+ID: "dd511a02-8580-4274-b547-dc9a4b97c0d6"
+Parent: "46a051b1-0d2b-4186-88e3-8aeed50de471"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCASocialShare
+Signature: uXLZOaqk/F74h1I/3t494liJq65A2CYbXDzF+GQEErs=
+Modified: 639201916923898622
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCAFacebookPost\Content\PostUrl.yml
+ID: "8cbca0a9-6914-4eb1-8de9-038f00011134"
+Parent: "f3346b6c-a029-4b2a-a6c3-791e68f60f34"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPost/Content/PostUrl
+Signature: DRBqquc8Dsv14k3UJiA2Ne9Vu05n3wP48W377dAQ8jQ=
+Modified: 639201916922305056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCATwitterPost\Content.yml
+ID: "6599704f-a402-45f8-9ab3-231f7b6d2bde"
+Parent: "441e2461-0a33-4e7f-855a-a9f76d922e8f"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCATwitterPost/Content
+Signature: l2wxWaWquJ6EzM7Oxwv/ORbf6RLRk9qMMNBMzd6JIdc=
+Modified: 639201916923415597
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialLink\Content\SocialPlatform.yml
+ID: "75fb7881-85c4-457b-b923-fbc586d87ac5"
+Parent: "f0fa10e7-7f2b-46fe-8c45-e4a4fb6a32d1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialLink/Content/SocialPlatform
+Signature: rbXdz/Wf4QNo9/W+7is2gzl2NCDyWWTMFj/0Kebc4d4=
+Modified: 639201916922691006
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCAFacebookPost\__Standard Values.yml
+ID: "563a6bcf-5877-42c6-8922-c857d067e7aa"
+Parent: "fec6262d-df8f-4a99-b3c1-a843731c429d"
+Template: "fec6262d-df8f-4a99-b3c1-a843731c429d"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCAFacebookPost/__Standard Values
+Signature: 4/0ECmxzpqoc/K5Gf+GiffKcKzx3JY6VwKM52hMxDt4=
+Modified: 639201916923776303
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\Content\Title.yml
+ID: "d412a517-e2d6-43a6-a9d9-5b939891c491"
+Parent: "3b13cd23-e84c-44f3-99aa-c7ee6bde365d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/Content/Title
+Signature: JL10lyy5PAl4tiCqXgO0XvPUf398ekS7vIPPrZqM9Lc=
+Modified: 639201916923214226
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCASocialLinks\__Standard Values.yml
+ID: "1c8e9c12-a1de-4080-bc34-0f61fa0025ee"
+Parent: "acccff3c-aa2d-45d4-a284-34e6d6421883"
+Template: "acccff3c-aa2d-45d4-a284-34e6d6421883"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCASocialLinks/__Standard Values
+Signature: SBvTxuLUghrMnyfZ6+RTnOyIwM3nbaKK2Lh5c4x/rCo=
+Modified: 639201916923898622
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCATwitterPost\DCATwitterPost.yml
+ID: "1657d038-75ed-475b-b2fc-7e6a91cb29e1"
+Parent: "989dc6a5-d32b-4504-b609-c9a87ffd2fac"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCATwitterPost/DCATwitterPost
+Signature: Kn/tZnlOSqyPhOSbjjzhqMBg53A20FnjEhmWS2653eU=
+Modified: 639201916923981394
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCATwitterPost\__Standard Values.yml
+ID: "a2496d60-2c0e-4ce5-9768-c5394f06fb32"
+Parent: "989dc6a5-d32b-4504-b609-c9a87ffd2fac"
+Template: "989dc6a5-d32b-4504-b609-c9a87ffd2fac"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCATwitterPost/__Standard Values
+Signature: oppbhkVXNasy6rA2l/SczZ+0RGn3p1UqncFzMszd9MU=
+Modified: 639201916924115418
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCASocialShare\Content\EmailSubjectPrefix.yml
+ID: "b38e7443-85bd-4c03-9353-2f20a7585bb8"
+Parent: "3b13cd23-e84c-44f3-99aa-c7ee6bde365d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCASocialShare/Content/EmailSubjectPrefix
+Signature: MkBABv6OB4a/vTrHKHKyzXvhgJkmQr4G4fyW4SvEuKk=
+Modified: 639201916923194129
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCATwitterPost\DCATwitterPost\Alignment.yml
+ID: "884749b3-3bcb-4bc5-8b01-28b83708b3ad"
+Parent: "1657d038-75ed-475b-b2fc-7e6a91cb29e1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCATwitterPost/DCATwitterPost/Alignment
+Signature: CSey9MvD2ddi+clMPS0ydETBLC24ukx/5HTLFEr43P4=
+Modified: 639201916924115418
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial.yml
+ID: "601382e0-bb5a-452a-afdc-007a338dfdf9"
+Parent: "79878bc1-6249-4b39-b069-4cd52f3fb080"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCASocial
+Signature: PQKmrFvuhLy9hrG2je1iE8WhA9dAyPlTi+dhAyf2gMY=
+Modified: 639201916922305056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\DCAFacebookPost\Content.yml
+ID: "f3346b6c-a029-4b2a-a6c3-791e68f60f34"
+Parent: "f44f3302-1cb9-463e-80b3-e651997042fc"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCASocial/DCAFacebookPost/Content
+Signature: l2wxWaWquJ6EzM7Oxwv/ORbf6RLRk9qMMNBMzd6JIdc=
+Modified: 639201916922305056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCASocialLinks.yml
+ID: "acccff3c-aa2d-45d4-a284-34e6d6421883"
+Parent: "46a051b1-0d2b-4186-88e3-8aeed50de471"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCASocialLinks
+Signature: YkDH1/Pyb+81Ik91278TA8v44/zfvGK1hbe//K1fGcc=
+Modified: 639201916923817309
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\templatesSocial\DCASocial\Rendering Parameters\DCASocialShare\__Standard Values.yml
+ID: "33f339ad-5cb8-437f-ba83-408786cc33fd"
+Parent: "dd511a02-8580-4274-b547-dc9a4b97c0d6"
+Template: "dd511a02-8580-4274-b547-dc9a4b97c0d6"
+Path: /sitecore/templates/Feature/DCA/DCASocial/Rendering Parameters/DCASocialShare/__Standard Values
+Signature: fzE+kYy+4FbtEm6fRrD3rc5aBSxUhXagWrFkeUiIo7k=
+Modified: 639201916923898622

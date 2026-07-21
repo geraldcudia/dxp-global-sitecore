@@ -1,0 +1,37 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataTitleFolderMHBase\Title Folder.yml
+ID: "5a72651b-2036-41d7-9491-f3110127e319"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "ff7b7458-428b-4b3a-83e3-30c2de0e56ca"
+Path: "/sitecore/content/mh/mh-base/Data/Title Folder"
+Signature: WDL/GP/xWgqMUu7MAVtz4ANmccbiWxir004Ywe42EcA=
+Modified: 639201916967807373
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataTitleFolderMHBase\Title Folder\Our People.yml
+ID: "8d9c2280-c018-4799-b50d-5afc4b26a819"
+Parent: "5a72651b-2036-41d7-9491-f3110127e319"
+Template: "85cde764-1395-4d0c-8ec2-06c9069732f9"
+Path: "/sitecore/content/mh/mh-base/Data/Title Folder/Our People"
+Signature: Q3xT1/qU306OjMdhi6l9RQaZfgvGst/QEO+YPzROnpo=
+Modified: 639201916967807373
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataTitleFolderMHBase\Title Folder\Subtitle.yml
+ID: "bb277c14-efe1-480d-90b0-81873af6562d"
+Parent: "5a72651b-2036-41d7-9491-f3110127e319"
+Template: "85cde764-1395-4d0c-8ec2-06c9069732f9"
+Path: "/sitecore/content/mh/mh-base/Data/Title Folder/Subtitle"
+Signature: EvIYhPRaZbijG1jF9JXfnHHwWzov8pMwf+3GsmY5HtQ=
+Modified: 639201916967888472
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataTitleFolderMHBase\Title Folder\Title.yml
+ID: "cc57e239-81ac-4cf7-ba76-9ccee90a81ab"
+Parent: "5a72651b-2036-41d7-9491-f3110127e319"
+Template: "85cde764-1395-4d0c-8ec2-06c9069732f9"
+Path: "/sitecore/content/mh/mh-base/Data/Title Folder/Title"
+Signature: nB3k6CYvcJb6nmrIWtq2+t9OIqueJ6wipx7kRAnIlLo=
+Modified: 639201916967888472

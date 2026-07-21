@@ -41,6 +41,8 @@ const FALLBACKS = {
       text: "Book Now",
     },
   },
+  propertyInfoCTALabel: { value: "READ MORE" },
+  propertyInfoAllAmenitiesLabel: { value: "All Amenities" }
 };
 
 const PropertyDetailContent = (props: PropertyDetailProps) => {

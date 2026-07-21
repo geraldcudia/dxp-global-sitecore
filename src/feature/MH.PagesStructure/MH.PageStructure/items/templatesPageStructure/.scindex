@@ -1,0 +1,370 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\ColumnControl Folder\__Standard Values.yml
+ID: "a4460fbe-4f08-4d96-9841-6c442bf2485d"
+Parent: "1e03c78b-30db-46ac-9488-ecc9c15b78a0"
+Template: "1e03c78b-30db-46ac-9488-ecc9c15b78a0"
+Path: /sitecore/templates/Feature/MH/Page Structure/ColumnControl Folder/__Standard Values
+Signature: CYaZE4VJZb/0xlIeZsWLRSPDE4ykK4EJs6NaQYIXI20=
+Modified: 639201916942657024
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters.yml
+ID: "8c42877f-143b-46e0-bd15-338ce50aba55"
+Parent: "e2fbb668-d28e-4832-b48b-e7c5caa3bc1c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters
+Signature: T6BbWCMFCuueFi/FdRXzPcluDVCdK4GVaF5ZnjTneDk=
+Modified: 639201916942919938
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Configuration\Columns on mobile.yml
+ID: "ad422bfc-8c6a-43f1-83db-38381953deaa"
+Parent: "886022de-4d0c-4d51-aa64-a98fb8348207"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Column Control/Configuration/Columns on mobile
+Signature: u4zJFnirjNSeBWIo2cShoxz3560I4Bv5hwQkF9hAcQk=
+Modified: 639201916942450896
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Height-Configuration.yml
+ID: "71adfe71-61b7-442f-84ef-66245974fcb0"
+Parent: "86177c1e-6a26-44e9-8bca-ecd6c139889d"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Column Control/Height-Configuration"
+Signature: onvxNqtpDKYyy4/7aWUnGsqbPvt+bG3EPa5fyORgWkA=
+Modified: 639201916942517113
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Alignment.yml
+ID: "5cbc547a-c250-4de0-bb15-80625d2f4082"
+Parent: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Alignment
+Signature: hJv7xCOU1uhrNg0MTeyg2Bi1e5NDaSkJ60rR9F8+PS8=
+Modified: 639201916943274744
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\Configuration.yml
+ID: "038413ed-fc02-430f-bb43-468b67dc02bc"
+Parent: "8c42877f-143b-46e0-bd15-338ce50aba55"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/Configuration
+Signature: e4tNtQOsXvkQa49LwlshD7/wGHvPJE+kzZsUhhaIZaI=
+Modified: 639201916942919938
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\Configuration\Alignment.yml
+ID: "01dcb21a-24e6-45d7-9fcc-eb7cc72938bb"
+Parent: "038413ed-fc02-430f-bb43-468b67dc02bc"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/Configuration/Alignment
+Signature: Dg/CZvmItvDFNWTUxf3L8kplAzZKbW+ubJKGO16II9Q=
+Modified: 639201916943000295
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\__Standard Values.yml
+ID: "be39322f-c2b0-405e-bcfc-bd683e433075"
+Parent: "8c42877f-143b-46e0-bd15-338ce50aba55"
+Template: "8c42877f-143b-46e0-bd15-338ce50aba55"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/__Standard Values
+Signature: 89PeTsRDsx2YRnvXCZkhOpLRgpjlYcDdDSjxkYBGtWk=
+Modified: 639201916943162407
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Border Config\Border Type.yml
+ID: "ce9bff20-ea76-4d57-9036-f8638930df3c"
+Parent: "ed7ea42e-6d09-4299-975a-f9a46a40ab1b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Border Config/Border Type
+Signature: WVHTKTFlXTni+6oGOJ/c50i5f4VsMCicJsQCl/HOYOo=
+Modified: 639201916943553706
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Background Styling\Background Color.yml
+ID: "05c12a9e-5a93-48a1-a68d-c0b06097d8d5"
+Parent: "dc856f58-a65a-4fbf-9945-1de8afee96d3"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Background Styling/Background Color
+Signature: Z8Mzs0ePy4CXtzQakumkpZnBsTyKP9aZzeJUm/TTyKI=
+Modified: 639201916943411755
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Background Styling\BackgroundImage.yml
+ID: "6c2252d0-a3b0-4c52-ae2b-2cea94a1d6d9"
+Parent: "dc856f58-a65a-4fbf-9945-1de8afee96d3"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Background Styling/BackgroundImage
+Signature: rmB6Styy1S9aEHJsw8s53BHvDDrx97ce57QO9639QY4=
+Modified: 639201916943411755
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Container Folder\__Standard Values.yml
+ID: "105bbedc-903d-4d2a-8237-9f2af6f69ec5"
+Parent: "34af52bb-e9f8-4a4b-ace8-046952c882c0"
+Template: "34af52bb-e9f8-4a4b-ace8-046952c882c0"
+Path: /sitecore/templates/Feature/MH/Page Structure/Container Folder/__Standard Values
+Signature: v7sj8KeliIWFCDVFA4NTFs9i6QY9bWBq/GHzOaajcRM=
+Modified: 639201916942773527
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Container\__Standard Values.yml
+ID: "b7ffa22e-bcc6-4ede-956b-efcdff12c6ee"
+Parent: "388e46b4-1577-4bfc-8595-d8acca4335d2"
+Template: "388e46b4-1577-4bfc-8595-d8acca4335d2"
+Path: /sitecore/templates/Feature/MH/Page Structure/Container/__Standard Values
+Signature: a+8Nd9YebsEIJhfVGIr5nu7xxh6HfK8ThV6TQJU76yk=
+Modified: 639201916942838957
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Border Config.yml
+ID: "ed7ea42e-6d09-4299-975a-f9a46a40ab1b"
+Parent: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Border Config
+Signature: BP8MNiHj6QcD27r+mIeL52asPxEQDUz+U15CLllzOlo=
+Modified: 639201916943492766
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Background Styling.yml
+ID: "dc856f58-a65a-4fbf-9945-1de8afee96d3"
+Parent: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Background Styling
+Signature: fuBR9UNyoI9D5Vj7gqa0TdIsMkRfAmtsE+c3lG6Oec8=
+Modified: 639201916943330264
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\Configuration\Margin-Value.yml
+ID: "ac66b763-fbc1-4db8-a983-8b5c0cdd9427"
+Parent: "038413ed-fc02-430f-bb43-468b67dc02bc"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/Configuration/Margin-Value"
+Signature: aWrHAzQWWd+iObRPVml+gafcKE1H2kxov0O25/iEkOs=
+Modified: 639201916943000295
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Layout Styling\Layout Type.yml
+ID: "5a98e491-0078-45ec-a320-6b98c5eb3a53"
+Parent: "9dec0b27-0d0b-4f9a-a6fc-05b99204c64e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Layout Styling/Layout Type
+Signature: 0CNczaRPNoZO5h9/K8RKgWGDbqoAla53yywSBh9AtNU=
+Modified: 639201916943648445
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Container.yml
+ID: "388e46b4-1577-4bfc-8595-d8acca4335d2"
+Parent: "807c9963-2982-4be7-b647-51a32826385c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Page Structure/Container
+Signature: o8o01TP0oFFQx3xWHlibH2cbIvs2k0Kpp9gHDY+eHTg=
+Modified: 639201916942773527
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Height-Configuration\Fixed-height.yml
+ID: "ddcfd3e1-8bb5-41a3-a897-b17c5d4c9221"
+Parent: "71adfe71-61b7-442f-84ef-66245974fcb0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Column Control/Height-Configuration/Fixed-height"
+Signature: xDwDK8k7mT20ZGO6VUR7VmeweNptMTIE8i5EX3jyrJ0=
+Modified: 639201916942610755
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\Configuration\Padding-Value.yml
+ID: "1cad7367-7460-47bf-8dc3-a1a1a629e629"
+Parent: "038413ed-fc02-430f-bb43-468b67dc02bc"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/Configuration/Padding-Value"
+Signature: 0mZgobMkixXOM57EP9BoDTxUy5iqxLlJGoGAATs5jXI=
+Modified: 639201916943142048
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Container Folder.yml
+ID: "34af52bb-e9f8-4a4b-ace8-046952c882c0"
+Parent: "807c9963-2982-4be7-b647-51a32826385c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Page Structure/Container Folder
+Signature: UIS620wSGgT4sO8sTa1/+prXnVokSbJ7A4I+P2EW5rY=
+Modified: 639201916942657024
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\ColumnControl Folder.yml
+ID: "1e03c78b-30db-46ac-9488-ecc9c15b78a0"
+Parent: "807c9963-2982-4be7-b647-51a32826385c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Page Structure/ColumnControl Folder
+Signature: nybuvMk3VyZJ6vZO0jCDLYuSuxdlMp8STmUze+cSu2E=
+Modified: 639201916942657024
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Height-Configuration\Equal-Height-Columns.yml
+ID: "d6e3132e-6f8b-4a0c-bc63-5ac3321cbb37"
+Parent: "71adfe71-61b7-442f-84ef-66245974fcb0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Column Control/Height-Configuration/Equal-Height-Columns"
+Signature: xBwE+wXnCWuAGYu1ZUUhUzyB5ZJyRmIKZBYkJeN+DYY=
+Modified: 639201916942517113
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Configuration\Reverse-Column-on-Mobile.yml
+ID: "4afec6f0-ccce-4b87-8e0d-bf57e9bb1e2e"
+Parent: "886022de-4d0c-4d51-aa64-a98fb8348207"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Column Control/Configuration/Reverse-Column-on-Mobile"
+Signature: 8n4VjaMcgu2ZBEUDXekSucXZolbzgHTk8270SBghX+k=
+Modified: 639201916942517113
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\Configuration\Padding.yml
+ID: "2cd78f7b-b7b3-4e90-ba18-5880b6b8177c"
+Parent: "038413ed-fc02-430f-bb43-468b67dc02bc"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/Configuration/Padding
+Signature: 0OcTOAn4AWco35nL9xYbKAwZX/kU8roSJOQKGhViFX8=
+Modified: 639201916943162407
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Column Control Parameters\Configuration\Margin.yml
+ID: "150e0ead-d27a-49f7-8782-06c2823b2294"
+Parent: "038413ed-fc02-430f-bb43-468b67dc02bc"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Column Control Parameters/Configuration/Margin
+Signature: tq1AiiPd7/tcDXCxFnwPM0Wl4bEqjkj5rCHdX3RX1f8=
+Modified: 639201916943081520
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Configuration.yml
+ID: "886022de-4d0c-4d51-aa64-a98fb8348207"
+Parent: "86177c1e-6a26-44e9-8bca-ecd6c139889d"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Column Control/Configuration
+Signature: zpW2HTyskLD18Stzkj6bQEG7uxdc9bOTNzv2ef5qUCI=
+Modified: 639201916942356153
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Layout Styling.yml
+ID: "9dec0b27-0d0b-4f9a-a6fc-05b99204c64e"
+Parent: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Layout Styling
+Signature: ZwjM/BmcuKiz8ELMK+AjAAK92PVfpiIckzFrc5Le3PY=
+Modified: 639201916943573858
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Spacing\Margin-Value.yml
+ID: "ada60eef-5fdf-4b82-91c1-1210c7ab708c"
+Parent: "9728c764-0018-454a-9f19-68b6569907d8"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Spacing/Margin-Value"
+Signature: bUFwHHyA/yG3eLR8WljWvMEXZ1Dw38Y6lfjE75y1Bos=
+Modified: 639201916943730224
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure.yml
+ID: "807c9963-2982-4be7-b647-51a32826385c"
+Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Page Structure
+Signature: yX6wSgO+4m9yIHa6RZSEnQj7YfPtSpHoy5cz3a7Pk7s=
+Modified: 639201916942287720
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control.yml
+ID: "86177c1e-6a26-44e9-8bca-ecd6c139889d"
+Parent: "807c9963-2982-4be7-b647-51a32826385c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Page Structure/Column Control
+Signature: 3D4+2iDKTPBQ8nzddNIiiMOl+Et1O3mpZkJg5iFgNp4=
+Modified: 639201916942310518
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters.yml
+ID: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Parent: "e2fbb668-d28e-4832-b48b-e7c5caa3bc1c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters
+Signature: +eJYZ3B+pdHCN0tKnP+Set8lKeP8c4zVhfv8vF5Z7mI=
+Modified: 639201916943245525
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Configuration\Column Configuration.yml
+ID: "b247a305-01eb-4757-932c-94542ac5c66f"
+Parent: "886022de-4d0c-4d51-aa64-a98fb8348207"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Column Control/Configuration/Column Configuration
+Signature: WEuTc/rMycOOH+4oeGbA5dswsxSGNJu7UeKJEsqkWo4=
+Modified: 639201916942450896
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Spacing.yml
+ID: "9728c764-0018-454a-9f19-68b6569907d8"
+Parent: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Spacing
+Signature: /hv1F6bhSk1qbPZ3nJRf/rVnYJBAd5w8V6tKwb/mdYw=
+Modified: 639201916943658565
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\__Standard Values.yml
+ID: "e3883e0a-3cc4-4d9d-8685-fd918a244643"
+Parent: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Template: "33edaec8-98a1-453e-bef9-f149c58e2dd6"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/__Standard Values
+Signature: JihqPjzjFHuhk6CkIX6eXxvnZ/lHx4ygVkBJjwknw3c=
+Modified: 639201916943849432
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Spacing\Margin.yml
+ID: "23b6fb36-5517-4dbd-bfdd-2d016cb47b20"
+Parent: "9728c764-0018-454a-9f19-68b6569907d8"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Spacing/Margin
+Signature: Fq0bfSsXT2ro4eeEQqv3r9C0J75VyWit5BVom+yhniY=
+Modified: 639201916943730224
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Spacing\Padding-Value.yml
+ID: "fec0a85c-51cd-421b-9665-c555e3fad1d7"
+Parent: "9728c764-0018-454a-9f19-68b6569907d8"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Spacing/Padding-Value"
+Signature: 5ElkmkgqMixvTrR/OV08M48iIUbxHimPvLLdca0s5mY=
+Modified: 639201916943773656
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters.yml
+ID: "e2fbb668-d28e-4832-b48b-e7c5caa3bc1c"
+Parent: "807c9963-2982-4be7-b647-51a32826385c"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters
+Signature: OEonuC3+bnk1E60hrA+zttajPz2MgdjJ9dAxo2ngjsY=
+Modified: 639201916942838957
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Column Control\Height-Configuration\Standard-Column-No.yml
+ID: "27f58bdc-6e07-401e-87aa-e485ddd50464"
+Parent: "71adfe71-61b7-442f-84ef-66245974fcb0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Column Control/Height-Configuration/Standard-Column-No"
+Signature: 7PjEDYp1Vgkq3kGYZDiDkSyzefbC0B6lCq29U7wIV/4=
+Modified: 639201916942610755
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Alignment\Content-Alignment.yml
+ID: "817d7f7a-ab48-4274-a34e-baf2d1101047"
+Parent: "5cbc547a-c250-4de0-bb15-80625d2f4082"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Alignment/Content-Alignment"
+Signature: koPgelWrCWxzSOyNs7NslsmqjP7bRyJBYH5lBn4phmo=
+Modified: 639201916943330264
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PagesStructure\MH.PageStructure\items\templatesPageStructure\Page Structure\Rendering Parameters\Container Parameters\Spacing\Padding.yml
+ID: "8666b210-490a-45cb-9d6f-78b5c6e84805"
+Parent: "9728c764-0018-454a-9f19-68b6569907d8"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Page Structure/Rendering Parameters/Container Parameters/Spacing/Padding
+Signature: DLZj40dL7KT2UpJvxXqpLDtlTKGL4ZW3QothXn7GXYc=
+Modified: 639201916943811574

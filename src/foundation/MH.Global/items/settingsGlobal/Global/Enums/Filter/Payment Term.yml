@@ -6,14 +6,10 @@ Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Payment Term
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 60
+  Value: 200
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Payment Term.yml
   Value: "9609662f-aace-4c10-ba79-70e2a2a1be53"
-========
-  Value: "98ed4d17-2a08-47ec-bdb7-d87b28f1edb1"
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyListing/Property Detail Modal.yml
 Languages:
 - Language: en
   Fields:
@@ -39,19 +35,11 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Payment Term.yml
       Value: "ba4c3356-7ce8-489b-b48d-876afb8c7b9d"
-========
-      Value: "6e1b5148-a8e8-4bd4-bcd5-c2e0a3f3220f"
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyListing/Property Detail Modal.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Payment Term.yml
       Value: 20260707T061628Z
-========
-      Value: 20260708T041120Z
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyListing/Property Detail Modal.yml

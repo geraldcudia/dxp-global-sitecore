@@ -1,0 +1,73 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design.yml
+ID: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Parent: "72b8138b-6a96-4124-b6b8-2d7494b81fd6"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design"
+Signature: LJD6UybDDKdyV2jxbKnd0CGOhZGaLeCoySwQg+dVrBk=
+Modified: 639201916982346775
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings.yml
+ID: "72b8138b-6a96-4124-b6b8-2d7494b81fd6"
+Parent: "d5d11a4d-33f0-42bb-9847-503ced7ff9d7"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings"
+Signature: cN9BKr9Yxzm48KVZZud+3migrh2g3PztKlNOIdbKIAI=
+Modified: 639201916982275889
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design\Global Footer.yml
+ID: "1bdd9dbd-7119-40a2-a6ad-7f5dd118711e"
+Parent: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design/Global Footer"
+Signature: S1FIu1i64hCikpqMuaRtCTtT4+Jge159YHNBzT9YBV8=
+Modified: 639201916982427587
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design\Property Listing Page Header.yml
+ID: "bfb7c28c-52e6-48e8-af89-9d70d9fc6971"
+Parent: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design/Property Listing Page Header"
+Signature: kJQERP/QkzbQaIFu5ABpnCrcyXsGn+yaUPgYZpWEFz0=
+Modified: 639201916982508348
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design\Booking Form.yml
+ID: "34263f5f-b199-46a0-8cbc-ab2a5d458bdd"
+Parent: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design/Booking Form"
+Signature: rYWtj3G3GoHDfipmJSBmV5LSv1xycta0qmMhzBkRiJs=
+Modified: 639201916982346775
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design\Global Header.yml
+ID: "9095a593-367a-4771-9aa2-627df670c611"
+Parent: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design/Global Header"
+Signature: XTYfASqGj4M4ODsI27vTXqMfKUtgfyFYOSIGWJJAn+g=
+Modified: 639201916982427587
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design\Property Detail Page Header.yml
+ID: "2a8bd0bb-58a1-48ad-8b2e-c8bb08079502"
+Parent: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design/Property Detail Page Header"
+Signature: gh+Vk89p4xSgb/UuOyEG9Ld9+Z+iab/TOqEZK0rE6eQ=
+Modified: 639201916982427587
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\placeholderSettingsMHBase\Placeholder Settings\Partial Design\Landing Page Header.yml
+ID: "92bb9bbc-773a-410d-9f26-8869a8477442"
+Parent: "2a5a0f3d-6a44-4c9e-80de-bcb395a594e5"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/mh/mh-base/Presentation/Placeholder Settings/Partial Design/Landing Page Header"
+Signature: MOL/H40+a/jzNw1DZ9dVdY4CKMmlApIiqo1ea7HlE9g=
+Modified: 639201916982427587
