@@ -2,7 +2,8 @@
 
 import { Header } from "@mhadm/ui-kit/components/layout/Header";
 import { ensureDevLandingEnabled } from "../_utils";
-import { Hero } from "@mhadm/ui-kit";
+import { Hero, SearchProperty } from "@mhadm/ui-kit";
+import { truncate } from "fs";
 
 export default function MinorHotelPage() {
   ensureDevLandingEnabled();
@@ -28,8 +29,41 @@ export default function MinorHotelPage() {
 
   return (
     <main>
-      <Header theme="dark" position="overlay" navItems={MOCK_NAV_ITEMS} />
-      <Hero items={items} />
+      <Header theme="light" position="block" navItems={MOCK_NAV_ITEMS} />
+      <SearchProperty
+        initialSearchData={{
+          adults: 2,
+          children: 0,
+          destination: "",
+          roomList: [
+            {
+              adults: 2,
+              children: 0,
+            },
+          ],
+          rooms: 1,
+        }}
+        onSearch={() => {}}
+        isEdit={true}
+      />
+      <Hero items={items}>
+        {/* <SearchProperty
+          initialSearchData={{
+            adults: 2,
+            children: 0,
+            destination: "",
+            roomList: [
+              {
+                adults: 2,
+                children: 0,
+              },
+            ],
+            rooms: 1,
+          }}
+          onSearch={() => {}}
+          isEdit={true}
+        /> */}
+      </Hero>
 
       <div className="p-8 background-gray-100 flex flex-col gap-8">
         <h2 className="text-2xl font-bold mb-4">Welcome to Minor Hotel</h2>

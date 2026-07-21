@@ -5,7 +5,12 @@ import { ChevronRightIcon } from "../../../assets/icons/generated";
 
 interface GuestStepProps {
   searchData: SearchData;
-  onChange: (rooms: number, adults: number, children: number, roomList: RoomSelection[]) => void;
+  onChange: (
+    rooms: number,
+    adults: number,
+    children: number,
+    roomList: RoomSelection[],
+  ) => void;
 }
 
 interface PresetOption {
@@ -56,14 +61,14 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   const [roomList, setRoomList] = useState<RoomSelection[]>(
     searchData.roomList && searchData.roomList.length > 0
       ? searchData.roomList
-      : [{ adults: 2, children: 0 }]
+      : [{ adults: 2, children: 0 }],
   );
 
   const [showCustomEditor, setShowCustomEditor] = useState<boolean>(false);
   const [selectedPreset, setSelectedPreset] = useState<string | null>(() => {
     // Attempt to match initial roomList with one of the presets
     const match = PRESETS.find(
-      (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList)
+      (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList),
     );
     return match ? match.id : null;
   });
@@ -71,7 +76,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   // If a preset is not matched initially, we should default to custom editor
   useEffect(() => {
     const isMatched = PRESETS.some(
-      (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList)
+      (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList),
     );
     if (!isMatched) {
       setShowCustomEditor(true);
@@ -163,7 +168,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
             </svg>
             Quick presets
           </button>
-          <span className="text-xs font-bold text-neutral-400 uppercase tracking-widest">
+          <span className="text-xs font-bold text-gray-neutral-400 uppercase tracking-widest">
             Custom setup
           </span>
         </div>
@@ -240,7 +245,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         {/* Info notification */}
         <div className="mt-6 flex items-center gap-2 p-3 bg-neutral-50 rounded-lg border border-neutral-100">
           <svg
-            className="w-5 h-5 text-neutral-400 shrink-0"
+            className="w-5 h-5 text-gray-neutral-400 shrink-0"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -268,7 +273,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         <h3 className="text-neutral-500 text-sm font-semibold tracking-wider uppercase mb-1">
           Who&rsquo;s staying?
         </h3>
-        <p className="text-neutral-400 text-xs">
+        <p className="text-gray-neutral-400 text-xs">
           Select standard room selections or build a custom room configuration.
         </p>
       </div>
@@ -322,7 +327,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         {/* OR Divider separator */}
         <div className="flex items-center gap-4 py-4">
           <div className="h-px bg-neutral-200 flex-1" />
-          <span className="text-[11px] font-bold text-neutral-400 tracking-wider uppercase">
+          <span className="text-[11px] font-bold text-gray-neutral-400 tracking-wider uppercase">
             Or
           </span>
           <div className="h-px bg-neutral-200 flex-1" />

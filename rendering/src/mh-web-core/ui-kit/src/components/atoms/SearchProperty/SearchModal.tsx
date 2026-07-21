@@ -1,4 +1,5 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { SearchData, SearchStep, RoomSelection } from "./types";
 import { ModalHeader } from "./ModalHeader";
 import { ModalFooter } from "./ModalFooter";
@@ -28,7 +29,12 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   setCurrentStep,
   onSearch,
 }) => {
+  const [mounted, setMounted] = useState(false);
   const modalRef = useClickOutside<HTMLDivElement>(onClose, isOpen);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   // Prevent background scroll when modal is open
   useEffect(() => {
@@ -42,7 +48,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
     };
   }, [isOpen]);
 
-  if (!isOpen) return null;
+  if (!isOpen || !mounted) return null;
 
   const handleBack = () => {
     if (currentStep === "dates") {
@@ -56,8 +62,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 
   const showBack = currentStep !== "destination";
 
-  return (
-    <div className="fixed inset-0 z-50 flex justify-end">
+  return createPortal(
+    <div className="fixed inset-0 z-[100] flex justify-end">
       {/* Backdrop */}
       <div
         className="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity duration-300"
@@ -166,6 +172,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
           <ModalFooter onContinue={() => setCurrentStep("summary")} />
         )}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 };

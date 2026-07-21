@@ -1,7 +1,11 @@
 import React, { useState } from "react";
 import { SearchData } from "./types";
 import { formatDateRange, formatGuests, getNightsCount } from "./utils";
-import { CalendarIcon, GuestsIcon, MarkerPin_01Icon } from "../../../assets/icons/generated";
+import {
+  CalendarIcon,
+  GuestsIcon,
+  MarkerPin_01Icon,
+} from "../../../assets/icons/generated";
 
 interface SummaryStepProps {
   searchData: SearchData;
@@ -38,7 +42,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
         <div className="flex items-start gap-4 p-4 bg-neutral-50 rounded-xl border border-neutral-100">
           <MarkerPin_01Icon className="w-5 h-5 text-neutral-500 mt-1 shrink-0" />
           <div className="min-w-0">
-            <div className="text-xs uppercase tracking-wider text-neutral-400 font-bold mb-1">
+            <div className="text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-1">
               Destination
             </div>
             <div className="font-semibold text-neutral-800 text-base">
@@ -56,7 +60,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
         <div className="flex items-start gap-4 p-4 bg-neutral-50 rounded-xl border border-neutral-100">
           <CalendarIcon className="w-5 h-5 text-neutral-500 mt-1 shrink-0" />
           <div className="min-w-0">
-            <div className="text-xs uppercase tracking-wider text-neutral-400 font-bold mb-1">
+            <div className="text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-1">
               Stay Dates
             </div>
             <div className="font-semibold text-neutral-800 text-base">
@@ -74,11 +78,15 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
         <div className="flex items-start gap-4 p-4 bg-neutral-50 rounded-xl border border-neutral-100">
           <GuestsIcon className="w-5 h-5 text-neutral-500 mt-1 shrink-0" />
           <div className="min-w-0 flex-1">
-            <div className="text-xs uppercase tracking-wider text-neutral-400 font-bold mb-1">
+            <div className="text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-1">
               Rooms & Guests
             </div>
             <div className="font-semibold text-neutral-800 text-base">
-              {formatGuests(searchData.rooms, searchData.adults, searchData.children)}
+              {formatGuests(
+                searchData.rooms,
+                searchData.adults,
+                searchData.children,
+              )}
             </div>
             {searchData.roomList && searchData.roomList.length > 0 && (
               <div className="text-xs text-neutral-500 mt-2 space-y-1 border-t border-neutral-200/60 pt-2">
@@ -87,7 +95,8 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
                     <span>Room {idx + 1}:</span>
                     <span className="font-medium text-neutral-700">
                       {room.adults} {room.adults === 1 ? "Adult" : "Adults"}
-                      {room.children > 0 && `, ${room.children} ${room.children === 1 ? "Child" : "Children"}`}
+                      {room.children > 0 &&
+                        `, ${room.children} ${room.children === 1 ? "Child" : "Children"}`}
                     </span>
                   </div>
                 ))}
@@ -98,7 +107,10 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
 
         {/* Promotional Code Section */}
         <div className="pt-4 border-t border-neutral-100">
-          <label htmlFor="promo" className="block text-xs uppercase tracking-wider text-neutral-400 font-bold mb-2">
+          <label
+            htmlFor="promo"
+            className="block text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-2"
+          >
             Promo Code (Optional)
           </label>
           <input

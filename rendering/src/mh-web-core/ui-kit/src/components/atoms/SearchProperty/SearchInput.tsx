@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
-import { SearchIcon } from "../../../assets/icons/generated";
 import { formatDateRange, formatGuests } from "./utils";
+import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
+import { Typography } from "../Typography/typography";
 
 interface SearchInputProps {
   isEdit?: boolean;
@@ -57,7 +58,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
     return (
       <button
         onClick={onClick}
-        className="w-full text-left focus:outline-none focus:ring-2 focus:ring-amber-500/50 rounded-lg overflow-hidden transition-all duration-300"
+        className="w-full text-left overflow-hidden transition-all duration-300"
       >
         <div className="backdrop-blur-[4px] bg-[#1a253c] text-white flex justify-between items-center px-6 md:px-12 py-3 md:py-4 relative w-full h-[64px] border border-[#2b3957]">
           {/* Summary Section */}
@@ -103,9 +104,12 @@ export const SearchInput: React.FC<SearchInputProps> = ({
   return (
     <button
       onClick={onClick}
-      className="w-full text-left bg-white border border-neutral-300 hover:border-neutral-400 transition-colors rounded-lg flex items-center px-4 py-3.5 relative shadow-sm focus:outline-none focus:ring-2 focus:ring-amber-500/30"
+      className="w-full text-left bg-white border border-neutral-300 hover:border-neutral-400 transition-colors rounded-md flex items-center px-4 py-3 relative shadow-sm focus:outline-none focus:ring-2 focus:ring-amber-500/30"
     >
-      <SearchIcon className="w-5 h-5 text-neutral-500 mr-3 shrink-0" />
+      <DynamicIcon
+        className="w-4 h-4 text-neutral-500 mr-3 shrink-0"
+        name="search"
+      />
       <div className="flex-1 min-w-0 overflow-hidden h-6 flex items-center">
         {destination ? (
           <span className="text-neutral-800 text-base font-medium truncate uppercase tracking-wider">
@@ -113,11 +117,15 @@ export const SearchInput: React.FC<SearchInputProps> = ({
           </span>
         ) : (
           <span
-            className={`text-neutral-400 text-sm font-semibold uppercase tracking-[1.6px] select-none truncate transition-all duration-300 transform ${
-              fadeState === "in" ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-1"
+            className={`select-none truncate transition-all duration-300 transform ${
+              fadeState === "in"
+                ? "opacity-100 translate-y-0"
+                : "opacity-0 -translate-y-1"
             }`}
           >
-            {PLACEHOLDERS[placeholderIndex]}
+            <Typography variant="sh4" color="muted">
+              {PLACEHOLDERS[placeholderIndex]}
+            </Typography>
           </span>
         )}
       </div>

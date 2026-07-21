@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import dayjs from "dayjs";
 import { getDaysInMonth } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
+import { Typography } from "../Typography/typography";
 
 interface CalendarProps {
   checkIn: string;
@@ -101,7 +102,7 @@ export const Calendar: React.FC<CalendarProps> = ({
                 className={`relative shrink-0 pb-2 transition-all duration-300 ${
                   isCurrent
                     ? "scale-105 text-[30px] font-semibold text-ink"
-                    : "text-base text-neutral-400 opacity-60 hover:opacity-90"
+                    : "text-base text-gray-neutral-400 opacity-60 hover:opacity-90"
                 }`}
               >
                 {m.format("MMM")}
@@ -120,20 +121,24 @@ export const Calendar: React.FC<CalendarProps> = ({
       {/* Weekday Row Header */}
       <div className="grid grid-cols-7 gap-y-1 text-center">
         {["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"].map((day) => (
-          <span
-            key={day}
-            className="text-xs font-semibold text-neutral-400 py-1"
-          >
-            {day}
+          <span key={day} className="py-1">
+            <Typography variant="body-s" color="muted">
+              {day}
+            </Typography>
           </span>
         ))}
       </div>
 
       {/* Days Grid - Single Month View */}
-      <div className="grid grid-cols-7 text-center">
+      <div
+        className="grid grid-cols-7 text-center"
+        style={{
+          gridTemplateRows: "repeat(6, 56px)",
+        }}
+      >
         {days.map((dateStr, idx) => {
           if (!dateStr) {
-            return <div key={`empty-${idx}`} className="h-[52px]" />;
+            return <div key={`empty-${idx}`} className="h-full" />;
           }
 
           const past = isPast(dateStr);
@@ -143,22 +148,22 @@ export const Calendar: React.FC<CalendarProps> = ({
           const isEnd = dateStr === checkOut;
           const fare = getMockFare(dateStr);
 
-          // Grid block cell container styling
           let cellClass =
-            "h-[52px] flex flex-col justify-center relative cursor-pointer select-none transition-all ";
+            "flex h-full flex-col justify-center relative cursor-pointer select-none transition-all py-[8px] px-[4px]";
 
           if (selected) {
-            cellClass += "bg-[#13213c] text-white font-bold ";
-            if (isStart) cellClass += "rounded-l-lg ";
-            if (isEnd) cellClass += "rounded-r-lg ";
+            cellClass += " bg-[#13213c] text-white font-bold";
+            if (isStart) cellClass += " rounded-tl-md";
+            if (isEnd) cellClass += " rounded-br-md";
           } else if (range) {
-            cellClass += "bg-[#e5f0ff] text-[#13213c] ";
+            cellClass += " bg-[#e5f0ff] text-[#13213c]";
           } else {
-            cellClass += "text-neutral-800 hover:bg-neutral-50 ";
+            cellClass += " text-[#13213c] hover:bg-neutral-50";
           }
 
           if (past) {
-            cellClass += "opacity-30 cursor-not-allowed pointer-events-none ";
+            cellClass +=
+              " opacity-30 cursor-not-allowed pointer-events-none text-sm font-medium";
           }
 
           return (
@@ -169,23 +174,19 @@ export const Calendar: React.FC<CalendarProps> = ({
               onMouseEnter={() => !past && setHoverDate(dateStr)}
               onMouseLeave={() => setHoverDate(null)}
             >
-              {/* Day Number */}
-              <span className="text-sm font-bold tracking-wide">
-                {dayjs(dateStr).date()}
-              </span>
+              <span className="font-semibold">{dayjs(dateStr).date()}</span>
 
-              {/* Price Tag with Optional Lower Fare Highlight */}
               {!past && (
                 <span
-                  className={`text-[9px] font-bold tracking-wider mt-0.5 px-1 py-0.5 rounded uppercase self-center ${
+                  className={`text-xs px-[4px] uppercase self-center ${
                     selected
-                      ? "text-white/80"
+                      ? "text-white"
                       : fare.isLowest
-                        ? "bg-[#e8dcbc] text-[#7a7a7a] font-extrabold"
-                        : "text-neutral-400"
+                        ? "bg-gold-secondary-300 text-[#5C5C5C]"
+                        : "text-gray-neutral-600"
                   }`}
                 >
-                  {fare.price}
+                  <Typography variant="caption">{fare.price}</Typography>
                 </span>
               )}
             </div>

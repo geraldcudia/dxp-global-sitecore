@@ -8,18 +8,17 @@ import {
 } from '@sitecore-content-sdk/nextjs/codegen';
 // end of built-in imports
 
-import { useEffect, useRef, Suspense, useState, useCallback, useMemo } from 'react';
+import { useEffect, useRef, useState, useCallback, useMemo, Suspense } from 'react';
 import React from 'react';
 import { CloudSDK } from '@sitecore-cloudsdk/core/browser';
 import { pageView } from '@sitecore-cloudsdk/events/browser';
-import { useSitecore, RichText, Text, Link, Image, NextImage, AppPlaceholder, CdpHelper, Placeholder } from '@sitecore-content-sdk/nextjs';
-import { useSearchParams, useRouter, usePathname, useParams } from 'next/navigation';
-import { Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
+import { RichText, Text, useSitecore, Link, Image, NextImage, AppPlaceholder, CdpHelper, Placeholder } from '@sitecore-content-sdk/nextjs';
 import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
 import { usePropertyListing } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
 import { PropertyListingRouteSync } from 'src/app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync';
 import { NoDataFallback } from 'src/utils/NoDataFallback';
+import { useRouter, usePathname, useSearchParams, useParams } from 'next/navigation';
 import { PropertyDetailsStateProvider } from 'src/app/[site]/[locale]/property-details/_state/PropertyDetailsStateProvider';
 import { PropertyDetailsRouteSync } from 'src/app/[site]/[locale]/property-details/_components/PropertyDetailsRouteSync';
 import { usePropertyDetails, usePropertySearchParams } from 'src/app/[site]/[locale]/property-details/_state/usePropertyDetailsState';
@@ -29,6 +28,7 @@ import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
 import { cn } from 'lib/utils';
 import { IconName } from 'src/enumerations/Icon.enum';
+import { Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel, SearchProperty } from '@mhadm/ui-kit';
 import componentMap from '.sitecore/component-map';
 import { useLocale } from 'next-intl';
 import client from 'src/lib/sitecore-client';
@@ -43,10 +43,10 @@ const importMap = [
     exports: [
       { name: 'useEffect', value: useEffect },
       { name: 'useRef', value: useRef },
-      { name: 'Suspense', value: Suspense },
       { name: 'useState', value: useState },
       { name: 'useCallback', value: useCallback },
       { name: 'useMemo', value: useMemo },
+      { name: 'Suspense', value: Suspense },
       { name: 'default', value: React },
     ]
   },
@@ -65,33 +65,15 @@ const importMap = [
   {
     module: '@sitecore-content-sdk/nextjs',
     exports: [
-      { name: 'useSitecore', value: useSitecore },
       { name: 'RichText', value: RichText },
       { name: 'Text', value: Text },
+      { name: 'useSitecore', value: useSitecore },
       { name: 'Link', value: Link },
       { name: 'Image', value: Image },
       { name: 'NextImage', value: NextImage },
       { name: 'AppPlaceholder', value: AppPlaceholder },
       { name: 'CdpHelper', value: CdpHelper },
       { name: 'Placeholder', value: Placeholder },
-    ]
-  },
-  {
-    module: 'next/navigation',
-    exports: [
-      { name: 'useSearchParams', value: useSearchParams },
-      { name: 'useRouter', value: useRouter },
-      { name: 'usePathname', value: usePathname },
-      { name: 'useParams', value: useParams },
-    ]
-  },
-  {
-    module: '@mhadm/ui-kit',
-    exports: [
-      { name: 'Hero', value: Hero },
-      { name: 'Typography', value: Typography },
-      { name: 'Button', value: Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4 },
-      { name: 'Carousel', value: Carousel },
     ]
   },
   {
@@ -125,6 +107,15 @@ const importMap = [
     module: 'src/utils/NoDataFallback',
     exports: [
       { name: 'NoDataFallback', value: NoDataFallback },
+    ]
+  },
+  {
+    module: 'next/navigation',
+    exports: [
+      { name: 'useRouter', value: useRouter },
+      { name: 'usePathname', value: usePathname },
+      { name: 'useSearchParams', value: useSearchParams },
+      { name: 'useParams', value: useParams },
     ]
   },
   {
@@ -182,6 +173,16 @@ const importMap = [
     module: 'src/enumerations/Icon.enum',
     exports: [
       { name: 'IconName', value: IconName },
+    ]
+  },
+  {
+    module: '@mhadm/ui-kit',
+    exports: [
+      { name: 'Hero', value: Hero },
+      { name: 'Typography', value: Typography },
+      { name: 'Button', value: Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4 },
+      { name: 'Carousel', value: Carousel },
+      { name: 'SearchProperty', value: SearchProperty },
     ]
   },
   {
