@@ -100,7 +100,7 @@ const buttonVariants = cva(
       danger: false,
       block: false,
     },
-  }
+  },
 );
 
 const spinnerSizes: Record<ButtonSize, number> = {
@@ -147,16 +147,15 @@ function Button({
   const isDanger = danger && !isDisabled;
   const isLoading = loading;
   const isInteractionDisabled = isDisabled || isLoading;
-  const loadingClass =
-    isLoading
-      ? type === "primary"
-        ? "border-0 bg-brand-1000 text-white"
-        : type === "default"
-          ? "border-brand-1000 bg-[#fafafa] text-brand-1000"
-          : type === "ghost"
-            ? "border-transparent bg-[#fafafa] text-brand-1000"
-            : "border-transparent bg-transparent text-brand-1000"
-      : null;
+  const loadingClass = isLoading
+    ? type === "primary"
+      ? "border-0 bg-brand-1000 text-white"
+      : type === "default"
+        ? "border-brand-1000 bg-[#fafafa] text-brand-1000"
+        : type === "ghost"
+          ? "border-transparent bg-[#fafafa] text-brand-1000"
+          : "border-transparent bg-transparent text-brand-1000"
+    : null;
 
   const finalPrefix = leadingIcon ?? prefix;
   const finalSuffix = trailingIcon ?? suffix;
@@ -174,7 +173,7 @@ function Button({
         isInteractionDisabled && "pointer-events-none",
         isLoading && "cursor-wait",
         loadingClass,
-        className
+        className,
       )}
       disabled={isDisabled}
       style={{

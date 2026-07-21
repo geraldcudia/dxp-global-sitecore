@@ -29,6 +29,7 @@ import DeskIcon from "./generated/DeskIcon";
 import DeskWorkIcon from "./generated/DeskWorkIcon";
 import DigitalKeyIcon from "./generated/DigitalKeyIcon";
 import EarnDsIcon from "./generated/EarnDsIcon";
+import EditIcon from "./generated/EditIcon";
 import EvChargerIcon from "./generated/EvChargerIcon";
 import FamilyIcon from "./generated/FamilyIcon";
 import FilterIcon from "./generated/FilterIcon";
@@ -125,6 +126,7 @@ export type GeneratedIconName =
   "desk-work" |
   "digital-key" |
   "earn-ds" |
+  "edit" |
   "ev-charger" |
   "family" |
   "filter" |
@@ -225,6 +227,7 @@ export const generatedIconRegistry = {
   "desk-work": DeskWorkIcon,
   "digital-key": DigitalKeyIcon,
   "earn-ds": EarnDsIcon,
+  "edit": EditIcon,
   "ev-charger": EvChargerIcon,
   "family": FamilyIcon,
   "filter": FilterIcon,
@@ -478,6 +481,13 @@ export const generatedIconMetadata = [
     componentName: "EarnDsIcon",
     sourceName: "earn-ds",
     sourcePath: "raw/generals/earn-ds.svg",
+  },
+  {
+    name: "edit",
+    category: "generals",
+    componentName: "EditIcon",
+    sourceName: "edit",
+    sourcePath: "raw/generals/edit.svg",
   },
   {
     name: "ev-charger",

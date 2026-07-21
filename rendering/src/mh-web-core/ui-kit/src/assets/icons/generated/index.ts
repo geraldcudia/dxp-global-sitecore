@@ -27,6 +27,7 @@ export { default as DeskIcon } from "./DeskIcon";
 export { default as DeskWorkIcon } from "./DeskWorkIcon";
 export { default as DigitalKeyIcon } from "./DigitalKeyIcon";
 export { default as EarnDsIcon } from "./EarnDsIcon";
+export { default as EditIcon } from "./EditIcon";
 export { default as EvChargerIcon } from "./EvChargerIcon";
 export { default as FamilyIcon } from "./FamilyIcon";
 export { default as FilterIcon } from "./FilterIcon";
