@@ -68,6 +68,7 @@ import * as Bookingtypes from 'src/components/booking/Booking.types';
 import * as Booking from 'src/components/booking/Booking';
 import * as BenefitsHighlightstypes from 'src/components/benefits-highlights/BenefitsHighlights.types';
 import * as BenefitsHighlights from 'src/components/benefits-highlights/BenefitsHighlights';
+import * as SearchProperty from 'src/components/SearchProperty/SearchProperty';
 import * as ConfirmationCardtypes from 'src/components/ConfirmationCard/ConfirmationCard.types';
 import * as ConfirmationCard from 'src/components/ConfirmationCard/ConfirmationCard';
 
@@ -132,6 +133,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Button', { ...Button, componentType: 'client' }],
   ['Booking', { ...Bookingtypes, ...Booking, componentType: 'client' }],
   ['BenefitsHighlights', { ...BenefitsHighlightstypes, ...BenefitsHighlights, componentType: 'client' }],
+  ['SearchProperty', { ...SearchProperty, componentType: 'client' }],
   ['ConfirmationCard', { ...ConfirmationCardtypes, ...ConfirmationCard, componentType: 'client' }],
 ]);
 

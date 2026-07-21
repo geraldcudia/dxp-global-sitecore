@@ -25,3 +25,5 @@ export type {
 } from "./RoomDetail";
 export * from "./BookingConfirmationBanner";
 export * from "./BookingConfirmationSummary";
+export * from "./SearchProperty/SearchProperty";
+
