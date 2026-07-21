@@ -46,6 +46,26 @@ export interface CarouselFields {
   Eyebrow?: {
     jsonValue: Field<string>;
   };
+  /** Toggle — placeholder flag for future BFF dynamic data integration */
+  IsDynamic?: {
+    jsonValue: Field<string>;
+  };
+  /** Accessible label for the carousel region */
+  AriaLabel?: {
+    jsonValue: Field<string>;
+  };
+  /** Empty state message */
+  EmptyStateText?: {
+    jsonValue: Field<string>;
+  };
+  /** Previous button label */
+  PreviousLabel?: {
+    jsonValue: Field<string>;
+  };
+  /** Next button label */
+  NextLabel?: {
+    jsonValue: Field<string>;
+  };
   Items?: {
     results: CarouselItemField[];
   };
@@ -56,15 +76,18 @@ export interface CarouselFields {
  */
 export interface CarouselParams {
   [key: string]: string | undefined;
-  isDynamic?: string; // String parameter that we parse as boolean
-  Variant?: "autoplay-overlay" | "variable-width" | "badge-price-overlay" | "things-to-do";
-  AutoplayInterval?: string; // String parameter that we parse as integer
+  Variant?:
+    | "discovery-carousel"
+    | "destination-showcase"
+    | "offers-showcase"
+    | "activity-guide-carousel";
+  AutoplayInterval?: string;
   CSSStyles?: string;
   Background?: string;
   TitleColor?: string;
-  ComponentID?: string; // Will be use to fetch information from an external API.
-  PropertyID?: string; // Will be use to fetch information from an external API.
-  ExperienceID?: string; // Will be use to fetch information from an external API.
+  ComponentID?: string;
+  PropertyID?: string;
+  ExperienceID?: string;
 }
 
 /**

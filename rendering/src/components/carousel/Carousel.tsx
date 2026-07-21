@@ -63,7 +63,7 @@ const FALLBACKS = {
   title: "Beach Escapes",
   autoplayInterval: 4000,
   visibleCards: 3,
-  "autoplay-overlay": [
+  "discovery-carousel": [
     {
       id: "fallback-ao-1",
       title: "Beach Escapes",
@@ -105,7 +105,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  "badge-price-overlay": [
+  "offers-showcase": [
     {
       id: "fallback-bp-1",
       title: "Anantara Kihavah",
@@ -149,7 +149,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  "variable-width": [
+  "destination-showcase": [
     {
       id: "fallback-vw-1",
       title: "Anantara Koh Yao Yai Resort & Villas",
@@ -179,7 +179,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  "things-to-do": [
+  "activity-guide-carousel": [
     {
       id: "fallback-td-1",
       title: "Phang Nga Bay",
@@ -242,12 +242,12 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
   // Extract Rendering Parameters with defensive defaults
   const rawVariant = params?.Variant;
   const variant: CarouselVariant =
-    rawVariant === "autoplay-overlay" ||
-    rawVariant === "variable-width" ||
-    rawVariant === "badge-price-overlay" ||
-    rawVariant === "things-to-do"
+    rawVariant === "discovery-carousel" ||
+    rawVariant === "destination-showcase" ||
+    rawVariant === "offers-showcase" ||
+    rawVariant === "activity-guide-carousel"
       ? rawVariant
-      : "autoplay-overlay";
+      : "discovery-carousel";
 
   const cssStyles = params?.CSSStyles || "";
   const intervalParam = params?.AutoplayInterval;
@@ -260,6 +260,15 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
     : FALLBACKS.visibleCards;
   const background = params?.Background || "";
   const titleColor = params?.TitleColor || "";
+
+  // Parse isDynamic flag from Sitecore checkbox/toggle field (placeholder for future BFF integration)
+  const isDynamic = datasourceFields?.IsDynamic?.jsonValue?.value === "1";
+
+  // Resolve Sitecore label fields with fallbacks
+  const ariaLabel = datasourceFields?.AriaLabel?.jsonValue?.value;
+  const emptyStateText = datasourceFields?.EmptyStateText?.jsonValue?.value;
+  const previousLabel = datasourceFields?.PreviousLabel?.jsonValue?.value;
+  const nextLabel = datasourceFields?.NextLabel?.jsonValue?.value;
 
   // Resolve Title and Eyebrow with fallbacks
   const title = datasourceFields?.Title?.jsonValue?.value || FALLBACKS.title;
@@ -512,6 +521,11 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
             visibleCards={visibleCards}
             background={background}
             titleColor={titleColor}
+            ariaLabel={ariaLabel}
+            emptyStateText={emptyStateText}
+            previousLabel={previousLabel}
+            nextLabel={nextLabel}
+            isDynamic={isDynamic}
           />
         </div>
       </div>
@@ -530,6 +544,11 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
         visibleCards={visibleCards}
         background={background}
         titleColor={titleColor}
+        ariaLabel={ariaLabel}
+        emptyStateText={emptyStateText}
+        previousLabel={previousLabel}
+        nextLabel={nextLabel}
+        isDynamic={isDynamic}
       />
     </div>
   );

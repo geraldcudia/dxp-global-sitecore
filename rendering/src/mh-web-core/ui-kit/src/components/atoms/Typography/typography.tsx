@@ -13,6 +13,8 @@ const typographyVariants = cva(
         h1: "font-display text-display-2xl leading-display-2xl font-bold tracking-normal",
         h2: "font-display text-display-xl leading-display-xl font-bold tracking-normal",
         h3: "font-display text-display-lg leading-display-lg font-bold tracking-normal",
+        "h3-responsive":
+          "font-display text-[clamp(54px,7vw,72px)] leading-[clamp(48px,6vw,64px)] font-bold tracking-normal",
         h4: "font-display text-display-md leading-display-md font-bold tracking-normal",
         h5: "font-display text-display-sm leading-display-sm font-bold tracking-normal",
 
