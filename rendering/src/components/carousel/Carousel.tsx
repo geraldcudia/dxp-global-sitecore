@@ -171,10 +171,20 @@ const FALLBACKS = {
 };
 
 export const Default = (props: CarouselSitecoreProps): JSX.Element => {
-  const [isEditorExpanded, setIsEditorExpanded] = React.useState(false);
-  const { page } = useSitecore();
+  const { page: sitecorePage } = useSitecore();
 
-  // Defensive check against missing props object
+  const fields = props?.fields;
+  const params = props?.params;
+  const propsPage = props?.page;
+
+  const datasourceFields = fields?.data?.datasource || {};
+  const page = sitecorePage || propsPage;
+  const isEditing = page?.mode?.isEditing || params?.isPageEditing === "1" || params?.isPageEditing === "true";
+
+  // Default the editor accordion to expanded (true) when in edit mode so Sitecore JSS/EE can render inline-editing frames cleanly
+  const [isEditorExpanded, setIsEditorExpanded] = React.useState(!!isEditing);
+
+  // Defensive check against missing props object (evaluated safely after hook declarations)
   if (!props) {
     return (
       <div className="p-4 bg-gray-100 text-red-500 text-xs font-sans">
@@ -182,10 +192,6 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
       </div>
     );
   }
-
-  const { fields, params } = props;
-  const datasourceFields = fields?.data?.datasource || {};
-  const isEditing = page?.mode?.isEditing;
 
   // Extract Rendering Parameters with defensive defaults
   const rawVariant = params?.Variant;
