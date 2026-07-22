@@ -7,11 +7,13 @@
 
 ### Core Objectives
 
-- **Sitecore Template Expansion:** Add a new `GlobalNavigationLink` field on the Header template in Sitecore.
+- **Sitecore Template Expansion:** Add a new `GlobalNavigationLink` field on the Header template in Sitecore (General Link type, sorted at `600`).
 - **GraphQL Integration:** Extend the rendering GraphQL query for the Header component to fetch the newly created `GlobalNavigationLink` field metadata.
-- **Frontend Typings:** Update `HeaderFields` TypeScript typings to support the new link structure.
+- **Frontend Typings:** Update `HeaderFields` TypeScript typings in `Header.types.ts` to support the new link structure.
 - **Fallback Configurations:** Correctly resolve the `globalNavText` field on the frontend, using a local fallback value of `"Global"` if unpopulated.
 - **Infrastructure Enhancement:** Introduce an automated AI deployment pipeline script (`run-ai-pipeline.mjs`) to streamline multi-step developer operations (staging, documentation, PR compilation, commit, push, and publication).
+- **PR Publication Hardening:** Refactor `publish-bitbucket-pr.mjs` to dynamically extract the PR title from the latest Git commit message and clean up Markdown comment blocks from the description payload before sending requests to the Bitbucket API.
+- **Prompt Engineering Robustness:** Harden the `"ai:pr-summary"` pipeline shortcut script in `package.json` to ensure AI-generated PR descriptions strictly retain Markdown checkboxes (`- [ ]` and `- [x]`) rather than converting them into plain bulleted lists.
 
 ---
 
@@ -34,6 +36,12 @@
     FALLBACKS.globalNavText;
   ```
 
+### Automation & Deployment Orchestration
+
+- **Commit Message Resolved Title:** Rather than manually keying or parsing titles out of dynamic AI summaries, `publish-bitbucket-pr.mjs` calls `git log -1 --pretty=%s` to match the exact commit subject. This provides clean, consistent PR titles directly synchronized with repository history.
+- **PR Description Payload Cleansing:** Sibling tools and templates often include helpful XML/HTML-style guidelines such as `<!-- comments -->`. The publication pipeline automatically runs a global regular expression substitution (`/<!--[\s\S]*?-->/g`) to strip out development-only guides, maintaining clean Markdown rendering in Bitbucket's UI.
+- **Formatting Constraints:** Hardened the prompt guidelines inside the `ai:pr-summary` script execution. The modified prompt instructs the AI generator to retain exact checklist formats (e.g. `- [ ]`), protecting QA-checklist and compliance reporting.
+
 ### Authentication & Preview Behaviour
 
 - **Preview Support:** Supports seamless Sitecore Experience Editor & Preview. Uses fallback values (defined under `FALLBACKS`) to ensure fields are visually represented, layout remains robust, and components remain editable even when fields are not populated by content authors.
@@ -46,16 +54,17 @@
 ### 📂 Modified Workspace Files
 
 - **Sitecore Backend Helix Serialization**
-  - `src/feature/MH.Global.Components/items/templatesGlobal/Global/Header/Data/GlobalNavigationLink.yml`: Serialized definition of the newly created `GlobalNavigationLink` template field, set as type `General Link` with order `600`.
+  - `src/feature/MH.Global.Components/items/templatesGlobal/Global/Header/Data/GlobalNavigationLink.yml`: Serialized definition of the newly created `GlobalNavigationLink` template field, set as type `General Link` with sort order `600`.
   - `src/feature/MH.Global.Components/items/renderingsGlobal/Global/Header.yml`: Updated the GraphQL query for the JSS Header rendering item to query `GlobalNavigationLink` from Sitecore.
 
 - **Next.js Rendering Host**
   - `rendering/src/components/header/Header.types.ts`: Updated the component's TypeScript prop contract `HeaderFields` to expect `globalNavLink`.
   - `rendering/src/components/header/Header.tsx`: Extracted and parsed `globalNavLink` into `globalNavText` with safe fallback properties.
 
-- **Developer Productivity & Environment**
-  - `rendering/package.json`: Registered the `"ai:pipeline"` command shortcut.
-  - `rendering/scripts/run-ai-pipeline.mjs`: Added a new automated JavaScript file to sequentially run and compile ticket docs, PR summaries, stage files, commit, push, and auto-submit to Bitbucket.
+- **Developer Productivity, Environment & Automation**
+  - `rendering/package.json`: Registered the `"ai:pipeline"` command shortcut and hardened `"ai:pr-summary"` instructions to preserve Markdown checkboxes.
+  - `rendering/scripts/run-ai-pipeline.mjs`: Added a new automated script to sequentially run and compile ticket docs, PR summaries, stage files, commit, push, and auto-submit to Bitbucket.
+  - `rendering/scripts/publish-bitbucket-pr.mjs`: Updated pull request publisher to extract titles from the latest Git commit and sanitise development-only comments from markdown descriptions.
   - `.gitignore`: Updated ephemeral Sitecore serialization indices pattern to recursively target `**/.scindex` across directories.
 
 ---
@@ -70,11 +79,6 @@
 
 ### 📝 Validation Results / Evidence
 
-- **Type Check Compilation Succeeded:**
-  ```bash
-  > mh-global-website-sitecore@1.0.0 type-check
-  > tsc --noEmit --incremental false
-  ```
 - **Lint Check Results:**
   ```bash
   > eslint "src/**/*.{ts,tsx}"
