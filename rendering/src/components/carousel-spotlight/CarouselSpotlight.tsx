@@ -1,11 +1,6 @@
 "use client";
 
 import {
-  ComponentParams,
-  ComponentRendering,
-  Field,
-  ImageField,
-  LinkField,
   Text,
   RichText,
   Image,
@@ -19,36 +14,10 @@ import {
   CarouselSpotlightLayout,
 } from "@mhadm/core";
 import { NoDataFallback } from "../../utils/NoDataFallback";
-
-interface CarouselSpotlightItems {
-  title?: { jsonValue?: Field<string> };
-  subTitle?: { jsonValue?: Field<string> };
-  description?: { jsonValue?: Field<string> };
-  CTALink?: { jsonValue?: LinkField };
-  image?: { jsonValue?: ImageField };
-}
-
-interface CarouselSpotlightDatasource {
-  title?: { jsonValue?: Field<string> };
-  subTitle?: { jsonValue?: Field<string> };
-  CTALink?: { jsonValue?: LinkField };
-  propertyID?: { jsonValue?: Field<string> };
-  children?: { results?: CarouselSpotlightItems[] };
-  backgroundImage?: { jsonValue?: ImageField };
-}
-
-type CarouselSpotlightProps = {
-  rendering?: ComponentRendering;
-  params?: ComponentParams;
-  fields?: {
-    data?: {
-      datasource?: CarouselSpotlightDatasource;
-    };
-  };
-};
+import type { CarouselSpotlightSitecoreProps } from "./CarouselSpotlight.types";
 
 const CarouselSpotlightBase = (
-  props: CarouselSpotlightProps & { layout: CarouselSpotlightLayout },
+  props: CarouselSpotlightSitecoreProps & { layout: CarouselSpotlightLayout },
 ): JSX.Element => {
   const [isEditorExpanded, setIsEditorExpanded] = React.useState(false);
   const { page } = useSitecore();
@@ -86,6 +55,24 @@ const CarouselSpotlightBase = (
   const leftRatio = props.params?.leftRatio
     ? parseInt(props.params.leftRatio, 10)
     : 50;
+
+  // Parse isDynamic flag from Sitecore checkbox/toggle field (placeholder for future BFF integration)
+  const isDynamic = datasource?.IsDynamic?.jsonValue?.value === "1";
+
+  // Resolve Sitecore label fields with fallbacks
+  const primaryAriaLabel = datasource.SplitAriaLabel?.jsonValue?.value || "Property showcase";
+  const secondaryAriaLabel = datasource.SpotlightAriaLabel?.jsonValue?.value;
+  const emptyStateText = datasource.EmptyStateText?.jsonValue?.value || "No items to display.";
+  const previousLabel = datasource.PreviousLabel?.jsonValue?.value || "Previous item";
+  const nextLabel = datasource.NextLabel?.jsonValue?.value || "Next item";
+  const defaultCtaLabel = datasource.DefaultCtaLabel?.jsonValue?.value || "discover more";
+  const exploreMoreLabel = datasource.ExploreMoreLabel?.jsonValue?.value || "Explore more";
+  const viewAllOffersLabel = datasource.ViewAllOffersLabel?.jsonValue?.value;
+  const viewAllOffersHref =
+    datasource.ViewAllOffersLink?.jsonValue?.value?.href;
+
+  // Parse showCounter flag (default true)
+  const showCounter = props.params?.showCounter !== "false";
 
   if (isEditing) {
     return (
@@ -283,6 +270,17 @@ const CarouselSpotlightBase = (
             datasource.backgroundImage?.jsonValue?.value?.src || ""
           }
           leftRatio={leftRatio}
+          primaryAriaLabel={primaryAriaLabel}
+          secondaryAriaLabel={secondaryAriaLabel}
+          emptyStateText={emptyStateText}
+          previousLabel={previousLabel}
+          nextLabel={nextLabel}
+          defaultCtaLabel={defaultCtaLabel}
+          exploreMoreLabel={exploreMoreLabel}
+          showCounter={showCounter}
+          viewAllOffersLabel={viewAllOffersLabel}
+          viewAllOffersHref={viewAllOffersHref}
+          isDynamic={isDynamic}
         />
       </div>
     );
@@ -297,14 +295,27 @@ const CarouselSpotlightBase = (
       items={carouselItems}
       backgroundImage={datasource.backgroundImage?.jsonValue?.value?.src || ""}
       leftRatio={leftRatio}
+      primaryAriaLabel={primaryAriaLabel}
+      secondaryAriaLabel={secondaryAriaLabel}
+      emptyStateText={emptyStateText}
+      previousLabel={previousLabel}
+      nextLabel={nextLabel}
+      defaultCtaLabel={defaultCtaLabel}
+      exploreMoreLabel={exploreMoreLabel}
+      showCounter={showCounter}
+      viewAllOffersLabel={viewAllOffersLabel}
+      viewAllOffersHref={viewAllOffersHref}
+      isDynamic={isDynamic}
     />
   );
 };
 
-export const Default = (props: CarouselSpotlightProps): JSX.Element => {
-  return <CarouselSpotlightBase {...props} layout="split" />;
+export const Default = (props: CarouselSpotlightSitecoreProps): JSX.Element => {
+  return <CarouselSpotlightBase {...props} layout="primary" />;
 };
 
-export const Spotlight = (props: CarouselSpotlightProps): JSX.Element => {
-  return <CarouselSpotlightBase {...props} layout="spotlight" />;
+export const Spotlight = (
+  props: CarouselSpotlightSitecoreProps,
+): JSX.Element => {
+  return <CarouselSpotlightBase {...props} layout="secondary" />;
 };
