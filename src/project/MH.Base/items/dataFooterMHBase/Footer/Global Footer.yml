@@ -95,12 +95,17 @@ Languages:
       Hint: PrivacyPolicy
       Value: |
         <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "1de69b32-1cbe-44db-b723-e33627a013a8"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="f7ad89b0-1e96-4104-b9c3-bd9cd425b831" />
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260624T055420Z
     - ID: "27b638d0-b5cf-4ff9-ad79-c15d640ce82b"
       Hint: LegalNotice
-      Value: LEGAL NOTICE
+      Value: |
+        <link linktype="external" url="www.legalnotice.com" target="" text="LEGAL NOTICE" title="" class=""/>
     - ID: "3c422df0-5858-49b5-8777-5549b45e3bb3"
       Hint: CookiePolicy
       Value: |
@@ -109,9 +114,13 @@ Languages:
       Hint: TermsAndCondition
       Value: |
         <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "873e16df-cf3c-4e98-aadd-1cef6c2b2ca3"
+      Hint: BottomBrandLogo
+      Value: |
+        <image mediaid="3cc1c42c-c55e-49e2-83df-dffb55910928" />
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "8b4385c6-79d0-491c-90fd-b3d3af75ba15"
+      Value: "bcf1cd24-ed9b-4527-b699-940a52f10e83"
     - ID: "8d756383-f32d-45a3-9a9b-493d319d3e1b"
       Hint: ExploreLinks
       Value: |
@@ -151,7 +160,7 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260708T045237Z
+      Value: 20260710T043727Z
     - ID: "e9202c0c-9451-482d-b85c-4af66bcab9c5"
       Hint: AppDownloadTitle
       Value: DOWNLOAD OUR APP

@@ -1,6 +1,6 @@
 # Git Branch and Commit Validation
 
-This document outlines the automated validation rules enforced by our CI/CD pipelines (GitHub Actions and Bitbucket Pipelines) to maintain a clean and consistent repository history.
+This document outlines the automated validation rules enforced by our CI/CD pipelines (Bitbucket Pipelines) to maintain a clean and consistent repository history.
 
 ## 1. Branch Naming Convention
 
@@ -55,7 +55,7 @@ We follow the [Conventional Commits](https://www.conventionalcommits.org/) speci
 Direct pushes to protected branches are strictly prohibited to ensure code quality and stability.
 - **Protected Branches:** `main`, `develop`, `staging`
 - **Enforcement:**
-    - **Server-side:** Branch protection rules are configured on GitHub/Bitbucket to reject direct pushes and require Pull Requests.
+    - **Server-side:** Branch protection rules are configured on Bitbucket to reject direct pushes and require Pull Requests.
     - **Local:** A Git `pre-push` hook is provided to block accidental pushes before they reach the server.
 
 ### Local Hook Setup
@@ -72,18 +72,12 @@ git config core.hooksPath .githooks
 
 This tells Git to look for hooks in the `.githooks/` folder instead of the default `.git/hooks/` folder, allowing us to share and version-control our hooks.
 
-### GitHub Actions
-- **Validation Target:** Pull Request Title.
-- **Workflow File:** `.github/workflows/pr-workflow.yml`
-- **Behavior:** The pipeline will fail immediately if the PR title or the source branch name does not match the regex.
-
 ### Bitbucket Pipelines
-- **Validation Target:** Latest Commit Message.
+- **Validation Target:** Latest Commit Message and Branch Name.
 - **Workflow File:** `bitbucket-pipelines.yml`
-- **Behavior:** The pipeline will fail the "Validate Commit Messages" step if the HEAD commit message or the branch name is invalid.
+- **Behavior:** The pipeline will fail the validation step if the HEAD commit message or the source branch name is invalid.
 
 ## 4. Troubleshooting Failure
 If your pipeline fails due to validation:
-1. **Branch Name:** You may need to rename your branch locally (`git branch -m <new-name>`), push it, and open a new PR.
+1. **Branch Name:** You may need to rename your branch locally (`git branch -m <new-name>`), push it, and open a new Pull Request.
 2. **Commit Message (Bitbucket):** Use `git commit --amend` to fix your last commit message and force-push.
-3. **PR Title (GitHub):** Simply edit the PR title in the GitHub UI and re-run the checks.

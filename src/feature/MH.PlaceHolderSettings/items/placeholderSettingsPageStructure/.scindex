@@ -1,0 +1,73 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure.yml
+ID: "2a229ea9-8919-4fdf-a4e7-b50c3366a13a"
+Parent: "f682c9e6-1f3b-4787-86ef-9136d8a80f38"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Page Structure
+Signature: e+RSkT8+uVwqyZ+dXDpD/X0NGQmz13lHkzIrzAHR3dc=
+Modified: 639201916949609430
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Column Control\column-2.yml
+ID: "17b9d66a-a253-408d-849c-7dbc702d3990"
+Parent: "2c3ab8c8-7771-47f9-a6eb-c57dcba75c62"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Column Control/column-2"
+Signature: EG1czlxOvs8+pNky8aUetW1/SvcKrusQbWWLoIOrN98=
+Modified: 639201916949663562
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Column Control\column-1.yml
+ID: "64ab29c3-8c5f-4b99-b38d-6b9e713f382b"
+Parent: "2c3ab8c8-7771-47f9-a6eb-c57dcba75c62"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Column Control/column-1"
+Signature: iSu6i4MxvYj6/pTz3d8fKvn4eIjDy/upny2nVIUjbEg=
+Modified: 639201916949663562
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Column Control\column-3.yml
+ID: "6806a415-6c39-4bed-b338-0d1d9a0ccedf"
+Parent: "2c3ab8c8-7771-47f9-a6eb-c57dcba75c62"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Column Control/column-3"
+Signature: /4porZXjuD+vQl0mLlrfQJTyWUPiSkaW3nnmagPy3E0=
+Modified: 639201916949758991
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Column Control.yml
+ID: "2c3ab8c8-7771-47f9-a6eb-c57dcba75c62"
+Parent: "2a229ea9-8919-4fdf-a4e7-b50c3366a13a"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Column Control
+Signature: mYWKm+Ds1/kVIQFzFKOWrPMhoHLM33kwOhWz+qG2fts=
+Modified: 639201916949663562
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Column Control\column-4.yml
+ID: "eb34d56d-1485-48a9-a4a9-c21909524512"
+Parent: "2c3ab8c8-7771-47f9-a6eb-c57dcba75c62"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Column Control/column-4"
+Signature: mpGFOPUxiWTCGZAEylpiMih2bBVgDcwnrJSVFs5VrhE=
+Modified: 639201916949774066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Container.yml
+ID: "c25d55a6-1e8b-46e2-977e-0800c1e316a5"
+Parent: "2a229ea9-8919-4fdf-a4e7-b50c3366a13a"
+Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Container
+Signature: 2LJw/uLmRla/Ud3aKaZm+DG5hBiA4f/eDWmBwKil1Jg=
+Modified: 639201916949774066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.PlaceHolderSettings\items\placeholderSettingsPageStructure\Page Structure\Container\Container.yml
+ID: "68ebc4ee-495a-41b5-85aa-f638973da41b"
+Parent: "c25d55a6-1e8b-46e2-977e-0800c1e316a5"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/MH/Page Structure/Container/Container
+Signature: 4SyTF3pacAHqMD/wd218GYTZ9nWOqcA/uc9poQu9e2I=
+Modified: 639201916949839478

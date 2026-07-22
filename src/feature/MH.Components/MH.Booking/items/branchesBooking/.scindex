@@ -1,0 +1,55 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\branchesBooking\Booking\Default ConfirmationCard Variant.yml
+ID: "9f089376-8980-4405-8c9a-c815895e6d5d"
+Parent: "29673fff-6742-4022-8816-b7bba2e9cdb1"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/Booking/Default ConfirmationCard Variant
+Signature: 1776fpr6IuDjswQ8V2fRF/RjtBX1zXnqOJLom2ydsfw=
+Modified: 639201916927017056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\branchesBooking\Booking\Available Headless Booking Renderings\#name.yml
+ID: "5c63103f-9006-49d5-8a73-7b15e8d82182"
+Parent: "ad50083e-18a4-4228-9dff-060c0b8f4271"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/Booking/Available Headless Booking Renderings/$name
+Signature: 9kYYMxcLpdmh9OUJT1HmVBt79qv2kL4cKkXPKABO63s=
+Modified: 639201916927017056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\branchesBooking\Booking\Available Headless Booking Renderings.yml
+ID: "ad50083e-18a4-4228-9dff-060c0b8f4271"
+Parent: "29673fff-6742-4022-8816-b7bba2e9cdb1"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/Booking/Available Headless Booking Renderings
+Signature: cN9eru+Wrv9Ydyn5e+sa71hs57vY6xFcFlTPYU5OI7c=
+Modified: 639201916926936822
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\branchesBooking\Booking\Default ConfirmationCard Variant\#name.yml
+ID: "1a02fe3a-0385-4ac0-bfd4-c1ddcd1e7506"
+Parent: "9f089376-8980-4405-8c9a-c815895e6d5d"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/MH/Booking/Default ConfirmationCard Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916927017056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\branchesBooking\Booking\Default ConfirmationCard Variant\#name\Default.yml
+ID: "26653ebb-4ffb-4a8c-a6ef-b22bb83131ba"
+Parent: "1a02fe3a-0385-4ac0-bfd4-c1ddcd1e7506"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/Booking/Default ConfirmationCard Variant/$name/Default
+Signature: jwpvNmZj+JJUkZ9gTceb/hjz1CutWU46PTRrtCRmoyA=
+Modified: 639201916927017056
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\branchesBooking\Booking.yml
+ID: "29673fff-6742-4022-8816-b7bba2e9cdb1"
+Parent: "d0337d1a-ec54-4725-b5ad-ce90a29ad887"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/MH/Booking
+Signature: BtHgnpBKMtGbcPliuMcrHoOvXtQntZiqePSah1hzCuI=
+Modified: 639201916926854713

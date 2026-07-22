@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\renderingsAnalytics\DCAAnalytics.yml
+ID: "757e9b7d-e98c-4434-aff3-3fe874110cbf"
+Parent: "a9d733a9-7b9f-49fa-a043-080e8f6b8666"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCAAnalytics
+Signature: EiEczpy0HeaquhRuLxXd7ERlwbv8ykOJSnD9UPGKSXA=
+Modified: 639201916911858534
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\renderingsAnalytics\DCAAnalytics\DCAGoogleAnalytics.yml
+ID: "4289863b-1171-4bb5-94ee-ed35cbc07706"
+Parent: "757e9b7d-e98c-4434-aff3-3fe874110cbf"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCAAnalytics/DCAGoogleAnalytics
+Signature: 0hp5NRzd3KvRWE3euLvzia0G225sCXioxmkJ+rgo+Bs=
+Modified: 639201916911939250

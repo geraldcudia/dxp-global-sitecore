@@ -1,0 +1,145 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\en.yml
+ID: "af584191-45c9-4201-8740-5409f4cf8bdd"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/en
+Signature: 9RNWwZ4FsBTRJhu2IDh4y3Hm0MW0b8aIkGIssPBlCQ8=
+Modified: 639201916952285795
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\nl.yml
+ID: "8a57e8af-36aa-4240-a611-ac6575dec9a2"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/nl
+Signature: DbRkYL0+BWSb1vJaeJfQcgavYqNmlipJf8j9cu12Q/A=
+Modified: 639201916952490425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\ar.yml
+ID: "1e0e2b46-f45e-42fe-8ce6-86dd1bba6f41"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/ar
+Signature: WxykVcMfbHQaHv2RImGb2CNjyycHerHyYisko2zzzQo=
+Modified: 639201916952285795
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\es.yml
+ID: "7f02899f-972b-4359-9482-6f49c039251d"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/es
+Signature: +o7dRCxSSUDh0e9Vjh3am15XwyLDsD7iKW6iI9xCGXM=
+Modified: 639201916952407328
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\pt.yml
+ID: "758ca54e-8bce-4bca-aa0e-40734fa73ec8"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/pt
+Signature: LWmx7GY7SokewTgdd2Y6vi/f+WejRZEuX9gjfXfdKiU=
+Modified: 639201916952490425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages.yml
+ID: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Parent: "13d6d6c6-c50b-4bbd-b331-2b04f1a58f21"
+Template: "239f9cf4-e5a0-44e0-b342-0f32cd4c6d8b"
+Path: /sitecore/system/Languages
+Signature: zILdQ2LKsMnLBag1NQxFwiNvoQPW/KxU312ViHwbypU=
+Modified: 639201916952285795
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\fr.yml
+ID: "459f0de0-9eea-4218-b336-6c49df8a3f62"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/fr
+Signature: LYVHChFc4MJZcOF9CZvHkf6gfQ8GgStfJ/IgTl5fdRI=
+Modified: 639201916952439544
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\ru.yml
+ID: "80420858-99ad-4209-b89d-83649b8f8077"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/ru
+Signature: /DC2xWOuaAR2V1KXkTGkvNibE/9/V9eqFxuFAtjQkPw=
+Modified: 639201916952490425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\he.yml
+ID: "2076d51e-f9c8-4600-b993-b5bfc2419843"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/he
+Signature: sl35lNmiJDRpsU8NkT34U7suhOebNT2vza+g0KIZb9s=
+Modified: 639201916952439544
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\th.yml
+ID: "ca70daa3-a330-4275-9177-2de4b9a58515"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/th
+Signature: 8srpMClXgEDpDFO41naJilZfk/43NiIt0nF560v7tPU=
+Modified: 639201916952570710
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\de.yml
+ID: "8ad066be-78dd-4625-ac1a-175d23f9ca36"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/de
+Signature: J6a+AGLg72B4uvoZhmo1mhuvR0SyHTSmvjhOP89yyJk=
+Modified: 639201916952285795
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\it.yml
+ID: "00021bb9-9e20-40d8-bddf-1b1bfbbd62ae"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/it
+Signature: f66BATgFyTR7gba0dUklm9kws7mEK/kHp1BIiA/sj1w=
+Modified: 639201916952439544
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\vi.yml
+ID: "cf84eb9e-87af-442f-82b0-913543d5863f"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/vi
+Signature: rwhy29MeU9pcuUZTyIVkUjNdSk/qYWdzAPaeKnil2oI=
+Modified: 639201916952570710
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\en-GB.yml
+ID: "c49fab31-f173-4e76-abe2-3b546f3447d2"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: "/sitecore/system/Languages/en-GB"
+Signature: 1zv253S0zUwJGG91+JN4sJQVeJjgoK3vJxUbJQ+GqjU=
+Modified: 639201916952285795
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\ja.yml
+ID: "5dd1ba76-aead-480e-8917-0f9a0d955f5c"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/ja
+Signature: uNFE0anvyr+/c91rzuRbBMWVrW0PKAIDaHzBjWpafJc=
+Modified: 639201916952490425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Common\items\settingsLanguages\Languages\zh.yml
+ID: "ea50150a-e192-4453-8c60-2dc70ad38d03"
+Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
+Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
+Path: /sitecore/system/Languages/zh
+Signature: HOB2Bb4cOESMOTrLyn3nnXw3Lu3Rdi+Qq9Sd6HxCDOo=
+Modified: 639201916952614244

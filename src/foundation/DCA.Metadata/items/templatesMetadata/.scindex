@@ -1,0 +1,109 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata.yml
+ID: "eb55a500-5193-4bca-a90d-90b737166b0c"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata
+Signature: EJF5BS38BCgLM6oYreeXFNnw2mxnKjqwDRXkUg3ZtCQ=
+Modified: 639201916957818860
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata.yml
+ID: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Parent: "e22987df-1ede-4ac5-b0e9-d5871f0f70c3"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata
+Signature: 2eAwbvI9st2C8+8ISZTPZDqX6F0Ii+MaaRIjWzazqFU=
+Modified: 639201916957942826
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\MetaDescription.yml
+ID: "24ddaa8a-c62a-49db-b2be-e31e5c8a9272"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/MetaDescription
+Signature: B0VRMFIvPwfdDDtmQC7Rqy02C84GzABCCri94/AL5/g=
+Modified: 639201916957979729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\MetaKeywords.yml
+ID: "0f6452a1-6910-470b-9f8f-cb39d079e722"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/MetaKeywords
+Signature: JGK/kkY4GraKrHBnY1awbypqNJbcND4ubDFNUlsrZm4=
+Modified: 639201916958060020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\__Standard Values.yml
+ID: "b45560fb-00f0-47ff-a468-df718400dd98"
+Parent: "e22987df-1ede-4ac5-b0e9-d5871f0f70c3"
+Template: "e22987df-1ede-4ac5-b0e9-d5871f0f70c3"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/__Standard Values
+Signature: oJ/kYWdy8Jb5kaGTx9tRpaw3oJOG2FtwE/G9n5kuxaQ=
+Modified: 639201916958141067
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\MetaTitle.yml
+ID: "de364a9e-b83e-4bc8-b296-3027226ab25e"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/MetaTitle
+Signature: j1LeGsiMc/kAdaqAscmEPKwc5B5KM9MD+v4LGHy1YzQ=
+Modified: 639201916958060020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata.yml
+ID: "e22987df-1ede-4ac5-b0e9-d5871f0f70c3"
+Parent: "eb55a500-5193-4bca-a90d-90b737166b0c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata
+Signature: 7Cqkp3R+/4OltUsrModx8Cgqii3UCNiljwzdRY/6+gM=
+Modified: 639201916957899284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\MetaAuthor.yml
+ID: "b0a6cd02-5e5c-482f-9d41-14a727c7f772"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/MetaAuthor
+Signature: qVOkZdR+biofauaGpqAl224uvUcgd6eQmVmUXkwQS2E=
+Modified: 639201916957979729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\RobotsTag.yml
+ID: "7ac3f7b7-296e-403e-ade5-018b1474f7b0"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/RobotsTag
+Signature: KVz6lA4X9J5upTAgazmMWnkFSMbE6bpBeIoSp/UcvuM=
+Modified: 639201916958060020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\PageImage.yml
+ID: "94f35f57-1906-4148-a98a-d99617241055"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/PageImage
+Signature: 5O1zzW7zPTyTHq5CyoslJnuNvbiqJCGAFnLGxbOtqg4=
+Modified: 639201916958060020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\CanonicalUrl.yml
+ID: "25d02296-3fc7-4986-bcb7-ce83b33ee5c2"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/CanonicalUrl
+Signature: pVd705xmKJFz9MMUmBICiAtL9LglHkpBXGVP/ewMyLM=
+Modified: 639201916957979729
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Metadata\items\templatesMetadata\DCAMetadata\DCAPageMetadata\DCAPageMetadata\MetaTitleAppend.yml
+ID: "947340b9-ee13-4479-a41c-a053d10c0924"
+Parent: "9386796e-dbec-49b2-a2d1-62bfb802bf27"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAMetadata/DCAPageMetadata/DCAPageMetadata/MetaTitleAppend
+Signature: 8orBgnVVKtp23O7H5jZ6bum6M+DEuEWjDJygpvo5kdk=
+Modified: 639201916958060020

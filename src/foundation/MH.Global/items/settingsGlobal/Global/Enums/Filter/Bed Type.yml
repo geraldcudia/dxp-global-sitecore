@@ -4,31 +4,12 @@ Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
 Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
 Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Bed Type
 SharedFields:
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Bed Type.yml
-========
-- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
-  Hint: __Icon
-  Value: office/32x32/funnel.png
-- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
-  Hint: __Base template
-  Value: |
-    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
-    {44A022DB-56D3-419A-B43B-E27E4D8E9C41}
-    {724E1569-BE2D-4F94-B916-CEF4EFC128C6}
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyFilter.yml
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: 100
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Bed Type.yml
   Value: "1c3d98c8-f398-4cf9-a513-11a484835734"
-========
-  Value: "98dbaba0-8f61-42ff-9920-78137162d949"
-- ID: "f7d48a55-2158-4f02-9356-756654404f73"
-  Hint: __Standard values
-  Value: "{11A1DD59-D550-4D97-A005-5B3B71F263AE}"
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyFilter.yml
 Languages:
 - Language: en
   Fields:
@@ -54,19 +35,11 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Bed Type.yml
       Value: "72468535-2aa2-4a6a-a730-db760a62aaf7"
-========
-      Value: "7165fc82-e6c7-4b86-aecd-008bd02f3c63"
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyFilter.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Bed Type.yml
       Value: 20260707T061628Z
-========
-      Value: 20260707T080945Z
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyFilter.yml

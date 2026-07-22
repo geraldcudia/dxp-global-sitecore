@@ -5,6 +5,8 @@ export interface PropertyDetailFields {
   ViewRoomDetailsLabel?: Field<string>;
   ShowAllRatesLabel?: Field<string>;
   RatesFromLabel?: Field<string>;
+  PropertyInfoCTALabel?: Field<string>;
+  PropertyInfoAllAmenitiesLabel?: Field<string>;
 
   // Rooms section heading
   RoomsHeadingLabel?: Field<string>;
@@ -36,11 +38,6 @@ export interface PropertyDetailFields {
   RoomDetailsModalHighlightsLabel?: Field<string>;
 
   BookingFormUrl?: LinkField;
-
-  // Optional JSS integrated data wrapper mapping
-  data?: {
-    datasource?: PropertyDetailFields;
-  };
 }
 
 export interface PropertyDetailRenderingParams {

@@ -18,10 +18,10 @@ Languages:
   Fields:
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "03923191-01dc-4d8d-9fb0-25065e1f4ad5"
+    Value: "c3323f75-f1c4-4b35-bbae-4c4c27de8906"
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: Autoplay Overlay
+    Value: Discovery Carousel
   Versions:
   - Version: 1
     Fields:
@@ -38,11 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "ca9ec20c-5c6a-4a67-b5f0-094734afa0b4"
+      Value: "6447a44f-d55b-4dbf-bcb6-8200aa85d52b"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T084337Z
+      Value: 20260716T092703Z

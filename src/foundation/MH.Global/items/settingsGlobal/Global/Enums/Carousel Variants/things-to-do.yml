@@ -15,10 +15,10 @@ Languages:
   Fields:
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "f1675c67-d790-4193-979d-b2c15b627e5a"
+    Value: "d2fb5dcf-7213-4f9b-8d79-40fc55a5f216"
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: Things To Do
+    Value: Activity Guide Carousel
   Versions:
   - Version: 1
     Fields:
@@ -35,11 +35,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "429d07d1-e48d-4e65-8b49-b8ccb8c8c938"
+      Value: "66818935-f89a-4991-8ef1-16116e484190"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\gcudia@deloitte.com
+        sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260713T081402Z
+      Value: 20260716T092734Z

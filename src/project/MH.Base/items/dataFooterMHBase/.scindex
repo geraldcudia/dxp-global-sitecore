@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataFooterMHBase\Footer.yml
+ID: "bf2e71eb-4ed3-47ad-bec4-410b37e0bb39"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "8de3ef59-f589-4b4a-8ee6-fdf971e00a48"
+Path: "/sitecore/content/mh/mh-base/Data/Footer"
+Signature: 9PRCZsOje0wj9GlGJIdXL1XRwf0kLxyrDYnZbnVHBC0=
+Modified: 639201916966606469
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataFooterMHBase\Footer\Global Footer.yml
+ID: "02d82839-1dd6-46c0-80c8-489c811691dd"
+Parent: "bf2e71eb-4ed3-47ad-bec4-410b37e0bb39"
+Template: "f85f91a1-0b1d-4967-bf53-b5d9bcd51f4b"
+Path: "/sitecore/content/mh/mh-base/Data/Footer/Global Footer"
+Signature: 5MhSfhm0K0IqYOOSce0JPPpUvS1yQ1vbLFxB8+eOxMY=
+Modified: 639201944861045089

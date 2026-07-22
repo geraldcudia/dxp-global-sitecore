@@ -1,15 +1,8 @@
 ﻿---
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content.yml
-ID: "1ad7572b-bc11-4fad-8f40-60a87c5c31fe"
-Parent: "f682c9e6-1f3b-4787-86ef-9136d8a80f38"
-Template: "c3b037a0-46e5-4b67-ac7a-a144b962a56f"
-Path: /sitecore/layout/Placeholder Settings/Feature/MH/Content
-========
 ID: "e88f03b3-f5a8-4ded-9678-9f9ae69acf9e"
 Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
 Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
 Path: /sitecore/templates/Feature/MH/Common
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common.yml
 Languages:
 - Language: en
   Versions:
@@ -17,20 +10,6 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content.yml
-      Value: 20260130T064750Z
-    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
-      Hint: __Owner
-      Value: |
-        sitecore\haenriquez@deloitte.com
-    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
-      Hint: __Created by
-      Value: |
-        sitecore\haenriquez@deloitte.com
-    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
-      Hint: __Revision
-      Value: "5c873f0a-09f2-49f4-baa2-1df7543fdd67"
-========
       Value: 20260707T074014Z
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
@@ -43,15 +22,10 @@ Languages:
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
       Value: "5b1809a8-a38e-48a6-9463-5d3f9d4a3b5e"
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content.yml
-      Value: 20260202T071245Z
-========
       Value: 20260707T074014Z
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common.yml

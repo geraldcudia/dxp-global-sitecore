@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Global.Components\items\renderingsGlobal\Global.yml
+ID: "5ebab528-9605-461f-8cd0-c32a8ac377ed"
+Parent: "da61ad50-8fdb-4252-a68f-b4470b1c9fe8"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/Global
+Signature: CJtETDLGZLw8ofIi+Lcem+RCwZCaZ3TljTIzGG2JaFw=
+Modified: 639201916939298252
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Global.Components\items\renderingsGlobal\Global\Footer.yml
+ID: "306ab083-39d5-4a1f-9f15-838611105f6c"
+Parent: "5ebab528-9605-461f-8cd0-c32a8ac377ed"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/Global/Footer
+Signature: 3pH0KgutZqC1UiV3L4aCW6VxpLPRsZaGDsBoAxSWFIE=
+Modified: 639201916939380835
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Global.Components\items\renderingsGlobal\Global\Header.yml
+ID: "22faf25f-e8e2-4fa3-bf77-4798610c19e2"
+Parent: "5ebab528-9605-461f-8cd0-c32a8ac377ed"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/Global/Header
+Signature: L3WeMY1lJKmamZZ72LzEt6NxyC2ZMynJj2fv0qnonus=
+Modified: 639201916939380835

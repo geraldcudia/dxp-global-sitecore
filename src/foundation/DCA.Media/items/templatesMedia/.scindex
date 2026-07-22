@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Media\items\templatesMedia\DCAMedia.yml
+ID: "3fe7adcb-42b0-45ae-bdd2-f31fb03fd623"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCAMedia
+Signature: NPcGqtrW5p3O36bme1O4bnZk6rA8bdqOcmefiVGBxD0=
+Modified: 639201916957174671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Media\items\templatesMedia\DCAMedia\DCAVideoTypeFolder.yml
+ID: "8e763796-f586-443f-8cba-a5feb5c950e4"
+Parent: "3fe7adcb-42b0-45ae-bdd2-f31fb03fd623"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAMedia/DCAVideoTypeFolder
+Signature: TjGdYprVt8/+bAiJtw2aw8//shTojw4rAd1NqyQfzMs=
+Modified: 639201916957174671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Media\items\templatesMedia\DCAMedia\DCAVideoTypeFolder\__Standard Values.yml
+ID: "e7916d74-c35f-482b-b19a-d88e42785f61"
+Parent: "8e763796-f586-443f-8cba-a5feb5c950e4"
+Template: "8e763796-f586-443f-8cba-a5feb5c950e4"
+Path: /sitecore/templates/Foundation/DCA/DCAMedia/DCAVideoTypeFolder/__Standard Values
+Signature: fhqLxzeJIu9hfzIwntDLE2xokwGnICgROD5F8Q5Bqao=
+Modified: 639201916957335575

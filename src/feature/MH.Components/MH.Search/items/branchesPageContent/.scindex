@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\branchesPageContent\Search.yml
+ID: "a661a5aa-236d-4f6e-aa54-20b4d713ff13"
+Parent: "d0337d1a-ec54-4725-b5ad-ce90a29ad887"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/MH/Search
+Signature: N1+s7cNW06nvoti4Qlya3a0i8AwF3LigpxQOU7+O4YA=
+Modified: 639201916937773982
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\branchesPageContent\Search\Available Headless Search Renderings.yml
+ID: "5087a27b-b73b-4b3b-8097-10c3b0f2c9e2"
+Parent: "a661a5aa-236d-4f6e-aa54-20b4d713ff13"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/Search/Available Headless Search Renderings
+Signature: cN9eru+Wrv9Ydyn5e+sa71hs57vY6xFcFlTPYU5OI7c=
+Modified: 639201916937833694
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\branchesPageContent\Search\Available Headless Search Renderings\#name.yml
+ID: "c02abe2f-643d-4ef3-ba6d-831a1db10b88"
+Parent: "5087a27b-b73b-4b3b-8097-10c3b0f2c9e2"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/Search/Available Headless Search Renderings/$name
+Signature: jYmFWjSdQY12rvYO+g2PHiEQTOqPSLb7aM+b7+f4KiE=
+Modified: 639201916937833694

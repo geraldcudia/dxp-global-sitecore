@@ -1,0 +1,1261 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\beach-restaurant.yml
+ID: "3160d030-e729-432b-ae17-2ea191e7654c"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/beach-restaurant"
+Signature: B53CBNoV5ZVO/dHtvHIUkv63a0P2KS438V7PvZOf2to=
+Modified: 639201916980938247
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\bridge.yml
+ID: "e1635c32-94e7-42b3-b190-67231bf1eda9"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/bridge"
+Signature: VQJ01SzNm1AIn8c35JhTZS/gClqgMZqlWUR7QdJ65gI=
+Modified: 639201916981074319
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\download (1).yml
+ID: "3e310559-3e53-4d25-b37d-dcfa1f8ac151"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/download (1)"
+Signature: djjJJkO71kDQ4MUzYG6J0tP7/9XdCB+i8v6ZcT9rwCA=
+Modified: 639201916981074319
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\footer-minor-international.yml
+ID: "f7ad89b0-1e96-4104-b9c3-bd9cd425b831"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/footer-minor-international"
+Signature: 7Pqi+yszCqJVXMBPeYjjzCD29HsV1kL7JmUO+r92S/c=
+Modified: 639201916981231523
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\MH Hero Banner Video.yml
+ID: "fb207f85-dd1e-4e55-8e78-9bb4459a16be"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "e76adbdf-87d1-4fcb-ba71-274f7dbf5670"
+Path: "/sitecore/media library/Project/mh/mh-base/MH Hero Banner Video"
+Signature: Bd6toO+bfrJipAlwGFx7lA1BfuAkj/qLhs/WScbzN90=
+Modified: 639201916977607246
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\Minor Hotels_Logo_RGB_Primary_Navy 11.yml
+ID: "b8ca7e96-0c4f-4052-941f-3b277a425c50"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/Minor Hotels_Logo_RGB_Primary_Navy 11"
+Signature: 0fHaZ7uTV0IRdkmrxnor8D0PpkimFIECwq84yMFOxAg=
+Modified: 639201916977607246
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\Minor Hotels_Logo_RGB_Primary_Navy 111.yml
+ID: "62c6d703-e458-4a0d-9ad9-1c6f41a44728"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/Minor Hotels_Logo_RGB_Primary_Navy 111"
+Signature: mkAktV7/SlH3wMosC4Dzbb6IXFUuoV9UbLESOh3xw8U=
+Modified: 639201916977699623
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\minor-discovery-confirmation-logo.yml
+ID: "cc0656a4-2b99-4c26-ab23-fd2316301c25"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/minor-discovery-confirmation-logo"
+Signature: E/EXi10Xlx+pSIvq29wgY9IXpaJaVls2bZ7C9rfkMWs=
+Modified: 639201916981231523
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\nh-boat-lagoon-phuket-resort.yml
+ID: "5189fe01-49a3-4334-8d75-feb85010f162"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/nh-boat-lagoon-phuket-resort"
+Signature: 9XCuv53FQP9DaT3WdmKObyDkDMBo+mS4S3DMKxJXIUc=
+Modified: 639201944860726723
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\restaurant-1.yml
+ID: "359253ac-fe98-4a57-9883-64e363d9465d"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/restaurant-1"
+Signature: V5Uxlkap3GD0vAbebW/mRLYutfOsUZgsQx6uaJwiMXg=
+Modified: 639201916981231523
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F.yml
+ID: "8e58ae8e-65a7-4046-9cf2-101db8e39356"
+Parent: "953cbd74-19ce-445f-b9bd-640703801a52"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F"
+Signature: y8hp1WhSJOzRH0fawZQXAZN5VJZl8gEuWh+z3ptfKwE=
+Modified: 639201916978020030
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\6.yml
+ID: "383e82a0-4158-4a2d-9a4c-4c7291412213"
+Parent: "e387821f-e3c9-499d-916b-61d5f5229be9"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/6"
+Signature: LuJtGD64lu5kRsZCGZC0BvAV8JhAJ60LKsJSTyCsUIk=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\D.yml
+ID: "07aa41a5-e0de-4d66-b002-ea44bfe9bbb6"
+Parent: "e387821f-e3c9-499d-916b-61d5f5229be9"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/D"
+Signature: Rkgrt8sxd2bp8QY6t5CvyD/C2FbWi02WodwpSL4JFAE=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\6\6.yml
+ID: "ed729d7e-93da-4d23-b573-1d3b9a7a5fb6"
+Parent: "4fd81a4f-aa85-42da-a39d-cbc5e7835420"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/6/6"
+Signature: 3qu7LFys6ytkGkM91STFcS67BUC7wE388W+KxrF+Pec=
+Modified: 639201916978575012
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\7\1.yml
+ID: "c2005d83-e6c1-43a9-9a55-06c7a26b908d"
+Parent: "d162e3cf-fa72-4a95-b8f4-1bcdd8d77938"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/7/1"
+Signature: zUGmhXRoHl6XxH/LBy7BlI//cbYkP/jIrh/H5yJnnWo=
+Modified: 639201916978702694
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\8\A.yml
+ID: "2dd666d2-17b7-40b6-9446-b427a1bfe3f1"
+Parent: "b9225156-314d-42d9-8ee4-4c532ca1c879"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/8/A"
+Signature: wFTjJS+O1Sg25YcvREZmEjojyvW3fqlAVq2UAXwH1vs=
+Modified: 639201916978818159
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\3.yml
+ID: "009eaaf8-5cd4-46a3-a780-46a6ecefd7dc"
+Parent: "cb844901-3711-4903-807a-42bc848c98a2"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/3"
+Signature: 0H8HyK9R4eCazMOHEvpyiqkAT7kqkH13R1evjqJiclo=
+Modified: 639201916978982671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E.yml
+ID: "b1a77bad-3361-415b-82dc-80e39fae0d66"
+Parent: "cb844901-3711-4903-807a-42bc848c98a2"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E"
+Signature: J8oBqiq1Yz5RlFi3Fm8qf8QhOweEoA3swHMzIBpyBqI=
+Modified: 639201916979063292
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2.yml
+ID: "99cf56a6-0b4a-4ad0-8120-926efb204f29"
+Parent: "cb7bb61e-267d-49eb-8e43-799d4220f36e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2"
+Signature: wPS52H09eHiQMlrrOfyt8+S+SQkSQqpdXwHEk/Bs/7o=
+Modified: 639201916979302149
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\4.yml
+ID: "fd1ef682-8678-453c-bf22-7b9d42d730c9"
+Parent: "cb7bb61e-267d-49eb-8e43-799d4220f36e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/4"
+Signature: nzk+iEUFhDxRt11VuM/HuKRQOIl9w9PwUAx1Zpt8g4k=
+Modified: 639201916979544496
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\F.yml
+ID: "14a282a4-33c7-41c0-a526-89745f88acd9"
+Parent: "cb7bb61e-267d-49eb-8e43-799d4220f36e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/F"
+Signature: sFAS1NqlQ0KPSVftLkwbqqMqbKS5akREcQQ/V8fSdYk=
+Modified: 639201916979747416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\B\2.yml
+ID: "6eeb4fc8-f774-44f7-8159-b8b55a5f4ffd"
+Parent: "d37d04a2-1024-4ff8-80ef-dda843855922"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/B/2"
+Signature: d3IRpBBANthLL9/w4SwRST9WeCoosBPOoiIiFwj7apk=
+Modified: 639201916979868387
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1.yml
+ID: "ae72af49-9975-4312-955b-549af8516144"
+Parent: "b528391f-25d3-408b-a01d-7a831a1c9a6a"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1"
+Signature: QI8r/T1w786jzhMotcVB1aQUlIqz/Hvsgats5KX0ELc=
+Modified: 639201916979952705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\1.yml
+ID: "48f3cbb9-b9c3-4132-88cc-8fb91b38ad5a"
+Parent: "dc5c10eb-9dbc-474b-8279-99f56ce238d5"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/1"
+Signature: n2w1C/XD1VF+qN6PeAD1kmXscYI2lItIbgU084cI4P8=
+Modified: 639201916980116465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\8.yml
+ID: "4ab52bdf-a761-4cf2-97e5-2246ad090602"
+Parent: "dc5c10eb-9dbc-474b-8279-99f56ce238d5"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/8"
+Signature: KkHzEY6oE5N8AHENEOn0WZsYVUPo3G/Q0gzkEXqDH/w=
+Modified: 639201916980274018
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\E.yml
+ID: "b01b510c-c7ba-4eb1-a079-08f083372e2b"
+Parent: "dc5c10eb-9dbc-474b-8279-99f56ce238d5"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/E"
+Signature: aa4Lh4bf9xWoAoNqWn9adG20VX4b3A9T/oYGdCbIlZE=
+Modified: 639201916980431353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\E\7.yml
+ID: "3b4fe074-c485-4cd4-9d9c-4d1a94165395"
+Parent: "00cca43b-24ab-49d9-9de7-22cdc9fa816d"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/E/7"
+Signature: h276WAD2ewy035UHKbjX439GERW7Sdf6Z0ntNtiFbiQ=
+Modified: 639201916980595446
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\4.yml
+ID: "1fbb40ce-635b-4fbd-82e8-3dd60e4bd3da"
+Parent: "3f650f55-1690-4e33-8393-c96b9309dab0"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/4"
+Signature: qbC2bTlxEPEZf5Aso01/wlF2/1NFFXQNzsU8cr+9RHM=
+Modified: 639201916980706249
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\5.yml
+ID: "f18768fd-2e0d-45cd-bbce-2edc4761964f"
+Parent: "3f650f55-1690-4e33-8393-c96b9309dab0"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/5"
+Signature: WTTVc86rmpS+cKmmrl5DVif5uNZlth54i8jfPyo30lY=
+Modified: 639201916980835296
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\0\D\1.yml
+ID: "cd1a9d2c-9b3f-44fb-8eaf-d749e06ef1dc"
+Parent: "57076848-2773-4f86-863b-6cfe6cf64953"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/0/D/1"
+Signature: g+UVWRyYeVYYRR2aLsUA+bWtdpyX6TJ3Wuzpfnrnz6Y=
+Modified: 639201916977774188
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\2\A\D.yml
+ID: "4713f6b0-d4b2-4f16-861d-3eae41dff0a3"
+Parent: "b602ecc1-e27d-4b7f-a9a4-c0d46104d9f2"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/2/A/D"
+Signature: t96JDm5ERYbCtbwhwIpLoDk4Ltt8DCKbkGc9u82yPI8=
+Modified: 639201916977935816
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\0.yml
+ID: "18af4e92-88a1-4662-a118-67bcc5f3d7d0"
+Parent: "8e58ae8e-65a7-4046-9cf2-101db8e39356"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/0"
+Signature: y8hp1WhSJOzRH0fawZQXAZN5VJZl8gEuWh+z3ptfKwE=
+Modified: 639201916978020030
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\1.yml
+ID: "9200c02d-1abf-4e8d-a589-aaf81812e468"
+Parent: "8e58ae8e-65a7-4046-9cf2-101db8e39356"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/1"
+Signature: O7bu7dq6ENlsGEEZ6ZTPbRlM7bxazbr0Xztx+yHzYtk=
+Modified: 639201916978177447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\7.yml
+ID: "d56d4265-6ffe-48e7-9f0c-6113f0cfd21d"
+Parent: "8e58ae8e-65a7-4046-9cf2-101db8e39356"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/7"
+Signature: RKtKQ6UGQlWacG6WJTQTFOvmpukW/gmroi3TO1DiZdg=
+Modified: 639201916978177447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\6\2.yml
+ID: "8b9fa80c-8876-4811-aa1a-0b2b1970c7de"
+Parent: "383e82a0-4158-4a2d-9a4c-4c7291412213"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/6/2"
+Signature: LuJtGD64lu5kRsZCGZC0BvAV8JhAJ60LKsJSTyCsUIk=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\D\E.yml
+ID: "696aef6f-86ce-4f2d-bc38-650456baa0c3"
+Parent: "07aa41a5-e0de-4d66-b002-ea44bfe9bbb6"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/D/E"
+Signature: Rkgrt8sxd2bp8QY6t5CvyD/C2FbWi02WodwpSL4JFAE=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\6\6\4.yml
+ID: "dc82679f-386d-4a46-b016-2fd68c5de145"
+Parent: "ed729d7e-93da-4d23-b573-1d3b9a7a5fb6"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/6/6/4"
+Signature: 3qu7LFys6ytkGkM91STFcS67BUC7wE388W+KxrF+Pec=
+Modified: 639201916978619225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\7\1\E.yml
+ID: "77ee6c25-35d7-4458-ad98-af85ce366816"
+Parent: "c2005d83-e6c1-43a9-9a55-06c7a26b908d"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/7/1/E"
+Signature: zUGmhXRoHl6XxH/LBy7BlI//cbYkP/jIrh/H5yJnnWo=
+Modified: 639201916978733701
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\8\A\8.yml
+ID: "3d06ab94-8b9f-4a17-9604-c095cfa7cc72"
+Parent: "2dd666d2-17b7-40b6-9446-b427a1bfe3f1"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/8/A/8"
+Signature: wFTjJS+O1Sg25YcvREZmEjojyvW3fqlAVq2UAXwH1vs=
+Modified: 639201916978818159
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\3\D.yml
+ID: "42fe85e3-6c49-49dc-ab7c-19734b87a48e"
+Parent: "009eaaf8-5cd4-46a3-a780-46a6ecefd7dc"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/3/D"
+Signature: 0H8HyK9R4eCazMOHEvpyiqkAT7kqkH13R1evjqJiclo=
+Modified: 639201916978982671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E\3.yml
+ID: "d28191f8-c716-47a4-95c6-ba0e5fd339b4"
+Parent: "b1a77bad-3361-415b-82dc-80e39fae0d66"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E/3"
+Signature: Pd8z22xFboKLidMOBw9w3fIAMcgbGmU1GkOBEzozoVQ=
+Modified: 639201916979144174
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E\A.yml
+ID: "1d27a5cc-e246-4f65-a453-882d7fb32df9"
+Parent: "b1a77bad-3361-415b-82dc-80e39fae0d66"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E/A"
+Signature: J8oBqiq1Yz5RlFi3Fm8qf8QhOweEoA3swHMzIBpyBqI=
+Modified: 639201916979144174
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2\1.yml
+ID: "a3bd594b-ea12-4c8d-8e6e-f6f26f59427d"
+Parent: "99cf56a6-0b4a-4ad0-8120-926efb204f29"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2/1"
+Signature: 1dzpcYgEsX29n4tjyJvNuTTbgzMIIAEYjijXAqTcSdU=
+Modified: 639201916979302149
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2\C.yml
+ID: "1f54232f-cc96-4b61-aa52-f107cce6e7cb"
+Parent: "99cf56a6-0b4a-4ad0-8120-926efb204f29"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2/C"
+Signature: wPS52H09eHiQMlrrOfyt8+S+SQkSQqpdXwHEk/Bs/7o=
+Modified: 639201916979467470
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\4\A.yml
+ID: "158149cf-4211-4cbf-a750-41c05582dab1"
+Parent: "fd1ef682-8678-453c-bf22-7b9d42d730c9"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/4/A"
+Signature: nzk+iEUFhDxRt11VuM/HuKRQOIl9w9PwUAx1Zpt8g4k=
+Modified: 639201916979544496
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\F\4.yml
+ID: "111cbe61-cce5-491c-bfb1-6e8cd434836c"
+Parent: "14a282a4-33c7-41c0-a526-89745f88acd9"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/F/4"
+Signature: sFAS1NqlQ0KPSVftLkwbqqMqbKS5akREcQQ/V8fSdYk=
+Modified: 639201916979772646
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\B\2\2.yml
+ID: "0ec3f078-85d7-4633-81e4-ecc21b04777d"
+Parent: "6eeb4fc8-f774-44f7-8159-b8b55a5f4ffd"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/B/2/2"
+Signature: GiwrN1sgaLoVuwg2GcFF2APr9USXsy2od+UCc63g42I=
+Modified: 639201916979868387
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1\8.yml
+ID: "c1ab8e22-196e-49ec-aa8e-441c88d0cd5d"
+Parent: "ae72af49-9975-4312-955b-549af8516144"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1/8"
+Signature: pwZh+ztRJcklgB0KwuMRnUL37+DR+ytvUXppZBZszDk=
+Modified: 639201916980035645
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1\B.yml
+ID: "a16610a4-4a4c-4e3c-9582-f31a670cb519"
+Parent: "ae72af49-9975-4312-955b-549af8516144"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1/B"
+Signature: QI8r/T1w786jzhMotcVB1aQUlIqz/Hvsgats5KX0ELc=
+Modified: 639201916980116465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\1\8.yml
+ID: "e99b29d7-e418-47ab-908e-2a472f32342e"
+Parent: "48f3cbb9-b9c3-4132-88cc-8fb91b38ad5a"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/1/8"
+Signature: n2w1C/XD1VF+qN6PeAD1kmXscYI2lItIbgU084cI4P8=
+Modified: 639201916980274018
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\8\9.yml
+ID: "e1e3bb9c-e86d-476f-a2b8-657163668134"
+Parent: "4ab52bdf-a761-4cf2-97e5-2246ad090602"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/8/9"
+Signature: KkHzEY6oE5N8AHENEOn0WZsYVUPo3G/Q0gzkEXqDH/w=
+Modified: 639201916980274018
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\E\7.yml
+ID: "a6c08781-277d-4585-b3b6-3f35086ebd1b"
+Parent: "b01b510c-c7ba-4eb1-a079-08f083372e2b"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/E/7"
+Signature: aa4Lh4bf9xWoAoNqWn9adG20VX4b3A9T/oYGdCbIlZE=
+Modified: 639201916980431353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\E\7\3.yml
+ID: "4b314370-8b5c-4c9d-9d51-1c025531a60b"
+Parent: "3b4fe074-c485-4cd4-9d9c-4d1a94165395"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/E/7/3"
+Signature: h276WAD2ewy035UHKbjX439GERW7Sdf6Z0ntNtiFbiQ=
+Modified: 639201916980605677
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\4\F.yml
+ID: "54b168d5-c037-441d-be45-28102e52317c"
+Parent: "1fbb40ce-635b-4fbd-82e8-3dd60e4bd3da"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/4/F"
+Signature: qbC2bTlxEPEZf5Aso01/wlF2/1NFFXQNzsU8cr+9RHM=
+Modified: 639201916980752103
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\5\C.yml
+ID: "3ae65c1c-0479-418a-93ef-ecdc4a147c4b"
+Parent: "f18768fd-2e0d-45cd-bbce-2edc4761964f"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/5/C"
+Signature: WTTVc86rmpS+cKmmrl5DVif5uNZlth54i8jfPyo30lY=
+Modified: 639201916980835296
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\0\D\1\E.yml
+ID: "72d35ca5-634a-4513-8b5a-ed78ef70699f"
+Parent: "cd1a9d2c-9b3f-44fb-8eaf-d749e06ef1dc"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/0/D/1/E"
+Signature: g+UVWRyYeVYYRR2aLsUA+bWtdpyX6TJ3Wuzpfnrnz6Y=
+Modified: 639201916977855163
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\2\A\D\3.yml
+ID: "97267878-c5de-4dfe-a1f2-324c0c6ce862"
+Parent: "4713f6b0-d4b2-4f16-861d-3eae41dff0a3"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/2/A/D/3"
+Signature: t96JDm5ERYbCtbwhwIpLoDk4Ltt8DCKbkGc9u82yPI8=
+Modified: 639201916977935816
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\0\F.yml
+ID: "6c4526c4-8a1d-41cd-bb79-c900c016db7b"
+Parent: "18af4e92-88a1-4662-a118-67bcc5f3d7d0"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/0/F"
+Signature: y8hp1WhSJOzRH0fawZQXAZN5VJZl8gEuWh+z3ptfKwE=
+Modified: 639201916978020030
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\1\7.yml
+ID: "aae365f6-01d4-443a-abd3-e4c76e8eb25a"
+Parent: "9200c02d-1abf-4e8d-a589-aaf81812e468"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/1/7"
+Signature: O7bu7dq6ENlsGEEZ6ZTPbRlM7bxazbr0Xztx+yHzYtk=
+Modified: 639201916978177447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\7\5.yml
+ID: "b0191da5-7c83-427c-b881-59bcc75b1371"
+Parent: "d56d4265-6ffe-48e7-9f0c-6113f0cfd21d"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/7/5"
+Signature: RKtKQ6UGQlWacG6WJTQTFOvmpukW/gmroi3TO1DiZdg=
+Modified: 639201916978177447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\6\2\3.yml
+ID: "13421205-1558-460c-a433-b649bfb4b53d"
+Parent: "8b9fa80c-8876-4811-aa1a-0b2b1970c7de"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/6/2/3"
+Signature: LuJtGD64lu5kRsZCGZC0BvAV8JhAJ60LKsJSTyCsUIk=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\D\E\1.yml
+ID: "35e68ffe-5518-454c-b32c-2fbd7f0f0335"
+Parent: "696aef6f-86ce-4f2d-bc38-650456baa0c3"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/D/E/1"
+Signature: Rkgrt8sxd2bp8QY6t5CvyD/C2FbWi02WodwpSL4JFAE=
+Modified: 639201916978520126
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\6\6\4\4.yml
+ID: "8969ca4c-34f5-4379-b91f-74477f600215"
+Parent: "dc82679f-386d-4a46-b016-2fd68c5de145"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/6/6/4/4"
+Signature: UoAh3Vy5XylWc6SK6gaRdyz2fjkw5p6v38J18MAUdEA=
+Modified: 639201916978619225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\7\1\E\D.yml
+ID: "2781daa2-40db-4baf-af65-adda8dc5c1ee"
+Parent: "77ee6c25-35d7-4458-ad98-af85ce366816"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/7/1/E/D"
+Signature: zUGmhXRoHl6XxH/LBy7BlI//cbYkP/jIrh/H5yJnnWo=
+Modified: 639201916978772882
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\3\D\B.yml
+ID: "bf10c4c2-c04f-4daa-a584-b91afc828eb1"
+Parent: "42fe85e3-6c49-49dc-ab7c-19734b87a48e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/3/D/B"
+Signature: 0H8HyK9R4eCazMOHEvpyiqkAT7kqkH13R1evjqJiclo=
+Modified: 639201916979063292
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E\3\7.yml
+ID: "1a2f2f2e-bbd1-4104-b9f7-12f1e3167418"
+Parent: "d28191f8-c716-47a4-95c6-ba0e5fd339b4"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E/3/7"
+Signature: Pd8z22xFboKLidMOBw9w3fIAMcgbGmU1GkOBEzozoVQ=
+Modified: 639201916979144174
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E\A\C.yml
+ID: "03c0d45d-5df7-42d2-97a6-2747e7ea3d8c"
+Parent: "1d27a5cc-e246-4f65-a453-882d7fb32df9"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E/A/C"
+Signature: J8oBqiq1Yz5RlFi3Fm8qf8QhOweEoA3swHMzIBpyBqI=
+Modified: 639201916979144174
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2\1\7.yml
+ID: "114edcee-ff22-49fb-a863-59e74f6d7a1b"
+Parent: "a3bd594b-ea12-4c8d-8e6e-f6f26f59427d"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2/1/7"
+Signature: 1dzpcYgEsX29n4tjyJvNuTTbgzMIIAEYjijXAqTcSdU=
+Modified: 639201916979302149
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2\C\F.yml
+ID: "17e745ce-ef31-43be-bb94-45affd7ad821"
+Parent: "1f54232f-cc96-4b61-aa52-f107cce6e7cb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2/C/F"
+Signature: wPS52H09eHiQMlrrOfyt8+S+SQkSQqpdXwHEk/Bs/7o=
+Modified: 639201916979467470
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\4\A\2.yml
+ID: "6cb1ba24-24da-4ddc-8ad1-32d21219b0b8"
+Parent: "158149cf-4211-4cbf-a750-41c05582dab1"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/4/A/2"
+Signature: nzk+iEUFhDxRt11VuM/HuKRQOIl9w9PwUAx1Zpt8g4k=
+Modified: 639201916979609542
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\F\4\7.yml
+ID: "d29e4ebd-3aaa-4159-9793-faa47986a89b"
+Parent: "111cbe61-cce5-491c-bfb1-6e8cd434836c"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/F/4/7"
+Signature: sFAS1NqlQ0KPSVftLkwbqqMqbKS5akREcQQ/V8fSdYk=
+Modified: 639201916979787832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\B\2\2\F.yml
+ID: "5629dfec-a511-4e4f-8723-1d49f2783dd5"
+Parent: "0ec3f078-85d7-4633-81e4-ecc21b04777d"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/B/2/2/F"
+Signature: p6N4t3Z+1JqwfsBvIPgY/QDlVgEd2+YeMU4yy/CCsAU=
+Modified: 639201916979941444
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1\8\E.yml
+ID: "bf85657f-7a3b-43b1-a0d0-6ba7c38bc604"
+Parent: "c1ab8e22-196e-49ec-aa8e-441c88d0cd5d"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1/8/E"
+Signature: pwZh+ztRJcklgB0KwuMRnUL37+DR+ytvUXppZBZszDk=
+Modified: 639201916980035645
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1\B\1.yml
+ID: "6154fa11-b506-4843-ba83-b2425a20e6cc"
+Parent: "a16610a4-4a4c-4e3c-9582-f31a670cb519"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1/B/1"
+Signature: QI8r/T1w786jzhMotcVB1aQUlIqz/Hvsgats5KX0ELc=
+Modified: 639201916980116465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\1\8\1.yml
+ID: "81f97bcc-e9e0-4ab8-b0df-0c179210f37f"
+Parent: "e99b29d7-e418-47ab-908e-2a472f32342e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/1/8/1"
+Signature: IpVaebiTJ+O1LsVsJrJ5yWOEnMgPc/RWtfctilKX7vM=
+Modified: 639201916980274018
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\8\9\B.yml
+ID: "5409c277-98e7-4aa9-b32d-5e2489b55313"
+Parent: "e1e3bb9c-e86d-476f-a2b8-657163668134"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/8/9/B"
+Signature: KkHzEY6oE5N8AHENEOn0WZsYVUPo3G/Q0gzkEXqDH/w=
+Modified: 639201916980274018
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\E\7\7.yml
+ID: "d750171f-d282-4046-b5a2-234bc95766dc"
+Parent: "a6c08781-277d-4585-b3b6-3f35086ebd1b"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/E/7/7"
+Signature: aa4Lh4bf9xWoAoNqWn9adG20VX4b3A9T/oYGdCbIlZE=
+Modified: 639201916980431353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\E\7\3\4.yml
+ID: "e5dca9bc-51a0-49f3-ba55-9b3129050f4c"
+Parent: "4b314370-8b5c-4c9d-9d51-1c025531a60b"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/E/7/3/4"
+Signature: h276WAD2ewy035UHKbjX439GERW7Sdf6Z0ntNtiFbiQ=
+Modified: 639201916980605677
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\4\F\A.yml
+ID: "5e772c6b-e448-4ab8-b0e7-26a56234fb11"
+Parent: "54b168d5-c037-441d-be45-28102e52317c"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/4/F/A"
+Signature: qbC2bTlxEPEZf5Aso01/wlF2/1NFFXQNzsU8cr+9RHM=
+Modified: 639201916980774435
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\5\C\0.yml
+ID: "65db52f4-1bf6-482c-bcff-d935bf154435"
+Parent: "3ae65c1c-0479-418a-93ef-ecdc4a147c4b"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/5/C/0"
+Signature: KLHdCLEreeJdOvJLSmMemR/e9YqQXHDmV8NeBoYNnGc=
+Modified: 639201916980835296
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\0\D\1\E\thumbnail_0D1EC4F3B9234F01A7FDECE2C255838F.yml
+ID: "9f39dadd-8539-4911-87d6-962c09e3860e"
+Parent: "72d35ca5-634a-4513-8b5a-ed78ef70699f"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/0/D/1/E/thumbnail_0D1EC4F3B9234F01A7FDECE2C255838F"
+Signature: jMFg2QotxbsATOVnDDqIkkVNK0E23FgA5ZMTRG0IZ+E=
+Modified: 639201916977855163
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\2\A\D\3\thumbnail_2AD3DFEA650F4ACFAE909104AF08EEF6.yml
+ID: "59b1b301-b2c1-42c3-a3ef-78e9c60d5267"
+Parent: "97267878-c5de-4dfe-a1f2-324c0c6ce862"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/2/A/D/3/thumbnail_2AD3DFEA650F4ACFAE909104AF08EEF6"
+Signature: OY79cFd3OuaSDV1001wAx4GW2srY+SDPFvQTrNRpVbs=
+Modified: 639201916977935816
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\0\F\thumbnail_4F0F4E8A731E4298B2A98C50C190028E.yml
+ID: "c1807df0-5a13-4693-988c-b891891042a8"
+Parent: "6c4526c4-8a1d-41cd-bb79-c900c016db7b"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/0/F/thumbnail_4F0F4E8A731E4298B2A98C50C190028E"
+Signature: tdcQkQsERrXzAwYcdNmdcH+JYZgQXP68zz4QKrLbZIM=
+Modified: 639201916978177447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\1\7\thumbnail_4F17F6171A03410FBA50EB3B737BE1B5.yml
+ID: "83ed7ef4-efd6-45b0-8374-2c230c316eda"
+Parent: "aae365f6-01d4-443a-abd3-e4c76e8eb25a"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/1/7/thumbnail_4F17F6171A03410FBA50EB3B737BE1B5"
+Signature: xj/PA3PT/CQ+QbEeUvaDo5SXchWNT8E+U/l9GZHyGZU=
+Modified: 639201916978177447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4\F\7\5\thumbnail_4F75CCE351374CDAA6E4FBDD35BBE4CD.yml
+ID: "152905b1-555a-409d-8a97-cf464252beee"
+Parent: "b0191da5-7c83-427c-b881-59bcc75b1371"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4/F/7/5/thumbnail_4F75CCE351374CDAA6E4FBDD35BBE4CD"
+Signature: JfPLeejyZeshlgUAVt0UXw55YL6eE/m0dIBBM03CobU=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\6\2\3\thumbnail_5623C03D2F734E6E914247EF2CEE07F2.yml
+ID: "2f01ab79-a818-4b73-8cd1-2948ccff1cde"
+Parent: "13421205-1558-460c-a433-b649bfb4b53d"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/6/2/3/thumbnail_5623C03D2F734E6E914247EF2CEE07F2"
+Signature: xtqsW15Wttf/mmv8sCAPTOeUh/Gu2Nq8SqeoURwNpqE=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5\D\E\1\thumbnail_5DE12F24CD2A4FCB8A5EDB17464AD309.yml
+ID: "ec7208fd-e631-461e-b485-d86ad4f3d0bb"
+Parent: "35e68ffe-5518-454c-b32c-2fbd7f0f0335"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5/D/E/1/thumbnail_5DE12F24CD2A4FCB8A5EDB17464AD309"
+Signature: ODDhKn/vsqoQ9JOA7PKPWjiskVcKGLYwsxExRztTnEY=
+Modified: 639201916978534471
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\6\6\4\4\thumbnail_66447EBC64F14344AEC585FADAA34EDC.yml
+ID: "499f0e6d-8ec0-4dbd-9a6e-40009a0880fc"
+Parent: "8969ca4c-34f5-4379-b91f-74477f600215"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/6/6/4/4/thumbnail_66447EBC64F14344AEC585FADAA34EDC"
+Signature: pS3djBm/oMMy6iJf6KvJ7aJNw8wZCHy0F0qEkPiRjg4=
+Modified: 639201916978619225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\7\1\E\D\thumbnail_71ED8B19BE0C40BAA40C3B410BC63976.yml
+ID: "bd74ab61-e2df-4a7c-80e5-cb733c99f9a2"
+Parent: "2781daa2-40db-4baf-af65-adda8dc5c1ee"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/7/1/E/D/thumbnail_71ED8B19BE0C40BAA40C3B410BC63976"
+Signature: 2rKl31z6HErkVZ3b/mmj8ibtdssJRkMYTQSDxBhkKtI=
+Modified: 639201916978772882
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\8\A\8\0\thumbnail_8A803C0EC4124546841999B94ED870F6.yml
+ID: "cb26555f-4a51-4550-923b-9a658cb8c81c"
+Parent: "2a277c9d-8aa8-4b1f-8da7-bedaaf28dc38"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/8/A/8/0/thumbnail_8A803C0EC4124546841999B94ED870F6"
+Signature: B7PBHO9d6oiH1LSbkoxXQF8tdOdZh9223GJolBZgOPQ=
+Modified: 639201916978941793
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\3\D\B\thumbnail_93DB2BBC5F2143B3B261D7200EEF6F6E.yml
+ID: "ef41090f-86e9-47ea-a620-a6267ebc5c3f"
+Parent: "bf10c4c2-c04f-4daa-a584-b91afc828eb1"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/3/D/B/thumbnail_93DB2BBC5F2143B3B261D7200EEF6F6E"
+Signature: ppIRVCDvpp8BOQR8y0HeKuurAqjtKog5sCwKtWFEO4Y=
+Modified: 639201916979063292
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E\3\7\thumbnail_9E37BAE7CC9E43B7A26F3C6421288870.yml
+ID: "1972339b-63d4-48a1-bd76-569f48709dbb"
+Parent: "1a2f2f2e-bbd1-4104-b9f7-12f1e3167418"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E/3/7/thumbnail_9E37BAE7CC9E43B7A26F3C6421288870"
+Signature: dqlrfJtLgVZGzUVLq2hxtBMxq93QbXSJm9ThJMNbFJY=
+Modified: 639201916979144174
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9\E\A\C\thumbnail_9EAC60A835164B3EB16C46D03E7014BE.yml
+ID: "7ec84236-e432-43e4-a67f-adb025aa2111"
+Parent: "03c0d45d-5df7-42d2-97a6-2747e7ea3d8c"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9/E/A/C/thumbnail_9EAC60A835164B3EB16C46D03E7014BE"
+Signature: xfJpnFSxOTzhH6hpboZ0nTRpbwK8UJtUlWdx9jpLldk=
+Modified: 639201916979302149
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2\1\7\thumbnail_A217C592BB35442E83F992EBF4142733.yml
+ID: "6052c81c-b35e-4624-bd4b-a9e0de8e2d5b"
+Parent: "114edcee-ff22-49fb-a863-59e74f6d7a1b"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2/1/7/thumbnail_A217C592BB35442E83F992EBF4142733"
+Signature: F8VRZjWMbEHPFa+cQSQyKMNATJT0sx3frZ0yKZdhw4U=
+Modified: 639201916979302149
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\2\C\F\thumbnail_A2CFD0BCA11B4B39AB90C8A52E296A3B.yml
+ID: "a43d5fc9-e269-43ec-8d15-dec368694791"
+Parent: "17e745ce-ef31-43be-bb94-45affd7ad821"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/2/C/F/thumbnail_A2CFD0BCA11B4B39AB90C8A52E296A3B"
+Signature: YLL4J6NZhT24bS6Ax3QYq7AjpjNiTSjQEQpQhGKyCCE=
+Modified: 639201916979467470
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\4\A\2\thumbnail_A4A29BDFB18E44029C61DBD466443CB3.yml
+ID: "5ec4bd24-99b2-406f-a9f7-5051d4b7ee96"
+Parent: "6cb1ba24-24da-4ddc-8ad1-32d21219b0b8"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/4/A/2/thumbnail_A4A29BDFB18E44029C61DBD466443CB3"
+Signature: pIEf33iY4u4w1Aj4l6Vvkk/eajIxE9F2xousNf7Q6Tc=
+Modified: 639201916979721758
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A\F\4\7\thumbnail_AF47BF5E22E3415A8DC7E9F9B7D6FC69.yml
+ID: "4f013361-8af3-4d75-9fe2-2e6e3761813e"
+Parent: "d29e4ebd-3aaa-4159-9793-faa47986a89b"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A/F/4/7/thumbnail_AF47BF5E22E3415A8DC7E9F9B7D6FC69"
+Signature: +DDI5T41+C1CWf+7nUC1ruuj+q4vNJS6tJeg1+tHHRA=
+Modified: 639201916979787832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\B\2\2\F\thumbnail_B22F21827C5D4180B95698BB87EB2A83.yml
+ID: "f1d02b37-0919-413c-8419-fa160eef760e"
+Parent: "5629dfec-a511-4e4f-8723-1d49f2783dd5"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/B/2/2/F/thumbnail_B22F21827C5D4180B95698BB87EB2A83"
+Signature: ngruuKd7JjSIt+EFT1MmZSEtukUjH3PZl19fictLdvo=
+Modified: 639201916979952705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1\8\E\thumbnail_C18E01DD27D14E279F88677743A35C2C.yml
+ID: "e4df42ba-dc4a-4b8d-b297-23e977f3a397"
+Parent: "bf85657f-7a3b-43b1-a0d0-6ba7c38bc604"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1/8/E/thumbnail_C18E01DD27D14E279F88677743A35C2C"
+Signature: 6qpPLh3xSe0fNJbq0Hr5KaKs7MGpvqjIvw3pj5IlKMQ=
+Modified: 639201916980116465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C\1\B\1\thumbnail_C1B1AA37238647D7A220CF8336E57EFC.yml
+ID: "1046ba2e-406b-4dc1-a229-81096d3dda1f"
+Parent: "6154fa11-b506-4843-ba83-b2425a20e6cc"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C/1/B/1/thumbnail_C1B1AA37238647D7A220CF8336E57EFC"
+Signature: SIGDJXz5IkAs7rnXeEtJLy3w2fxD3wAPJJ/mtmVhJDI=
+Modified: 639201916980116465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\1\8\1\thumbnail_D181978E08B14E67B4DE74CF748BEE90.yml
+ID: "cb50f112-55c7-40cb-95be-f145394cb78a"
+Parent: "81f97bcc-e9e0-4ab8-b0df-0c179210f37f"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/1/8/1/thumbnail_D181978E08B14E67B4DE74CF748BEE90"
+Signature: brNbQSEaqMw5EEGdeiXcKmNGedMZEzB6ap+U5F1CPXE=
+Modified: 639201916980274018
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\8\9\B\thumbnail_D89B151EB6D0465DB5080ADDFC1AF71B.yml
+ID: "eef316c4-db04-4f1b-99cf-3ef83521d44c"
+Parent: "5409c277-98e7-4aa9-b32d-5e2489b55313"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/8/9/B/thumbnail_D89B151EB6D0465DB5080ADDFC1AF71B"
+Signature: XMS8I/HhyFREq+L0wGRt/RGgRV5JhpRdiWt+3khqkTg=
+Modified: 639201916980431353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D\E\7\7\thumbnail_DE774711CEC14BDF859C57E578D2CB03.yml
+ID: "387c49fd-c79b-4602-acb3-6843181f2453"
+Parent: "d750171f-d282-4046-b5a2-234bc95766dc"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D/E/7/7/thumbnail_DE774711CEC14BDF859C57E578D2CB03"
+Signature: 3tX9Fe7hmWRrcocIgH3nRrZXg4LziwG8/HMVwvKMHRI=
+Modified: 639201916980431353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\E\7\3\4\thumbnail_E734645D000945B9BEC33E95693F19F2.yml
+ID: "265abe46-80a2-4616-9b3f-e3515be48224"
+Parent: "e5dca9bc-51a0-49f3-ba55-9b3129050f4c"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/E/7/3/4/thumbnail_E734645D000945B9BEC33E95693F19F2"
+Signature: CjR6l04+22zFVnmnITRmDFDVHKE0eKDGnFwLaKGF2/k=
+Modified: 639201916980670991
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\4\F\A\thumbnail_F4FA98BF721441BB86B184C9DF6AAA04.yml
+ID: "1147cf76-b233-4d10-abe2-521e8f5b2a83"
+Parent: "5e772c6b-e448-4ab8-b0e7-26a56234fb11"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/4/F/A/thumbnail_F4FA98BF721441BB86B184C9DF6AAA04"
+Signature: HMlrFbCFngjyPm9nmtDukaNmyc8v33AvZIlqMUaGd/M=
+Modified: 639201916980774435
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F\5\C\0\thumbnail_F5C06807CECB43218D0EA40B6C31AFF7.yml
+ID: "d1297f42-7f0b-4228-a1df-fb18d7f77b6c"
+Parent: "65db52f4-1bf6-482c-bcff-d935bf154435"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F/5/C/0/thumbnail_F5C06807CECB43218D0EA40B6C31AFF7"
+Signature: ICoyxqXfUtDHtm1UuuB4V4onbCwEbhJih/HF9FoLMPw=
+Modified: 639201916980915981
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\avani-khao-lak-resort.yml
+ID: "d10ae44e-b332-4e02-9991-955aa3194eb9"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/avani-khao-lak-resort"
+Signature: dLRTffygsNlD6K1BvWCpc76VwVAx+Prfu48pnq4yVf8=
+Modified: 639201944860038492
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\8\A\8\0.yml
+ID: "2a277c9d-8aa8-4b1f-8da7-bedaaf28dc38"
+Parent: "3d06ab94-8b9f-4a17-9604-c095cfa7cc72"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/8/A/8/0"
+Signature: wFTjJS+O1Sg25YcvREZmEjojyvW3fqlAVq2UAXwH1vs=
+Modified: 639201916978899013
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\restaurant-2.yml
+ID: "ef712646-43f6-49d8-9947-c4429bffb9fe"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/restaurant-2"
+Signature: 4MXSaqxfBtNWMmVbunW8aUBpy3zyMoakGYhDxh+XeVE=
+Modified: 639201916981433409
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\restaurant-3.yml
+ID: "04f8d236-5e0a-4a5b-94ff-c9aa093168ad"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/restaurant-3"
+Signature: OfMZ1MlnwbujavLUuNUvlI1UEwLA/4ymQvkuxb4tiOg=
+Modified: 639201916981433409
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\sea-surfboard.yml
+ID: "2acf6fc1-b063-4856-b8b9-26aeb7191131"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/sea-surfboard"
+Signature: 6Pn7e+aFrQUKNAFd+LKrUwZTQayBh+BhVk0Bav+cWq8=
+Modified: 639201944861045089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\benefits-highlights.yml
+ID: "ef5df353-17a1-49c9-b703-e3daa3db823f"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/benefits-highlights"
+Signature: i1j8iVrfiI6fa2PgyrHbXCQE9giHag93L1Wm2WzI8L0=
+Modified: 639201916980938247
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\footer-gha-discovery-edited.yml
+ID: "3cc1c42c-c55e-49e2-83df-dffb55910928"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/footer-gha-discovery-edited"
+Signature: WBi7Godc35vqV3mI3Wr8s3Tjbmyuia1bWSay0YHSwy0=
+Modified: 639201916981074319
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\footer-gha-discovery.yml
+ID: "e4c919ec-1b1c-4d4a-838d-26bafd5fbaed"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/mh/mh-base/footer-gha-discovery"
+Signature: 2GIvaGifBGvCK19RiHF4HAWsa0hnb1wKBAH3bnytpe8=
+Modified: 639201916981074319
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\hotel-and-resort.yml
+ID: "fdbd7f7f-a3a4-4842-8ed4-9ff04c640007"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/hotel-and-resort"
+Signature: Oswrd1Ni1usSEJA04X0euqT6m9EL0JYK3rXBuAXgOxo=
+Modified: 639201916981231523
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\layan-residences-by-anantara.yml
+ID: "b8fe6318-c115-4386-ad34-1265a834514f"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/layan-residences-by-anantara"
+Signature: mVLu2T8/U3neUKt6Ck/nuMg8T7h9r/nS+KssZWhOnxA=
+Modified: 639201944860726723
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\14306408_1920_1080_24fps.yml
+ID: "b185d067-07a1-4f70-b0fa-5b0d7642b1f4"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "e76adbdf-87d1-4fcb-ba71-274f7dbf5670"
+Path: "/sitecore/media library/Project/mh/mh-base/14306408_1920_1080_24fps"
+Signature: U5jW8UTzUlv3O00oD86jVofWnVIlKDa8yZpXsz/36Wk=
+Modified: 639201916974728667
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\anantara-koh-yao-yai-resort-and-villas.yml
+ID: "45b26e36-7a2d-4138-8b66-1206561e78f5"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/anantara-koh-yao-yai-resort-and-villas"
+Signature: ADMVRFitp3qSt7Y59VxgqzC8aARytjf9ZMz0BReKlu4=
+Modified: 639201944859936282
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\2\A.yml
+ID: "b602ecc1-e27d-4b7f-a9a4-c0d46104d9f2"
+Parent: "3ecdd0ac-877c-4bda-bed2-c1234523dc82"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/2/A"
+Signature: t96JDm5ERYbCtbwhwIpLoDk4Ltt8DCKbkGc9u82yPI8=
+Modified: 639201916977855163
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base.yml
+ID: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Parent: "2ef7c98f-716d-441a-b2ee-47d1d65e0d6c"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base"
+Signature: 3H0mTvhpNU/GwpKKzz1htkY+UxlTxRzdU95Q+HWSLdg=
+Modified: 639201916968138624
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\Sitemaps.yml
+ID: "a7f4fe48-4fbe-43f2-85a1-660ea0a87f8a"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/Sitemaps"
+Signature: EnNTMyGVbXyW6oXCtlJ9ycYhy/AQmXLaOFbBak0aNPA=
+Modified: 639201916977699623
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\spa-wellness.yml
+ID: "ead138c2-9be4-4739-b81b-5515682093fc"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Project/mh/mh-base/spa-wellness"
+Signature: Qx0+KlAozTgzQ8w6oyCMQpfyRSyyAYq0O5W35MWcHCk=
+Modified: 639201916981546867
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System.yml
+ID: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Parent: "a23b7ff8-850a-4133-b6e2-6c7667247bd4"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System"
+Signature: 9wOiPFDcz632R3t0S00U+j01wtdvoK44K/FS9DTdQ0s=
+Modified: 639201916977699623
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\Sitemaps\mh-base.yml
+ID: "583ac2e4-5e4d-4c3f-97ed-7bc5ecc2d3d8"
+Parent: "a7f4fe48-4fbe-43f2-85a1-660ea0a87f8a"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/Sitemaps/mh-base"
+Signature: EnNTMyGVbXyW6oXCtlJ9ycYhy/AQmXLaOFbBak0aNPA=
+Modified: 639201916977699623
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\0.yml
+ID: "68bc9bbd-59c4-40b5-9550-5e92e23c4130"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/0"
+Signature: g+UVWRyYeVYYRR2aLsUA+bWtdpyX6TJ3Wuzpfnrnz6Y=
+Modified: 639201916977774188
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\2.yml
+ID: "3ecdd0ac-877c-4bda-bed2-c1234523dc82"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/2"
+Signature: t96JDm5ERYbCtbwhwIpLoDk4Ltt8DCKbkGc9u82yPI8=
+Modified: 639201916977855163
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\4.yml
+ID: "953cbd74-19ce-445f-b9bd-640703801a52"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/4"
+Signature: y8hp1WhSJOzRH0fawZQXAZN5VJZl8gEuWh+z3ptfKwE=
+Modified: 639201916978020030
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\5.yml
+ID: "e387821f-e3c9-499d-916b-61d5f5229be9"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/5"
+Signature: Rkgrt8sxd2bp8QY6t5CvyD/C2FbWi02WodwpSL4JFAE=
+Modified: 639201916978337578
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\6.yml
+ID: "4fd81a4f-aa85-42da-a39d-cbc5e7835420"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/6"
+Signature: 3qu7LFys6ytkGkM91STFcS67BUC7wE388W+KxrF+Pec=
+Modified: 639201916978534471
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\7.yml
+ID: "d162e3cf-fa72-4a95-b8f4-1bcdd8d77938"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/7"
+Signature: zUGmhXRoHl6XxH/LBy7BlI//cbYkP/jIrh/H5yJnnWo=
+Modified: 639201916978619225
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\8.yml
+ID: "b9225156-314d-42d9-8ee4-4c532ca1c879"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/8"
+Signature: wFTjJS+O1Sg25YcvREZmEjojyvW3fqlAVq2UAXwH1vs=
+Modified: 639201916978818159
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\9.yml
+ID: "cb844901-3711-4903-807a-42bc848c98a2"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/9"
+Signature: 0H8HyK9R4eCazMOHEvpyiqkAT7kqkH13R1evjqJiclo=
+Modified: 639201916978941793
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\A.yml
+ID: "cb7bb61e-267d-49eb-8e43-799d4220f36e"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/A"
+Signature: I0y7Oobg0fNo2ryudOd0soD8qtlP7lV4/mN92XUkKms=
+Modified: 639201916979302149
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\B.yml
+ID: "d37d04a2-1024-4ff8-80ef-dda843855922"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/B"
+Signature: d3IRpBBANthLL9/w4SwRST9WeCoosBPOoiIiFwj7apk=
+Modified: 639201916979787832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\C.yml
+ID: "b528391f-25d3-408b-a01d-7a831a1c9a6a"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/C"
+Signature: QI8r/T1w786jzhMotcVB1aQUlIqz/Hvsgats5KX0ELc=
+Modified: 639201916979952705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\D.yml
+ID: "dc5c10eb-9dbc-474b-8279-99f56ce238d5"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/D"
+Signature: n2w1C/XD1VF+qN6PeAD1kmXscYI2lItIbgU084cI4P8=
+Modified: 639201916980116465
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\E.yml
+ID: "00cca43b-24ab-49d9-9de7-22cdc9fa816d"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/E"
+Signature: h276WAD2ewy035UHKbjX439GERW7Sdf6Z0ntNtiFbiQ=
+Modified: 639201916980431353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\F.yml
+ID: "3f650f55-1690-4e33-8393-c96b9309dab0"
+Parent: "19a5cf04-cf07-44b6-bd27-b5fe083f66bb"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/F"
+Signature: WTTVc86rmpS+cKmmrl5DVif5uNZlth54i8jfPyo30lY=
+Modified: 639201916980670991
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\Sitemaps\mh-base\sitemap.yml
+ID: "de9055be-da57-437d-8391-5123a3f0b1a8"
+Parent: "583ac2e4-5e4d-4c3f-97ed-7bc5ecc2d3d8"
+Template: "962b53c4-f93b-4df9-9821-415c867b8903"
+Path: "/sitecore/media library/Project/mh/mh-base/Sitemaps/mh-base/sitemap"
+Signature: vyumTZPU954VcESa26kyU14z9O7vfRWIGnnjEl2W+fI=
+Modified: 639201944861045089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\mediaMh\mh-base\System\0\D.yml
+ID: "57076848-2773-4f86-863b-6cfe6cf64953"
+Parent: "68bc9bbd-59c4-40b5-9550-5e92e23c4130"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/mh/mh-base/System/0/D"
+Signature: g+UVWRyYeVYYRR2aLsUA+bWtdpyX6TJ3Wuzpfnrnz6Y=
+Modified: 639201916977774188

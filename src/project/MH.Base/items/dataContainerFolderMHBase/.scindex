@@ -1,0 +1,37 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataContainerFolderMHBase\Container Folder.yml
+ID: "afed5ea7-2169-4014-a66e-6c7dc4b4fcf9"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "34af52bb-e9f8-4a4b-ace8-046952c882c0"
+Path: "/sitecore/content/mh/mh-base/Data/Container Folder"
+Signature: kyfbzoP39kJIkwMlebtDzxrDuhIzgw+Hq0kjWB6Woxk=
+Modified: 639201916966041457
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataContainerFolderMHBase\Container Folder\Container.yml
+ID: "7ad9dd47-21d4-4986-a1e2-d75aac57ac43"
+Parent: "afed5ea7-2169-4014-a66e-6c7dc4b4fcf9"
+Template: "388e46b4-1577-4bfc-8595-d8acca4335d2"
+Path: "/sitecore/content/mh/mh-base/Data/Container Folder/Container"
+Signature: pEQAbqxWlhq9krDoA5H0m56+tv1BXpPBeoXYQCq1u/w=
+Modified: 639201916966123059
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataContainerFolderMHBase\Container Folder\Container_var2.yml
+ID: "4d3c0985-b957-48e7-86ca-19f21f18b153"
+Parent: "afed5ea7-2169-4014-a66e-6c7dc4b4fcf9"
+Template: "388e46b4-1577-4bfc-8595-d8acca4335d2"
+Path: "/sitecore/content/mh/mh-base/Data/Container Folder/Container_var2"
+Signature: dlA/b3qIHybstB2Ua2n/F6PCTk9sW6+7N2Y3HFtBgok=
+Modified: 639201916966123059
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataContainerFolderMHBase\Container Folder\TestContainer.yml
+ID: "90b0d6c5-13d6-4f34-a74b-5d6ea8535d4e"
+Parent: "afed5ea7-2169-4014-a66e-6c7dc4b4fcf9"
+Template: "388e46b4-1577-4bfc-8595-d8acca4335d2"
+Path: "/sitecore/content/mh/mh-base/Data/Container Folder/TestContainer"
+Signature: glfCGhAfTKsUG2/a+JVwbsfu1U25B1nXpcEw7BgJJKE=
+Modified: 639201944861204832

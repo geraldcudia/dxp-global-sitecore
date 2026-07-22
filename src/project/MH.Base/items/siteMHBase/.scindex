@@ -1,0 +1,91 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Presentation.yml
+ID: "d5d11a4d-33f0-42bb-9847-503ced7ff9d7"
+Parent: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Template: "0a70fa73-8923-4a6e-abf3-4134f25f3221"
+Path: "/sitecore/content/mh/mh-base/Presentation"
+Signature: H8WAqfm66rLE6zElOlwKzN79po3CP6Q4dbbEqIES37I=
+Modified: 639201916982856873
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Home.yml
+ID: "de774711-cec1-4bdf-859c-57e578d2cb03"
+Parent: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Template: "452660e0-6a00-49ad-ae86-1e365034c98d"
+Path: "/sitecore/content/mh/mh-base/Home"
+Signature: 4yfoHESuN0GbHjMYmTQZKT1RY03cSNQuKPqrHaPE4YI=
+Modified: 639201916982856873
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Media.yml
+ID: "888bc8b7-09ae-4026-ad13-301d62b074d7"
+Parent: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Template: "e8e8c94f-4248-43c3-a79f-99fbb49d78e6"
+Path: "/sitecore/content/mh/mh-base/Media"
+Signature: +mALvv9v5GNmcF6c/olJuSlhb7nCn9FzlCahOcuai3g=
+Modified: 639201916982856873
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Settings.yml
+ID: "57ee85dd-00c5-435f-866b-ce3851bc8bbe"
+Parent: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Template: "3cdddba8-2a29-4dd9-b807-179e9afa9986"
+Path: "/sitecore/content/mh/mh-base/Settings"
+Signature: HkcgnnAcr6kAi3kcURGnClzkZD7IsqII2Fv8rIfv8ok=
+Modified: 639201916982940616
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Settings\Redirects.yml
+ID: "ee336d30-1b6d-4f2e-aa68-03d8f5fc99da"
+Parent: "57ee85dd-00c5-435f-866b-ce3851bc8bbe"
+Template: "c2dc4690-af44-48c7-bb21-90d1ad246732"
+Path: "/sitecore/content/mh/mh-base/Settings/Redirects"
+Signature: nX8N+iBnrF3ik85OqNoXEV7jFypZVtDsJb4XJ4W/tns=
+Modified: 639201916982940616
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base.yml
+ID: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Parent: "1a427386-8779-44c1-8ca8-5a007c55d6e8"
+Template: "2a9d5bd6-e42d-4069-b49c-002f61b90493"
+Path: "/sitecore/content/mh/mh-base"
+Signature: nDpvHFK4sPGvKBnVvYBrhmydnscelZpgXjWSD5tQFls=
+Modified: 639201916982772457
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Data.yml
+ID: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Parent: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Template: "a29d272e-9d48-453c-9e9d-b47585fa7f20"
+Path: "/sitecore/content/mh/mh-base/Data"
+Signature: +iIo5jY7cxY/F/EQWTnUUHpoXIB79+Gf1j6Llub8PgE=
+Modified: 639201916982856873
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Settings\Site Grouping.yml
+ID: "2886fed0-f5f1-4ad2-8389-348d0b1c8ca2"
+Parent: "57ee85dd-00c5-435f-866b-ce3851bc8bbe"
+Template: "8357f958-9aaa-46db-8898-36448a96356f"
+Path: "/sitecore/content/mh/mh-base/Settings/Site Grouping"
+Signature: ugBojyWCm52NW8NzD2uLk+Y/07H4YrCyQOZUtbveSgg=
+Modified: 639201916983022162
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Settings\Shared Sites Settings.yml
+ID: "7700ab7f-8ad7-4c82-8210-6aaf9ae8527f"
+Parent: "57ee85dd-00c5-435f-866b-ce3851bc8bbe"
+Template: "c14bf746-030f-4e59-8594-395f6d299e61"
+Path: "/sitecore/content/mh/mh-base/Settings/Shared Sites Settings"
+Signature: NgZFT2EJmFRpnwHpG/DKRMPHlAH1skqGMQkI/beu88U=
+Modified: 639201916982940616
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\siteMHBase\mh-base\Settings\Sitemap.yml
+ID: "48cc6d24-9f6a-41fd-b6e0-d47eb2432aee"
+Parent: "57ee85dd-00c5-435f-866b-ce3851bc8bbe"
+Template: "c71d8566-35c8-49b7-a84d-9d176e9cbd05"
+Path: "/sitecore/content/mh/mh-base/Settings/Sitemap"
+Signature: +g1QhJBUnROK7bk3pn8zWJvO3El7UBVQruheePca3no=
+Modified: 639201916983022162

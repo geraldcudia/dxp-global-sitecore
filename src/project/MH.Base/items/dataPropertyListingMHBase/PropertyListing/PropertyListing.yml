@@ -70,31 +70,72 @@ Languages:
     - ID: "14bea513-7b91-484b-909c-fe93e1be90d9"
       Hint: SortByLabel
       Value: SORT BY
+    - ID: "17750266-1ede-439c-9d5d-0569a0e36885"
+      Hint: ModalTitleLabel
+      Value: 
+    - ID: "23f9478c-25b3-4250-8c53-05ec4b0c5df1"
+      Hint: BedType
+      Value: |
+        {1E4229A0-49C8-41CE-9E90-0324695E6A9C}
+        {656C3430-6AA7-479F-A883-41F85000AB67}
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260624T083712Z
     - ID: "3690a711-5dc4-4b45-9bdd-9b82d47c25d8"
       Hint: MapViewLabel
       Value: Map
+    - ID: "52473c37-f6e6-4197-89be-848f675e216f"
+      Hint: Amenities
+      Value: |
+        {A5947B9C-2408-4FF4-9331-A8C7A863A2E4}
+        {FD3B36BA-1CCF-4514-A401-BAB0AA804F1F}
+    - ID: "55109d12-9813-4def-98f7-df2bd0865e17"
+      Hint: ShowBrand
+      Value: 1
     - ID: "6465a778-3817-4189-a618-aa4b0193d076"
       Hint: FilterButtonLabel
       Value: FILTERS
+    - ID: "7144e6e8-78c0-4d35-9826-ebb6f5e88bda"
+      Hint: DestinationLabel
+      Value: Destinations
+    - ID: "749a6f61-377d-4c42-8804-0bd6543c4947"
+      Hint: RatesFromLabel
+      Value: Rates from
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "cc903d93-8749-462e-a118-94dbddb4c8a2"
+      Value: "404ae7a5-0085-4292-a703-1784bc8585c6"
+    - ID: "96e01c89-1cb5-4755-80d8-932f3ead9b70"
+      Hint: DatesLabel
+      Value: Dates
+    - ID: "a1a6ec83-04c4-4a21-8334-a15c675454f0"
+      Hint: RoomsLabel
+      Value: Rooms
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\gcudia@deloitte.com
+        sitecore\avitadewi@deloitte.com
     - ID: "c9159936-7be9-41b0-b0a8-c03490973852"
       Hint: ListViewLabel
       Value: List
     - ID: "c9bce188-b9c0-482d-bec2-c6ab66054982"
       Hint: PerNightLabel
       Value: night
+    - ID: "d8f8841b-0b28-4ebc-b1e0-a969d922a78f"
+      Hint: ViewRoomRatesLabel
+      Value: View Room Rates
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260708T041739Z
+      Value: 20260709T101600Z
+    - ID: "dd7950e4-41c8-4a5d-abbf-59a73f25edfe"
+      Hint: ViewRoomRateLabel
+      Value: VIEW ROOM RATE
+    - ID: "f35c5b8c-1771-4f3f-a32e-8dcec4bbee05"
+      Hint: Brand
+      Value: |
+        {F3D4143D-752B-4564-B19C-6556B5B63248}
+        {995E27D0-4E5A-4934-BA56-5287A102A86D}
+        {FD1D680E-0BF3-4D13-96A9-033CBD64C01A}
+        {F75364AA-AC3E-4319-8639-061F94B5AFD6}
 - Language: es
   Versions:
   - Version: 1

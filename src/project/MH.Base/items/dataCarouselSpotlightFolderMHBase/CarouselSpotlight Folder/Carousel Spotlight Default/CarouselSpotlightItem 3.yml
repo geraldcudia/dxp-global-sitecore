@@ -37,7 +37,7 @@ Languages:
       Value: Description 3
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "2893ba09-f061-457f-91c7-fe76ce3e246c"
+      Value: "8660dfb6-20cb-4834-bf4d-0c8300804591"
     - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
       Hint: CTALink
       Value: |
@@ -49,10 +49,10 @@ Languages:
     - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
       Hint: Image
       Value: |
-        <image mediaid="ef5df353-17a1-49c9-b703-e3daa3db823f" />
+        <image mediaid="45b26e36-7a2d-4138-8b66-1206561e78f5" />
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T035934Z
+      Value: 20260716T101521Z
     - ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
       Hint: SubTitle
       Value: Slide 3 Subtitle

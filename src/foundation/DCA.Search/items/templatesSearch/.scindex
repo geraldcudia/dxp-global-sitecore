@@ -1,0 +1,145 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchIgnore.yml
+ID: "75f2aa1f-ccbf-46fa-a23d-25afe2e7bb29"
+Parent: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchIgnore
+Signature: mfznCHczumjfkvepDCEFzd4kxfvQa5mW5sAuTgiigVU=
+Modified: 639201916958785354
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch.yml
+ID: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCASearch
+Signature: 5d3Fi+I3WVhkU/HZXPNhDW+D7AMq4L9CWYzYWO97Ap8=
+Modified: 639201916958785354
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchSources\__Standard Values.yml
+ID: "76228e98-ca71-4d7f-8f06-afed810dba4c"
+Parent: "43afc649-c46c-4390-b401-a5a6af15152a"
+Template: "43afc649-c46c-4390-b401-a5a6af15152a"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchSources/__Standard Values
+Signature: FWxmYl+bN4digKuUpXbh0aPIpF58ONkV4BinbKC6MKc=
+Modified: 639201916959023426
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchWidgets.yml
+ID: "07e79846-f677-49bc-9aed-a9ee46d80ed0"
+Parent: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchWidgets
+Signature: l6s8lbFOP8bg66tCwgpPR0dYg6XYGGmCyChFL96dLZ4=
+Modified: 639201916959109508
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchWidgets\__Standard Values.yml
+ID: "dfc82aba-2132-4e40-b8d0-ae58fad8229c"
+Parent: "07e79846-f677-49bc-9aed-a9ee46d80ed0"
+Template: "07e79846-f677-49bc-9aed-a9ee46d80ed0"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchWidgets/__Standard Values
+Signature: pyGwjrzREliIMb8XGy4oJ+UwBL1wcjZv9ijwkC1/MKI=
+Modified: 639201916959109508
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchFacetTagFolder.yml
+ID: "479363fa-30b9-4b7f-9b37-c75e74064564"
+Parent: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchFacetTagFolder
+Signature: i9cihXpfuYPzH6lAKDiAsdV4Q8eU9cWKHykJv1OAkI4=
+Modified: 639201916958785354
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\_Search.yml
+ID: "2eced9ea-c553-46d0-85f3-ee285641cf07"
+Parent: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/_Search
+Signature: qF9YYzWzjx+hO5c25dVl6wY0nVaUL4y7nHxgxVPsvBg=
+Modified: 639201916959109508
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\_Search\Search.yml
+ID: "73541ac5-141f-4289-98ba-d41884f592ef"
+Parent: "2eced9ea-c553-46d0-85f3-ee285641cf07"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/_Search/Search
+Signature: lrV23Bf8K5AXDDlaWVNKzJwvpCbxwJomJfAXXFEMItU=
+Modified: 639201916959186556
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchFacetTagFolder\__Standard Values.yml
+ID: "f6b33964-1469-4c01-a268-ac9fe242fdef"
+Parent: "479363fa-30b9-4b7f-9b37-c75e74064564"
+Template: "479363fa-30b9-4b7f-9b37-c75e74064564"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchFacetTagFolder/__Standard Values
+Signature: 96cf2De+/ZShpUPcQ4TDiwP/DCL/9t/rveGbe4pXEG4=
+Modified: 639201916958785354
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\_Search\__Standard Values.yml
+ID: "4cd0f97f-2f61-493b-91f9-0f439058ec10"
+Parent: "2eced9ea-c553-46d0-85f3-ee285641cf07"
+Template: "2eced9ea-c553-46d0-85f3-ee285641cf07"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/_Search/__Standard Values
+Signature: YzkwcRKbD0mCRXO/5yS5OUGBt8A12eAB/FsAmfxwhIA=
+Modified: 639201916959186556
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchSettings.yml
+ID: "a04522dd-43ac-4428-a438-7d11542a8524"
+Parent: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchSettings
+Signature: rY49JHyKXd5ZRLt7375Bz8l7WswM/+e3Fp9EimyWyLQ=
+Modified: 639201916958939203
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchSettings\__Standard Values.yml
+ID: "c9da36d4-80e4-4c20-a56c-27491cf95d13"
+Parent: "a04522dd-43ac-4428-a438-7d11542a8524"
+Template: "a04522dd-43ac-4428-a438-7d11542a8524"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchSettings/__Standard Values
+Signature: JJ9oiAqRJqASIq+/AdqEBjnxPZEYatJTcB9TRSKRtSs=
+Modified: 639201916959023426
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchIgnore\SearchIgnore\SearchIgnore.yml
+ID: "daa776aa-405b-4a62-9c72-d03ef376f4b2"
+Parent: "e40689dd-9376-4053-93bf-d3fde48246fe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchIgnore/SearchIgnore/SearchIgnore
+Signature: FWn4x34EXICY8G2UMdhYTXuiFGlA78XSlOZmiXACL1A=
+Modified: 639201916958939203
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchSources.yml
+ID: "43afc649-c46c-4390-b401-a5a6af15152a"
+Parent: "24093e0f-8f29-4850-bd60-ef1190ab38e3"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchSources
+Signature: yQbtnZZ84J7fLzvzpm2PAlDNquWEazTFcEMChv+fZBU=
+Modified: 639201916959023426
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\DCASearchIgnore\SearchIgnore.yml
+ID: "e40689dd-9376-4053-93bf-d3fde48246fe"
+Parent: "75f2aa1f-ccbf-46fa-a23d-25afe2e7bb29"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/DCASearchIgnore/SearchIgnore
+Signature: qLUOVUIG+oI2tQnbmLtUuGGr3JwoCoQn0W0Zh2obi1k=
+Modified: 639201916958939203
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\templatesSearch\DCASearch\_Search\Search\SearchFacetsTag.yml
+ID: "3b9d65ff-07b9-4896-ae2b-ed8110eacf3b"
+Parent: "73541ac5-141f-4289-98ba-d41884f592ef"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCASearch/_Search/Search/SearchFacetsTag
+Signature: Z6Ff9J098AndirYsXRGW0oEH4+OhT6S+A/sS55LEA3M=
+Modified: 639201916959186556
