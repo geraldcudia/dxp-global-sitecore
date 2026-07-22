@@ -77,10 +77,10 @@ export interface CarouselFields {
 export interface CarouselParams {
   [key: string]: string | undefined;
   Variant?:
-    | "discovery-carousel"
-    | "destination-showcase"
-    | "offers-showcase"
-    | "activity-guide-carousel";
+    | "primary"
+    | "secondary"
+    | "tertiary"
+    | "quaternary";
   AutoplayInterval?: string;
   CSSStyles?: string;
   Background?: string;

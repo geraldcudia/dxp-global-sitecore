@@ -19,25 +19,25 @@ Carousel is a multi-card carousel component supporting four distinct variants. I
 
 ## Variants
 
-### Discovery Carousel (\`variant="discovery-carousel"\`)
+### Discovery Carousel (\`variant="primary"\`)
 - Portrait fixed-width cards with text overlaid on images
 - Default: autoplay mode (auto-scroll, no controls)
 - Can be overridden with \`sliderMode\` prop
 - Ideal for curated experiences, featured stays
 
-### Destination Showcase (\`variant="destination-showcase"\`)
+### Destination Showcase (\`variant="secondary"\`)
 - Cards with mixed widths based on title length
 - Default: arrows mode (left/right navigation)
 - Can be overridden with \`sliderMode\` prop
 - Ideal for place discovery, destination browsing
 
-### Offers Showcase (\`variant="offers-showcase"\`)
+### Offers Showcase (\`variant="tertiary"\`)
 - Same as discovery but with customizable badge label and price line
 - Default: autoplay mode
 - Can be overridden with \`sliderMode\` prop
 - Ideal for featured properties, pricing promotions
 
-### Activity Guide Carousel (\`variant="activity-guide-carousel"\`)
+### Activity Guide Carousel (\`variant="quaternary"\`)
 - Activity guide cards with image, tag, title, description, and rating
 - Default: arrows mode
 - Can be overridden with \`sliderMode\` prop
@@ -68,7 +68,7 @@ The \`sliderMode\` prop controls the navigation UI. Each variant has a default m
 
 | Prop | Type | Default | Description |
 |------|------|---------|-------------|
-| \`variant\` | \`"discovery-carousel" \\| "destination-showcase" \\| "offers-showcase" \\| "activity-guide-carousel"\` | — | **Required.** Carousel visual variant. |
+| \`variant\` | \`"primary" \\| "secondary" \\| "tertiary" \\| "quaternary"\` | — | **Required.** Carousel visual variant. |
 | \`title\` | \`string\` | — | Section heading title. |
 | \`eyebrow\` | \`string\` | — | Eyebrow text above section title. |
 | \`items\` | \`CarouselItem[]\` | — | **Required.** Array of items to display. |
@@ -170,10 +170,10 @@ All content is passed via props — component is stateless with respect to busin
     variant: {
       control: "select",
       options: [
-        "discovery-carousel",
-        "destination-showcase",
-        "offers-showcase",
-        "activity-guide-carousel",
+        "primary",
+        "secondary",
+        "tertiary",
+        "quaternary",
       ],
       description: "Carousel visual variant.",
     },
@@ -238,10 +238,10 @@ All content is passed via props — component is stateless with respect to busin
 export default meta;
 type Story = StoryObj<typeof Carousel>;
 
-export const DiscoveryCarousel: Story = {
-  name: "Discovery Carousel",
+export const PrimaryCarousel: Story = {
+  name: "Primary",
   args: {
-    variant: "discovery-carousel",
+    variant: "primary",
     title: "Find Your Kind of Escape",
     eyebrow: "curated experiences",
     items: overlayItems,
@@ -252,20 +252,20 @@ export const DiscoveryCarousel: Story = {
   },
 };
 
-export const DestinationShowcase: Story = {
-  name: "Destination Showcase",
+export const SecondaryCarousel: Story = {
+  name: "Secondary",
   args: {
-    variant: "destination-showcase",
+    variant: "secondary",
     title: "Stay Somewhere Extraordinary",
     eyebrow: "Places to Discover",
     items: variableWidthItems,
   },
 };
 
-export const OffersShowcase: Story = {
-  name: "Offers Showcase",
+export const TertiaryCarousel: Story = {
+  name: "Tertiary",
   args: {
-    variant: "offers-showcase",
+    variant: "tertiary",
     title: "Featured Properties",
     items: badgePriceItems,
     background: "#13213C",
@@ -273,10 +273,10 @@ export const OffersShowcase: Story = {
   },
 };
 
-export const ActivityGuideCarousel: Story = {
-  name: "Activity Guide Carousel",
+export const QuaternaryCarousel: Story = {
+  name: "Quaternary",
   args: {
-    variant: "activity-guide-carousel",
+    variant: "quaternary",
     title: "Things To Do",
     eyebrow: "EXPLORE PHUKET",
     items: [
@@ -323,16 +323,16 @@ export const ActivityGuideCarousel: Story = {
 export const EmptyState: Story = {
   name: "Empty",
   args: {
-    variant: "discovery-carousel",
+    variant: "primary",
     title: "Featured Stays",
     items: [],
   },
 };
 
-export const DiscoveryWithDots: Story = {
-  name: "Discovery — Dots Mode",
+export const PrimaryWithDots: Story = {
+  name: "Primary — Dots Mode",
   args: {
-    variant: "discovery-carousel",
+    variant: "primary",
     sliderMode: "dots",
     title: "Find Your Kind of Escape",
     eyebrow: "curated experiences",
@@ -342,10 +342,10 @@ export const DiscoveryWithDots: Story = {
   },
 };
 
-export const DiscoveryWithArrows: Story = {
-  name: "Discovery — Arrows Mode",
+export const PrimaryWithArrows: Story = {
+  name: "Primary — Arrows Mode",
   args: {
-    variant: "discovery-carousel",
+    variant: "primary",
     sliderMode: "arrows",
     title: "Find Your Kind of Escape",
     eyebrow: "curated experiences",
@@ -355,10 +355,10 @@ export const DiscoveryWithArrows: Story = {
   },
 };
 
-export const DestinationWithDots: Story = {
-  name: "Destination — Dots Mode",
+export const SecondaryWithDots: Story = {
+  name: "Secondary — Dots Mode",
   args: {
-    variant: "destination-showcase",
+    variant: "secondary",
     sliderMode: "dots",
     title: "Stay Somewhere Extraordinary",
     eyebrow: "Places to Discover",
@@ -366,10 +366,10 @@ export const DestinationWithDots: Story = {
   },
 };
 
-export const OffersWithDots: Story = {
-  name: "Offers — Dots Mode",
+export const TertiaryWithDots: Story = {
+  name: "Tertiary — Dots Mode",
   args: {
-    variant: "offers-showcase",
+    variant: "tertiary",
     sliderMode: "arrows",
     title: "Featured Properties",
     items: badgePriceItems,
@@ -378,10 +378,10 @@ export const OffersWithDots: Story = {
   },
 };
 
-export const DestinationWithCounter: Story = {
-  name: "Destination — With Counter",
+export const SecondaryWithCounter: Story = {
+  name: "Secondary — With Counter",
   args: {
-    variant: "destination-showcase",
+    variant: "secondary",
     sliderMode: "arrows",
     showCounter: true,
     title: "Stay Somewhere Extraordinary",

@@ -63,7 +63,7 @@ const FALLBACKS = {
   title: "Beach Escapes",
   autoplayInterval: 4000,
   visibleCards: 3,
-  "discovery-carousel": [
+  "primary": [
     {
       id: "fallback-ao-1",
       title: "Beach Escapes",
@@ -105,7 +105,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  "offers-showcase": [
+  "tertiary": [
     {
       id: "fallback-bp-1",
       title: "Anantara Kihavah",
@@ -149,7 +149,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  "destination-showcase": [
+  "secondary": [
     {
       id: "fallback-vw-1",
       title: "Anantara Koh Yao Yai Resort & Villas",
@@ -179,7 +179,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  "activity-guide-carousel": [
+  "quaternary": [
     {
       id: "fallback-td-1",
       title: "Phang Nga Bay",
@@ -242,12 +242,12 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
   // Extract Rendering Parameters with defensive defaults
   const rawVariant = params?.Variant;
   const variant: CarouselVariant =
-    rawVariant === "discovery-carousel" ||
-    rawVariant === "destination-showcase" ||
-    rawVariant === "offers-showcase" ||
-    rawVariant === "activity-guide-carousel"
+    rawVariant === "primary" ||
+    rawVariant === "secondary" ||
+    rawVariant === "tertiary" ||
+    rawVariant === "quaternary"
       ? rawVariant
-      : "discovery-carousel";
+      : "primary";
 
   const cssStyles = params?.CSSStyles || "";
   const intervalParam = params?.AutoplayInterval;
