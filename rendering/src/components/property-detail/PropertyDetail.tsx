@@ -60,6 +60,12 @@ const FALLBACKS = {
   amenityHighlightsGroupLabel: { value: "Highlights" },
   amenityServicesGroupLabel: { value: "Amenities & Services" },
   amenityBathroomGroupLabel: { value: "Bath & Bathroom" },
+  memberTierPrefix: { value: "You are enjoying " },
+  memberTierSuffix: { value: " rate" },
+  benefit1Label: { value: "Direct booking earn up to 200 credits" },
+  benefit2Label: { value: "Best flexible rate guarantee" },
+  detailCloseAriaLabel: { value: "Close" },
+  remainingRoomsBadgeLabel: { value: "Only {count} rooms left" },
 };
 
 const PropertyDetailContent = (props: PropertyDetailProps) => {
@@ -129,6 +135,20 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     fields?.CheckInLabel ?? FALLBACKS.checkInLabel;
   const checkOutLabel =
     fields?.CheckOutLabel ?? FALLBACKS.checkOutLabel;
+  const fromLabel =
+    fields?.RatesFromLabel ?? FALLBACKS.ratesFromLabel;
+  const memberTierPrefix =
+    fields?.MemberTierPrefix ?? FALLBACKS.memberTierPrefix;
+  const memberTierSuffix =
+    fields?.MemberTierSuffix ?? FALLBACKS.memberTierSuffix;
+  const benefit1Label =
+    fields?.Benefit1Label ?? FALLBACKS.benefit1Label;
+  const benefit2Label =
+    fields?.Benefit2Label ?? FALLBACKS.benefit2Label;
+  const detailCloseAriaLabel =
+    fields?.DetailCloseAriaLabel ?? FALLBACKS.detailCloseAriaLabel;
+  const remainingRoomsBadgeLabel =
+    fields?.RemainingRoomsBadgeLabel ?? FALLBACKS.remainingRoomsBadgeLabel;
 
   const { containerProps, status, error } = usePropertyDetails();
   const { checkIn, checkOut, adults, children } = usePropertySearchParams();
@@ -222,17 +242,24 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     [checkIn, checkOut, adults, children, router],
   );
 
-  // ─── ROOMS WITH ONSELECT WIRED ──────────────────────────────────────────────
+  // ─── ROOMS WITH ONSELECT WIRED + BADGE BUILT FROM TEMPLATE ────────────────
   const roomsWithHandlers = useMemo(() => {
     if (!containerProps?.rooms) return undefined;
+    const badgeTemplate = remainingRoomsBadgeLabel?.value;
     return containerProps.rooms.map((room) => ({
       ...room,
+      badge:
+        badgeTemplate &&
+        typeof room.remainingRooms === "number" &&
+        room.remainingRooms > 0
+          ? badgeTemplate.replace("{count}", String(room.remainingRooms))
+          : undefined,
       rates: room.rates?.map((rate: RateCardData) => ({
         ...rate,
         onSelect: () => handleRateSelect(rate.codeForReservation),
       })),
     }));
-  }, [containerProps?.rooms, handleRateSelect]);
+  }, [containerProps?.rooms, handleRateSelect, remainingRoomsBadgeLabel]);
 
   if (status === "loading") {
     return (
@@ -296,6 +323,12 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
       closeFiltersAriaLabel={closeFiltersAriaLabel?.value}
       minPriceSliderAriaLabel={minPriceSliderAriaLabel?.value}
       maxPriceSliderAriaLabel={maxPriceSliderAriaLabel?.value}
+      fromLabel={fromLabel?.value}
+      memberTierPrefix={memberTierPrefix?.value}
+      memberTierSuffix={memberTierSuffix?.value}
+      benefit1Label={benefit1Label?.value}
+      benefit2Label={benefit2Label?.value}
+      detailCloseAriaLabel={detailCloseAriaLabel?.value}
     />
   );
 };

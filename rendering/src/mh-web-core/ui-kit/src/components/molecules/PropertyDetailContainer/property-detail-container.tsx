@@ -45,6 +45,7 @@ type RoomItem = {
   highlights?: Array<{ icon: string; label: string }>;
   facilities?: string[];
   badge?: string;
+  remainingRooms?: number;
   price: number;
   currency?: string;
   duration?: string;
@@ -180,7 +181,7 @@ export const PropertyDetailContainer: React.FC<
   filterConfig = defaultFilterConfig,
   viewDetailsLabel = "View room details",
   showAllRatesLabel = "Show all rates",
-  fromLabel = "From",
+  fromLabel,
   roomsHeadingLabel = "Rooms",
   filtersLabel,
   modalTitleLabel,
@@ -196,16 +197,16 @@ export const PropertyDetailContainer: React.FC<
   minPriceSliderAriaLabel,
   maxPriceSliderAriaLabel,
   memberTierName = "Silver Tier",
-  memberTierPrefix = "You are enjoying ",
-  memberTierSuffix = " rate",
+  memberTierPrefix,
+  memberTierSuffix,
   benefit1Label,
   benefit2Label,
   closeRateAriaLabel,
   detailModalTitle,
   detailCloseAriaLabel,
-  amenityHighlightsGroupLabel = "Highlights",
-  amenityServicesGroupLabel = "Amenities & Services",
-  amenityBathroomGroupLabel = "Bath & Bathroom",
+  amenityHighlightsGroupLabel,
+  amenityServicesGroupLabel,
+  amenityBathroomGroupLabel,
   noImageLabel,
   prevImageAriaLabel,
   nextImageAriaLabel,
@@ -413,15 +414,15 @@ export const PropertyDetailContainer: React.FC<
           highlights={activeDetailRoom.roomDetail.highlights}
           amenityGroups={[
             {
-              label: amenityHighlightsGroupLabel,
+              label: amenityHighlightsGroupLabel ?? "Highlights",
               items: activeDetailRoom.roomDetail.highlightsItems ?? [],
             },
             {
-              label: amenityServicesGroupLabel,
+              label: amenityServicesGroupLabel ?? "Amenities & Services",
               items: activeDetailRoom.roomDetail.amenitiesItems ?? [],
             },
             {
-              label: amenityBathroomGroupLabel,
+              label: amenityBathroomGroupLabel ?? "Bath & Bathroom",
               items: activeDetailRoom.roomDetail.bathroomAmenitiesItems ?? [],
             },
           ]}

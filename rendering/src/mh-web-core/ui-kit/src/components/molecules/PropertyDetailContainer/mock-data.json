@@ -85,7 +85,7 @@
         { "icon": "room-size", "label": "170 sqm" }
       ],
       "facilities": ["Free High-Speed Wi-Fi", "Organic Luxury Toiletries"],
-      "badge": "Only 4 left",
+      "remainingRooms": 4,
       "price": 12040,
       "currency": "THB",
       "duration": "for 1 night",

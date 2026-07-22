@@ -114,10 +114,7 @@ export function mapPropertyDetailToContainerProps(
 
       const facilities = (room.amenities ?? []).map((a) => a.label);
 
-      const badge =
-        typeof room.remainingRooms === "number" && room.remainingRooms > 0
-          ? `Only ${room.remainingRooms} left`
-          : undefined;
+      const remainingRooms = room.remainingRooms;
 
       const price = room.fromPrice?.amount ?? 0;
       const currency = room.fromPrice?.currency ?? "";
@@ -158,7 +155,7 @@ export function mapPropertyDetailToContainerProps(
         images,
         highlights,
         facilities,
-        badge,
+        remainingRooms,
         price,
         currency,
         duration,

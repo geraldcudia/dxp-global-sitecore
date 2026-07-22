@@ -58,6 +58,18 @@ export interface PropertyDetailFields {
   CheckInLabel?: Field<string>;
   CheckOutLabel?: Field<string>;
 
+  // Rate overlay labels
+  MemberTierPrefix?: Field<string>;
+  MemberTierSuffix?: Field<string>;
+  Benefit1Label?: Field<string>;
+  Benefit2Label?: Field<string>;
+
+  // Detail modal labels
+  DetailCloseAriaLabel?: Field<string>;
+
+  // Badge template
+  RemainingRoomsBadgeLabel?: Field<string>;
+
   BookingFormUrl?: LinkField;
 }
 
