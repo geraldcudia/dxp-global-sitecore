@@ -27,6 +27,9 @@ SharedFields:
           loginLink: field(name: "LoginLink") {
             jsonValue
           }
+          globalNavLink: field(name: "GlobalNavigationLink") {
+            jsonValue
+          }
           languageSelector: field(name: "LanguageSelector") {
             ... on MultilistField {
               targetItems {
@@ -65,7 +68,7 @@ SharedFields:
   Value: 
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "6d3e411d-2f9f-45be-8397-7692ac2a668d"
+  Value: "d792b1fc-ce44-42fe-a26c-363bbea85015"
 - ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
   Hint: OtherProperties
   Value: IsRenderingsWithDynamicPlaceholders=true
@@ -87,11 +90,11 @@ Languages:
         sitecore\JssImport
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "466ff228-39d9-4bde-b137-6b2b8b447b5e"
+      Value: "e00ace65-c94d-4c15-9a35-79455b82534d"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260722T015050Z
+      Value: 20260722T051812Z
