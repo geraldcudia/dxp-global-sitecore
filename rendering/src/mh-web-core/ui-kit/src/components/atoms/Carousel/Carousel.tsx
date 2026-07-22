@@ -157,8 +157,8 @@ export function Carousel({
   titleColor,
 }: CarouselProps) {
   const isAutoplay =
-    variant === "autoplay-overlay" || variant === "badge-price-overlay";
-  const hasArrows = variant === "variable-width" || variant === "things-to-do";
+    variant === "primary" || variant === "secondary";
+  const hasArrows = variant === "tertiary" || variant === "quaternary";
 
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: isAutoplay,
@@ -198,7 +198,7 @@ export function Carousel({
       if (isPausedRef.current || !isVisibleRef.current) return;
       if (emblaApi.canScrollNext()) {
         emblaApi.scrollNext();
-      } else if (variant === "autoplay-overlay") {
+      } else if (variant === "primary") {
         emblaApi.scrollTo(0);
       }
     }, autoplayInterval);
@@ -274,7 +274,7 @@ export function Carousel({
   }
 
   const CardComponent =
-    variant === "badge-price-overlay" ? BadgeCard : OverlayCard;
+    variant === "secondary" ? BadgeCard : OverlayCard;
 
   const sectionBgStyle: React.CSSProperties | undefined = background
     ? background.startsWith("http://") ||
@@ -329,9 +329,9 @@ export function Carousel({
       >
         <div className="flex gap-3">
           {items.map((item) =>
-            variant === "variable-width" ? (
+            variant === "tertiary" ? (
               <VariableCard key={item.id} item={item} />
-            ) : variant === "things-to-do" ? (
+            ) : variant === "quaternary" ? (
               <ThingsToDoCard key={item.id} item={item} />
             ) : (
               <CardComponent key={item.id} item={item} />

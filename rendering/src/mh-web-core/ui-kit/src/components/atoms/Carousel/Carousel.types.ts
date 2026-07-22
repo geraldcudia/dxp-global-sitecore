@@ -1,4 +1,8 @@
-export type CarouselVariant = "autoplay-overlay" | "variable-width" | "badge-price-overlay" | "things-to-do";
+export type CarouselVariant =
+  | "primary"
+  | "secondary"
+  | "tertiary"
+  | "quaternary";
 
 export type CarouselItem = {
   id: string;

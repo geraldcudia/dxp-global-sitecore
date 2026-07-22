@@ -13,14 +13,14 @@ Languages:
       Value: 20211012T120926Z
     - ID: "2848daf3-6115-4019-8e9a-4cc5c961718a"
       Hint: Variant
-      Value: "badge-price-overlay"
+      Value: primary
     - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
       Hint: __Created by
       Value: |
         sitecore\JssImport
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "9c59bbdc-8dae-48e5-8283-bccd78a641b6"
+      Value: "ac2cc6de-b777-4bc5-a828-a2f3ebf2ffb5"
     - ID: "b3fbf7c3-a41b-4aaf-8ae9-108c73808324"
       Hint: AutoplayInterval
       Value: 4000
@@ -30,4 +30,4 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T084534Z
+      Value: 20260722T065151Z
