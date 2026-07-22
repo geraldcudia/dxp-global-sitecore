@@ -13,20 +13,21 @@ if (!commitMessage) {
 
 try {
   const execOpts = { stdio: 'inherit' };
+  const gitOpts = { stdio: 'inherit', cwd: '..' };
   
   console.log('🚀 Starting AI Documentation & PR Pipeline...\n');
 
   // 1. Stage all changes
   console.log('📦 Staging changes...');
-  execSync('git add .', execOpts);
+  execSync('git add .', gitOpts);
 
   // 2. Run Ticket Doc Generator
   console.log('\n📝 Generating Ticket Documentation...');
   execSync('npm run ai:ticket-doc', execOpts);
 
-  // 3. Stage newly generated ticket doc
+  // 3. Stage newly generated ticket doc (which lives in parent docs/tickets/ folder)
   console.log('\n📦 Staging generated ticket doc...');
-  execSync('git add .', execOpts);
+  execSync('git add .', gitOpts);
 
   // 4. Run PR Summary Generator
   console.log('\n📋 Compiling PR Summary...');
@@ -36,12 +37,12 @@ try {
   console.log(`\n💾 Committing changes: "${commitMessage}"...`);
   // Escape any existing double quotes in the commit message safely
   const escapedMessage = commitMessage.replace(/"/g, '\\"');
-  execSync(`git commit -m "${escapedMessage}"`, execOpts);
+  execSync(`git commit -m "${escapedMessage}"`, gitOpts);
 
   // 6. Push to remote branch
-  const currentBranch = execSync('git branch --show-current').toString().trim();
+  const currentBranch = execSync('git branch --show-current', { cwd: '..' }).toString().trim();
   console.log(`\n📤 Pushing commits to origin/${currentBranch}...`);
-  execSync(`git push origin ${currentBranch}`, execOpts);
+  execSync(`git push origin ${currentBranch}`, gitOpts);
 
   // 7. Publish to Bitbucket
   console.log('\n🚀 Publishing PR to Bitbucket...');
