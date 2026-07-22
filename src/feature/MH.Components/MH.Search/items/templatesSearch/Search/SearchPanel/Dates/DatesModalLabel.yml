@@ -1,33 +1,26 @@
 ﻿---
-ID: "5e8655c8-954b-4909-b437-a49823856b9c"
-Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+ID: "ace2d4a8-a3c5-4f6f-b193-309737a953fa"
+Parent: "80f00287-c8dd-44a6-9f24-141e57faf13d"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/FindHotelsButtonLabel
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Dates/DatesModalLabel
 SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
   Value: "Single-Line Text"
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 600
+  Value: 100
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "af452fc4-aa39-430d-adb8-23eaf390acdb"
+  Value: "30212f81-9a8a-4220-aa9b-31390f957912"
 Languages:
 - Language: en
-  Fields:
-  - ID: "19a69332-a23e-4e70-8d16-b2640cb24cc8"
-    Hint: Title
-    Value: Find Hotels Button Label
-  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
-    Hint: __Unversioned revision
-    Value: "0dbc30a4-f1e9-473a-9f5e-6520c73db20e"
   Versions:
   - Version: 1
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: 20260625T055337Z
+      Value: 20260722T012352Z
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -38,11 +31,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "9a9a48e3-e00d-4a65-bcb7-ca93d0162868"
+      Value: "23515be7-c5a7-4f5b-820c-c319479e6acd"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260702T073808Z
+      Value: 20260722T012352Z

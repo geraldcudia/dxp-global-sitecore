@@ -1,33 +1,26 @@
 ﻿---
-ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+ID: "c89e5873-adcb-4a48-869e-220be3491ac3"
 Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/DestinationPlaceholder
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/DestinationSearchTypeLabel
 SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
   Value: "Single-Line Text"
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 200
+  Value: 900
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "0763211b-ac5a-4585-9ede-a89e025cec5c"
+  Value: "9af6d3b7-cb9a-485e-af40-f88516b48558"
 Languages:
 - Language: en
-  Fields:
-  - ID: "19a69332-a23e-4e70-8d16-b2640cb24cc8"
-    Hint: Title
-    Value: Destination Placeholder
-  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
-    Hint: __Unversioned revision
-    Value: "1db15df7-c7e9-489a-a55e-59b7d0e8c218"
   Versions:
   - Version: 1
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: 20260625T055336Z
+      Value: 20260722T012348Z
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -38,11 +31,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "d5d17412-7535-493e-988e-b306b2f73a24"
+      Value: "155bafd2-70cc-41c1-97ff-678d8ca2f16d"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260702T073807Z
+      Value: 20260722T012348Z
