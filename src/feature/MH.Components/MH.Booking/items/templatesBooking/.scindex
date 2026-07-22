@@ -1,0 +1,1270 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Bottom Bar.yml
+ID: "b98fa0df-91bc-40bc-abda-08dfc2049e22"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Bottom Bar
+Signature: zHs6uT9NadBAZz48UZhX1Jw6cS8WdRjeze+iPWQtt1A=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\__Standard Values.yml
+ID: "a8324443-a338-4eae-a62e-09c955e97dde"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/__Standard Values
+Signature: gWFjdqvkiE5lUpBYSJRhlvR7MMo2epLuUN5A/uWAEUg=
+Modified: 639201944742504639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Bottom Bar\BookingConfirmationUrl.yml
+ID: "ef4a166e-dbe2-4a57-89ee-57a1b31cbf63"
+Parent: "b98fa0df-91bc-40bc-abda-08dfc2049e22"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Bottom Bar/BookingConfirmationUrl
+Signature: DF2z6VeCXzitvhy6APGzk/tyCruIvrS5OdZa0eZs1tw=
+Modified: 639201944739900696
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\FirstNameLabel.yml
+ID: "04bcde2e-9d8a-4cfb-b8eb-f0d2c3dfb8a9"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/FirstNameLabel
+Signature: jVWFXKMioMy49tLc4QvhdaWF6SMl2cndy3ilwpmLylE=
+Modified: 639201944739483054
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\RoomsHeaderLabel.yml
+ID: "4bcbfe25-8509-4aa5-84c4-80534abef1ab"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/RoomsHeaderLabel
+Signature: T27zvHOGgWijrRW6r+aSX3fdutP+hZt+jPbqwxTaXaQ=
+Modified: 639201944739950639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\AccessibilityTitle.yml
+ID: "cde4ab9f-7bc1-49cf-8ebd-bcde9301abfe"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/AccessibilityTitle
+Signature: edKvW6HlWxnQuB+PkNKFmHGGFNIU3991phTY0SWyc1M=
+Modified: 639201944739626551
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AdditionalRequestTitle.yml
+ID: "e226ce5b-9c59-49ca-b83b-dd38ba92f467"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AdditionalRequestTitle
+Signature: 5CxsQ7v4nb4zss3XyTjb3TeTeDBqiSwCVIQ24UiTKRw=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityIronLabel.yml
+ID: "1e565e20-d0a5-477d-85cb-65bfa78b10be"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityIronLabel
+Signature: 1Vk8H1lvqieX9V6miJkiVurdRIM7UHaKcFaxGZD36RA=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\ExpectedTimeTitle.yml
+ID: "0f411765-5ff4-4d4a-a261-d206f3b8d98e"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/ExpectedTimeTitle
+Signature: KTzJrKi0E/2pGtyjCT+vX5U7+moZN9BgV7gOx2DCqu0=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\RoomAmenitiesTitle.yml
+ID: "f5bdc956-12e0-4364-9055-f9c4668adfc7"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/RoomAmenitiesTitle
+Signature: JC9mkRoQPTdQl8j3qBty7XE55SQrtf13Rmb7pkYIRdY=
+Modified: 639201944740281823
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Action Labels\DownloadInvoiceLabel.yml
+ID: "204ac051-17ef-4844-bad1-67ee1185654a"
+Parent: "1cda80cc-80a9-49ec-984a-b7a20b936d33"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Action Labels/DownloadInvoiceLabel
+Signature: g6lk8lAHx1LPwdwi60Qnlem+9hFK/Q3K2+vx7ldbOGU=
+Modified: 639201944740558502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Action Labels\ModifyBookingLabel.yml
+ID: "2389c059-a99b-44b7-b833-1cbfdf7d0420"
+Parent: "1cda80cc-80a9-49ec-984a-b7a20b936d33"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Action Labels/ModifyBookingLabel
+Signature: XmK7fC8PpEvx4+vEmKnRh/p0x0WGPBE/sdxvA6vkST0=
+Modified: 639201944740558502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard Folder.yml
+ID: "0c63f859-f109-45f2-8ffa-330233edf546"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard Folder
+Signature: 8Y/BfwXSzFEcLvi1vi/451g5u9jcmDRoHg8CUhwPE0Y=
+Modified: 639201944737328092
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails.yml
+ID: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails
+Signature: mtQgBSBjnYcGodmQiAf19wR+eG2LlMOaNqAc7671du0=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences.yml
+ID: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences
+Signature: InOAe/LYltb4yy/3Jel9O6OlTbtFjYPg1uuUhNTn2C4=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Stay Details Labels.yml
+ID: "df3b770f-6da7-408c-bdf2-18975633e650"
+Parent: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Stay Details Labels
+Signature: 4nyP6TGLuLPd7miWi1CaoOdjO2Nj4VoBwGnrv6PeCV0=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Modal\DiscoveryModalApplyButtonLabel.yml
+ID: "60ca51d1-0141-4ba8-a4b8-d178ef74779b"
+Parent: "0cb81b94-bc1d-4748-a2c9-26bd503d36e5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Modal/DiscoveryModalApplyButtonLabel
+Signature: KIBbJp2nwZFZnqMzfD5/F8nOazrknZkeUd3XSJpJT3Y=
+Modified: 639201944740133020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\BreakfastLabel.yml
+ID: "72679cde-b61b-4f8d-b17d-a270d72ec7b0"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/BreakfastLabel
+Signature: nG0Ch0cvfZDNjfthhBeIduRoUyeTF+087vKxxYzPb8s=
+Modified: 639201944739970687
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\PayTodaySubLabel.yml
+ID: "a23d9bbf-80bc-48ba-ac77-92ef6cd2d5df"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/PayTodaySubLabel
+Signature: pD8aQuRVYBbIFYR13+z5DAlsIX4FalLZW+UiXuTeigA=
+Modified: 639201944740042082
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Promo Code\PromoCodeLabel.yml
+ID: "cba928fe-bcda-4fe2-921c-cbdf3029fe8c"
+Parent: "8fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Promo Code/PromoCodeLabel
+Signature: Fi8UVuEjEbKMNk6sWnWdDhT554ZFIqxTHskqMMnj1ko=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\WheelchairAccessLabel.yml
+ID: "98fa0dfc-91bc-40bc-abda-08dfc2049e22"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/WheelchairAccessLabel
+Signature: CcgI1yhLFaueVfRzY0NWQTix2blz7Pt5UoabzaAbT7w=
+Modified: 639201944739648289
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AdditionalRequestPlaceholder.yml
+ID: "d2c7dbbf-c095-4a84-99c0-15efa8107a50"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AdditionalRequestPlaceholder
+Signature: 4/cmZLEI0AM5sjo0AWmibKUJCH2GH7aNLP/1gACQrXw=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Summary Table\CheckInLabel.yml
+ID: "259db0fc-4cb9-4a0b-9321-c42b08362d85"
+Parent: "1fa3bcde-fa32-4fb1-bbcd-ee2df39cbee1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Summary Table/CheckInLabel
+Signature: BCwxMK2ZDAhrH20qSuy1cmuElYjZ6F1ql0mwgJEEhPc=
+Modified: 639201944739427705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Summary Table\CheckOutLabel.yml
+ID: "3a8bde7c-9cbd-4efc-8bda-cbda30eb2cd4"
+Parent: "1fa3bcde-fa32-4fb1-bbcd-ee2df39cbee1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Summary Table/CheckOutLabel
+Signature: 2S3ix2ZzzcH1Um4kO+NCYfmgWWxTmrAnqtlr4V5I9uI=
+Modified: 639201944739427705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content\MainLabelAfter.yml
+ID: "677ba0b8-2be3-444c-9d95-455f0c26dc0c"
+Parent: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content/MainLabelAfter
+Signature: lFnQW/AqP8G8N46sBGn4SIczSYdvMSUsIcAfbxbSJ6A=
+Modified: 639201944740530730
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content\MainLabelBefore.yml
+ID: "67ee8502-3ed0-4503-8eaf-8af443bf544d"
+Parent: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content/MainLabelBefore
+Signature: waMDVvcIoKFNbHsoXPfvJkvV3dg8BHXUvhNO/hja1AQ=
+Modified: 639201944740502745
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Rendering Parameters\ConfirmationCard Parameters\__Standard Values.yml
+ID: "95d7dcb6-4e1c-4f82-987e-7c9864ed495d"
+Parent: "0cecd71e-b2ef-4ec8-bdc1-74aaf90229d3"
+Template: "0cecd71e-b2ef-4ec8-bdc1-74aaf90229d3"
+Path: /sitecore/templates/Feature/MH/Booking/Rendering Parameters/ConfirmationCard Parameters/__Standard Values
+Signature: N76n3FvYlusBiU2RlEVkG+p6T2SyieRgOu2ICHNPpDo=
+Modified: 639201944742547678
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking.yml
+ID: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Booking
+Signature: hZrH/FoR6PaEGKH4dq+JnRIqlZa1ECIqhdA+06BacYE=
+Modified: 639201944737289517
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Modal.yml
+ID: "0cb81b94-bc1d-4748-a2c9-26bd503d36e5"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Modal
+Signature: yBD2zHTxA+je4ncboybGvzeglMWq7JcehRgQlRRmD6o=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Notification Bar.yml
+ID: "e369fbb5-a1c0-427a-9149-7aa950b49301"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Notification Bar
+Signature: 6E8GYS+gcrWoa7VBSxJqgybdSFPEpqbLBmPxhf4e3pg=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content.yml
+ID: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Parent: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content
+Signature: PdIZ0lStgoHJUdpzm1prFG82SB8s17MnVgcAZQjuC0A=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard Folder\__Standard Values.yml
+ID: "68b57313-c0b6-44d4-8d7d-73a937ed881b"
+Parent: "0c63f859-f109-45f2-8ffa-330233edf546"
+Template: "0c63f859-f109-45f2-8ffa-330233edf546"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard Folder/__Standard Values
+Signature: W0O+Pg4hluvsyi4nFKAJ9VRjJXTQaGoBON/r4KIAiEw=
+Modified: 639201944742547678
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Bottom Bar\PriceBreakdownLinkLabel.yml
+ID: "9a0cbd2f-cbda-4ff1-abda-0ecdf2b39fe2"
+Parent: "b98fa0df-91bc-40bc-abda-08dfc2049e22"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Bottom Bar/PriceBreakdownLinkLabel
+Signature: XI7kZBIid6jAWBjYWmDadEt7iCAa2mtRTMFq43UdqME=
+Modified: 639201944739865559
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Bottom Bar\PayTodayLabel.yml
+ID: "bc0928fc-edba-4bc2-ba8e-ebfda30ecbe8"
+Parent: "b98fa0df-91bc-40bc-abda-08dfc2049e22"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Bottom Bar/PayTodayLabel
+Signature: IUJojVJM/82/CyNk/KuVo9M0BvkOzzDVYhgRjodBEYE=
+Modified: 639201944739885590
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\LastNameLabel.yml
+ID: "da1c07eb-be1c-40bc-abde-089c74ab3fd0"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/LastNameLabel
+Signature: e2O5A6C875mY0dnJY7gQ0W6NRR5RhlCxzvzSUQMP2u0=
+Modified: 639201944739483054
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\PhoneNumberLabel.yml
+ID: "ef1cd9ab-ee3b-48af-9ebd-59cb20adbf23"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/PhoneNumberLabel
+Signature: WemyFGRkcXiAC/eWHkNVFYvxpr5BT3ltsEtMiPBPAfw=
+Modified: 639201944739578984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\PriceSummaryTitleLabel.yml
+ID: "307ffe3e-b86b-40cc-887d-5cda564742a2"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/PriceSummaryTitleLabel
+Signature: QYvHe89yhoO8YywTEfRtUreCi58mXdnVV1ywOgX9kv4=
+Modified: 639201944739930570
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\TotalCostHeaderLabel.yml
+ID: "135f8356-9865-4fa8-9b52-e324b547ad66"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/TotalCostHeaderLabel
+Signature: NrQ0RYuEYOUr7ClRjvBn/SGYHrnTgB2ajbU9P0IopfU=
+Modified: 639201944740079207
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\ConnectingRoomsLabel.yml
+ID: "980abf3c-ef02-4bf1-bbcd-90db137ebdf0"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/ConnectingRoomsLabel
+Signature: yNahyxslgzPcu/agqWrHGEMrulWLsBUD+LMajBwe08M=
+Modified: 639201944739669796
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\HighFloorLabel.yml
+ID: "8bcd09e8-782a-4bc1-8dbd-0e9f82dbe0cf"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/HighFloorLabel
+Signature: fBywgV54Ostuec5wPykiPotP5+mDtaoSX2/3wAHdJJQ=
+Modified: 639201944739669796
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityBathrobeLabel.yml
+ID: "e2e91d24-9cfe-47a9-be0a-be99f8d7ec38"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityBathrobeLabel
+Signature: PeUSuWefGxiwNNU3wE2iq9QdJT4+5Yf/zPTicl+kJo0=
+Modified: 639201944740332789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenitySlippersLabel.yml
+ID: "c5b73d42-6945-4cff-99e8-9af97ce0a8e8"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenitySlippersLabel
+Signature: bezAox48ynBw4BvCRKqSOuiwUoHHgXq1w8bS5hBQTzQ=
+Modified: 639201944740332789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityTowelsLabel.yml
+ID: "f8ca5b09-c16a-4935-bfd7-ff4b9f87b9a8"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityTowelsLabel
+Signature: 3UIpEgeaajEuq+CNh3iEZWJkZY9/+v6XY4/ApR6qIe4=
+Modified: 639201944740310586
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\RoomLocationHighFloorLabel.yml
+ID: "6af132f0-08e1-4e6b-a10d-4f854784cc1c"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/RoomLocationHighFloorLabel
+Signature: ZQ3FvNLqUjRpnz6IyBpcDpb2QPu0nJuNA60oDBR1EHE=
+Modified: 639201944740216271
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Summary Table\PaymentTermsLabel.yml
+ID: "5fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+Parent: "1fa3bcde-fa32-4fb1-bbcd-ee2df39cbee1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Summary Table/PaymentTermsLabel
+Signature: LcBBxvh/aagGooOYEErbMORfScC0wPRgN6vV8zy9OHQ=
+Modified: 639201944739483054
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\RoomLocationNearElevatorLabel.yml
+ID: "f0777a71-a8b9-4af7-a7fb-d100eef7ff50"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/RoomLocationNearElevatorLabel
+Signature: gXMvDIP863etvKqpEKDK6KPBkvzdOMD6JlJds/NxJk0=
+Modified: 639201944740216271
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Summary Table\RoomsLabel.yml
+ID: "4bc092fc-edba-4bc2-ba8e-ebfda30ecbe8"
+Parent: "1fa3bcde-fa32-4fb1-bbcd-ee2df39cbee1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Summary Table/RoomsLabel
+Signature: SoLpZsbFLoZs8SkuWzZa8/F1OzXhht2lv4KIcet792o=
+Modified: 639201944739483054
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Price Summary Labels\PayAtHotelLabel.yml
+ID: "845db129-2724-43a8-93f7-15364813f5fa"
+Parent: "eb117d6b-114a-456f-bd6e-5201e7dd5e3a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Price Summary Labels/PayAtHotelLabel
+Signature: jV4mgG6/VyqwCqRVV9YQljTuaxytHIPHr83cLa40soc=
+Modified: 639201944742249284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content\ConfirmationLabel.yml
+ID: "ff63d4ae-92e1-488d-bd01-b18acc6bf2ff"
+Parent: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content/ConfirmationLabel
+Signature: jZLpoc/XF4Cru3TPRoZ3PT8eSBY6cLC69oAkPiQTVA4=
+Modified: 639201944740482692
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Price Summary Labels\PriceDisclaimerText.yml
+ID: "11cccce8-076c-4f38-84ff-4892e36172bb"
+Parent: "eb117d6b-114a-456f-bd6e-5201e7dd5e3a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Price Summary Labels/PriceDisclaimerText
+Signature: 006Zn6eADPJ+EFcoRJ30JGpexy81PRMY9fJugLOTOnk=
+Modified: 639201944742249284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content\ConfirmationSentToLabel.yml
+ID: "a6c2f6d2-158a-46d2-a053-4e4f69815627"
+Parent: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content/ConfirmationSentToLabel
+Signature: dcdAKgjJ7tVXKFiiuNcWkNyJh6GXMx5kjda+e1NUnFk=
+Modified: 639201944740558502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Price Summary Labels\PriceSummaryTitle.yml
+ID: "ab96d5e5-1002-4a77-a8b6-7d94b0117be1"
+Parent: "eb117d6b-114a-456f-bd6e-5201e7dd5e3a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Price Summary Labels/PriceSummaryTitle
+Signature: axcm61LK6MXznFnfIUlAIS2BtPs/9B94yBbiWdQ9l7o=
+Modified: 639201944742249284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Price Summary Labels\YouHavePaidTodayLabel.yml
+ID: "36901db2-e32c-467e-bb42-e13c16f4266b"
+Parent: "eb117d6b-114a-456f-bd6e-5201e7dd5e3a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Price Summary Labels/YouHavePaidTodayLabel
+Signature: KrNbz6t5PgVwa+WRJ0yDXNH7bQbrfYXIoivVHRHkxQA=
+Modified: 639201944742249284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard.yml
+ID: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard
+Signature: +ujksNzP3zoSRfdm+kMLnssDJmJE5gwXrwU3XUxTe5w=
+Modified: 639201944737328092
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails Folder.yml
+ID: "37df480e-6d44-492f-897c-3d6aaed2d397"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails Folder
+Signature: +iyF9ZOEA1U6Q+dCSlNmKgFOBM+fjtuLfpoc8wEfE4A=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal.yml
+ID: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal
+Signature: 3E/7JjOz1A5rQ8bQEN5X5oEMh+g/iwolOM0idoM9bms=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Dollars.yml
+ID: "978a0bdf-c9bc-4fc1-bbde-ffba3c90df1a"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Dollars
+Signature: IJz+L/vYk9PxL95R50NdbCvYZlY844oyag8aioUFUqA=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details.yml
+ID: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details
+Signature: diLV1REAhyVYFbWhdyywC5EGVvzUzr/Ercg8hiPjAi8=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking Folder.yml
+ID: "c42a05ef-19aa-4938-a94c-011f2e7388a1"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/Booking Folder
+Signature: x8vgNxWRquCXy0q6JC6fQhx+TprLW+7NYL020eBsT18=
+Modified: 639201944737328092
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking.yml
+ID: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/Booking
+Signature: HxZ+zlv5qM7sgfBaY24jRYTazW4hNIuoPEtQS34Gwmg=
+Modified: 639201944737328092
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Promo Code.yml
+ID: "8fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Promo Code
+Signature: um44FKPmDEbXbIPYZYTued0omkLXqGSoX9JLLho1G6k=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels.yml
+ID: "12d3e494-1298-45f6-a816-5a0445393f09"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels
+Signature: TPPral/Ulvv4rayfWCPRAy+wK3ePpOqpfKTgQ2nCJjU=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels.yml
+ID: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Parent: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels
+Signature: D1CwsZCLX0/wDJLZOoeu/aFuZHYfdqJxaIaS/ALgKas=
+Modified: 639201944739367606
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking Folder\__Standard Values.yml
+ID: "8c3cfea2-4ef9-44a8-b805-eeccba9b8f66"
+Parent: "c42a05ef-19aa-4938-a94c-011f2e7388a1"
+Template: "c42a05ef-19aa-4938-a94c-011f2e7388a1"
+Path: /sitecore/templates/Feature/MH/Booking/Booking Folder/__Standard Values
+Signature: nTI1OsVG3WQKxXXWnN08jpVkq0NzTHvbcV8zPapJxeE=
+Modified: 639201944742504639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\__Standard Values.yml
+ID: "03868da5-595f-4e3c-a8a8-c4bea8727233"
+Parent: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Template: "10ae82f3-51c6-432f-ac22-e885878f2a6a"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/__Standard Values
+Signature: E2UfsFivUbKsMppgfvnqZzoEzw8/Og6E5B8o5G4YdL4=
+Modified: 639201944742504639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Payment Options.yml
+ID: "acde4ab9-7bc1-49cf-8ebd-bcde9301abfe"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Payment Options
+Signature: y3hJsNKX84+DGV6p7+MqHEWjnAk2xZW3bowzo0qm9k0=
+Modified: 639201944739069998
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Rendering Parameters.yml
+ID: "759455d5-9965-4a6f-9674-ade3eb5e7e2b"
+Parent: "6c6d835e-6c17-4c18-b436-6489e80acbf8"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Booking/Rendering Parameters
+Signature: UKh0qePrDOmj5zfmxAh10IGVSbSA96REIQPQSkanBqM=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Price Summary Labels.yml
+ID: "eb117d6b-114a-456f-bd6e-5201e7dd5e3a"
+Parent: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Price Summary Labels
+Signature: MrS1DWjIWzV/N3FUe5M2i4oWyDgk/XpRci853A4TudQ=
+Modified: 639201944739327314
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\__Standard Values.yml
+ID: "58780c0c-ae01-4f97-807b-1afe4513ee6a"
+Parent: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Template: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/__Standard Values
+Signature: CQ/jnibKD1j5jIIxwcz0eilCgMLPZlv6qATePaHsqFk=
+Modified: 639201944742547678
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Dollars\UseDiscoveryDollarsHeading.yml
+ID: "89ab039f-cbdf-4ac1-92be-ebda30cbe833"
+Parent: "978a0bdf-c9bc-4fc1-bbde-ffba3c90df1a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Dollars/UseDiscoveryDollarsHeading
+Signature: FMZcxPyCCWVLX9tD/t+pfc1zM7DdUgVJQDojBhpHFHM=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails Folder\__Standard Values.yml
+ID: "89be4358-ef8f-423c-b616-539184e5700d"
+Parent: "37df480e-6d44-492f-897c-3d6aaed2d397"
+Template: "37df480e-6d44-492f-897c-3d6aaed2d397"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails Folder/__Standard Values
+Signature: 1zZn9I+wv6n2KIXgLsxuE0+nFdMUilzn6zPFt+zQco0=
+Modified: 639201944742547678
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Bottom Bar\PayNowLabel.yml
+ID: "fa3bcde2-fa32-4fb1-bbcd-ee2df39cbeef"
+Parent: "b98fa0df-91bc-40bc-abda-08dfc2049e22"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Bottom Bar/PayNowLabel
+Signature: LCPLBXOwqgOtb/+wU0sv7abg8RTD1XJdSko5U5krmxQ=
+Modified: 639201944739900696
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Action Labels.yml
+ID: "1cda80cc-80a9-49ec-984a-b7a20b936d33"
+Parent: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Action Labels
+Signature: DhSrqmnECcnvOM9FRApfKSeyjxWn31j5U+V6Ue5qkoc=
+Modified: 639201944739114601
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Summary Table.yml
+ID: "1fa3bcde-fa32-4fb1-bbcd-ee2df39cbee1"
+Parent: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Summary Table
+Signature: mSbJVgvMtJicKRSEjo9zupdP4mLt0xphGwqQ8Q9JdvU=
+Modified: 639201944737367789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Modal\DiscoveryModalCustomAmountLabel.yml
+ID: "99064ae4-3fd0-45e7-b6f8-70aea12d0475"
+Parent: "0cb81b94-bc1d-4748-a2c9-26bd503d36e5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Modal/DiscoveryModalCustomAmountLabel
+Signature: rHXw/+FW8WQgdJdPBhKQLICBihIgi0vUps6Ci2TMS6E=
+Modified: 639201944740133020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Modal\DiscoveryModalSelectAmountLabel.yml
+ID: "6a458518-7752-487a-8ebc-f161ac0b669d"
+Parent: "0cb81b94-bc1d-4748-a2c9-26bd503d36e5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Modal/DiscoveryModalSelectAmountLabel
+Signature: IsfJcRZWq8EO+BQObwp5Dq4CXN3hbiSpbd+XG2yRXv4=
+Modified: 639201944740133020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\EmailLabel.yml
+ID: "c46bd2e9-4e78-40af-b98a-784d0cb3e200"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/EmailLabel
+Signature: yYVveeJugqK5AZ/4tL1LvP3QqZCU8xsY3VCU23GdxR0=
+Modified: 639201944739558909
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Modal\DiscoveryModalTitleLabel.yml
+ID: "36337db6-3c06-420e-bcb6-08ecb1bf4b16"
+Parent: "0cb81b94-bc1d-4748-a2c9-26bd503d36e5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Modal/DiscoveryModalTitleLabel
+Signature: 890+s421diwe8GwJe/NKbYo2JL32iqgDMMj7g5K9+iI=
+Modified: 639201944740099253
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\GuestDetailsHeading.yml
+ID: "28ac039b-e85d-4af6-bbcd-90db20cfc34d"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/GuestDetailsHeading
+Signature: L2+TAWpg22nOlq7SLU8sv4PfdSLfeIUpumuEKNZ8haU=
+Modified: 639201944739483054
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Discovery Dollars\SelectAmountLabel.yml
+ID: "ab38de7c-9cbd-4efc-8bda-cbda30eb2cd4"
+Parent: "978a0bdf-c9bc-4fc1-bbde-ffba3c90df1a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Discovery Dollars/SelectAmountLabel
+Signature: YFCmsuGjC3+8UbvHPj41nKMREL0R474yXIWnwcP9vf4=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Rendering Parameters\ConfirmationCard Parameters.yml
+ID: "0cecd71e-b2ef-4ec8-bdc1-74aaf90229d3"
+Parent: "759455d5-9965-4a6f-9674-ade3eb5e7e2b"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Booking/Rendering Parameters/ConfirmationCard Parameters
+Signature: 7EAmBfx2iK6KXIss1SU7LXJycVjl6ui9gTUe789xzt8=
+Modified: 639201944739407673
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\DisclaimerLabel.yml
+ID: "064f0141-85e9-432c-8747-2082931e6bab"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/DisclaimerLabel
+Signature: 98qRr1L7SrcqJzKz8TYLfNWl+IL3frjyufJFCFVlCUw=
+Modified: 639201944740099253
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Payment Options\PaymentRedirectNotice.yml
+ID: "8cbe02de-efda-4fc1-ba7d-cbfa30dbb29a"
+Parent: "acde4ab9-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Payment Options/PaymentRedirectNotice
+Signature: c4LZGzPKlMdTOSV/DWPBFYXo/JRm+hGaZWdoucZBFRA=
+Modified: 639201944739845520
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Notification Bar\CancellationPolicyLink.yml
+ID: "a490d3d5-71cb-4bc1-9cbe-ebdb7438bf22"
+Parent: "e369fbb5-a1c0-427a-9149-7aa950b49301"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Notification Bar/CancellationPolicyLink
+Signature: XqR04DWnP5E7h+jBPVJpmX3oOq1eqqYgI6kREiCjcCI=
+Modified: 639201944739427705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Notification Bar\FreeCancellationNotice.yml
+ID: "51c107be-a1c0-4ef3-b4cd-8fae6398f6d1"
+Parent: "e369fbb5-a1c0-427a-9149-7aa950b49301"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Notification Bar/FreeCancellationNotice
+Signature: RB8CwoyIVSzmK92oKtc/M1ZH1243hPvZKFjIDjosLg0=
+Modified: 639201944739427705
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\TotalCostSubLabel.yml
+ID: "767d13ed-0678-4b88-a5f5-89fd16bfc284"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/TotalCostSubLabel
+Signature: iqJ3ynhfWRWapfh/JlE1CCPCQAp1WM2Oqw9EDhay6JU=
+Modified: 639201944740079207
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\CountryCodeLabel.yml
+ID: "8fbcde4a-3fb2-4bf5-b8eb-9dbe637dbf22"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/CountryCodeLabel
+Signature: aVsMyvQEUj1Bu4Ox5a53tXG79nSVvm1c79h42GjazKw=
+Modified: 639201944739578984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\AddGuestsLabel.yml
+ID: "ab2cde9f-3fd1-4bc1-bbcd-ee2d49cfab33"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/AddGuestsLabel
+Signature: zIegrW+hKJjbH87EjugH/Nze6D6cWSslUls/LShNpBk=
+Modified: 639201944739578984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\PayAtHotelSubLabel.yml
+ID: "0236ffca-6015-4415-b3ab-755cdc4f5267"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/PayAtHotelSubLabel
+Signature: nc5SkFuArOQM7P6yP/QVR2AxXV/EfWpgupKy50pzQgU=
+Modified: 639201944740059473
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\PayAtHotelHeaderLabel.yml
+ID: "ee5d7d2f-011c-4809-a7a0-366771af5b5f"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/PayAtHotelHeaderLabel
+Signature: nY+JOFGnQybi1LKskByqo0Ub/otcZzoes8irrxYzAlw=
+Modified: 639201944740042082
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\DiscountsAppliedLabel.yml
+ID: "fdd6324f-bf86-4cc9-826c-2f173a1c35f2"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/DiscountsAppliedLabel
+Signature: +/m6W3N1zYkqlkmMXfrdeQFzoN0wuUf+xpHgFgzTrb4=
+Modified: 639201944740010775
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\FeesLabel.yml
+ID: "b1b6eb75-9d12-47d2-adda-602670139c8e"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/FeesLabel
+Signature: k4dCwPcjOmcaVFQhM3YU0cbP8BZnpEIcmbyx9u5OiQU=
+Modified: 639201944739990717
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\NearLiftLabel.yml
+ID: "7a8bcde2-df82-4afc-bbde-ee9f83a20bf1"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/NearLiftLabel
+Signature: Nzj651MJco17sCKnq+S4ijMLmeX29PBcqoxpJ6beehk=
+Modified: 639201944739648289
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Guest Details\NationalityLabel.yml
+ID: "ba9e0cfd-8ab1-4cf5-9988-cb940e7df5d4"
+Parent: "6ab9de7c-fb8c-4a0b-9321-c42b08362d85"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Guest Details/NationalityLabel
+Signature: PggrJb4c2/Nx7MKvEOVBfYIwvv7Okff1qqHYzEwVoWs=
+Modified: 639201944739558909
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Payment Options\PaymentOptionsHeading.yml
+ID: "7a8bd9cf-fcda-4fb1-acbd-ecda39bf2223"
+Parent: "acde4ab9-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Payment Options/PaymentOptionsHeading
+Signature: 1gTQ1GBdKs00wVQyollhJEABCNTO6PmBtZlTEDxG8f0=
+Modified: 639201944739826082
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Promo Code\PromoCodeDesc.yml
+ID: "eab039fc-ef1b-4cfc-b8eb-9abde20cf3bf"
+Parent: "8fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Promo Code/PromoCodeDesc
+Signature: mT03QK+wEhMQVtuf/mBBN4fD50rtShxs4w0lRHngWvU=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Promo Code\PromoCodeHeading.yml
+ID: "87a0bdfc-9bc2-4fc1-bbde-ffba3c90df1a"
+Parent: "8fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Promo Code/PromoCodeHeading
+Signature: Jyzg7FIk6AHN5FfVkhddfhog75o0lCpRZihQ875+ZEU=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\VatLabel.yml
+ID: "a7c80598-0039-4adf-9a4c-363b30252ebf"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/VatLabel
+Signature: FmJ0wpKzXooaVspsus2TNt6NYqfCS/tTwBKeYFw3SzQ=
+Modified: 639201944739990717
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Promo Code\PromoCodeApplyLabel.yml
+ID: "db9a029c-ef12-4fb3-8dfd-0cbd39b2cf4a"
+Parent: "8fa3bcde-fa32-4fb1-bbcd-ee2df39cbeef"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Promo Code/PromoCodeApplyLabel
+Signature: GMdq9++JVP0dkeWv/xbgO5bKBgQfWFd554HuiqZCYSM=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\BedTypeAnyLabel.yml
+ID: "f278ef24-9230-451f-9bb5-4be8c242059f"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/BedTypeAnyLabel
+Signature: Jp9qtkpxn0zeidPn1DTwbd2Lpc/uVhn+tLDAR0UofyM=
+Modified: 639201944740133020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\TaxesAndFeesHeaderLabel.yml
+ID: "8952cbed-64c9-471e-b4a4-bf295ed8b38f"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/TaxesAndFeesHeaderLabel
+Signature: tCIjkm2wz4ue1zrmvCpl7pLP+jPOCGuE0+7/Cd/qGYk=
+Modified: 639201944739970687
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Price Summary Modal\PayTodayHeaderLabel.yml
+ID: "521cbd45-990b-4686-b64b-d4267b82e5dd"
+Parent: "910687e5-7bab-406d-8ba5-132fadbd855f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Price Summary Modal/PayTodayHeaderLabel
+Signature: TRv6gcmuzMiuRgb7htA2vQajZaVDpv3f2yACVaC4uI0=
+Modified: 639201944740010775
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\RoomLocationTitle.yml
+ID: "fa7e06fd-e8bc-4bc1-ba7d-cbda93c20db2"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/RoomLocationTitle
+Signature: rBhonXR/4RDdqU2BF7usi/IhDEHaREcQH5VnOpO+YTo=
+Modified: 639201944739669796
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\RoomPreferencesHeading.yml
+ID: "678e0dfa-8bc2-4ef5-bda1-78df3c9ee4bd"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/RoomPreferencesHeading
+Signature: iPs+i2RfH2QHHVC0zfBFe76eiL0acoUZC8g22Ft+eXc=
+Modified: 639201944739626551
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\NoStepLabel.yml
+ID: "6cde83bf-7cf2-4bc1-9ebd-bcda30db2099"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/NoStepLabel
+Signature: 9Q1rbAxWPdOv3tqTKlB9CXkgmXS/fy428dDW5X8ti+o=
+Modified: 639201944739669796
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\QuieterRoomLabel.yml
+ID: "cde09fb7-c812-4bf2-abda-bcda30de1a9f"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/QuieterRoomLabel
+Signature: WnYpKH/sjZRPe8v3RhzV+R/YnKxXG8IZv3No2BKsRY0=
+Modified: 639201944739740825
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Summary Table\EditButtonLabel.yml
+ID: "678a0bdf-c9bc-4fc1-bbde-ffba3c90df1a"
+Parent: "1fa3bcde-fa32-4fb1-bbcd-ee2df39cbee1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Summary Table/EditButtonLabel
+Signature: Liz+W1UVMgbrjbD+88f1Ky9kbSmarXJjFHdLL128ZKY=
+Modified: 639201944739483054
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\FamilyBeddingTitle.yml
+ID: "8bcdefab-e9f2-4bc1-8fbd-9cbe30dbe11a"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/FamilyBeddingTitle
+Signature: h+9zJ6EF1qyjuEcjjEyDS8pSWGgAt58MbaxadCQoitY=
+Modified: 639201944739669796
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences\ExtraBedLabel.yml
+ID: "d37809be-91c2-4bc1-8ebd-78bdf1c2d3ef"
+Parent: "7bcd09fa-7bc1-49cf-8ebd-bcde9301abfe"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences/ExtraBedLabel
+Signature: +tGHUajV7z5E/BPD1IWTe4cPW2gjmqFquPMv8t1JyLo=
+Modified: 639201944739669796
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\ExpectedTime3To6Label.yml
+ID: "7249536e-d7c4-4509-b30e-beedc1751791"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/ExpectedTime3To6Label
+Signature: vembSXTwkc3JEl3WcTw4L6IvKSFysJzE5SZiDqzmZB8=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\ExpectedTimeBefore12Label.yml
+ID: "7519784d-2674-4576-ae72-d0a0b889caff"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/ExpectedTimeBefore12Label
+Signature: zlVxbFCVP6N4tKc+NhmsDgkrTpy6cG27X9tf+xE1bUs=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\BedTypeKingLabel.yml
+ID: "19b176bc-d525-4f58-ae8b-d9fbb79b5cfa"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/BedTypeKingLabel
+Signature: ym7xnsgAxICRIlKcn1YoJ61uu052oR3KSi8Tg3oZFPQ=
+Modified: 639201944740133020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\BedTypeTwinLabel.yml
+ID: "a6f1676e-bc8d-4ad0-ba54-12cfb64470cf"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/BedTypeTwinLabel
+Signature: V0x+ZJ3ckKMsNIVy4OxvWNxu96viQr1dH/bVeMBPqu8=
+Modified: 639201944740216271
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content\BackgroundImage.yml
+ID: "d1e52591-c8ff-4933-889f-4af551112722"
+Parent: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content/BackgroundImage
+Signature: jjrQV5ayqqLl0vwCla6rUZO4WzzSEn64poxjzGol/fI=
+Modified: 639201944740558502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityPillowsLabel.yml
+ID: "c07a05fd-30d7-470d-8cd7-8820d354f303"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityPillowsLabel
+Signature: GuHA/a/EdHRqujv+WkB16j+4HrcO3Ng5pQ35WmUMA88=
+Modified: 639201944740310586
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityBlanketsLabel.yml
+ID: "d7da7626-09e8-4fe6-82c5-5e53b0a09c7c"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityBlanketsLabel
+Signature: 1zgsyQcxoG2E8zdt24rs2WxII9nHCWQV8kzQMRD6V4I=
+Modified: 639201944740310586
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\ExpectedTimeAfter9Label.yml
+ID: "54040196-eee8-4325-abb5-15e7023617b5"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/ExpectedTimeAfter9Label
+Signature: bTRvUbpC4TDe+STOjIWgKe/i0oZZYg7WKDjSORFjG3E=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\ExpectedTimeNotSureLabel.yml
+ID: "a1d11680-ff7c-4c66-81a5-a248275c8812"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/ExpectedTimeNotSureLabel
+Signature: o1/YeqsetC/cBgkaKcVIdJVkS7/LLMPa/rL/enWVFdE=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\BedTypeTitle.yml
+ID: "29851073-5188-485d-a259-801b3c5205f6"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/BedTypeTitle
+Signature: RvWptBCROtdKbjLiZZdHgk97fU/dr4ymBvNg2SyLy4Y=
+Modified: 639201944740133020
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\ExpectedTime12To3Label.yml
+ID: "6f504120-7b9e-41f2-a64a-65771bde09ff"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/ExpectedTime12To3Label
+Signature: DpmxfhZZgJuDK/+Cab1C24xCn6CPIxi28qj7BlAgd9s=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationCard\Content\BookingRefLabel.yml
+ID: "07158ba5-e779-439c-b5b1-e5d494ce2212"
+Parent: "a57e1009-74f4-4a34-bf11-1ba1280c16ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationCard/Content/BookingRefLabel
+Signature: FrnGGegryFRcf98ntW50yUkMOIAJfk0lB1sI1rS1wpE=
+Modified: 639201944740530730
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityRollawayLabel.yml
+ID: "7aefa170-fab4-4005-a37a-d1821d3fe385"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityRollawayLabel
+Signature: iI71hjcjg+83w1NFVeGbqgkXb0OIgZNNP8P4Gi9HZjA=
+Modified: 639201944740373250
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\AmenityCotLabel.yml
+ID: "0b188594-b7c7-448e-94e5-3f10452fb204"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/AmenityCotLabel
+Signature: OPloFQEiMAXX/aJBxOuuHNSUikV3h/A+mXb8IjBK0R4=
+Modified: 639201944740332789
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\TierProgressTextLabel.yml
+ID: "a8b3aa82-dedc-41cc-a64a-3d0e1d47ba46"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/TierProgressTextLabel
+Signature: ePJ45zcBMj3Jri7WCWSyaSz2e52y0wbJEbzXU3Mf6JM=
+Modified: 639201944742428040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\TierStatusTitaniumLabel.yml
+ID: "6793db0a-f35e-45dc-a8d6-30d052ac0014"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/TierStatusTitaniumLabel
+Signature: QkHbanxqsO1/kLhj2gHZvkMItfhnbkID0XYLcDOxzew=
+Modified: 639201944742428040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\MinorDiscoveryLogo.yml
+ID: "7ef78507-735c-4046-9921-a97bafa1334d"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/MinorDiscoveryLogo
+Signature: HNvnf62Td+TO7bGmf5THujhYaAAN4vkV6E3dX9214Do=
+Modified: 639201944742428040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\TierStatusPlatinumLabel.yml
+ID: "c3e4077c-8973-4820-b1cb-70b98f655555"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/TierStatusPlatinumLabel
+Signature: ZqE/KOni4uOUYtWOTBg0GU8udT/xC35g+t4D3w8MhLA=
+Modified: 639201944742428040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\YouSavedLabel.yml
+ID: "8fc5e7c6-2a6d-473f-ba54-94833cf53a60"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/YouSavedLabel
+Signature: Xg2MGX9v3VgpVrIEv5CKebsRf7/RvYY1j3U1ULsRzSI=
+Modified: 639201944742428040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\RoomLocationNearGymLabel.yml
+ID: "d8ce70f7-9230-4e7c-8723-c416305f10a4"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/RoomLocationNearGymLabel
+Signature: wVDBof7y5Ui88pTvt3aKdx4B73QkcdPAf14frXiwxw0=
+Modified: 639201944740216271
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\RoomLocationPreferenceTitle.yml
+ID: "7cc5aa21-9307-45dd-9d62-0e28f3f5d41f"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/RoomLocationPreferenceTitle
+Signature: dXccNlRz7V5aZLAWYVCFNAKEF9Ju48Xwf8g1bjdbKP8=
+Modified: 639201944740216271
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\TierStatusGoldLabel.yml
+ID: "c9cc2eee-a079-47ab-8431-61c0dee89ec5"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/TierStatusGoldLabel
+Signature: gaQ0l1nXADENarCVPmnF2WQ0RHWAix2g6YL4Iw2Quso=
+Modified: 639201944742352156
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\YouEarnedLabel.yml
+ID: "16b53ec9-7119-4364-a2a2-ca46fa082d5a"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/YouEarnedLabel
+Signature: nCO20pp4Wl4i5mgVR8mNDEdJzYklVJm2FPiQ9sn7hpU=
+Modified: 639201944742352156
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\PointsUnitLabel.yml
+ID: "28b07dea-17a1-449c-861e-5c355679c171"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/PointsUnitLabel
+Signature: 5BP2d5hCIUwKxqGrt7e4O9mvYRNiI4unbUZWg7GNMf4=
+Modified: 639201944742352156
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Loyalty Section Labels\TierStatusSilverLabel.yml
+ID: "c267bc39-59e0-4e0c-ad2d-4ba4372443e1"
+Parent: "8f3cd77f-099c-4946-87b4-2484ae9387db"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Loyalty Section Labels/TierStatusSilverLabel
+Signature: AfQgDVicidm9csP9aoyXsjoVOT1bryMc/R5jKL4q7Lo=
+Modified: 639201944742352156
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Price Summary Labels\CityTaxLabel.yml
+ID: "0de0be43-f228-419d-98d3-942795fef76a"
+Parent: "eb117d6b-114a-456f-bd6e-5201e7dd5e3a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Price Summary Labels/CityTaxLabel
+Signature: LexbmMV2WSvw6PRhXILw3Yv9mjdYtA97jT4C+GB74is=
+Modified: 639201944742249284
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\RoomLocationNonSmokingLabel.yml
+ID: "05ed60be-7033-4271-bb5e-554215b60ae0"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/RoomLocationNonSmokingLabel
+Signature: cqr47mSSJjb9MW7HOgytv18XXuyf9ccdHi5GTRaN6IA=
+Modified: 639201944740281823
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\Booking\Room Preferences Custom Labels\SpecialOccasionTitle.yml
+ID: "31fd8731-000d-4920-93e9-30d170fbf271"
+Parent: "12d3e494-1298-45f6-a816-5a0445393f09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/Booking/Room Preferences Custom Labels/SpecialOccasionTitle
+Signature: mlk9/nn7qYcgqQATszzdyh30Qs0hLtdcfNEeP+uyPnc=
+Modified: 639201944740216271
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Stay Details Labels\RoomsLabel.yml
+ID: "dc2edced-c1e1-438a-b279-ab164c5c9c65"
+Parent: "df3b770f-6da7-408c-bdf2-18975633e650"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Stay Details Labels/RoomsLabel
+Signature: wE07TFMO3E6015TvauCYa5ee1cSWMvpuMPiKROTQjMI=
+Modified: 639201944742209190
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Stay Details Labels\CheckInLabel.yml
+ID: "cf4fe115-c9b8-4ffa-b18f-e83ed73f1253"
+Parent: "df3b770f-6da7-408c-bdf2-18975633e650"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Stay Details Labels/CheckInLabel
+Signature: ac/s4r4LuzMnUIV1oMHMxjvB/7A0Mvikv8J5uqIUIDE=
+Modified: 639201944740558502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Stay Details Labels\YourStayLabel.yml
+ID: "6e20ec7c-857a-4f5b-b9e1-95c12cea589c"
+Parent: "df3b770f-6da7-408c-bdf2-18975633e650"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Stay Details Labels/YourStayLabel
+Signature: 5ix+s8hncWJR3bszqgrUU70Cndc1o5+lFAGqreWIeRQ=
+Modified: 639201944742229237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Booking\items\templatesBooking\Booking\ConfirmationDetails\Stay Details Labels\CheckOutLabel.yml
+ID: "072bc91d-d75a-473c-96c8-3f9d2636abdf"
+Parent: "df3b770f-6da7-408c-bdf2-18975633e650"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Booking/ConfirmationDetails/Stay Details Labels/CheckOutLabel
+Signature: OdFS2htQpAOPgF7I+CN9GlFXpjmI9T6O9f2dLJfEyKU=
+Modified: 639201944740558502

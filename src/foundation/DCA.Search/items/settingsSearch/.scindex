@@ -1,0 +1,46 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\settingsSearch\DCASearch\DCASearch Headless Site Collection Setup.yml
+ID: "0e1dc3ec-6c09-429f-a09c-118e939e0a76"
+Parent: "912e7aa8-a29d-4aad-ab36-366f9a999bda"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Foundation/DCA/DCASearch/DCASearch Headless Site Collection Setup
+Signature: 1HC/1fNkVRDQsaBMjd+ouuiWvKE51wi1oR8kQkhOgqI=
+Modified: 639201916958701425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\settingsSearch\DCASearch\DCASearch Headless Site Setup.yml
+ID: "de60c059-5b25-40a9-a44d-fc309c85c9a5"
+Parent: "912e7aa8-a29d-4aad-ab36-366f9a999bda"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Foundation/DCA/DCASearch/DCASearch Headless Site Setup
+Signature: 2nt5vbp8YV6UlrWqDWq1mOk/eeY4MVkO2nMfL4Cm8pw=
+Modified: 639201916958701425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\settingsSearch\DCASearch\DCASearch Headless Site Setup\Setup Search Settings.yml
+ID: "5d3ae82c-aa53-4fc2-9846-ebcccbec53b0"
+Parent: "de60c059-5b25-40a9-a44d-fc309c85c9a5"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Foundation/DCA/DCASearch/DCASearch Headless Site Setup/Setup Search Settings
+Signature: BR4XyxdTglo6zMXdSO3pW6g4GS/4fkLoC/mUsE2o8uQ=
+Modified: 639201916958785354
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\settingsSearch\DCASearch\DCASearch Headless Site Setup\Add DCASearchFacetTag Data Item.yml
+ID: "590900e2-f564-43f1-a918-1fe844ec11a1"
+Parent: "de60c059-5b25-40a9-a44d-fc309c85c9a5"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Foundation/DCA/DCASearch/DCASearch Headless Site Setup/Add DCASearchFacetTag Data Item
+Signature: PQTmJFjw9meNpqz8UzKZ2dGYrZ4QTZdCDtgTHZc6U7s=
+Modified: 639201916958701425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Search\items\settingsSearch\DCASearch.yml
+ID: "912e7aa8-a29d-4aad-ab36-366f9a999bda"
+Parent: "855a3820-af20-447e-9e13-6bf39e56db7f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/DCA/DCASearch
+Signature: a2K+F5ChW/YpoH2ooc04p/T4xN2L+J045I7q0JcQHiI=
+Modified: 639201916958621095

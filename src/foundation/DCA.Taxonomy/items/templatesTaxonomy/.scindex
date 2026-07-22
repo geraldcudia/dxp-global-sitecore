@@ -1,0 +1,73 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy.yml
+ID: "fc6674f1-cb3a-428f-b83d-c1a80e7af30d"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy
+Signature: 2XY9RDRbv3uVb2y1sdYKyFk3UyxHPZdZ7YVpZB5KKL0=
+Modified: 639201916959347922
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadge.yml
+ID: "2da6b416-d590-4fdb-bf61-77b937325404"
+Parent: "fc6674f1-cb3a-428f-b83d-c1a80e7af30d"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadge
+Signature: PmFx0NpwupYvX8ULKLaW/7WbjoOqguaTQKTG+ecPV0c=
+Modified: 639201916959347922
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadge\DCABadge.yml
+ID: "df905c65-0b3d-4aff-8172-c7a136675c5d"
+Parent: "2da6b416-d590-4fdb-bf61-77b937325404"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadge/DCABadge
+Signature: wOwVg0AFOlVs/VVJDgHKB73fFYg5x3JjHU823jCFq7s=
+Modified: 639201916959512502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadge\DCABadge\CssClassModifier.yml
+ID: "9df41bd8-680d-4da9-a168-d10c5449268f"
+Parent: "df905c65-0b3d-4aff-8172-c7a136675c5d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadge/DCABadge/CssClassModifier
+Signature: SoUcGHjQ+uM+wdRrLQiPfgjbnWMKuOwuxBrGoS2XPwk=
+Modified: 639201916959512502
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadgeFolder\__Standard Values.yml
+ID: "3ef00c37-2970-49b3-9e67-b8dec1e3b506"
+Parent: "5e4d21d5-6e8c-4aff-aec9-797d2036a16d"
+Template: "5e4d21d5-6e8c-4aff-aec9-797d2036a16d"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadgeFolder/__Standard Values
+Signature: 4hJwIZPwp+92FUFn9W4lXWPyi1d93P72codSaU2Ll8A=
+Modified: 639201916959607132
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadge\__Standard Values.yml
+ID: "3a25055f-0e4a-4191-bba6-5eb65ad10eb6"
+Parent: "2da6b416-d590-4fdb-bf61-77b937325404"
+Template: "2da6b416-d590-4fdb-bf61-77b937325404"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadge/__Standard Values
+Signature: 8+EJRruvrc9ILBfR8DK2jkuK5pdI9JpiDpiVoB7ukaE=
+Modified: 639201916959607132
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadgeFolder.yml
+ID: "5e4d21d5-6e8c-4aff-aec9-797d2036a16d"
+Parent: "fc6674f1-cb3a-428f-b83d-c1a80e7af30d"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadgeFolder
+Signature: neb3sKhcusipJk4BLY1J6Nchwd0VER1MjzzFJizKsag=
+Modified: 639201916959607132
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Taxonomy\items\templatesTaxonomy\DCATaxonomy\DCABadge\DCABadge\DisplayLabel.yml
+ID: "e041e20d-2cd2-4629-a5e5-244f4049fbea"
+Parent: "df905c65-0b3d-4aff-8172-c7a136675c5d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCATaxonomy/DCABadge/DCABadge/DisplayLabel
+Signature: BCbhEltJ1Vwju+DoaGp6bRDoQGcB7DY2aG0MMLK8EpU=
+Modified: 639201916959512502

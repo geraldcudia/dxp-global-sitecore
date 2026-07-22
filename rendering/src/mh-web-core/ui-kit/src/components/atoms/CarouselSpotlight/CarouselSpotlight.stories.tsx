@@ -13,16 +13,16 @@ const meta = {
         component: `
 ## Overview
 
-CarouselSpotlight is a single-item carousel component supporting two distinct layouts: **split** and **spotlight**. It is designed for showcasing featured content such as resort promotions, dining experiences, or limited-time offers.
+CarouselSpotlight is a single-item carousel component supporting two distinct layouts: **primary** and **secondary**. It is designed for showcasing featured content such as resort promotions, dining experiences, or limited-time offers.
 
-- **Split layout**: Two-column design — image on the left, text content on the right with navigation arrows and optional counter at the bottom. One item displayed at a time. Stacks vertically on mobile.
-- **Spotlight layout**: Multiple cards visible simultaneously with the center card spotlighted (image expands, full content visible). Navigation arrows shift which card is centered. Optional header with eyebrow, title, and link.
+- **Primary layout**: Two-column design — image on the left, text content on the right with navigation arrows and optional counter at the bottom. One item displayed at a time. Stacks vertically on mobile.
+- **Secondary layout**: Multiple cards visible simultaneously with the center card enlarged (image expands, full content visible). Navigation arrows shift which card is centered. Optional header with eyebrow, title, and link.
 
 ---
 
 ## Variants
 
-### Split (\`layout="split"\`)
+### Primary (\`layout="primary"\`)
 - Two-column layout: image (left) + text content (right)
 - Left/right ratio configurable via \`leftRatio\` prop (1-100, default 50)
 - Optional \`backgroundImage\` covers entire section with dark overlay
@@ -30,8 +30,8 @@ CarouselSpotlight is a single-item carousel component supporting two distinct la
 - Item \`ctaLabel\` controls CTA button text (default "discover more")
 - Mobile: stacks vertically (image top, text bottom)
 
-### Spotlight (\`layout="spotlight"\`)
-- Multiple cards visible, center card spotlighted
+### Secondary (\`layout="secondary"\`)
+- Multiple cards visible, center card enlarged
 - Image expands downward when active (configurable heights)
 - Optional header with eyebrow, title, and section link
 - Mobile: shows single card
@@ -42,24 +42,24 @@ CarouselSpotlight is a single-item carousel component supporting two distinct la
 
 | Prop | Type | Default | Description |
 |------|------|---------|-------------|
-| \`layout\` | \`"split" \\| "spotlight"\` | — | **Required.** Layout variant. |
+| \`layout\` | \`"primary" \\| "secondary"\` | — | **Required.** Layout variant. |
 | \`items\` | \`CarouselSpotlightItem[]\` | — | **Required.** Array of items to display. |
-| \`eyebrow\` | \`string\` | — | Eyebrow text above section title (spotlight only). |
-| \`sectionTitle\` | \`string\` | — | Section heading title (spotlight only). |
-| \`sectionLink\` | \`{ label: string; href: string }\` | — | Optional link with label and href (spotlight only). |
+| \`eyebrow\` | \`string\` | — | Eyebrow text above section title (secondary only). |
+| \`sectionTitle\` | \`string\` | — | Section heading title (secondary only). |
+| \`sectionLink\` | \`{ label: string; href: string }\` | — | Optional link with label and href (secondary only). |
 | \`className\` | \`string\` | — | Additional CSS classes for the container. |
-| \`backgroundImage\` | \`string\` | — | Background image URL covering entire split section (split only). |
-| \`leftRatio\` | \`number\` | \`50\` | Left (image) section width percentage 1-100 (split only). |
-| \`splitAriaLabel\` | \`string\` | \`"Property showcase"\` | Accessible label for split layout carousel region. |
-| \`spotlightAriaLabel\` | \`string\` | Falls back to \`sectionTitle\` | Accessible label for spotlight layout carousel region. |
+| \`backgroundImage\` | \`string\` | — | Background image URL covering entire primary section (primary only). |
+| \`leftRatio\` | \`number\` | \`50\` | Left (image) section width percentage 1-100 (primary only). |
+| \`primaryAriaLabel\` | \`string\` | \`"Property showcase"\` | Accessible label for primary layout carousel region. |
+| \`secondaryAriaLabel\` | \`string\` | Falls back to \`sectionTitle\` | Accessible label for secondary layout carousel region. |
 | \`emptyStateText\` | \`string\` | \`"No items to display."\` | Text shown when items array is empty. |
 | \`previousLabel\` | \`string\` | \`"Previous item"\` | Accessible label for the previous button. |
 | \`nextLabel\` | \`string\` | \`"Next item"\` | Accessible label for the next button. |
 | \`defaultCtaLabel\` | \`string\` | \`"discover more"\` | Default CTA label when item has no \`ctaLabel\`. |
 | \`exploreMoreLabel\` | \`string\` | \`"Explore more"\` | CTA label for spotlight active card. |
 | \`showCounter\` | \`boolean\` | \`true\` | Show/hide the slide counter (e.g. "1 / 5"). |
-| \`viewAllOffersLabel\` | \`string\` | — | Label for "View All Offers" button below navigation (split only). |
-| \`viewAllOffersHref\` | \`string\` | — | URL for "View All Offers" button (split only). |
+| \`viewAllOffersLabel\` | \`string\` | — | Label for "View All Offers" button below navigation (primary only). |
+| \`viewAllOffersHref\` | \`string\` | — | URL for "View All Offers" button (primary only). |
 | \`isDynamic\` | \`boolean\` | — | Placeholder flag for future BFF dynamic data integration. |
 | \`onSlideChange\` | \`(index: number) => void\` | — | Fires when the visible slide index changes. |
 | \`onItemClick\` | \`(item: CarouselSpotlightItem, index: number) => void\` | — | Fires when a spotlight item is clicked. |
@@ -78,18 +78,18 @@ CarouselSpotlight is a single-item carousel component supporting two distinct la
 | \`descriptionSubtext\` | \`string\` | No | Body text in split layout text area. |
 | \`ctaLabel\` | \`string\` | No | Custom CTA text (default "discover more"). |
 | \`subtitle\` | \`string\` | No | Subtitle/eyebrow text above title. |
-| \`description\` | \`string\` | No | Description text (spotlight only, visible when active). |
+| \`description\` | \`string\` | No | Description text (secondary only, visible when active). |
 
 ---
 
 ## Responsive Behavior
 
-### Split Layout
+### Primary Layout
 - **Desktop (≥640px)**: Two-column layout, image left + text right
 - **Mobile (<640px)**: Single column, image top + text bottom
 - Image dimensions adapt: mobile uses smaller defaults, desktop uses larger
 
-### Spotlight Layout
+### Secondary Layout
 - **Desktop (≥640px)**: Multiple cards visible, center card expanded
 - **Mobile (<640px)**: Single card visible, reduced image height
 
@@ -112,7 +112,7 @@ Uses semantic Tailwind design tokens:
 - Counter uses \`aria-live="polite"\` for screen reader announcements
 - Respects \`prefers-reduced-motion\` — disables autoplay and transitions
 - Keyboard navigation supported for arrow buttons
-- Spotlight cards have \`role="group"\` and \`aria-roledescription="slide"\`
+- Secondary cards have \`role="group"\` and \`aria-roledescription="slide"\`
 
 ---
 
@@ -126,8 +126,8 @@ All content is passed via props — component is stateless with respect to busin
 | \`subTitle\` | \`eyebrow\` |
 | \`CTALink\` | \`sectionLink\` |
 | \`backgroundImage\` | \`backgroundImage\` |
-| \`SplitAriaLabel\` | \`splitAriaLabel\` |
-| \`SpotlightAriaLabel\` | \`spotlightAriaLabel\` |
+| \`PrimaryAriaLabel\` | \`primaryAriaLabel\` |
+| \`SecondaryAriaLabel\` | \`secondaryAriaLabel\` |
 | \`EmptyStateText\` | \`emptyStateText\` |
 | \`PreviousLabel\` | \`previousLabel\` |
 | \`NextLabel\` | \`nextLabel\` |
@@ -155,7 +155,7 @@ All content is passed via props — component is stateless with respect to busin
   argTypes: {
     layout: {
       control: "select",
-      options: ["split", "spotlight"],
+      options: ["primary", "secondary"],
       description: "Visual layout variant.",
     },
     eyebrow: {
@@ -223,19 +223,19 @@ All content is passed via props — component is stateless with respect to busin
 export default meta;
 type Story = StoryObj<typeof CarouselSpotlight>;
 
-export const SplitDefault: Story = {
-  name: "Split Default",
+export const PrimaryDefault: Story = {
+  name: "Primary Default",
   args: {
-    layout: "split",
+    layout: "primary",
     items: splitItemsWithSubtitle,
     eyebrow: "Limited Offer",
   },
 };
 
-export const SplitWithBackground: Story = {
-  name: "Split With Background",
+export const PrimaryWithBackground: Story = {
+  name: "Primary With Background",
   args: {
-    layout: "split",
+    layout: "primary",
 
     items: [{
       "id": "1",
@@ -274,10 +274,10 @@ export const SplitWithBackground: Story = {
   },
 };
 
-export const SpotlightDefault: Story = {
-  name: "Spotlight",
+export const SecondaryDefault: Story = {
+  name: "Secondary",
   args: {
-    layout: "spotlight",
+    layout: "secondary",
 
     items: [
       {
@@ -339,10 +339,10 @@ export const SpotlightDefault: Story = {
   },
 };
 
-export const SpotlightNoHeader: Story = {
-  name: "Spotlight Without Header",
+export const SecondaryNoHeader: Story = {
+  name: "Secondary Without Header",
   args: {
-    layout: "spotlight",
+    layout: "secondary",
     items: spotlightItems,
     exploreMoreLabel: "Explore More",
     viewAllOffersLabel: "VIEW ALL OFFERS",
@@ -353,15 +353,15 @@ export const SpotlightNoHeader: Story = {
 export const EmptyState: Story = {
   name: "Empty",
   args: {
-    layout: "split",
+    layout: "primary",
     items: [],
   },
 };
 
-export const SplitWithViewAllOffers: Story = {
-  name: "Split — With View All Offers",
+export const PrimaryWithViewAllOffers: Story = {
+  name: "Primary — With View All Offers",
   args: {
-    layout: "split",
+    layout: "primary",
     items: splitItemsWithSubtitle,
     viewAllOffersLabel: "View All Offers",
     viewAllOffersHref: "#offers",

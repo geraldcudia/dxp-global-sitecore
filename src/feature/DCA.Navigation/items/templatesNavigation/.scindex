@@ -1,0 +1,244 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation.yml
+ID: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Parent: "79878bc1-6249-4b39-b069-4cd52f3fb080"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCANavigation
+Signature: h9igp9E6zcJ/CqkRt23vO0SFrffeUBXY4kz/scj4WLI=
+Modified: 639201916918942668
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCAButtonFolder\__Standard Values.yml
+ID: "67ad2144-3e12-45ca-bedb-ad3b26603fa1"
+Parent: "8b5954e0-df7f-49cc-a42d-3bc9edb44b15"
+Template: "8b5954e0-df7f-49cc-a42d-3bc9edb44b15"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCAButtonFolder/__Standard Values
+Signature: 0PfmfBnGM+dMoBNH+9gAQwnOjo+dSwKOEReFOSPkELY=
+Modified: 639201916919201388
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCABreadcrumbs.yml
+ID: "19e5dfaf-a003-4dab-a5ed-d9fd4ff89c3a"
+Parent: "84bd83b4-0b84-4a5a-9682-72914421697f"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCABreadcrumbs
+Signature: eItlEkx89jDIur/cDUoNYRTX5uo6dwnexiFBEfnCrlc=
+Modified: 639201916919680422
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCAButton\__Standard Values.yml
+ID: "cf72ecd9-8026-4bad-a221-a03607ed3e44"
+Parent: "070e9f6c-e51f-41e5-b4fb-f1d532864bfc"
+Template: "070e9f6c-e51f-41e5-b4fb-f1d532864bfc"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCAButton/__Standard Values
+Signature: NYNbvDUwq4+/YHLalbh0VKbzAkBCoDrmpc4IRXQr0/s=
+Modified: 639201916919808768
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCALinkList\__Standard Values.yml
+ID: "839dcbb2-7f1c-484d-971e-284cc7551fc3"
+Parent: "1bdbb57c-1684-4771-9c3f-915393efa186"
+Template: "1bdbb57c-1684-4771-9c3f-915393efa186"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCALinkList/__Standard Values
+Signature: ulI8inSErZAWHg1Xyj7Ki0q6iCFwLNlHqrvzylqPiHY=
+Modified: 639201916919944432
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCAButton\Style\Icon.yml
+ID: "56081df6-17f8-489c-b544-11572b37fcd7"
+Parent: "167a3dfd-c799-4e39-b594-f4d562e02d90"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCAButton/Style/Icon
+Signature: GtxKebgaNRh152cnvu3cqbP5X1YKiZtaw2bwwgCMMsw=
+Modified: 639201916919808768
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCAButton.yml
+ID: "1d280413-b872-4a6c-ae6c-4fbc0a2a30fe"
+Parent: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCAButton
+Signature: xVSlnSSGG8RBXxjp2p1h10LngSpWh/maZBl19Mq6Y2M=
+Modified: 639201916919003854
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCAButtonFolder.yml
+ID: "8b5954e0-df7f-49cc-a42d-3bc9edb44b15"
+Parent: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCAButtonFolder
+Signature: td8ALqXkRSANvZouxOgcCVUHZWYat2xO3C0HKgZMqwM=
+Modified: 639201916919181262
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkList.yml
+ID: "517c0128-0fb2-4df5-b12b-28c5ae6345df"
+Parent: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkList
+Signature: NylUKiyk+8U1grgfVMJGm8/iF8JvrUYZVXqPJj9qCRY=
+Modified: 639201916919254163
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListFolder.yml
+ID: "66e58dcc-2812-4e64-a4b3-02b9343fdc58"
+Parent: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListFolder
+Signature: pG+K4tS7zXLeCk5rAFuj5jg7CIbu6aCUOLtp/GY5J/E=
+Modified: 639201916919329089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListItem.yml
+ID: "bc2dea38-454e-4cd7-9cc0-57519070a735"
+Parent: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListItem
+Signature: xNCmzHMqMlkY1Nmf92hfRCZuAqT00GjvIXhR5myVyaI=
+Modified: 639201916919444960
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListItem\Content\Icon.yml
+ID: "38db1a64-fcc2-42db-aa3b-3e175b68787a"
+Parent: "0552221a-be58-4add-a508-363e6f701ec0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListItem/Content/Icon
+Signature: Das8wsXePTSATiQXhY9FT198BZwxlNSPAB2ycS8aDww=
+Modified: 639201916919570078
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCAButton\Style.yml
+ID: "167a3dfd-c799-4e39-b594-f4d562e02d90"
+Parent: "070e9f6c-e51f-41e5-b4fb-f1d532864bfc"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCAButton/Style
+Signature: 4+nvJTuhzf8Tt4L+eVF/fx7liXEVwKsgEk1NsbTr6P8=
+Modified: 639201916919808768
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters.yml
+ID: "84bd83b4-0b84-4a5a-9682-72914421697f"
+Parent: "343608a2-ed52-4c99-900b-b94730ff6eaa"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters
+Signature: YT+k+kdSjyMMgB6uVzCUd9I8okU+g8Al1Gd+qWJVi2g=
+Modified: 639201916919631629
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCAButton\__Standard Values.yml
+ID: "e139b39d-d699-4d60-b17c-aa1d06832d7f"
+Parent: "1d280413-b872-4a6c-ae6c-4fbc0a2a30fe"
+Template: "1d280413-b872-4a6c-ae6c-4fbc0a2a30fe"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCAButton/__Standard Values
+Signature: 5nYiAgpWUjXV5YuPw5ZM56dPiJSF9MHF3Gi7d8cnQ/0=
+Modified: 639201916919141017
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCAButton\Content.yml
+ID: "03e1dab8-9624-440c-b93f-b11f94723bbd"
+Parent: "1d280413-b872-4a6c-ae6c-4fbc0a2a30fe"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCAButton/Content
+Signature: l2wxWaWquJ6EzM7Oxwv/ORbf6RLRk9qMMNBMzd6JIdc=
+Modified: 639201916919088216
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkList\Content.yml
+ID: "5b1cd196-b9a9-4dbd-9b1e-554f45971cfb"
+Parent: "517c0128-0fb2-4df5-b12b-28c5ae6345df"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkList/Content
+Signature: uQUFegBbLPgZAbgRWEFtBOhMaiRQaQaPQxv6dxxlyf4=
+Modified: 639201916919274533
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkList\__Standard Values.yml
+ID: "b3358ad1-bf6f-4059-9479-1f34fd639fd8"
+Parent: "517c0128-0fb2-4df5-b12b-28c5ae6345df"
+Template: "517c0128-0fb2-4df5-b12b-28c5ae6345df"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkList/__Standard Values
+Signature: Gi4UD+0apivcxTCzOJ3qAVQ9iUyasHq53kKt3Vz0Dg4=
+Modified: 639201916919329089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListFolder\__Standard Values.yml
+ID: "ddf34077-2707-402e-836e-9e54209a72ae"
+Parent: "66e58dcc-2812-4e64-a4b3-02b9343fdc58"
+Template: "66e58dcc-2812-4e64-a4b3-02b9343fdc58"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListFolder/__Standard Values
+Signature: N1p/8zEQGPhaSA7CVH/0JmlC0uiOya8iATtEoMtGlwc=
+Modified: 639201916919444960
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCALinkList.yml
+ID: "1bdbb57c-1684-4771-9c3f-915393efa186"
+Parent: "84bd83b4-0b84-4a5a-9682-72914421697f"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCALinkList
+Signature: tWsa40lXZzFD2DH3YrLp9wKyc4CZlw7ptQ25Ff/b+4s=
+Modified: 639201916919891017
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListItem\Content.yml
+ID: "0552221a-be58-4add-a508-363e6f701ec0"
+Parent: "bc2dea38-454e-4cd7-9cc0-57519070a735"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListItem/Content
+Signature: Biyi/rah+HUcnhR5PaEPJfSUuxFq1nrdZ3jqa6PWYIs=
+Modified: 639201916919499332
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCAButton.yml
+ID: "070e9f6c-e51f-41e5-b4fb-f1d532864bfc"
+Parent: "84bd83b4-0b84-4a5a-9682-72914421697f"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCAButton
+Signature: eMBMyYFL2c1xt08zZ05zTcbnfyAHbVfBh3FJZeM8C9s=
+Modified: 639201916919728180
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCAButton\Content\Link.yml
+ID: "c6489ab4-f31e-42ac-be34-bb2f2924503a"
+Parent: "03e1dab8-9624-440c-b93f-b11f94723bbd"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCAButton/Content/Link
+Signature: mjLxCgTjV85OCKzbN43tTiq1JbRGi/oUdU23CjddIg4=
+Modified: 639201916919120048
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkList\Content\Heading.yml
+ID: "4fd83b55-d2a5-4dec-8e0e-953a81fcb75a"
+Parent: "5b1cd196-b9a9-4dbd-9b1e-554f45971cfb"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkList/Content/Heading
+Signature: eZgFQAZw1uTHvUFJka6NsskXYXfpmqaJ03b6wURzkg8=
+Modified: 639201916919329089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListItem\Content\DescriptionText.yml
+ID: "5c9b5077-7da0-45ac-af06-79f5d73eb739"
+Parent: "0552221a-be58-4add-a508-363e6f701ec0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListItem/Content/DescriptionText
+Signature: wkgJ6Lc7Kev4XQ4LobT8mPZMUp5D+xLyhGpHmXcIWFE=
+Modified: 639201916919499332
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\DCALinkListItem\Content\Link.yml
+ID: "7a4a97f2-d11d-475f-96b0-7a7fae10a6a4"
+Parent: "0552221a-be58-4add-a508-363e6f701ec0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/DCALinkListItem/Content/Link
+Signature: 2DFhEf2pSYkGesxpBcj8ZNpT418i7zT0ELG0Sxw77CE=
+Modified: 639201916919610681
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\templatesNavigation\DCANavigation\Rendering Parameters\DCABreadcrumbs\__Standard Values.yml
+ID: "bb71c9f3-878e-47c7-ae46-03c078e0eaeb"
+Parent: "19e5dfaf-a003-4dab-a5ed-d9fd4ff89c3a"
+Template: "19e5dfaf-a003-4dab-a5ed-d9fd4ff89c3a"
+Path: /sitecore/templates/Feature/DCA/DCANavigation/Rendering Parameters/DCABreadcrumbs/__Standard Values
+Signature: mqJCBy2p06nfflzKzRqV3xHY+et0abqgRJGXpf9wYxY=
+Modified: 639201916919728180

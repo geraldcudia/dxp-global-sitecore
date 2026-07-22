@@ -1,0 +1,64 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics\Rendering Parameters.yml
+ID: "afc6b1e8-4edd-4c83-97bf-0a672dbbfb39"
+Parent: "25b74eb2-17f7-4b24-bac0-f910c13ff12f"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics/Rendering Parameters
+Signature: wVIC9KioL0uI3AaH6jWij0cXjCHu99hNRmQiq6GM1aw=
+Modified: 639201916912417808
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics\GoogleAnalyticsSettings\GoogleAnalyticsSettings.yml
+ID: "6ff1d9d5-8ce7-4d5e-b4fa-f6d4f96007ae"
+Parent: "d6053b52-b4e7-45af-9cbd-8fc8e5f93b8a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics/GoogleAnalyticsSettings/GoogleAnalyticsSettings
+Signature: VPif0+aRtN1p3NOr0as/amsCYhXoNu6ADt/Uv4o8t2U=
+Modified: 639201916912287841
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics\GoogleAnalyticsSettings.yml
+ID: "d6053b52-b4e7-45af-9cbd-8fc8e5f93b8a"
+Parent: "25b74eb2-17f7-4b24-bac0-f910c13ff12f"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics/GoogleAnalyticsSettings
+Signature: rdkNkyE5R6ILYwz/cU1tVozm7T1ULQglyDVXm2wbQi0=
+Modified: 639201916912287841
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics\Rendering Parameters\DCAGoogleAnalytics\__Standard Values.yml
+ID: "e2768807-7503-4df5-a9a3-9b4f1419355a"
+Parent: "0f16d1e8-9ad4-4356-9882-81179f471195"
+Template: "0f16d1e8-9ad4-4356-9882-81179f471195"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics/Rendering Parameters/DCAGoogleAnalytics/__Standard Values
+Signature: iHSMG1DW2Cdffgvx+VgaR4kxSoyUjLPoY4/BtdDhFL4=
+Modified: 639201916912501935
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics\Rendering Parameters\DCAGoogleAnalytics.yml
+ID: "0f16d1e8-9ad4-4356-9882-81179f471195"
+Parent: "afc6b1e8-4edd-4c83-97bf-0a672dbbfb39"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics/Rendering Parameters/DCAGoogleAnalytics
+Signature: oZUjHkBVOVjKw5IrJVkr0LnjJEBZLQkZBDmSJzySOzM=
+Modified: 639201916912441394
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics.yml
+ID: "25b74eb2-17f7-4b24-bac0-f910c13ff12f"
+Parent: "79878bc1-6249-4b39-b069-4cd52f3fb080"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics
+Signature: Kd3my0pcU+yx9a7j1hg234ASvpYM6a1TMGiRQbRuXnc=
+Modified: 639201916912258069
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Analytics\items\templatesAnalytics\DCAAnalytics\GoogleAnalyticsSettings\GoogleAnalyticsSettings\GoogleTagManagerID.yml
+ID: "e95649f0-6100-4248-808b-fc097285e23c"
+Parent: "6ff1d9d5-8ce7-4d5e-b4fa-f6d4f96007ae"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/DCA/DCAAnalytics/GoogleAnalyticsSettings/GoogleAnalyticsSettings/GoogleTagManagerID
+Signature: 9WNmT9+mDRDI+twUJZ+F+LL2NDZrggyJEdu8KeuoguQ=
+Modified: 639201916912287841

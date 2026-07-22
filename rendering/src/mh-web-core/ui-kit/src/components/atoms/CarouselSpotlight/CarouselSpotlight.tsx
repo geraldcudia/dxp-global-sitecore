@@ -123,11 +123,11 @@ function Navigation({
   );
 }
 
-function SplitLayout({
+function PrimaryLayout({
   items,
   backgroundImage,
   leftRatio = 50,
-  splitAriaLabel,
+  primaryAriaLabel,
   previousLabel,
   nextLabel,
   defaultCtaLabel,
@@ -140,7 +140,7 @@ function SplitLayout({
   items: CarouselSpotlightItem[];
   backgroundImage?: string;
   leftRatio?: number;
-  splitAriaLabel?: string;
+  primaryAriaLabel?: string;
   previousLabel?: string;
   nextLabel?: string;
   defaultCtaLabel?: string;
@@ -172,7 +172,7 @@ function SplitLayout({
       className="flex w-full flex-col gap-6 min-h-auto sm:flex-row sm:gap-3 sm:min-h-[440px]"
       role="region"
       aria-roledescription="carousel"
-      aria-label={splitAriaLabel}
+      aria-label={primaryAriaLabel}
     >
       <div
         className="w-full overflow-hidden sm:items-center sm:justify-center"
@@ -291,7 +291,7 @@ function SplitLayout({
   );
 }
 
-function SpotlightCard({
+function SecondaryCard({
   item,
   isActive,
   exploreMoreLabel,
@@ -312,7 +312,7 @@ function SpotlightCard({
   return (
     <div
       className="group relative flex shrink-0 flex-col w-[280px] sm:w-[440px]"
-      data-spotlight-card={item.id}
+      data-secondary-card={item.id}
       role="group"
       aria-roledescription="slide"
       aria-label={`${item.title}${isActive ? " (current)" : ""}`}
@@ -331,7 +331,7 @@ function SpotlightCard({
     >
       {item.imageUrl && (
         <div
-          className="spotlight-outer w-full shrink-0 overflow-hidden transition-[height] ease-in-out"
+          className="secondary-outer w-full shrink-0 overflow-hidden transition-[height] ease-in-out"
           style={{
             height: imageHeight,
             transitionDuration: prefersReducedMotion ? "0ms" : "400ms",
@@ -339,15 +339,15 @@ function SpotlightCard({
         >
           <style>{`
             @media (min-width: 640px) {
-              [data-spotlight-card="${item.id}"] .spotlight-outer {
+              [data-secondary-card="${item.id}"] .secondary-outer {
                 height: ${imageHeightDesktop}px !important;
               }
-              [data-spotlight-card="${item.id}"] .spotlight-image {
+              [data-secondary-card="${item.id}"] .secondary-image {
                 height: ${imageHeightDesktop}px !important;
               }
             }
           `}</style>
-          <div className="spotlight-image" style={{ height: imageHeight }}>
+          <div className="secondary-image" style={{ height: imageHeight }}>
             <img
               alt={item.title}
               src={item.imageUrl}
@@ -394,12 +394,12 @@ function SpotlightCard({
   );
 }
 
-function SpotlightLayout({
+function SecondaryLayout({
   items,
   eyebrow,
   sectionTitle,
   sectionLink,
-  spotlightAriaLabel,
+  secondaryAriaLabel,
   previousLabel,
   nextLabel,
   exploreMoreLabel,
@@ -410,7 +410,7 @@ function SpotlightLayout({
   eyebrow?: string;
   sectionTitle?: string;
   sectionLink?: { label: string; href: string };
-  spotlightAriaLabel?: string;
+  secondaryAriaLabel?: string;
   previousLabel?: string;
   nextLabel?: string;
   exploreMoreLabel?: string;
@@ -454,7 +454,7 @@ function SpotlightLayout({
       className="flex flex-col items-center gap-6 px-4 py-10 sm:gap-10 sm:px-[48px] sm:py-16"
       role="region"
       aria-roledescription="carousel"
-      aria-label={spotlightAriaLabel ?? sectionTitle ?? "Image carousel"}
+      aria-label={secondaryAriaLabel ?? sectionTitle ?? "Image carousel"}
       onKeyDown={handleKeyDown}
     >
       {(eyebrow || sectionTitle || sectionLink) && (
@@ -502,8 +502,8 @@ function SpotlightLayout({
           }}
         >
           {visibleItems.map((item, itemIndex) => (
-            <SpotlightCard
-              key={`${item.id}-${itemIndex}`}
+            <SecondaryCard
+              key={item.id}
               item={item}
               isActive={item.id === items[nav.currentIndex].id}
               exploreMoreLabel={exploreMoreLabel}
@@ -540,8 +540,8 @@ export function CarouselSpotlight({
   className,
   backgroundImage,
   leftRatio,
-  splitAriaLabel,
-  spotlightAriaLabel,
+  primaryAriaLabel,
+  secondaryAriaLabel,
   emptyStateText,
   previousLabel,
   nextLabel,
@@ -563,13 +563,13 @@ export function CarouselSpotlight({
     );
   }
 
-  if (layout === "split") {
+  if (layout === "primary") {
     return (
-      <SplitLayout
+      <PrimaryLayout
         items={items}
         backgroundImage={backgroundImage}
         leftRatio={leftRatio}
-        splitAriaLabel={splitAriaLabel}
+        primaryAriaLabel={primaryAriaLabel}
         previousLabel={previousLabel}
         nextLabel={nextLabel}
         defaultCtaLabel={defaultCtaLabel}
@@ -583,12 +583,12 @@ export function CarouselSpotlight({
   }
 
   return (
-    <SpotlightLayout
+    <SecondaryLayout
       items={items}
       eyebrow={eyebrow}
       sectionTitle={sectionTitle}
       sectionLink={sectionLink}
-      spotlightAriaLabel={spotlightAriaLabel}
+      secondaryAriaLabel={secondaryAriaLabel}
       previousLabel={previousLabel}
       nextLabel={nextLabel}
       exploreMoreLabel={exploreMoreLabel}

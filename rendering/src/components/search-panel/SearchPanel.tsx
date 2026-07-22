@@ -80,24 +80,38 @@ const mockSuggestionData = {
 };
 
 interface Fields {
-  DestinationLabel?: Field<string>;
-  DestinationPlaceholder?: Field<string>;
+ 
   CheckInCheckOutLabel?: Field<string>;
   RoomsGuestsLabel?: Field<string>;
-  PromoCodeLabel?: Field<string>;
-  FindHotelsButtonLabel?: Field<string>;
   PropertyListingUrl?: LinkField;
+  SearchModalLabel?: Field<string>;
+  DestinationSearchTypeLabel?: Field<string>;
+  ExperienceSearchTypeLabel?: Field<string>;
+  UseCurrentLocatinLabel?: Field<string>;
+  RecentSearchesLabel?: Field<string>;
+  TrendingDesinationsLabel?: Field<string>;
+  CuratedExperiencesLabel?: Field<string>;
+  DestinationGroupLabel?: Field<string>;
+  PropertiesGroupLabel?: Field<string>;
+  PointOfInteresLabel?: Field<string>;
+
+  // Dates Modal Content
+  DatesModalLabel?: Field<string>;
+  ExactDateLabel?: Field<string>;
+  FlexibleDateLabel?: Field<string>;
+  ChooseDateLabel?: Field<string>;
+  DatesModalButtonLabel?: Field<string>;
 
   //Rooms and Guests Content
-  AdultLabel?: Field<string>;
-  AdultHelpText?: Field<string>;
-  ChildLabel?: Field<string>;
-  ChildHelpText?: Field<string>;
-  InfantLabel?: Field<string>;
-  InfantHelpText?: Field<string>;
+  RoomsGuestsModalLabel?: Field<string>;
+  RoomsGuestsModalSubtitle?: Field<string>;
+  LastbookingLabel?: Field<string>;
+  JustMeLabel?: Field<string>;
+  TwoOfusLabel?: Field<string>;
+  GroupOfFriendsLabel?: Field<string>;
+  CustomSetupLabel?: Field<string>;
+  RoomsGuestsModalButtonLabel?: Field<string>;
 
-  MaxGuests?: Field<number>;
-  MaxRooms?: Field<number>;
 }
 
 type SearchPanelProps = ComponentProps & {
@@ -165,32 +179,14 @@ const SearchPanelInner = ({
           props.fields?.PropertyListingUrl?.value?.url) as string | undefined
       }
       initialData={initialData}
-      destinationLabel={
-        props.fields?.DestinationLabel?.value || "Destination"
-      }
-      destinationPlaceholder={
-        props.fields?.DestinationPlaceholder?.value || "Where to next?"
-      }
+
       checkInCheckOutLabel={
         props.fields?.CheckInCheckOutLabel?.value || "Dates"
       }
       roomsGuestsLabel={
         props.fields?.RoomsGuestsLabel?.value || "Rooms & Guests"
       }
-      promoCodeLabel={
-        props.fields?.PromoCodeLabel?.value || "Have a promo code?"
-      }
-      findHotelsButtonLabel={
-        props.fields?.FindHotelsButtonLabel?.value || "Find Hotels"
-      }
-      adultLabel={props.fields?.AdultLabel?.value}
-      adultHelpText={props.fields?.AdultHelpText?.value}
-      childLabel={props.fields?.ChildLabel?.value}
-      childHelpText={props.fields?.ChildHelpText?.value}
-      infantLabel={props.fields?.InfantLabel?.value}
-      infantHelpText={props.fields?.InfantHelpText?.value}
-      maxGuests={props.fields?.MaxGuests?.value}
-      maxRooms={props.fields?.MaxRooms?.value}
+
       suggestionData={mockSuggestionData}
     />
   );
@@ -211,32 +207,15 @@ export const Default = (props: SearchPanelProps): JSX.Element => {
         (props.fields?.PropertyListingUrl?.value?.href ||
           props.fields?.PropertyListingUrl?.value?.url) as string | undefined
       }
-      destinationLabel={
-        props.fields?.DestinationLabel?.value || "Destination"
-      }
-      destinationPlaceholder={
-        props.fields?.DestinationPlaceholder?.value || "Where to next?"
-      }
+    
       checkInCheckOutLabel={
         props.fields?.CheckInCheckOutLabel?.value || "Dates"
       }
       roomsGuestsLabel={
         props.fields?.RoomsGuestsLabel?.value || "Rooms & Guests"
       }
-      promoCodeLabel={
-        props.fields?.PromoCodeLabel?.value || "Have a promo code?"
-      }
-      findHotelsButtonLabel={
-        props.fields?.FindHotelsButtonLabel?.value || "Find Hotels"
-      }
-      adultLabel={props.fields?.AdultLabel?.value}
-      adultHelpText={props.fields?.AdultHelpText?.value}
-      childLabel={props.fields?.ChildLabel?.value}
-      childHelpText={props.fields?.ChildHelpText?.value}
-      infantLabel={props.fields?.InfantLabel?.value}
-      infantHelpText={props.fields?.InfantHelpText?.value}
-      maxGuests={props.fields?.MaxGuests?.value}
-      maxRooms={props.fields?.MaxRooms?.value}
+     
+    
       suggestionData={mockSuggestionData}
     />
   );

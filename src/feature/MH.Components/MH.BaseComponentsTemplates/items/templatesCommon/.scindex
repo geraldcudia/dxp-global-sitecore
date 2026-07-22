@@ -1,0 +1,406 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_DynamicComponent.yml
+ID: "f9ee75c4-9762-4a52-a35e-334d5a65df76"
+Parent: "e88f03b3-f5a8-4ded-9678-9f9ae69acf9e"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Common/_DynamicComponent
+Signature: UkzDwXNDNiqSIXyRaaESUu1cKriAh9cK+6zaRMFq+gM=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\ClearAllLabel.yml
+ID: "23abd503-36fd-4b7d-9f0e-ba1883bea462"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/ClearAllLabel
+Signature: 8NIM04uI3Bn6JRIYjqMo3pKztIwtY3OvrXN+EsfNofU=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels.yml
+ID: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Parent: "724e1569-be2d-4f94-b916-cef4efc128c6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels
+Signature: WOBOv4Myiymn+1HD/OmBknky62Jl9ohHwZi7r5bjSH0=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\PriceRangeMax.yml
+ID: "6c34a853-880f-4dcb-8624-a22c62c042b3"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/PriceRangeMax
+Signature: t/Ai7Ots9PnwUulS2FkszEW2wDjG+hkCFttDVzo6Zm8=
+Modified: 639201944737166756
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\MaxPriceLabel.yml
+ID: "384bee25-034b-4325-8beb-4279a786ed22"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/MaxPriceLabel
+Signature: 6psmhv9UQ73QwBcgtyTFz+5Z/ELPl3GNsPos7oYgKtQ=
+Modified: 639201944736895961
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\StarRatingSectionLabel.yml
+ID: "c9f0f288-ba7e-449f-aba4-ac2e3eab6408"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/StarRatingSectionLabel
+Signature: ImXOcIfXZHiIvXOQQqTAgpwUP/K1HDcXAlBdjA0sV7A=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\MinorDiscoveryMember.yml
+ID: "6e29976b-24d7-45cb-a8f2-f35048b1f2e7"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/MinorDiscoveryMember
+Signature: vTcwjTnuxJDKuVB2qKC1RzqGs9w6I2VmWFl7loTC0Po=
+Modified: 639201944736996916
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\ApplyLabel.yml
+ID: "a781147e-309e-49ee-9e40-55e735087297"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/ApplyLabel
+Signature: KL4TNzpMVgpi4O6s8lIILH61FUyFl2RKvOE6lpygc+s=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\BrandsSectionLabel.yml
+ID: "d09bc853-6bf1-4b64-9606-d219dfd1da93"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/BrandsSectionLabel
+Signature: MeaPAxr8enJ3kmtJPwsHNxKEToUzIYBgtHGWMwbUxjo=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\SortValues.yml
+ID: "fee38fd9-f192-43ad-aced-bd82fcf27c6d"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/SortValues
+Signature: 4jYBVX+krdmaenNK2RmSLXZgvu4RyRHpyU/6up7lkpw=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\SortByLabel.yml
+ID: "14bea513-7b91-484b-909c-fe93e1be90d9"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/SortByLabel
+Signature: 29fSiQkDMSQWI1SEdz1xHIQq4nR38nFmKqBeY+4uvD4=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\PriceRangeMin.yml
+ID: "872ba451-4f59-4356-9641-304ab0851069"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/PriceRangeMin
+Signature: Rg71b9UvYZN6yw9GBjjd3I7K8cSgluihm96c5FlZU8M=
+Modified: 639201944737166756
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\BedType.yml
+ID: "23f9478c-25b3-4250-8c53-05ec4b0c5df1"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/BedType
+Signature: FfXJbj8v5FI36sCOzIISAxRnM/jiIFSXyf1by7cK0qc=
+Modified: 639201944736996916
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter.yml
+ID: "724e1569-be2d-4f94-b916-cef4efc128c6"
+Parent: "e88f03b3-f5a8-4ded-9678-9f9ae69acf9e"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Common/_Filter
+Signature: YLvQ8my56HiEFucUQ2R5uiTnJN61PiEaG7bjPTZRuy0=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_DynamicComponent\Dynamic Component Fields\PropertyID.yml
+ID: "8278dbdf-bc0c-40ba-96b9-bead8220985e"
+Parent: "60c17882-63dd-4fa9-9acb-9da233628c6b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_DynamicComponent/Dynamic Component Fields/PropertyID
+Signature: I/SndGmwZdBYF9qRkqxSGxr8I0bjAOn76V5tlXulkeY=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\ListViewLabel.yml
+ID: "c9159936-7be9-41b0-b0a8-c03490973852"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/ListViewLabel
+Signature: 6EEjwTNSVVDkyRfr3sVOg2y0LnWb4fXIKRoYUuRkrKE=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\PropertyTypeSectionLabel.yml
+ID: "ffbcbbc1-f4f6-4ca1-a71c-2edd78db5176"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/PropertyTypeSectionLabel
+Signature: Te+sOQR08g2HseCFoDcBWHom7xreTNRNV7/GiDVHoY0=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\RoomType.yml
+ID: "2160b6ad-90c5-4b74-99f6-52ccc1e1fccd"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/RoomType
+Signature: oNf9h1ogQ4/2Iqajgj+hxt0kyh4B0uXnoVnZnvj3J6I=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowAmenities.yml
+ID: "b1ae7850-b9e9-4420-b13d-802ad0b46383"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowAmenities
+Signature: Q7je5oGbDJPzF2jaYuPPHaDTlKSSgVtVlEPi9ioHPVg=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowBrand.yml
+ID: "55109d12-9813-4def-98f7-df2bd0865e17"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowBrand
+Signature: R1/DuNGeMBS5C0YNUr7HOH+m7tp/kFNruEETMOkwsys=
+Modified: 639201944736996916
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowRefund.yml
+ID: "0f04c6da-d232-4561-b1fc-a2ce43387239"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowRefund
+Signature: DB39BPXrTGEZZPxI9ZY4z7jGz6AI47fwvWz+CvZR2OA=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common.yml
+ID: "e88f03b3-f5a8-4ded-9678-9f9ae69acf9e"
+Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Common
+Signature: 7WDhuvvPeHf37E2+daURnapXBZgm9vpB4BnEe6DuFhE=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\FilterButtonLabel.yml
+ID: "6465a778-3817-4189-a618-aa4b0193d076"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/FilterButtonLabel
+Signature: 0+wK62f3cHiPbuMJrZR4KwLWNUQGunfzsPxP11ulAIQ=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\PaymentTerm.yml
+ID: "5450676f-b747-4f25-afae-fa6c6dbc6970"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/PaymentTerm
+Signature: 6hJlHlk8uiiV9FhwPrayL0YRK+pGbmUrHj/RaTgItns=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowBedType.yml
+ID: "16bd82f9-10ee-40ac-bb5b-ee12d477fb46"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowBedType
+Signature: JEV8XZxDXOXkDH2guJ4CAi6sePAZofVljsDxcdQ2/SM=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\AmenitiesSectionLabel.yml
+ID: "08ae1e60-0795-44eb-b84a-e40209ee0421"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/AmenitiesSectionLabel
+Signature: bG0Vnrb5qiiVv0T9b25BD3wqiZ559CNobh5v+IOzJsE=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\ShowMoreBrandsLabel.yml
+ID: "c1dea360-c89e-468f-b9ed-d78666b3aefc"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/ShowMoreBrandsLabel
+Signature: g4sTfUZYXSjigHEsOWWHY0Q1P8z3iDysgqofnr3rLe8=
+Modified: 639201944736942117
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\Brand.yml
+ID: "f35c5b8c-1771-4f3f-a32e-8dcec4bbee05"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/Brand
+Signature: sq+9OnECLUKld+TYQGDKXilTRW50n63x+j15WHx2YT4=
+Modified: 639201944736996916
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowPropertyType.yml
+ID: "47e5b3f6-74a0-4f31-8da8-ddda2467ef30"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowPropertyType
+Signature: srMdDbT8sJTQ7R/H/q5jy6OVkxkcbtKhxC+mwfnmJ5s=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_DynamicComponent\Dynamic Component Fields\ComponentID.yml
+ID: "62bcf1d0-35c3-4842-9419-1748f9f30736"
+Parent: "60c17882-63dd-4fa9-9acb-9da233628c6b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_DynamicComponent/Dynamic Component Fields/ComponentID
+Signature: DHoCey5UpB1xYkhyOXUhAw31tPFPYUkZDEigYQWegP8=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\MinPriceLabel.yml
+ID: "44bea392-9a2f-4a71-9ad8-2893b252cd9c"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/MinPriceLabel
+Signature: XyMV2lI+0gt8mq72eDGXdf/AHBH1X4h4TS5p1FvPuSw=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\RateType.yml
+ID: "3c0aecef-0fe6-4e2d-8028-22e5ae1c263a"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/RateType
+Signature: A0GsRqDo3jcNfnlBExVIumXapJVVPky8/Dg0NIPXUmk=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowRateType.yml
+ID: "5478f9b0-8cd7-4ea7-9772-aeb1f0b61bd1"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowRateType
+Signature: 9p8POZM2jJ8nvT2NPaqmvZCykTk2piMdwiY+vEgnYYc=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options.yml
+ID: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Parent: "724e1569-be2d-4f94-b916-cef4efc128c6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options
+Signature: l3Pix5EGps2KoIgYllBmovZHFi04FtFmeplI8Wm7+Lw=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\ModalTitleLabel.yml
+ID: "17750266-1ede-439c-9d5d-0569a0e36885"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/ModalTitleLabel
+Signature: V1+jXHMKmZBzDc2qL22JguUOgBuDlN96+gVohRar9BY=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\PropertyType.yml
+ID: "6f029e4f-4ccb-4045-8e11-7ee2aa4088a0"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/PropertyType
+Signature: PzqKdzP295UHawZSRdiFtxyCxOuxf/glz7JgaskAhBg=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowMinorDiscoveryMember.yml
+ID: "074a55a9-c67b-434a-a5c9-9d2d60b71d81"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowMinorDiscoveryMember
+Signature: Wwbfy7naPPQtBszfZKeRfUaWrsiqC434nSyp2lBx/jg=
+Modified: 639201944736996916
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_DynamicComponent\Dynamic Component Fields.yml
+ID: "60c17882-63dd-4fa9-9acb-9da233628c6b"
+Parent: "f9ee75c4-9762-4a52-a35e-334d5a65df76"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Common/_DynamicComponent/Dynamic Component Fields
+Signature: elgW3ajQRAENpIWEhI//+LAcs/B870Cfo2UelmCV/Vc=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_DynamicComponent\Dynamic Component Fields\ExperienceID.yml
+ID: "9adb51d6-3151-4ab1-8a4c-14efe9d40226"
+Parent: "60c17882-63dd-4fa9-9acb-9da233628c6b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_DynamicComponent/Dynamic Component Fields/ExperienceID
+Signature: MS5lgi7cuWo0tzq4RXUE5NtovijFqSDNxt8dxgLGjPY=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\MapViewLabel.yml
+ID: "3690a711-5dc4-4b45-9bdd-9b82d47c25d8"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/MapViewLabel
+Signature: vCJ5zQ0kZIKiCgYOSU76+fD+JVHT1MLrG3oIYgF85aU=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Labels\PriceRangeLabel.yml
+ID: "d2e30822-455c-4e52-bf75-7101d50b50ce"
+Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/PriceRangeLabel
+Signature: qudOelv6Y3s8eHaD+/N2dF0fC04pZeMjXDRXA55bAKE=
+Modified: 639201944736738294
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\Amenities.yml
+ID: "52473c37-f6e6-4197-89be-848f675e216f"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/Amenities
+Signature: NAOQzNPqU2HIhmn/VDXO9EXMjwK2OIl4ILMfLoNVEsQ=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\Refund.yml
+ID: "fd551159-f07e-445b-8988-ff48cf09b470"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/Refund
+Signature: etN3dLMVOYEoiqPbJ+TPp+5oMsnCExzqxxWGhQAX+QA=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowPaymentTerm.yml
+ID: "7c13e961-fbdb-4e38-b904-6d182939ac8a"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowPaymentTerm
+Signature: VJAHP0wYsfaKe5HQmwa/u7KQOiFoF85nKUKduNo/hy0=
+Modified: 639201944737054119
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.BaseComponentsTemplates\items\templatesCommon\Common\_Filter\Filter Options\ShowRoomType.yml
+ID: "d6d566ad-b6e5-4982-a5cc-5ecaa8173302"
+Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Options/ShowRoomType
+Signature: hzboMqe6Pf3IT6fqgD4iOrhLMaAQvMPR0k93mm/+VHs=
+Modified: 639201944737054119

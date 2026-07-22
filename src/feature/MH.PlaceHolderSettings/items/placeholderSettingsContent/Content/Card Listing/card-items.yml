@@ -1,32 +1,18 @@
 ﻿---
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Card Listing/card-items.yml
 ID: "f7f1f897-f0b1-49d7-a4e8-525f86868987"
 Parent: "e5312188-a12a-45f3-b2ef-dbcdd2e92ba4"
 Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
 Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Card Listing/card-items"
-========
-ID: "ff3245a9-8301-4bbf-97b1-bea41e092e46"
-Parent: "51d0db84-2607-4dec-8d16-302031586e9e"
-Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
-Path: /sitecore/templates/Feature/Global/FooterLinkItem
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/FooterLinkItem.yml
 SharedFields:
 - ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
   Hint: Placeholder Key
   Value: "card-items-{*}"
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Card Listing/card-items.yml
   Value: "c8779869-09e6-4015-b6a9-0cddd12fdc05"
 - ID: "e391b526-d0c5-439d-803e-17512eae6222"
   Hint: Allowed Controls
   Value: 
-========
-  Value: "bbfa8a67-79b9-4f29-8b0c-b1dca282b60e"
-- ID: "f7d48a55-2158-4f02-9356-756654404f73"
-  Hint: __Standard values
-  Value: "{9F1C233B-BBAB-4AD0-9409-BD3A8AB54152}"
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/FooterLinkItem.yml
 Languages:
 - Language: en
   Versions:
@@ -34,34 +20,22 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Card Listing/card-items.yml
       Value: 20260302T060313Z
-========
-      Value: 20260622T020848Z
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/FooterLinkItem.yml
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\mkaikubad@deloitte.com
     - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
       Hint: __Created by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\mkaikubad@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Card Listing/card-items.yml
       Value: "72dae5ba-8dff-4d97-9aa4-96e4d6685303"
-========
-      Value: "b978753c-7fc4-473c-9fa4-5751604ad054"
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/FooterLinkItem.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\ecanete@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Card Listing/card-items.yml
       Value: 20260304T102213Z
-========
-      Value: 20260708T040911Z
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/FooterLinkItem.yml

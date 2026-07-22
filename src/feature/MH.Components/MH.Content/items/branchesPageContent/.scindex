@@ -1,0 +1,64 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content.yml
+ID: "f5e7d73a-ebad-4545-9540-b52fd4300b9a"
+Parent: "d0337d1a-ec54-4725-b5ad-ce90a29ad887"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/MH/Content
+Signature: TtT2v932iBom0K29D+lIi6E+qYAnKAQUv5f1qxugEM8=
+Modified: 639201916928360694
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content\Available Headless Content Renderings.yml
+ID: "db3446e8-27b7-427a-af14-df3ed75d2e3f"
+Parent: "f5e7d73a-ebad-4545-9540-b52fd4300b9a"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/Content/Available Headless Content Renderings
+Signature: cN9eru+Wrv9Ydyn5e+sa71hs57vY6xFcFlTPYU5OI7c=
+Modified: 639201916928416297
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content\Default Headless CarouselSpotlight Variant.yml
+ID: "05ba0455-24a4-49df-81f1-c6a0ef68cfd5"
+Parent: "f5e7d73a-ebad-4545-9540-b52fd4300b9a"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/Content/Default Headless CarouselSpotlight Variant
+Signature: vURFBO1RCKXqWEx1xM8p0d0zkclbrs0dD3R7jk5vPYc=
+Modified: 639201916928485769
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content\Available Headless Content Renderings\#name.yml
+ID: "0b549b8f-7fbc-4ba9-b7db-c497839508a1"
+Parent: "db3446e8-27b7-427a-af14-df3ed75d2e3f"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/Content/Available Headless Content Renderings/$name
+Signature: APMxiQjMMQ2RiwVmXRZArMdB/QUnM2V6ya1iJTvmbIs=
+Modified: 639201916928485769
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content\Default Headless CarouselSpotlight Variant\#name.yml
+ID: "3e3fd2e6-8420-4c3f-90e2-2e9c87192ba3"
+Parent: "05ba0455-24a4-49df-81f1-c6a0ef68cfd5"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/MH/Content/Default Headless CarouselSpotlight Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916928562809
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content\Default Headless CarouselSpotlight Variant\#name\Default.yml
+ID: "d8c18a4c-647d-47ad-9ec5-916b5f621b8d"
+Parent: "3e3fd2e6-8420-4c3f-90e2-2e9c87192ba3"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/Content/Default Headless CarouselSpotlight Variant/$name/Default
+Signature: 6rhsAFnNsH1pRyiV/et0gmyqADCP3A2okRr8S2ox7cw=
+Modified: 639201916928646470
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\branchesPageContent\Content\Default Headless CarouselSpotlight Variant\#name\Spotlight.yml
+ID: "5c551a69-27c7-4844-8991-d3366ee1b475"
+Parent: "3e3fd2e6-8420-4c3f-90e2-2e9c87192ba3"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/Content/Default Headless CarouselSpotlight Variant/$name/Spotlight
+Signature: 7cVfSjITByhYDfsynqprQ3R0/SsfkJk/qQOUKF8V3DE=
+Modified: 639201944742840365

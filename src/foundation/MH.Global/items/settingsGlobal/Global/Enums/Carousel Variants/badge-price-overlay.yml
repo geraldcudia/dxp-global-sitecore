@@ -18,10 +18,10 @@ Languages:
   Fields:
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "e2dd9928-2398-4313-a0d6-2779eb4bdf81"
+    Value: "39267b22-0a3e-4df4-91ad-12ec311ee386"
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: Badge Price Overlay
+    Value: Offers Showcase
   Versions:
   - Version: 1
     Fields:
@@ -38,11 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "f9163701-be47-4837-8b82-30fe97cc92e3"
+      Value: "560d36b9-8e9b-4302-bdb0-f20844ab1a24"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T084307Z
+      Value: 20260716T092723Z

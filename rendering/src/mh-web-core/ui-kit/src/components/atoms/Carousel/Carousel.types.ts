@@ -1,8 +1,8 @@
 export type CarouselVariant =
-  | "discovery-carousel"
-  | "destination-showcase"
-  | "offers-showcase"
-  | "activity-guide-carousel";
+  | "primary"
+  | "secondary"
+  | "tertiary"
+  | "quaternary";
 
 export type CarouselSliderMode = "autoplay" | "dots" | "arrows";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo, Suspense } from "react";
+import React, { useMemo, Suspense } from "react";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useLocale } from "next-intl";
 import {
@@ -8,18 +8,15 @@ import {
   Link as SitecoreLink,
   useSitecore,
 } from "@sitecore-content-sdk/nextjs";
-import {
-  Header as HeaderUIKit,
-  HeaderProps as HeaderUIKitProps,
-} from "@mhadm/core";
-import { HeaderProps, LanguageItem, CurrencyItem } from "./Header.types";
+import { Header as HeaderUIKit } from "@mhadm/core";
+import { HeaderProps, LanguageItem } from "./Header.types";
 
 // Fallback constants for ideal Content Authoring Experience (Pages/EE)
 const FALLBACKS = {
   logoAlt: "Company Logo",
-  supportText: "Support",
   myBookingText: "My Booking",
   loginText: "Login",
+  globalNavText: "Global",
   languages: [
     {
       iso: { jsonValue: { value: "en" } },
@@ -28,13 +25,6 @@ const FALLBACKS = {
       displayName: "EN",
     },
   ] as LanguageItem[],
-  currencies: [
-    {
-      currencyCode: { jsonValue: { value: "USD" } },
-      name: "US Dollar",
-      displayName: "USD",
-    },
-  ] as CurrencyItem[],
 };
 
 const HeaderContent = (props: HeaderProps) => {
@@ -45,9 +35,6 @@ const HeaderContent = (props: HeaderProps) => {
   const searchParams = useSearchParams();
   const currentLocale = useLocale();
   const isPreview = props.page.mode.isPreview;
-
-  // Local state for context selectors
-  const [selectedCurrencyIndex, setSelectedCurrencyIndex] = useState(0);
 
   // Extract params safely
   const {
@@ -63,24 +50,19 @@ const HeaderContent = (props: HeaderProps) => {
   const headerFields = props.fields?.data?.datasource || {};
   const companyLogo = headerFields?.companyLogo;
   const companyLogoField = companyLogo?.jsonValue;
-  const supportLink = headerFields?.supportLink;
-  const supportLinkField = supportLink?.jsonValue;
   const myBookingLinkField = headerFields?.myBookingLink?.jsonValue;
   const loginLinkField = headerFields?.loginLink?.jsonValue;
 
   const myBookingText =
     myBookingLinkField?.value?.text || FALLBACKS.myBookingText;
   const loginText = loginLinkField?.value?.text || FALLBACKS.loginText;
+  const globalNavText =
+    headerFields?.globalNavLink?.jsonValue?.value?.text ||
+    FALLBACKS.globalNavText;
 
   const languages = headerFields?.languageSelector?.targetItems?.length
     ? headerFields.languageSelector.targetItems
     : FALLBACKS.languages;
-  const currencies = headerFields?.currencySelector?.targetItems?.length
-    ? headerFields.currencySelector.targetItems
-    : FALLBACKS.currencies;
-  const navItems = headerFields?.children?.results?.length
-    ? headerFields.children.results
-    : [];
 
   const themeVal = (Theme?.toLowerCase() === "light" ? "light" : "dark") as
     | "light"
@@ -116,19 +98,6 @@ const HeaderContent = (props: HeaderProps) => {
     ? langParam!
     : "en";
 
-  const formattedCurrencies = useMemo(() => {
-    return currencies.map((curr) => ({
-      label:
-        curr.currencyCode?.jsonValue?.value || curr.displayName || curr.name,
-      value: String(
-        curr.currencyCode?.jsonValue?.value || curr.displayName || curr.name,
-      ),
-    }));
-  }, [currencies]);
-
-  const activeCurrency =
-    formattedCurrencies[selectedCurrencyIndex] || formattedCurrencies[0];
-
   const handleLanguageChange = (newLocale: string) => {
     if (!pathname) return;
 
@@ -156,13 +125,6 @@ const HeaderContent = (props: HeaderProps) => {
     router.push(newPath);
   };
 
-  const handleCurrencyChange = (currVal: string) => {
-    const idx = formattedCurrencies.findIndex((c) => c.value === currVal);
-    if (idx !== -1) {
-      setSelectedCurrencyIndex(idx);
-    }
-  };
-
   const logoNode =
     companyLogoField?.value?.src || isEditing ? (
       <Image
@@ -182,15 +144,6 @@ const HeaderContent = (props: HeaderProps) => {
       : "text-white/90 hover:text-white"
   }`;
 
-  const supportLinkNode =
-    supportLinkField?.value?.href || isEditing ? (
-      <SitecoreLink field={supportLinkField} className={`${linkBaseClass} `} />
-    ) : (
-      <a href="#support" className={`${linkBaseClass} `}>
-        {FALLBACKS.supportText}
-      </a>
-    );
-
   const myBookingLinkNode =
     myBookingLinkField?.value?.href || isEditing ? (
       <SitecoreLink
@@ -207,21 +160,6 @@ const HeaderContent = (props: HeaderProps) => {
       />
     ) : null;
 
-  const formattedNavItems = navItems
-    .map((item) => {
-      if (!item?.link?.jsonValue) return null;
-      return {
-        label: (
-          <SitecoreLink
-            field={item.link.jsonValue}
-            className={`${linkBaseClass} block w-full h-full`}
-          />
-        ),
-        customRender: true,
-      };
-    })
-    .filter(Boolean);
-
   return (
     <div
       className={CSSStyles}
@@ -233,14 +171,9 @@ const HeaderContent = (props: HeaderProps) => {
         position={positionVal}
         size={sizeVal}
         logo={logoNode}
-        supportLink={supportLinkNode}
         languages={formattedLanguages}
         currentLanguage={currentLanguage}
-        currencies={formattedCurrencies}
-        currentCurrency={activeCurrency?.value}
-        navItems={formattedNavItems as HeaderUIKitProps["navItems"]}
         onLanguageChange={handleLanguageChange}
-        onCurrencyChange={handleCurrencyChange}
         myBookingText={myBookingText}
         loginText={loginText}
         myBookingLink={myBookingLinkNode}

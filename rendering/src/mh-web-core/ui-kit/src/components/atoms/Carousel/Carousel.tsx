@@ -213,7 +213,7 @@ export function Carousel({
 }: CarouselProps) {
   // Determine effective slider mode (prop override or variant default)
   const defaultMode =
-    variant === "discovery-carousel" || variant === "offers-showcase"
+    variant === "primary" || variant === "tertiary"
       ? "autoplay"
       : "arrows";
   const effectiveMode = sliderMode ?? defaultMode;
@@ -285,7 +285,7 @@ export function Carousel({
       if (isPausedRef.current || !isVisibleRef.current) return;
       if (emblaApi.canScrollNext()) {
         emblaApi.scrollNext();
-      } else if (variant === "discovery-carousel") {
+      } else if (variant === "primary") {
         emblaApi.scrollTo(0);
       }
     }, autoplayInterval);
@@ -365,7 +365,7 @@ export function Carousel({
     );
   }
 
-  const CardComponent = variant === "offers-showcase" ? BadgeCard : OverlayCard;
+  const CardComponent = variant === "tertiary" ? BadgeCard : OverlayCard;
 
   const sectionBgStyle: React.CSSProperties | undefined = background
     ? background.startsWith("http://") ||
@@ -439,9 +439,9 @@ export function Carousel({
                   : undefined
               }
             >
-              {variant === "destination-showcase" ? (
+              {variant === "secondary" ? (
                 <VariableCard item={item} />
-              ) : variant === "activity-guide-carousel" ? (
+              ) : variant === "quaternary" ? (
                 <ThingsToDoCard item={item} />
               ) : (
                 <CardComponent item={item} />

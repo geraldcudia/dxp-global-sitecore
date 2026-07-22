@@ -1,26 +1,15 @@
 ﻿---
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Tabs/tab-item-content.yml
-ID: "7962d9e0-9b7c-492b-a282-9ca040e9358a"
-Parent: "c15c7576-da47-4ad6-8f77-2c30f463ecc0"
-Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
-Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Tabs/tab-item-content"
-========
 ID: "6f952370-7988-42ba-aa0b-27388804c75e"
 Parent: "f85f91a1-0b1d-4967-bf53-b5d9bcd51f4b"
 Template: "e269fbb5-3750-427a-9149-7aa950b49301"
 Path: /sitecore/templates/Feature/Global/Footer/Brand and App Section
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Brand and App Section.yml
 SharedFields:
-- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
-  Hint: Placeholder Key
-  Value: "tab-item-content"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Tabs/tab-item-content.yml
-  Value: "2ae3a95b-54d5-4403-964a-e05e6869d544"
-========
   Value: "7c6fcdbd-7cc2-45e2-a7a7-7fc603179c7e"
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Brand and App Section.yml
 Languages:
 - Language: en
   Versions:
@@ -28,11 +17,7 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Tabs/tab-item-content.yml
-      Value: 20260227T035702Z
-========
       Value: 20260708T035016Z
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Brand and App Section.yml
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -43,19 +28,11 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Tabs/tab-item-content.yml
-      Value: "fb3e9afb-24e9-44c2-8759-5d5f0283e007"
-========
-      Value: "6aaa10d6-a4b9-465d-b443-1817e84dbace"
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Brand and App Section.yml
+      Value: "1bf663a4-c396-4e4d-8ce0-c2820e1d23b7"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Tabs/tab-item-content.yml
-      Value: 20260227T035702Z
-========
-      Value: 20260708T042949Z
->>>>>>>> develop:src/feature/MH.Global.Components/items/templatesGlobal/Global/Footer/Brand and App Section.yml
+      Value: 20260708T070500Z

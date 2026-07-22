@@ -1,0 +1,36 @@
+﻿---
+ID: "f28b3979-307d-478a-8a74-fba85cdf1262"
+Parent: "db873ed6-158d-4810-9f54-753db71875ba"
+Template: "db873ed6-158d-4810-9f54-753db71875ba"
+Path: /sitecore/templates/Feature/MH/Property/PropertyFilter Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {A34FDDC3-5EC7-4E18-9E56-2AEE6C80C801}
+    {DB873ED6-158D-4810-9F54-753DB71875BA}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "fdfcd0bb-40a8-46d1-8047-a2d629c8d40c"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20120621T071605Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1b9fb955-945b-4e21-8fda-e22ac0b00a55"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260626T053639Z

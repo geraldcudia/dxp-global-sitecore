@@ -1,0 +1,27 @@
+﻿---
+ID: "f2b9cbd4-c2a0-4c66-a47a-1603c6f500e8"
+Parent: "ce20ae12-49b7-4385-a562-5173394a3d6b"
+Template: "ce20ae12-49b7-4385-a562-5173394a3d6b"
+Path: /sitecore/templates/Feature/MH/Property/Rendering Parameters/PropertyDetail Parameters/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211012T120926Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JssImport
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "aff32df0-8190-4204-a2a0-27ccc5b28f5e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260625T072822Z

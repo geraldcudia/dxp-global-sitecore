@@ -15,6 +15,13 @@ Languages:
   Versions:
   - Version: 1
     Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "071e20bc-97a7-4402-926b-8b384b384281"
+      Hint: Image
+      Value: |
+        <image mediaid="3e310559-3e53-4d25-b37d-dcfa1f8ac151" />
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260709T084622Z
@@ -23,11 +30,11 @@ Languages:
       Value: NH
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "51533c95-a170-41ef-8e4b-993dd9baf2b7"
+      Value: "c56ff978-fc8c-484e-9388-25d37f82289f"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260715T060857Z
+      Value: 20260715T084204Z

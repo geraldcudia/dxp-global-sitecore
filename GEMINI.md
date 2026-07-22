@@ -4,7 +4,7 @@ This file provides the primary instructional context for AI agents working in th
 
 ## Project Overview
 
-This is a **Sitecore XM Cloud** project featuring a **Next.js 15** front-end application. It is a sophisticated monolith transition/migration project (DDSEA-MH-POC) that integrates a legacy "MH" web core into a modern Sitecore-driven architecture.
+This is a **Sitecore XM Cloud** project featuring a **Next.js 15** front-end application. It is a sophisticated monolith transition/migration project (dxp-global-sitecore) that integrates a legacy "MH" web core into a modern Sitecore-driven architecture.
 
 - **Primary Technologies:** Next.js 15, React 19, Sitecore XM Cloud, Sitecore JSS, Tailwind CSS 4, Auth.js (v5 beta), Storybook, Radix UI, Framer Motion.
 - **Backend Architecture:** Follows the **Helix** modular architecture for Sitecore platform customizations (C#).
@@ -78,6 +78,7 @@ Run these from the `rendering/` directory:
 ## AI Agent Instructions
 
 As an AI agent, you MUST:
+
 1.  **Read AGENTS.md:** Both in the root and `rendering/` directory.
 2.  **Verify Remotes:** Ensure `git remote -v` points to the canonical repo before any push/PR.
 3.  **Run Verification:** Use `npm run agent:verify` in the `rendering` folder to ensure architectural compliance.

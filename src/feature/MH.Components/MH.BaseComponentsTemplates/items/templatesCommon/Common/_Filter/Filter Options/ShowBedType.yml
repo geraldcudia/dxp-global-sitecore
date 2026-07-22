@@ -1,17 +1,4 @@
 ﻿---
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form/headless-main.yml
-ID: "d29dd13d-10f5-43df-bb18-c9a8df2f6c63"
-Parent: "1ecb9a1b-f82d-4508-8a5c-e72746046f04"
-Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
-Path: "/sitecore/layout/Placeholder Settings/Feature/MH/Content/Form/headless-main"
-SharedFields:
-- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
-  Hint: Placeholder Key
-  Value: "headless-main"
-- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
-  Hint: __Shared revision
-  Value: "a1e7a2f9-4af3-4cd5-a9ae-46028178a053"
-========
 ID: "16bd82f9-10ee-40ac-bb5b-ee12d477fb46"
 Parent: "e60f2dbe-c47b-47c6-b89a-da518f67bf5a"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
@@ -26,7 +13,6 @@ SharedFields:
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
   Value: "c56feebf-e16a-49ae-a826-ebbf384ca0e7"
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBedType.yml
 Languages:
 - Language: en
   Fields:
@@ -41,11 +27,7 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form/headless-main.yml
-      Value: 20260327T035518Z
-========
       Value: 20260707T074504Z
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBedType.yml
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -56,19 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form/headless-main.yml
-      Value: "43b7ba5d-e29a-40dd-b1ff-a003cfcb71f0"
-========
-      Value: "4fb9a26d-a45d-4b6b-bca3-c5d6900a611a"
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBedType.yml
+      Value: "9a2555ea-8033-48b3-a089-bd08ab4c14b4"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/feature/MH.PlaceHolderSettings/items/placeholderSettingsContent/Content/Form/headless-main.yml
-      Value: 20260327T075628Z
-========
-      Value: 20260708T040428Z
->>>>>>>> develop:src/feature/MH.Components/MH.BaseComponentsTemplates/items/templatesCommon/Common/_Filter/Filter Options/ShowBedType.yml
+      Value: 20260709T104521Z

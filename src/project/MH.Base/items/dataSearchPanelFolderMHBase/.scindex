@@ -1,0 +1,28 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataSearchPanelFolderMHBase\SearchPanel Folder.yml
+ID: "29898535-1bb4-48ab-a364-d530002e2e6b"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "942c053b-ddb4-406e-9db2-0cdcb48192e1"
+Path: "/sitecore/content/mh/mh-base/Data/SearchPanel Folder"
+Signature: fQM1gEPSgrGB6714c7d5Qn7IxvAfFKRqScrzK5Xrj8w=
+Modified: 639201916967773210
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataSearchPanelFolderMHBase\SearchPanel Folder\SearchBar.yml
+ID: "6662ddc5-85c6-4c50-b228-fc54007896b1"
+Parent: "29898535-1bb4-48ab-a364-d530002e2e6b"
+Template: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Path: "/sitecore/content/mh/mh-base/Data/SearchPanel Folder/SearchBar"
+Signature: IjuE6Z3wJGFAo4P/jQsfMdS+3SGHzcj4Qh36DoD9NxE=
+Modified: 639201916967807373
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataSearchPanelFolderMHBase\SearchPanel Folder\SearchBar_var2.yml
+ID: "e97aa7ca-ffae-46f8-9a52-6cfa7f9aa972"
+Parent: "29898535-1bb4-48ab-a364-d530002e2e6b"
+Template: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Path: "/sitecore/content/mh/mh-base/Data/SearchPanel Folder/SearchBar_var2"
+Signature: IjuE6Z3wJGFAo4P/jQsfMdS+3SGHzcj4Qh36DoD9NxE=
+Modified: 639201944861204832

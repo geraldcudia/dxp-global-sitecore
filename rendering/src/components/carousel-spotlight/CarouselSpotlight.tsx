@@ -60,8 +60,8 @@ const CarouselSpotlightBase = (
   const isDynamic = datasource?.IsDynamic?.jsonValue?.value === "1";
 
   // Resolve Sitecore label fields with fallbacks
-  const splitAriaLabel = datasource.SplitAriaLabel?.jsonValue?.value || "Property showcase";
-  const spotlightAriaLabel = datasource.SpotlightAriaLabel?.jsonValue?.value;
+  const primaryAriaLabel = datasource.SplitAriaLabel?.jsonValue?.value || "Property showcase";
+  const secondaryAriaLabel = datasource.SpotlightAriaLabel?.jsonValue?.value;
   const emptyStateText = datasource.EmptyStateText?.jsonValue?.value || "No items to display.";
   const previousLabel = datasource.PreviousLabel?.jsonValue?.value || "Previous item";
   const nextLabel = datasource.NextLabel?.jsonValue?.value || "Next item";
@@ -270,8 +270,8 @@ const CarouselSpotlightBase = (
             datasource.backgroundImage?.jsonValue?.value?.src || ""
           }
           leftRatio={leftRatio}
-          splitAriaLabel={splitAriaLabel}
-          spotlightAriaLabel={spotlightAriaLabel}
+          primaryAriaLabel={primaryAriaLabel}
+          secondaryAriaLabel={secondaryAriaLabel}
           emptyStateText={emptyStateText}
           previousLabel={previousLabel}
           nextLabel={nextLabel}
@@ -295,8 +295,8 @@ const CarouselSpotlightBase = (
       items={carouselItems}
       backgroundImage={datasource.backgroundImage?.jsonValue?.value?.src || ""}
       leftRatio={leftRatio}
-      splitAriaLabel={splitAriaLabel}
-      spotlightAriaLabel={spotlightAriaLabel}
+      primaryAriaLabel={primaryAriaLabel}
+      secondaryAriaLabel={secondaryAriaLabel}
       emptyStateText={emptyStateText}
       previousLabel={previousLabel}
       nextLabel={nextLabel}
@@ -311,11 +311,11 @@ const CarouselSpotlightBase = (
 };
 
 export const Default = (props: CarouselSpotlightSitecoreProps): JSX.Element => {
-  return <CarouselSpotlightBase {...props} layout="split" />;
+  return <CarouselSpotlightBase {...props} layout="primary" />;
 };
 
 export const Spotlight = (
   props: CarouselSpotlightSitecoreProps,
 ): JSX.Element => {
-  return <CarouselSpotlightBase {...props} layout="spotlight" />;
+  return <CarouselSpotlightBase {...props} layout="secondary" />;
 };

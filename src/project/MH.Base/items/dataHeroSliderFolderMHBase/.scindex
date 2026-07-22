@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataHeroSliderFolderMHBase\HeroSlider.yml
+ID: "eac7d7b0-bb1c-40f3-9623-8b83a7be8ce7"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "3276a74d-e4a0-41cb-ac43-745ef12a6403"
+Path: "/sitecore/content/mh/mh-base/Data/HeroSlider"
+Signature: MHr9ydJ6tkS6PowGDFWLohYCcei02xBdhAy9J1M5WsY=
+Modified: 639201916967408464
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataHeroSliderFolderMHBase\HeroSlider\HeroSlider.yml
+ID: "3cefa526-0b85-4ae8-b1e5-7c8a3aad32b2"
+Parent: "eac7d7b0-bb1c-40f3-9623-8b83a7be8ce7"
+Template: "46a40cc3-fc60-4a2f-9156-7f626fa94e08"
+Path: "/sitecore/content/mh/mh-base/Data/HeroSlider/HeroSlider"
+Signature: xIdnPGLgn8TnazJVD445si0QXJj8wJozdoGpr3IYVT0=
+Modified: 639201916967592005

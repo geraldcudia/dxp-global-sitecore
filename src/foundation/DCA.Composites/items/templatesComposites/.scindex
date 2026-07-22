@@ -1,0 +1,55 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Composites\items\templatesComposites\DCAComposites\DCACardContainerItemCountFolder.yml
+ID: "3cfdc4e9-622d-4688-b1c8-ca15fb5b21c6"
+Parent: "5bff19e2-7e5f-472e-a207-f14858ca1d6c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAComposites/DCACardContainerItemCountFolder
+Signature: 8wjEB3LgQOO4IY9Z8zlezeKAHreP2j68cTJZXzURDU8=
+Modified: 639201916952809593
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Composites\items\templatesComposites\DCAComposites\DCACardContainerItemCountFolder\__Standard Values.yml
+ID: "ef4b1624-8667-431f-8313-bfd8def28b1f"
+Parent: "3cfdc4e9-622d-4688-b1c8-ca15fb5b21c6"
+Template: "3cfdc4e9-622d-4688-b1c8-ca15fb5b21c6"
+Path: /sitecore/templates/Foundation/DCA/DCAComposites/DCACardContainerItemCountFolder/__Standard Values
+Signature: raTc6YmX8IIelO1KL+CKsX5ADM0g5vMMZCQdD5YroRE=
+Modified: 639201916952889903
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Composites\items\templatesComposites\DCAComposites\DCAModalTrigger.yml
+ID: "64cd1676-2707-4835-a83f-9062aad310dc"
+Parent: "5bff19e2-7e5f-472e-a207-f14858ca1d6c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCAComposites/DCAModalTrigger
+Signature: thjaHTueh+g1wkty3Lr9NT9+ZwIo8cQzCEtJX7YaREo=
+Modified: 639201916952889903
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Composites\items\templatesComposites\DCAComposites\DCAModalTrigger\DCAModalTrigger.yml
+ID: "e2953a7f-9134-41ad-8cb8-08cf8cad20e8"
+Parent: "64cd1676-2707-4835-a83f-9062aad310dc"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCAComposites/DCAModalTrigger/DCAModalTrigger
+Signature: blS/SFm39b4LEhr1kcqauxztChe2Nr1/hH6gQ0mjdPE=
+Modified: 639201916952973831
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Composites\items\templatesComposites\DCAComposites\DCAModalTrigger\DCAModalTrigger\ModalReference.yml
+ID: "0b78b2cb-4d8c-4364-b011-505e73fe512c"
+Parent: "e2953a7f-9134-41ad-8cb8-08cf8cad20e8"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCAComposites/DCAModalTrigger/DCAModalTrigger/ModalReference
+Signature: SjCtuXd2myXuS9SOCrbnhqWOCpOPVAk9o3wArqKa2Dg=
+Modified: 639201916952973831
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Composites\items\templatesComposites\DCAComposites.yml
+ID: "5bff19e2-7e5f-472e-a207-f14858ca1d6c"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCAComposites
+Signature: AJDzY5tR3pYxghkydUni1yPQOohSMxpLyLGIYvU0amw=
+Modified: 639201916952809593

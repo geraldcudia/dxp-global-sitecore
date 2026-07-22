@@ -1,0 +1,172 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name.yml
+ID: "9e861992-8844-4cae-8aab-15104e47a59c"
+Parent: "2a29795a-751d-41dc-a23f-4ec0284e330e"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916934907101
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Caption.yml
+ID: "9cc713c8-fe7c-4665-9df7-c11a7f78691d"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Caption
+Signature: ChYW/QpD0DXbodrnQDyfPplRVJOTv8pP531RcNZUgsU=
+Modified: 639201916935027558
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Default.yml
+ID: "1dc235a0-ab6f-4b24-bb4f-35149f6171c1"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Default
+Signature: tVHQ8US5sRwE4NJ3sG2idULJ4qHtEcCtGJOIoCVQL9M=
+Modified: 639201916935027558
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\H1.yml
+ID: "98499f47-07b4-438a-9efd-2b19a1343323"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/H1
+Signature: 1432jwK1rwuJcB1cJB74RoLgnu5G2563EpnS0A7QqBs=
+Modified: 639201916935027558
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\H4.yml
+ID: "48c81cdd-9cd6-4896-b8c3-3650dc0f15ab"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/H4
+Signature: 7Mxjd/BAv5XxjzsEn6X4b4OdnBGp2fD8PJHDgixHE48=
+Modified: 639201916935151639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent.yml
+ID: "2b332c41-dc2a-41cc-ad1c-5002d0258d30"
+Parent: "d0337d1a-ec54-4725-b5ad-ce90a29ad887"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent
+Signature: XSp3exIUoY6CFFpRzXuJHYUbVDbirvyp5iYJ8QwrnLc=
+Modified: 639201916934709134
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Available Headless PageContent Renderings.yml
+ID: "0538320a-8b96-4073-81df-2c05b07290ee"
+Parent: "2b332c41-dc2a-41cc-ad1c-5002d0258d30"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Available Headless PageContent Renderings
+Signature: cN9eru+Wrv9Ydyn5e+sa71hs57vY6xFcFlTPYU5OI7c=
+Modified: 639201916934773882
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant.yml
+ID: "2a29795a-751d-41dc-a23f-4ec0284e330e"
+Parent: "2b332c41-dc2a-41cc-ad1c-5002d0258d30"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant
+Signature: vURFBO1RCKXqWEx1xM8p0d0zkclbrs0dD3R7jk5vPYc=
+Modified: 639201916934846819
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Subheading3.yml
+ID: "8b40e64b-c9ed-4da4-878f-abd7a40d13ed"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Subheading3
+Signature: 0e/Wm4SXQkBWXvvtOtfWBjeYNJmqiLwHLwFrtl2eh0s=
+Modified: 639201916935352609
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\H5.yml
+ID: "a42df3c5-340b-402c-8134-d6c48c0dfa2c"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/H5
+Signature: k11tZq1TGGksyC0C5SzCIq3yHf7GIHM1/HRjto71tLU=
+Modified: 639201916935205489
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Subheading.yml
+ID: "734aa99b-a82c-48f2-ad66-801e85fa053d"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Subheading
+Signature: /7Ztv4GJE32PAQQBL9riNjCiJJsDoIqSDrTPva9plA4=
+Modified: 639201916935272175
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\H2.yml
+ID: "e08c0920-ba72-4b3d-9170-c79c0f686096"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/H2
+Signature: c5f0x96/bagk5mAl2O3uETjjscZVmohDEqmCw6IJjOo=
+Modified: 639201916935110801
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\BodyS.yml
+ID: "eb3e051b-5f0e-4b7b-8c2d-e20bcac52cf8"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/BodyS
+Signature: 9FKs8BNozrGube65HIOuqiyZr6hJw0KES1KxFY8U+iA=
+Modified: 639201916934943197
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Available Headless PageContent Renderings\#name.yml
+ID: "b41af95c-6553-4a81-b07d-4f91cf961b7f"
+Parent: "0538320a-8b96-4073-81df-2c05b07290ee"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Available Headless PageContent Renderings/$name
+Signature: 4kbv9EgO0g0/bgZyapNUSZtBlSSAOaWoDa7+XaivFBk=
+Modified: 639201916934811365
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Subheading2.yml
+ID: "21b5d7cd-d12b-494d-8f69-a7a58174cd37"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Subheading2
+Signature: tDpByxVo95ie3aXy+lqWSLSRiYVksgp0s3dqJ/DM9A8=
+Modified: 639201916935312385
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\H3.yml
+ID: "90fe75c2-9ff7-427b-b585-8d1c49e689d9"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/H3
+Signature: VvKm6G9SXMWYY7RnuTMt77BEAO2jkU+i+wmNL5Cwo0s=
+Modified: 639201916935151639
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Hero.yml
+ID: "097eb638-9ed5-4a45-b5d8-afe913585694"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Hero
+Signature: YvpqrUV2+W/os8ij5rKj3iL7s+48OvvMb7Q2QM/eaqw=
+Modified: 639201916935245658
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\BodyL.yml
+ID: "ee8c9359-463f-4443-93aa-7e5abcd11ec9"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/BodyL
+Signature: 8KyKEE7y4NJHilY+dRS1raKEvHCjo4Xs4RQZ7Ybm0kU=
+Modified: 639201916934943197
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\branchesPageContent\PageContent\Default Headless Title Variant\#name\Subheading4.yml
+ID: "ba1d603d-d574-4e9f-a949-1d2ab21c08e7"
+Parent: "9e861992-8844-4cae-8aab-15104e47a59c"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/MH/PageContent/Default Headless Title Variant/$name/Subheading4
+Signature: LAhFndoKDNw9mnIddOdo3wZIDbtDvtOMvtOU6H4McFo=
+Modified: 639201916935352609

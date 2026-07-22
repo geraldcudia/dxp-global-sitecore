@@ -157,6 +157,10 @@
     "start": "cross-env-shell NODE_ENV=production npm-run-all --serial build next:start",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "ai:ticket-doc": "cd .. && gemini --skip-trust --approval-mode yolo -p \"Read @docs/TICKET_DOC_GENERATOR.md, analyze the current git branch name, status, and diff, and generate/update the matching ticket documentation file in docs/tickets/.\"",
+    "ai:pr-summary": "cd .. && git diff origin/develop > my-changes.diff && gemini --skip-trust --approval-mode yolo -p \"Read @docs/PR_GENERATOR.md, @docs/PULL_REQUEST_TEMPLATE.MD, and @my-changes.diff to compile the PR summary. You MUST strictly preserve the exact format of the template, checking relevant items by replacing '⬜' with '✅', and leaving inapplicable ones as '⬜'. Do NOT remove or modify these checkbox lines. Print ONLY the markdown pull request summary.\" > PR_SUMMARY.md && node -e \"const fs = require('fs'); fs.existsSync('my-changes.diff') && fs.unlinkSync('my-changes.diff')\"",
+    "ai:pr-publish": "node scripts/publish-bitbucket-pr.mjs",
+    "ai:pipeline": "node scripts/run-ai-pipeline.mjs"
   }
 }

@@ -1,0 +1,244 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\Rendering Parameters.yml
+ID: "151f20d1-720d-493b-b4d6-9c0bd5877d20"
+Parent: "57e7883d-d49a-4ae8-89a5-49bef62f2808"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Search/Rendering Parameters
+Signature: tq3QN9JCNVBc/r7CSzz/LNOaCefYy9hK/nU7HzrYO3E=
+Modified: 639201916938083625
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\FindHotelsButtonLabel.yml
+ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/FindHotelsButtonLabel
+Signature: 7mKSqPcPWxM2g8YD6Z49g3T5Yj+8wC+PBZnb0ClSu+M=
+Modified: 639201916938693242
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search.yml
+ID: "57e7883d-d49a-4ae8-89a5-49bef62f2808"
+Parent: "af6596ea-dee9-4136-b3b6-4d6cb13c83c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/MH/Search
+Signature: 7DOn1tIfKZp6qxtEAyQaQxTF5RcCFcnWv3alkFW25LA=
+Modified: 639201916937998785
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\DestinationPlaceholder.yml
+ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/DestinationPlaceholder
+Signature: 0sPHJkBZmr2U7/4DMKmiL8clkmM8p87EnKT0EHgWmSw=
+Modified: 639201916938655318
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\RoomsGuestsLabel.yml
+ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/RoomsGuestsLabel
+Signature: QRpbMlGF1GRU3WxYpCre5s+Lkn42pRYQiOfCLnk+6aA=
+Modified: 639201916938774810
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\Rendering Parameters\Search Panel Parameters.yml
+ID: "00ab6d1a-a942-4ed0-91af-5204e661b5c3"
+Parent: "151f20d1-720d-493b-b4d6-9c0bd5877d20"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Search/Rendering Parameters/Search Panel Parameters
+Signature: vE3sA4TlD/Eg2Klxp9d6fVwTMslQ8MWIBgFOqm1OODU=
+Modified: 639201916938163908
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\PropertyListingUrl.yml
+ID: "6432310c-55a1-4ed5-b41e-6010e7cae12f"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/PropertyListingUrl
+Signature: WsNRfqY1O0gfAnS+GncY0dSQcWIk9RkE+qD0+6soksY=
+Modified: 639201916938747111
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\Rendering Parameters\Search Panel Parameters\Configuration.yml
+ID: "0e608427-b683-41b9-b7f3-e7af4c59b8fc"
+Parent: "00ab6d1a-a942-4ed0-91af-5204e661b5c3"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Search/Rendering Parameters/Search Panel Parameters/Configuration
+Signature: e4tNtQOsXvkQa49LwlshD7/wGHvPJE+kzZsUhhaIZaI=
+Modified: 639201916938163908
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\InfantLabel.yml
+ID: "13884eaa-24db-4819-a37c-677aa3ee1d10"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/InfantLabel
+Signature: vU4eA6pJ4mQashnMxQTRub8ckksmORy+hFKkdTINGPQ=
+Modified: 639201916939055648
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\DestinationLabel.yml
+ID: "e260611f-e546-4d81-a557-499a515b72fe"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/DestinationLabel
+Signature: 738xD9sXWgVy7AmrsO+b9vHRqeN1iz4TrrDqReG99W4=
+Modified: 639201916938613464
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\__Standard Values.yml
+ID: "a85aafa2-5370-4ef8-8c2b-9fe9c5c78166"
+Parent: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Template: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/__Standard Values
+Signature: p8Lh73euw2hmSuMtaz2KRh8NKuh8Agh03ImQ8vGIubQ=
+Modified: 639201916939136671
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\Rendering Parameters\Search Panel Parameters\__Standard Values.yml
+ID: "11f654bc-6df2-406d-a992-ce123475077c"
+Parent: "00ab6d1a-a942-4ed0-91af-5204e661b5c3"
+Template: "00ab6d1a-a942-4ed0-91af-5204e661b5c3"
+Path: /sitecore/templates/Feature/MH/Search/Rendering Parameters/Search Panel Parameters/__Standard Values
+Signature: WC64O6dKHtgU51nesh4z1Im7XiRV/K/X9DAq12WYKGc=
+Modified: 639201916938325066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\Rendering Parameters\Search Panel Parameters\Configuration\Theme.yml
+ID: "828e729f-be23-44ee-a0a1-182695fce580"
+Parent: "0e608427-b683-41b9-b7f3-e7af4c59b8fc"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/Rendering Parameters/Search Panel Parameters/Configuration/Theme
+Signature: Sraxl0AbdK9BqoR9WoVSFVIZR4l/3GoHW1aKwnbzQTA=
+Modified: 639201916938325066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\ChildLabel.yml
+ID: "16a97186-06db-43c8-962b-e6507c40eac2"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/ChildLabel
+Signature: zlH5Yi1kFeB/0YfCOvkrW3hSi913dLQvlSBWskdX/1Q=
+Modified: 639201916938973160
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\AdultLabel.yml
+ID: "4c642dc5-ac6c-44cc-9a16-617486203c54"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/AdultLabel
+Signature: JtiU+/Q5tvRX3ad74EBzl7b1xCbDnlvV9582xw7qBVM=
+Modified: 639201916938890900
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\CheckInCheckOutLabel.yml
+ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/CheckInCheckOutLabel
+Signature: kMA4p2ZXGeGVwPm6C4UCaNJ4QfTi2xnf4r3XrbMGfPc=
+Modified: 639201916938592876
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel Folder.yml
+ID: "942c053b-ddb4-406e-9db2-0cdcb48192e1"
+Parent: "57e7883d-d49a-4ae8-89a5-49bef62f2808"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel Folder
+Signature: Dv+dcB7Qc8GGRtNz0zJ6N4O4yIXhGzLiD4QPFFad44g=
+Modified: 639201916938325066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel.yml
+ID: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Parent: "57e7883d-d49a-4ae8-89a5-49bef62f2808"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel
+Signature: Cu5490zGBlbArqQCnCFEq9gww3foZyBHlJC85eLnfEY=
+Modified: 639201916938325066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\MaxGuests.yml
+ID: "d0cd66b4-46d2-42cf-a6fd-9f86ee73d3f5"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/MaxGuests
+Signature: 2lBM2KdIEMVySI2rI2ps2OySvybjc7aidkOQMLQxZxE=
+Modified: 639201916939055648
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content\PromoCodeLabel.yml
+ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/PromoCodeLabel
+Signature: 0rKRtisEFasAsrWqmjz/1WnpGDuBgLIasUn3qdRishI=
+Modified: 639201916938693242
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel Folder\__Standard Values.yml
+ID: "31264e8a-c420-4cef-b896-953316b712e7"
+Parent: "942c053b-ddb4-406e-9db2-0cdcb48192e1"
+Template: "942c053b-ddb4-406e-9db2-0cdcb48192e1"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel Folder/__Standard Values
+Signature: WqdZ0u6L/0Ng0lxxM++zaU0q2SzvXwawmq2el7JMsxM=
+Modified: 639201916938325066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\MaxRooms.yml
+ID: "1fb32572-e92d-4938-900a-9cdbbc31fe7d"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/MaxRooms
+Signature: xE1sU1yrnsPfoG2Pw3yt68cDlhSNZfhsbByeNj8dwy0=
+Modified: 639201916939113757
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\ChildHelpText.yml
+ID: "3cd12648-c01a-4a13-8a79-ade1d48b0787"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/ChildHelpText
+Signature: 62FMQcLBkmZKX7M8MczhFrW0GvPmu6YFRBdPlCv3jbA=
+Modified: 639201916938952262
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content.yml
+ID: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Parent: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content
+Signature: oGQFdm4niE7maPaVxoEM+xzMFh1JO8rMUrw7Dstc6y8=
+Modified: 639201916938809779
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Content.yml
+ID: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
+Parent: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content
+Signature: XBubZZjdiJY/Q9d+xF+euCWbG2V7S/xCmXOHii0+Wqo=
+Modified: 639201916938490401
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\InfantHelpText.yml
+ID: "b8c44f46-c290-440a-9b42-987db2018283"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/InfantHelpText
+Signature: rVRKXmn8v4aDr+bTWRLgnytlttBUyxZpR1YrnY8t2po=
+Modified: 639201916939029394
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\templatesSearch\Search\SearchPanel\Rooms and Guests Content\AdultHelpText.yml
+ID: "7ff34f1a-eeb5-4600-831c-bd5178a89d86"
+Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/AdultHelpText
+Signature: Mo4QSy9p7SzAAVQ6LwX31CzNni894KlR3fva0OaoiLk=
+Modified: 639201916938868404
