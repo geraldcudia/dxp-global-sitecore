@@ -146,6 +146,9 @@
     "release:version": "changeset version",
     "prepare": "cd .. && (test -d .git && git config core.hooksPath .githooks || echo 'Not a git repository, skipping hooks')",
     "dev": "cross-env NODE_ENV=development npm-run-all --serial sitecore-tools:generate-map sitecore-tools:build --parallel next:dev sitecore-tools:generate-map:watch sitecore-tools:fix-map:watch",
-    "start": "cross-env-shell NODE_ENV=production npm-run-all --serial build next:start"
+    "start": "cross-env-shell NODE_ENV=production npm-run-all --serial build next:start",
+    "ai:ticket-doc": "cd .. && gemini --skip-trust --approval-mode yolo -p \"Read @docs/TICKET_DOC_GENERATOR.md, analyze the current git branch name, status, and diff, and generate/update the matching ticket documentation file in docs/tickets/.\"",
+    "ai:pr-summary": "cd .. && git diff origin/develop > my-changes.diff && gemini --skip-trust --approval-mode yolo -p \"Read @docs/PR_GENERATOR.md, @docs/PULL_REQUEST_TEMPLATE.MD, and @my-changes.diff to compile the PR summary. Print ONLY the markdown pull request summary.\" > PR_SUMMARY.md && node -e \"const fs = require('fs'); fs.existsSync('my-changes.diff') && fs.unlinkSync('my-changes.diff')\"",
+    "ai:pr-publish": "node scripts/publish-bitbucket-pr.mjs"
   }
 }
