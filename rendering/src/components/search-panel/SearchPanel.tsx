@@ -1,15 +1,9 @@
 "use client";
 
 import React, { JSX, Suspense } from "react";
-import {
-  Field,
-  useSitecore,
-  LinkField,
-} from "@sitecore-content-sdk/nextjs";
+import { Field, useSitecore, LinkField } from "@sitecore-content-sdk/nextjs";
 import { useSearchParams } from "next/navigation";
 import { ComponentProps } from "lib/component-props";
-import { SearchBar } from "@mhadm/ui-kit";
-import { RoomDetail } from "@mhadm/ui-kit/components/atoms/SearchBar/search-bar.types";
 
 // Mock API suggestion data according to Figma specs
 const mockSuggestionData = {
@@ -80,7 +74,6 @@ const mockSuggestionData = {
 };
 
 interface Fields {
- 
   CheckInCheckOutLabel?: Field<string>;
   RoomsGuestsLabel?: Field<string>;
   PropertyListingUrl?: LinkField;
@@ -111,7 +104,6 @@ interface Fields {
   GroupOfFriendsLabel?: Field<string>;
   CustomSetupLabel?: Field<string>;
   RoomsGuestsModalButtonLabel?: Field<string>;
-
 }
 
 type SearchPanelProps = ComponentProps & {
@@ -150,46 +142,8 @@ const SearchPanelInner = ({
     : undefined;
 
   const roomDetailStr = searchParams.get("roomDetail");
-  let roomDetail: RoomDetail[] | undefined = undefined;
-  if (roomDetailStr) {
-    try {
-      roomDetail = JSON.parse(roomDetailStr) as RoomDetail[];
-    } catch (e) {
-      console.error("Failed to parse roomDetail from query params", e);
-    }
-  }
 
-  const initialData = {
-    destination,
-    checkIn,
-    checkOut,
-    rooms,
-    adults,
-    child,
-    promoCode,
-    selectedStayTypes,
-    roomDetail,
-  };
-
-  return (
-    <SearchBar
-      variant={variant}
-      listingPageUrl={
-        (props.fields?.PropertyListingUrl?.value?.href ||
-          props.fields?.PropertyListingUrl?.value?.url) as string | undefined
-      }
-      initialData={initialData}
-
-      checkInCheckOutLabel={
-        props.fields?.CheckInCheckOutLabel?.value || "Dates"
-      }
-      roomsGuestsLabel={
-        props.fields?.RoomsGuestsLabel?.value || "Rooms & Guests"
-      }
-
-      suggestionData={mockSuggestionData}
-    />
-  );
+  return <>SearchProperty</>;
 };
 
 export const Default = (props: SearchPanelProps): JSX.Element => {
@@ -200,25 +154,7 @@ export const Default = (props: SearchPanelProps): JSX.Element => {
   const id = props.params?.RenderingIdentifier;
 
   // Fallback view for SSR/Suspense loading state (acts as skeletal fallback without url search params)
-  const SearchBarFallback = (): JSX.Element => (
-    <SearchBar
-      variant={variant}
-      listingPageUrl={
-        (props.fields?.PropertyListingUrl?.value?.href ||
-          props.fields?.PropertyListingUrl?.value?.url) as string | undefined
-      }
-    
-      checkInCheckOutLabel={
-        props.fields?.CheckInCheckOutLabel?.value || "Dates"
-      }
-      roomsGuestsLabel={
-        props.fields?.RoomsGuestsLabel?.value || "Rooms & Guests"
-      }
-     
-    
-      suggestionData={mockSuggestionData}
-    />
-  );
+  const SearchBarFallback = (): JSX.Element => <>SearchProperty</>;
 
   return (
     <div id={id}>
@@ -226,10 +162,7 @@ export const Default = (props: SearchPanelProps): JSX.Element => {
         <SearchBarFallback />
       ) : (
         <Suspense fallback={<SearchBarFallback />}>
-          <SearchPanelInner
-            props={props}
-            variant={variant}
-          />
+          <SearchPanelInner props={props} variant={variant} />
         </Suspense>
       )}
     </div>
