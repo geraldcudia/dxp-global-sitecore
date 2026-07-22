@@ -7,7 +7,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name A",
     description: "Description",
-    cancellationLabel: "Non-refundable",
+    badges: ["NON_REFUNDABLE"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -21,7 +21,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name B",
     description: "Description",
-    cancellationLabel: "Free cancellation",
+    badges: ["FREE_CANCELLATION"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -35,7 +35,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name C",
     description: "Description",
-    cancellationLabel: "Free cancellation",
+    badges: ["FREE_CANCELLATION"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -132,7 +132,7 @@ export const NoEarnPoints: Story = {
 export const NoCancellation: Story = {
   args: {
     ...Default.args,
-    rates: sampleRates.map((rate) => ({ ...rate, cancellationLabel: undefined })),
+    rates: sampleRates.map((rate) => ({ ...rate, badges: undefined })),
   },
 };
 

@@ -31,9 +31,9 @@ export function PropertyDetailSummary({
   policies,
   layout = "horizontal",
   brandLogoAlt = "Minor Hotels",
+  brandLogoUrl,
   prevSlideAriaLabel = "Previous slide",
   nextSlideAriaLabel = "Next slide",
-  onLocationClick,
   onPhotoLibraryClick,
   onView360Click,
   onShareClick,
@@ -64,7 +64,6 @@ export function PropertyDetailSummary({
 
   const hasAmenities = amenities.length > 0;
   const visibleAmenities = amenities.slice(0, MAX_VISIBLE_AMENITIES);
-  const hasMoreAmenities = amenities.length > MAX_VISIBLE_AMENITIES;
   const hasMoreAmenitiesList = moreAmenities && moreAmenities.length > 0;
   const hasRating = Boolean(
     fields.rating?.value && resolveValue(fields.rating.value),
@@ -112,7 +111,7 @@ export function PropertyDetailSummary({
 
           {/* MH brand logo — positioned at top */}
           <img
-            src={mhLogo.src}
+            src={brandLogoUrl || mhLogo.src}
             alt={brandLogoAlt}
             className="absolute top-[29px] left-1/2 h-[50px] w-[100px] -translate-x-1/2 object-contain"
           />
@@ -237,13 +236,14 @@ export function PropertyDetailSummary({
                 className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
                 aria-hidden
               />
-              <button
-                type="button"
-                onClick={onLocationClick}
+              <a
+                href={fields.location.directionUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
               >
                 {resolveValue(fields.location.addressLabel)}
-              </button>
+              </a>
             </div>
 
             {/* Rating */}
@@ -283,6 +283,7 @@ export function PropertyDetailSummary({
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-[32px] text-[#13213c]"
+                        fallback={<DynamicIcon name="info" className="size-[32px] text-[#13213c]" aria-hidden />}
                         aria-hidden
                       />
                       <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
@@ -292,7 +293,7 @@ export function PropertyDetailSummary({
                   ))}
                 </div>
 
-                {hasMoreAmenities && (
+                {hasMoreAmenitiesList && (
                   <button
                     type="button"
                     onClick={() => setAmenitiesModalOpen(true)}
@@ -395,13 +396,14 @@ export function PropertyDetailSummary({
                   className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
                   aria-hidden
                 />
-                <button
-                  type="button"
-                  onClick={onLocationClick}
+                <a
+                  href={fields.location.directionUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
                 >
                   {resolveValue(fields.location.addressLabel)}
-                </button>
+                </a>
               </div>
 
               {/* Rating */}
@@ -446,6 +448,7 @@ export function PropertyDetailSummary({
                         <DynamicIcon
                           name={amenity.icon}
                           className="size-[32px] text-[#13213c]"
+                          fallback={<DynamicIcon name="info" className="size-[32px] text-[#13213c]" aria-hidden />}
                           aria-hidden
                         />
                         <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
@@ -455,7 +458,7 @@ export function PropertyDetailSummary({
                     ))}
                   </div>
 
-                  {hasMoreAmenities && (
+                  {hasMoreAmenitiesList && (
                     <button
                       type="button"
                       onClick={() => setAmenitiesModalOpen(true)}
@@ -589,6 +592,7 @@ export function PropertyDetailSummary({
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-8 shrink-0 text-text-primary"
+                        fallback={<DynamicIcon name="info" className="size-8 shrink-0 text-text-primary" aria-hidden />}
                         aria-hidden
                       />
                       <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
@@ -612,6 +616,7 @@ export function PropertyDetailSummary({
                           <DynamicIcon
                             name={amenity.icon}
                             className="size-6 shrink-0 text-text-primary"
+                            fallback={<DynamicIcon name="info" className="size-6 shrink-0 text-text-primary" aria-hidden />}
                             aria-hidden
                           />
                           <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">

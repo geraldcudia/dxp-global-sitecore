@@ -285,6 +285,7 @@ export const RoomCards = React.memo(function RoomCards({
                       <DynamicIcon
                         name={item.icon}
                         className="size-5 md:size-6 text-[#13213c]"
+                        fallback={<DynamicIcon name="info" className="size-5 md:size-6 text-[#13213c]" aria-hidden />}
                         aria-hidden
                       />
                       <span className="font-body font-normal text-sm md:text-base text-[#13213c] whitespace-nowrap">

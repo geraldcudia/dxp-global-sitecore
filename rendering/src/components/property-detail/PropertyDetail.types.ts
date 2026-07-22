@@ -37,6 +37,27 @@ export interface PropertyDetailFields {
   RoomDetailsModalAmenitiesLabel?: Field<string>;
   RoomDetailsModalHighlightsLabel?: Field<string>;
 
+  // RoomDetail amenity group labels
+  AmenityHighlightsGroupLabel?: Field<string>;
+  AmenityServicesGroupLabel?: Field<string>;
+  AmenityBathroomGroupLabel?: Field<string>;
+
+  // Summary hero labels
+  PhotoLibraryLabel?: Field<string>;
+  View360Label?: Field<string>;
+  ShareLabel?: Field<string>;
+
+  // Summary body labels
+  ReadLessLabel?: Field<string>;
+  AmenitiesModalTitleLabel?: Field<string>;
+  AmenitiesYoullEnjoyTitleLabel?: Field<string>;
+  MoreAmenitiesTitleLabel?: Field<string>;
+  AmenitiesCloseLabel?: Field<string>;
+  FeaturesTitleLabel?: Field<string>;
+  PoliciesTitleLabel?: Field<string>;
+  CheckInLabel?: Field<string>;
+  CheckOutLabel?: Field<string>;
+
   BookingFormUrl?: LinkField;
 }
 

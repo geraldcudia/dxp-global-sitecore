@@ -5,6 +5,24 @@ function asFieldValue(value: string | undefined): { value: string } {
   return { value: value ?? "" };
 }
 
+function extractBrandId(brandIcon?: {
+  domain?: string;
+  path?: string;
+}): string | undefined {
+  const path = brandIcon?.path;
+  if (!path) return undefined;
+  const match = path.match(/\/([^/]+?)(?:\.[^.]+)?$/);
+  return match?.[1] ?? undefined;
+}
+
+function buildBrandLogoUrl(brandIcon?: {
+  domain?: string;
+  path?: string;
+}): string | undefined {
+  if (!brandIcon?.domain || !brandIcon?.path) return undefined;
+  return `https://${brandIcon.domain}${brandIcon.path}`;
+}
+
 export function mapPropertyDetailToContainerProps(
   property: PropertyDetail,
 ): PropertyDetailContainerProps {
@@ -14,12 +32,13 @@ export function mapPropertyDetailToContainerProps(
     fields: {
       hero: {
         hotelName: asFieldValue(property.title),
-        photoLibraryLabel: asFieldValue("View photo gallery"),
-        view360Label: asFieldValue("360 degree view"),
-        shareLabel: asFieldValue("Share this hotel"),
+        photoLibraryLabel: asFieldValue(""),
+        view360Label: asFieldValue(""),
+        shareLabel: asFieldValue(""),
       },
       location: {
         addressLabel: asFieldValue(property.location?.address?.fullAddress),
+        directionUrl: property.location?.directionUrl,
       },
       rating: {
         value: asFieldValue(
@@ -33,23 +52,24 @@ export function mapPropertyDetailToContainerProps(
         reviewsLabel: asFieldValue("reviews"),
       },
       description: asFieldValue(property.overview?.fullDescription),
-      readMoreLabel: asFieldValue("READ MORE"),
-      readLessLabel: asFieldValue("READ LESS"),
-      allAmenitiesLabel: asFieldValue("ALL AMENITIES"),
-      modalTitle: asFieldValue("All Amenities"),
-      amenitiesYoullEnjoyTitleLabel: asFieldValue("AMENITIES YOU'LL ENJOY"),
-      moreAmenitiesTitleLabel: asFieldValue("MORE AMENITIES"),
-      closeLabel: asFieldValue("Close"),
-      featuresTitleLabel: asFieldValue("FEATURES"),
-      policiesTitleLabel: asFieldValue("POLICIES"),
-      checkInLabel: asFieldValue("Check-in"),
-      checkOutLabel: asFieldValue("Check-out"),
+      readMoreLabel: asFieldValue(""),
+      readLessLabel: asFieldValue(""),
+      allAmenitiesLabel: asFieldValue(""),
+      modalTitle: asFieldValue(""),
+      amenitiesYoullEnjoyTitleLabel: asFieldValue(""),
+      moreAmenitiesTitleLabel: asFieldValue(""),
+      closeLabel: asFieldValue(""),
+      featuresTitleLabel: asFieldValue(""),
+      policiesTitleLabel: asFieldValue(""),
+      checkInLabel: asFieldValue(""),
+      checkOutLabel: asFieldValue(""),
     },
     heroImages: (property.media?.gallery ?? []).map((g) => ({
       src: g.url,
       alt: asFieldValue(g.altText),
     })),
     hotelStarRating: property.hotelStars,
+    brandLogoUrl: buildBrandLogoUrl(property.brandIcon),
     amenities: (property.guestLovedFeatures ?? []).map((item) => ({
       icon: item.icon,
       label: asFieldValue(item.label),
@@ -62,8 +82,8 @@ export function mapPropertyDetailToContainerProps(
       label: asFieldValue(`${a.count} ${a.label}`),
     })),
     policies: {
-      checkInTime: asFieldValue(""),
-      checkOutTime: asFieldValue(""),
+      checkInTime: asFieldValue("03:00 PM"),
+      checkOutTime: asFieldValue("12:00 PM"),
     },
   };
 
@@ -71,15 +91,26 @@ export function mapPropertyDetailToContainerProps(
     rooms.map((room) => {
       const images = (room.media?.gallery ?? []).map((g) => g.url);
 
-      const highlights = (room.highlights ?? []).map((h) => ({
-        icon: h.icon,
-        label: h.label,
-      }));
+      const highlights: Array<{ icon: string; label: string }> = [];
 
-      const amenities = (room.amenities ?? []).map((a) => ({
-        icon: a.icon,
-        label: a.label,
-      }));
+      if (room.bedConfiguration?.length) {
+        highlights.push({
+          icon: "king-bed",
+          label: room.bedConfiguration[0].label,
+        });
+      }
+      if (room.maximumOccupancy) {
+        highlights.push({
+          icon: "guests",
+          label: `Max ${room.maximumOccupancy.totalGuests} guests`,
+        });
+      }
+      if (room.size) {
+        highlights.push({
+          icon: "room-size",
+          label: `${room.size.value} ${room.size.unit}`,
+        });
+      }
 
       const facilities = (room.amenities ?? []).map((a) => a.label);
 
@@ -97,12 +128,12 @@ export function mapPropertyDetailToContainerProps(
         group.rates.map((rate) => ({
           rateName: rate.rateName,
           description: rate.rateDescription,
-          cancellationLabel: rate.cancellation?.displayText || undefined,
+          badges: rate.badges,
           earnPointsLabel:
             rate.loyalty?.earnAmount !== undefined
               ? `Earn D$${rate.loyalty.earnAmount}`
               : undefined,
-          originalPrice: rate.pricing?.total,
+          originalPrice: rate.pricing?.pricePerNight,
           currentPrice: rate.pricing?.total ?? 0,
           currency: rate.pricing?.currency ?? "",
           duration:
@@ -131,17 +162,24 @@ export function mapPropertyDetailToContainerProps(
         price,
         currency,
         duration,
-        brandId: property.brandIcon?.path ?? "",
+        brandId: extractBrandId(property.brandIcon),
         roomDetail: {
           roomName: room.roomName,
           description: room.description,
           images,
           highlights,
-          amenityGroups: [
-            { label: "Highlights", items: highlights },
-            { label: "Amenities & Services", items: amenities },
-          ],
-          modalTitle: "Room Details",
+          highlightsItems: (room.highlights ?? []).map((h) => ({
+            icon: h.icon,
+            label: h.label,
+          })),
+          amenitiesItems: (room.amenities ?? []).map((a) => ({
+            icon: a.icon,
+            label: a.label,
+          })),
+          bathroomAmenitiesItems: (room.bathroomAmenities ?? []).map((a) => ({
+            icon: a.icon,
+            label: a.label,
+          })),
         },
         rates,
       };

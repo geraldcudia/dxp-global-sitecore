@@ -12,7 +12,7 @@ const defaultProps = {
       description: "Flexible cancellation",
       currentPrice: 15000,
       currency: "THB",
-      cancellationLabel: "Free cancellation",
+      badges: ["FREE_CANCELLATION"],
     },
   ],
   memberTierName: "Gold",
@@ -48,9 +48,9 @@ describe("RoomRate", () => {
     expect(screen.getByText("15,000")).toBeInTheDocument();
   });
 
-  it("renders cancellation label", () => {
+  it("renders badges", () => {
     render(<RoomRate {...defaultProps} />);
-    expect(screen.getByText("Free cancellation")).toBeInTheDocument();
+    expect(screen.getByText("FREE_CANCELLATION")).toBeInTheDocument();
   });
 
   it("renders select button", () => {

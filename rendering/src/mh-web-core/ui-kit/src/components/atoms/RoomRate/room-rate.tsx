@@ -16,8 +16,8 @@ export type RateCardData = {
   rateName: string;
   /** Short description of the rate */
   description: string;
-  /** Cancellation policy label (e.g. "Non-refundable", "Free cancellation") */
-  cancellationLabel?: string;
+  /** Badge labels from BFF (e.g. ["FREE_CANCELLATION", "BREAKFAST_INCLUDED"]) */
+  badges?: string[];
   /** Optional breakfast add-on price */
   breakfastAddonPrice?: number;
   /** Breakfast add-on currency code */
@@ -70,7 +70,7 @@ export type RoomRateProps = {
 function RateCard({
   rateName,
   description,
-  cancellationLabel,
+  badges,
   breakfastAddonPrice,
   breakfastAddonCurrency = "THB",
   breakfastAddonLabel = "Add breakfast",
@@ -105,14 +105,16 @@ function RateCard({
 
       {/* Card body — white bg */}
       <div className="bg-white drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] flex flex-col gap-4 items-start justify-center p-6 w-full z-[1]">
-        {/* Cancellation chip */}
-        {cancellationLabel && (
-          <div className="flex gap-2 items-start">
-            <div className="bg-[#e5e8f0] px-2 py-1 rounded-[4px]">
-              <span className="font-sans font-medium text-sm text-[#475377] whitespace-nowrap leading-[20px]">
-                {cancellationLabel}
-              </span>
-            </div>
+        {/* Badge chips */}
+        {badges && badges.length > 0 && (
+          <div className="flex flex-wrap gap-2 items-start">
+            {badges.map((badge) => (
+              <div key={badge} className="bg-[#e5e8f0] px-2 py-1 rounded-[4px]">
+                <span className="font-sans font-medium text-sm text-[#475377] whitespace-nowrap leading-[20px]">
+                  {badge}
+                </span>
+              </div>
+            ))}
           </div>
         )}
 
