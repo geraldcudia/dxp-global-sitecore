@@ -1,0 +1,91 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Collection Setup.yml
+ID: "cebba086-425d-4229-9906-0b383885042d"
+Parent: "1dcf1baa-a55e-47b0-bf83-2ac8e04725e8"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Collection Setup
+Signature: sWFxAJepd20qkhrjtO2CNvAzPfchG+LXS+bBGT8aitg=
+Modified: 639201916929543868
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Setup.yml
+ID: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Parent: "1dcf1baa-a55e-47b0-bf83-2ac8e04725e8"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup
+Signature: 90wGi8nvauml42B00qFB0uiohOgIJP6XgOM5vAU/Xek=
+Modified: 639201944742624246
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Rendering Variants.yml
+ID: "4f008518-bf22-42c0-8c20-05d4b839fe9d"
+Parent: "1dcf1baa-a55e-47b0-bf83-2ac8e04725e8"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/MH/Content/Rendering Variants
+Signature: JS+cS7LCrI273iBraVyQ19xa9GchcK9cV3npVxmVvvg=
+Modified: 639201944742624246
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content.yml
+ID: "1dcf1baa-a55e-47b0-bf83-2ac8e04725e8"
+Parent: "20a01319-ec47-4fc3-9d5b-06146937e951"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/MH/Content
+Signature: /yZCBoGo4brSQEQ6mxhdyeabblcrZb/EDJCmqpegPGk=
+Modified: 639201916929479742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Rendering Variants\CarouselSpotlight.yml
+ID: "4081f986-ad97-44dc-855c-ca426b8830f1"
+Parent: "4f008518-bf22-42c0-8c20-05d4b839fe9d"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/Content/Rendering Variants/CarouselSpotlight
+Signature: 7azlT3NElzQ+Afn+t0Hs8P8hmP/cadmMcAjFTW821mQ=
+Modified: 639201944742696969
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Setup\Add Available Renderings.yml
+ID: "d15b8006-0391-4075-befd-6e737abc687d"
+Parent: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup/Add Available Renderings
+Signature: 4VrwEiujj4MQOnFQmYUTN7oxWmtlyxcETSQYN7HOm3c=
+Modified: 639201944742662393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Setup\Add BenefitsHighlightss Data Item.yml
+ID: "0d74fe15-88da-4f29-8a55-16f1d34967ea"
+Parent: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup/Add BenefitsHighlightss Data Item
+Signature: 3IXg8wpS2wwOaCFqF4lxtn3aZB1L+ayEvEBEOBKVmRw=
+Modified: 639201944742662393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Setup\Add CarouselSpotlights Data Item.yml
+ID: "114e806e-6c7a-40e6-8a89-2b7c5ba83ded"
+Parent: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup/Add CarouselSpotlights Data Item
+Signature: UnLWZVbdk/NRcIZ0jzeUCaBzgxTaAYwnDRAcZpZ1BRU=
+Modified: 639201944742696969
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Setup\Add HeroBanner Data Item.yml
+ID: "28b16d9e-86e1-4c40-a88a-dccaa6fc29b9"
+Parent: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup/Add HeroBanner Data Item
+Signature: EqTB51b63MUzOmYnZjXYVEIjwITGxu2FiNoXFF3A1aw=
+Modified: 639201944742696969
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\systemContent\Content\Content Headless Site Setup\Add HeroSliders Data Item.yml
+ID: "182d881a-21ff-40fb-8c7a-7bb65dc7d100"
+Parent: "1186336e-bdb9-40c3-9d66-53dea5809b9f"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/Content/Content Headless Site Setup/Add HeroSliders Data Item
+Signature: rDtbMGWmHq8tUglNQzZlBPfkNoOrDdP2WA2AR8FB49Y=
+Modified: 639201944742696969

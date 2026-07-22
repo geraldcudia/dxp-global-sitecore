@@ -1,0 +1,82 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Highlights\02.yml
+ID: "acaba20a-51bf-47c1-a37c-b57bd8aece96"
+Parent: "847497a8-2fd8-4d48-b3c6-2f71020845a4"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Highlights/02"
+Signature: oUQ00BuJyYtjFafkjUCXaicbTTNmcxVc9nNtQnWtWzw=
+Modified: 639201944861178373
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights.yml
+ID: "136a176c-9ca2-4a85-81d0-88c0d9d09535"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "d1fd5ae8-a00c-4ae4-84cc-023aa864f1d0"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights"
+Signature: dodcOU1fct31fhnoCbdCE/4TCvuNiS92RbUI9n8tqHk=
+Modified: 639201916965164257
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Benefits.yml
+ID: "b969f277-640e-41a4-9d7b-9920e305b35a"
+Parent: "136a176c-9ca2-4a85-81d0-88c0d9d09535"
+Template: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Benefits"
+Signature: dlmspLhYsOIUcgkcWvHlGf+Yq/KY3mdVxzeTgy7N77E=
+Modified: 639201916965321669
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Highlights.yml
+ID: "847497a8-2fd8-4d48-b3c6-2f71020845a4"
+Parent: "136a176c-9ca2-4a85-81d0-88c0d9d09535"
+Template: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Highlights"
+Signature: 3M7SOLYXuaRGde1pIIvTxCDnItfJlEEsAN4e+t1cC6g=
+Modified: 639201944861045089
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Benefits\01.yml
+ID: "65c245ef-76e1-436e-afd0-3454de2980f8"
+Parent: "b969f277-640e-41a4-9d7b-9920e305b35a"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Benefits/01"
+Signature: opRgb3J6z+NTc2Kg16eDEu+NGHqYdT6r1K/MkE6d9qk=
+Modified: 639201944861204832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Benefits\02.yml
+ID: "b8f5d187-e23f-41c2-a163-3b3abcddb384"
+Parent: "b969f277-640e-41a4-9d7b-9920e305b35a"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Benefits/02"
+Signature: tnFThBiQmapw0zXy6Czm+ELJNRSF6LZW5DtI2vW1qQM=
+Modified: 639201916965321669
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Benefits\03.yml
+ID: "23c9a66f-c207-4f63-ae63-8f30216510bc"
+Parent: "b969f277-640e-41a4-9d7b-9920e305b35a"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Benefits/03"
+Signature: 3PoUj6STDDE5I7qhRbTZlPkpahWJx5GBzgTIX9rMdbk=
+Modified: 639201916965321669
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Highlights\01.yml
+ID: "ec87c17d-0c76-4c7c-993e-349b112cbae4"
+Parent: "847497a8-2fd8-4d48-b3c6-2f71020845a4"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Highlights/01"
+Signature: Be3hk+t9Lz7ZeeDy1wFDUCy8fZBDDllaDLlyOKNg7pc=
+Modified: 639201944861178373
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataBenefitsHighlightsMHBase\Benefits Highlights\Highlights\03.yml
+ID: "19dbeb1e-739b-4d01-9b2d-3a3c9a5c0d9e"
+Parent: "847497a8-2fd8-4d48-b3c6-2f71020845a4"
+Template: "fc597765-05f2-4921-9455-dc20115a2b4f"
+Path: "/sitecore/content/mh/mh-base/Data/Benefits Highlights/Highlights/03"
+Signature: 2H6+wKuXb2WJFxLhMVj9N4O9EXRUqdqryNnNAeKSDRA=
+Modified: 639201944861178373

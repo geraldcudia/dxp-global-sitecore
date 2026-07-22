@@ -1,0 +1,217 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add DCASocialLinks Data Item.yml
+ID: "7b677251-52e5-4f4e-bf38-e2a7f2098574"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add DCASocialLinks Data Item
+Signature: yyFecp6kLm6TzIH1FSdBDhGw03FaS8wJ7Oh2XHdeUgk=
+Modified: 639201916921636687
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms.yml
+ID: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Parent: "72b5c04b-0f50-4b48-93c3-18385ddcd28f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms
+Signature: S+twsxr/MOn81wfjSx9hXAMXpeDdRYAphnazcFT6r4M=
+Modified: 639201916922000765
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add DCATwitterPosts Data Item.yml
+ID: "eb3ee60c-c439-4a71-a459-6ec2d562ec25"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add DCATwitterPosts Data Item
+Signature: /bYxLCVnRK0WsCQaH/Z9Falbe0Xs+S2yPJzbyU9mK50=
+Modified: 639201916921774428
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Rendering Variants\DCAFacebookPost.yml
+ID: "511650ac-4365-45a3-b048-3cf2960235e2"
+Parent: "38196a0e-c910-41b9-8554-c62385c66ef5"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Rendering Variants/DCAFacebookPost
+Signature: TKLa/xUMIRH0e2KOwRqg48wLmPUiQ/HNh++CX1nr+eE=
+Modified: 639201916921872569
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup.yml
+ID: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Parent: "1bf3dc2a-2f52-41a6-b639-66209fcdda0b"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup
+Signature: sTKTvHBRiZeMmQ+mRYw7Xt/+fp3U0Bvj7W/Kx6/A7GU=
+Modified: 639201916921581740
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Rendering Variants\DCATwitterPost.yml
+ID: "74044aa8-b25a-44e3-8980-4470176c08fa"
+Parent: "38196a0e-c910-41b9-8554-c62385c66ef5"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Rendering Variants/DCATwitterPost
+Signature: 94BdtSodH/U3VGO1VUT/QiamKXGTWrFBpOgzsIF+IF4=
+Modified: 639201916921944001
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums.yml
+ID: "72b5c04b-0f50-4b48-93c3-18385ddcd28f"
+Parent: "1bf3dc2a-2f52-41a6-b639-66209fcdda0b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums
+Signature: fBZj0TDuzht0ACZdXcnLqCFPuKXHXXBH08jrMakOBEY=
+Modified: 639201916921980670
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial.yml
+ID: "1bf3dc2a-2f52-41a6-b639-66209fcdda0b"
+Parent: "aa5b9428-9647-48ea-b4f5-080529748ddb"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial
+Signature: aMdPzrzYJgCv2n2wq7XKcu/P6FkMNhFKyGgadUlSkkI=
+Modified: 639201916921420072
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Rendering Variants\DCASocialLinks.yml
+ID: "c78db389-7e5d-4fe8-ae98-6481d75aee97"
+Parent: "38196a0e-c910-41b9-8554-c62385c66ef5"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Rendering Variants/DCASocialLinks
+Signature: yO6tiJy1HJ/YCW9SbIKlPV1HZq2P3WMnuEzp0E72lcA=
+Modified: 639201916921900475
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Rendering Variants\DCASocialShare.yml
+ID: "b7396d5f-18d0-4a46-8308-ac9408866bba"
+Parent: "38196a0e-c910-41b9-8554-c62385c66ef5"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Rendering Variants/DCASocialShare
+Signature: OXRvA+u0DV71CyPv3cWtcNugyMi1WyTXQ6GJCl8nJsU=
+Modified: 639201916921944001
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add Available Renderings.yml
+ID: "74805c77-f7d2-447e-bd91-8ef331f096ab"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add Available Renderings
+Signature: pxjncNaNGOaSpTru22WJHpa4BEEqKaP2nCRRGwreTv0=
+Modified: 639201916921636687
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\Facebook.yml
+ID: "5d5461f7-d239-499d-b479-e15c067c9028"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/Facebook
+Signature: 4nOT2LYk3nAtnxsnMvuAq8lz5sPToXpU65N7cMvCjj8=
+Modified: 639201916922064697
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add Styles Folder.yml
+ID: "0af4d06a-0dc0-4965-8bec-c9cace99fd3b"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add Styles Folder
+Signature: Jj6shjKpSW8pbtXbMxsy1tOKwvSCsH6HyfgMA0fjE3Q=
+Modified: 639201916921797078
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Rendering Variants.yml
+ID: "38196a0e-c910-41b9-8554-c62385c66ef5"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Rendering Variants
+Signature: 2vOSjPoMcngVEN/h4AcHXuA7Zmyzj/LKhRyKINlALI0=
+Modified: 639201916921817181
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCA Social Headless Site Collection Setup.yml
+ID: "192c8113-6918-4a3f-b52a-b48d4e2cd307"
+Parent: "1bf3dc2a-2f52-41a6-b639-66209fcdda0b"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCA Social Headless Site Collection Setup
+Signature: oYybb+exRj4ifG2Omg8+J90FTicDs9JsdcvRSTOlLHw=
+Modified: 639201916921527625
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add DCASocialShares Data Item.yml
+ID: "f89d16c9-df51-415b-b3be-a2ad02fe2ce1"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add DCASocialShares Data Item
+Signature: mLDD3y2TP3FTNHyIeznbiS5WAvz87/q7Psc8QHO7QOs=
+Modified: 639201916921636687
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\TikTok.yml
+ID: "1a58be0b-0b7f-480e-88e5-604004a5cc4e"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/TikTok
+Signature: HQcgeqeyZfKA6pu62CEnYxo3zfvH3xXltqjXN744hbU=
+Modified: 639201916922216126
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\Youtube.yml
+ID: "05f492a7-31e6-4e15-a1fd-e83590dc6fe8"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/Youtube
+Signature: HXC3GH+c7zePLIE/AY//kRw2DrJl0bmwTieRHvqOoW8=
+Modified: 639201916922216126
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\Twitter.yml
+ID: "5cb850cf-cd3c-4864-b8f5-b55db1141119"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/Twitter
+Signature: iKt7Ya65FJ0/3VaHXZ/37a+E7VgfGwE/3iCb9SuhHhA=
+Modified: 639201916922216126
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\LinkedIn.yml
+ID: "4621ee63-e6e1-4c72-9a20-37acc49fe603"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/LinkedIn
+Signature: XlAuwlMy2Anf5TZ1c2VnvqOZwRiNxjKX+fH/cpj8z1E=
+Modified: 639201916922148255
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add DCATwitterPostAlignments Data Item.yml
+ID: "55a54084-d103-45fc-8878-25ffe80710dd"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add DCATwitterPostAlignments Data Item
+Signature: OZ6pa7fLYrjWko4T/hJzv5kOImpFYpBzhxqxLIu0ST4=
+Modified: 639201916921755016
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\Instagram.yml
+ID: "916a2ac2-d623-4858-9155-ffeaf17d89a2"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/Instagram
+Signature: 6crZGtTrtkM6VpmWveH8ihEoPxObOgimfimOrEgDRAw=
+Modified: 639201916922064697
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\DCASocial Headless Site Setup\Add DCAFacebookPosts Data Item.yml
+ID: "2a5cf8b2-e2d6-4720-8880-0ab7aced922f"
+Parent: "062b0c25-02fe-431d-8532-d9b8f1f114ff"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/DCASocial Headless Site Setup/Add DCAFacebookPosts Data Item
+Signature: SL2yad8U5Ghns6v1Oint4Ic9uX+Eyr3SnXhTnVF5OAA=
+Modified: 639201916921636687
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\settingsSocial\DCASocial\Enums\DCASocialPlatforms\Threads.yml
+ID: "b1a792fc-0885-4094-8a84-a47662ab4027"
+Parent: "8c10a5e9-56ca-44ea-948b-e967abc1fd65"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Feature/DCA/DCASocial/Enums/DCASocialPlatforms/Threads
+Signature: ZD6JlZ6sJpZNHNBiVXZT9u2N4ol8JgDeD5IukTikydw=
+Modified: 639201916922148255

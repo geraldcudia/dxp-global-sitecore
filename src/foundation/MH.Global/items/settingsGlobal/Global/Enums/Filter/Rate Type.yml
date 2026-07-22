@@ -6,14 +6,10 @@ Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Rate Type
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 70
+  Value: 300
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Rate Type.yml
   Value: "97d83fad-d546-484d-8cbb-a78908dbdb69"
-========
-  Value: "e8a0312d-6ec8-4bbf-8cd7-bf20cfefa54f"
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyListing/Search Panel.yml
 Languages:
 - Language: en
   Fields:
@@ -39,19 +35,11 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Rate Type.yml
       Value: "e3da75cb-0de4-4472-ac1e-d4e42c335d82"
-========
-      Value: "24255d25-21ba-444b-a082-c760a5af8b28"
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyListing/Search Panel.yml
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-<<<<<<<< HEAD:src/foundation/MH.Global/items/settingsGlobal/Global/Enums/Filter/Rate Type.yml
       Value: 20260707T061628Z
-========
-      Value: 20260708T041128Z
->>>>>>>> develop:src/feature/MH.Components/MH.Property/items/templatesMHBaseProperty/Property/PropertyListing/Search Panel.yml

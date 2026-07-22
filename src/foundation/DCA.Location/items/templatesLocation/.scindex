@@ -1,0 +1,208 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountryFolder.yml
+ID: "90cf6a06-8e3d-437d-8b63-5b3ac847f3ae"
+Parent: "4936d40d-1182-45f6-b28e-437318723bea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountryFolder
+Signature: NVFxfaOgf51D59BlHXn0lGZtZkCZMECF8oYsnVoe10c=
+Modified: 639201916956338839
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountry\Country.yml
+ID: "e86ab43c-3399-41d4-a3ce-c9dca4168e14"
+Parent: "a1b25c98-ce3f-4e68-aae9-8b7635542a30"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountry/Country
+Signature: aBOSz5i0a4BM2z1qpS3j8B2kYPPINUpsJ6U5rUVRqv0=
+Modified: 639201916956338839
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCAState\State.yml
+ID: "2f18ee64-0b05-4fd8-a8b0-36b5f51005e0"
+Parent: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCAState/State
+Signature: PuIWx+kbrQoc1eDulhwq2DthYQBkRvecw0HgM7jdJt8=
+Modified: 639201916956855550
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\Phone.yml
+ID: "dd0c261a-e551-46e6-ab80-56679c7ca042"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/Phone
+Signature: hrWDCzxCXFQ8TkW1OzEK+/cHC0qOmZyac5l/CCQaBz4=
+Modified: 639201916956691301
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation.yml
+ID: "2830f7cf-7499-4b05-bb2a-87023e0dba3e"
+Parent: "4936d40d-1182-45f6-b28e-437318723bea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation
+Signature: /cEq7b0bRfl7/uZLXxMMfn/K1zYPRodFLw/9PGAl1ac=
+Modified: 639201916956501065
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountry.yml
+ID: "a1b25c98-ce3f-4e68-aae9-8b7635542a30"
+Parent: "4936d40d-1182-45f6-b28e-437318723bea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountry
+Signature: d5IqN1298JJ36Up+XZAIiuJ1GjsfzDCpwGKBMXEUwts=
+Modified: 639201916956180259
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountry\__Standard Values.yml
+ID: "6f8c0d7a-b291-40b6-92d2-337ccf0b931a"
+Parent: "a1b25c98-ce3f-4e68-aae9-8b7635542a30"
+Template: "a1b25c98-ce3f-4e68-aae9-8b7635542a30"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountry/__Standard Values
+Signature: hEq1baw0XmFI9wAz+6KDNOXQ5oHsvpInwOkLhuyZHWY=
+Modified: 639201916956338839
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountryFolder\__Standard Values.yml
+ID: "46dbebb9-eb50-4c65-a769-c733479e1f06"
+Parent: "90cf6a06-8e3d-437d-8b63-5b3ac847f3ae"
+Template: "90cf6a06-8e3d-437d-8b63-5b3ac847f3ae"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountryFolder/__Standard Values
+Signature: 5NAxRyy2AnNPKL/dkiK/mxAksdAJ/RMn+vW4uT61TV0=
+Modified: 639201916956501065
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountry\Country\CountryCode.yml
+ID: "8b927c36-3f03-4646-944b-94118c23fd59"
+Parent: "e86ab43c-3399-41d4-a3ce-c9dca4168e14"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountry/Country/CountryCode
+Signature: nKYPTtHSH5MxEw0wG3ApAMOPFV9hYklDIUgBcuyI/qU=
+Modified: 639201916956338839
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCACountry\Country\CountryName.yml
+ID: "2f0fa46f-b019-4650-819e-892f04e5dcfa"
+Parent: "e86ab43c-3399-41d4-a3ce-c9dca4168e14"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCACountry/Country/CountryName
+Signature: +16F8rn2L4zygaiDElRyqJljEqVLjYBg5F+VXh2osEg=
+Modified: 639201916956338839
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\State.yml
+ID: "be9171b0-54b1-40d6-932b-53398bee51a1"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/State
+Signature: IuoxZCHgsbKQyhRQvGoSLI2C8LqXq4Ubw4bQOmMNYa8=
+Modified: 639201916956691301
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\Postcode.yml
+ID: "dc265604-93e5-4b36-b825-4bb5c97f9e8a"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/Postcode
+Signature: g7X67KZ/r/Ml2AminUh6QHReEJ7ccDmpKBeNymII0jM=
+Modified: 639201916956691301
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation.yml
+ID: "4936d40d-1182-45f6-b28e-437318723bea"
+Parent: "7f6a461c-520e-4505-892b-4e3c1b8dbb29"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DCA/DCALocation
+Signature: Zzev+fWMk+V/QB8GJOFPxA6C0N6A8t8Aixf0h4+UV4I=
+Modified: 639201916956180259
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\Email.yml
+ID: "f90c81e8-1da3-4964-9f3e-16f10ec4848f"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/Email
+Signature: +3yMTIIchAM/HfO+kK1f++Fl4NcienKQUdfnxG/3PDw=
+Modified: 639201916956676161
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\Suburb.yml
+ID: "1590495a-441d-4320-bc33-d024df47d402"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/Suburb
+Signature: ISVZDH5akkRnua1v2YnBY3aK68ehOTAn+84qlxapSEA=
+Modified: 639201916956772493
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCAState.yml
+ID: "4fb065cc-51d0-465f-a4bf-84210b492ffe"
+Parent: "4936d40d-1182-45f6-b28e-437318723bea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCAState
+Signature: nSpJR7h2qva5zJUCXY8AwBZbsHcKwKcz+9Z2h8dTKTk=
+Modified: 639201916956855550
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocationsFolder\__Standard Values.yml
+ID: "550b18c8-dfa4-484c-a7c0-f6e58478239b"
+Parent: "56a95dd5-6d93-41d5-b81d-09184e5eb212"
+Template: "56a95dd5-6d93-41d5-b81d-09184e5eb212"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocationsFolder/__Standard Values
+Signature: PgXehEVbiCtr3LrWoFIUuuEL+YjBskTOdqnAL5cH77o=
+Modified: 639201916956772493
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\AddressLine1.yml
+ID: "4864998c-14d2-417c-be50-985b180cc96f"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/AddressLine1
+Signature: FyIbUWKbXpLlzCKehgFR2ejgm6eVvew4wwEr8rgXcZM=
+Modified: 639201916956606395
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCAState\State\StateCode.yml
+ID: "137dba56-865f-4469-b65c-20a556f52af8"
+Parent: "2f18ee64-0b05-4fd8-a8b0-36b5f51005e0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCAState/State/StateCode
+Signature: g3HQVpkBZLEIyHqSbzXrvCGGSg1ZYP9KRhuR7ucaS98=
+Modified: 639201916956936108
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocationsFolder.yml
+ID: "56a95dd5-6d93-41d5-b81d-09184e5eb212"
+Parent: "4936d40d-1182-45f6-b28e-437318723bea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocationsFolder
+Signature: Zq2+wUOWiAM/nkEkLA0W+tYoU4iLQPCXzVLcEZ9j1xQ=
+Modified: 639201916956772493
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation.yml
+ID: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Parent: "2830f7cf-7499-4b05-bb2a-87023e0dba3e"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation
+Signature: 335AqcpRuIb9llM52SE/iiLV472ycEQ94v8Z90Z8azw=
+Modified: 639201916956501065
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCALocation\DCALocation\AddressLine2.yml
+ID: "0857d421-a07a-427f-abf8-135eacb9ff71"
+Parent: "4f7fa02c-6345-4202-b194-84f1bfe3dbaa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCALocation/DCALocation/AddressLine2
+Signature: ZVCL6zZZ8M+r4EPGPz9SxwOGWFGDctIZOGRkYGF/CAk=
+Modified: 639201916956606395
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Location\items\templatesLocation\DCALocation\DCAState\State\StateName.yml
+ID: "3353039e-63bb-4907-a906-f381b49e4312"
+Parent: "2f18ee64-0b05-4fd8-a8b0-36b5f51005e0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/DCA/DCALocation/DCAState/State/StateName
+Signature: 47GyslJIO/PO5qNrQdHLbzx4oMByTF+oAp6YR3q8moA=
+Modified: 639201916956936108

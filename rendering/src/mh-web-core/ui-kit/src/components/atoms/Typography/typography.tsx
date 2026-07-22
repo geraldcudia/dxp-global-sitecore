@@ -13,6 +13,8 @@ const typographyVariants = cva(
         h1: "font-display text-display-2xl leading-display-2xl font-bold tracking-normal",
         h2: "font-display text-display-xl leading-display-xl font-bold tracking-normal",
         h3: "font-display text-display-lg leading-display-lg font-bold tracking-normal",
+        "h3-responsive":
+          "font-display text-[clamp(54px,7vw,72px)] leading-[clamp(48px,6vw,64px)] font-bold tracking-normal",
         h4: "font-display text-display-md leading-display-md font-bold tracking-normal",
         h5: "font-display text-display-sm leading-display-sm font-bold tracking-normal",
 
@@ -21,6 +23,8 @@ const typographyVariants = cva(
         sh2: "font-sans text-xl font-medium tracking-wider uppercase",
         sh3: "font-sans text-lg font-medium tracking-wider uppercase",
         sh4: "font-sans text-md font-medium tracking-wider uppercase",
+        "sh4-responsive":
+          "font-sans text-[clamp(10px,3vw,16px)] font-medium tracking-wider uppercase",
 
         // Body styles (Plus Jakarta Sans, regular)
         "body-l": "font-sans text-lg tracking-normal",

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>Sitecore.DevEx.Extensibility.XMCloud</id>
+    <version>1.1.120</version>
+    <authors>Sitecore Corporation A/S.</authors>
+    <license type="file">Sitecore.Artifact.License.Agreement.md</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <icon>icon.png</icon>
+    <description>Package Description</description>
+    <releaseNotes>Build: 1.1.120 GitSHA: c2befc7e8cbeff78ae0cb4482e0c29498a7e1e04</releaseNotes>
+    <copyright>© 2025 Sitecore Corporation A/S. All rights reserved. Sitecore® is a registered trademark of Sitecore Corporation A/S.</copyright>
+    <tags>Sitecore</tags>
+    <packageTypes>
+      <packageType name="DotnetTool" />
+    </packageTypes>
+    <repository type="git" commit="c2befc7e8cbeff78ae0cb4482e0c29498a7e1e04" />
+  </metadata>
+</package>

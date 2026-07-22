@@ -290,24 +290,33 @@ Languages:
     - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
       Hint: MediaType
       Value: Video
+    - ID: "708a8b82-4d5c-4b53-b988-22b6fd614d6b"
+      Hint: SecondaryCTA
+      Value: 
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "3c61c22b-d41f-4009-ae27-67875ec21f0c"
+      Value: "bc368e0c-0a9f-4721-ad6e-eddbcedb1a35"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
     - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
       Hint: HeroImage
       Value: |
         <image mediaid="5ec4bd24-99b2-406f-a9f7-5051d4b7ee96" />
+    - ID: "c908db69-7447-4fec-bd97-525cba011bd6"
+      Hint: PrimaryCTA
+      Value: 
     - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
       Hint: HeroVideo
       Value: |
         <file mediaid="{FB207F85-DD1E-4E55-8E78-9BB4459A16BE}" src="-/media/FB207F85DD1E4E558E789BB4459A16BE.ashx" />
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260702T092754Z
+      Value: 20260715T063413Z
+    - ID: "df3b6e0a-3a8d-4e63-8bf5-56aa9296885a"
+      Hint: SubTitle
+      Value: 
     - ID: "e14ff6e3-c62c-4b4f-bcdd-d517e51396f8"
       Hint: Title
       Value: 

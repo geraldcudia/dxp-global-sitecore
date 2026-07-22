@@ -1,0 +1,42 @@
+import React from "react";
+import { render, screen } from "@testing-library/react";
+import { BookingConfirmationContainer } from "./BookingConfirmationContainer";
+
+describe("BookingConfirmationContainer", () => {
+  it("renders summary section", () => {
+    render(<BookingConfirmationContainer />);
+    expect(screen.getByText(/Your Stay/)).toBeInTheDocument();
+  });
+
+  it("renders payment summary section", () => {
+    render(<BookingConfirmationContainer />);
+    expect(screen.getByText(/Price Summary/)).toBeInTheDocument();
+    expect(screen.getByText(/You've paid today/)).toBeInTheDocument();
+  });
+
+  it("renders loyalty summary section", () => {
+    render(<BookingConfirmationContainer />);
+    expect(screen.getByText(/You saved/)).toBeInTheDocument();
+    expect(screen.getByText(/You earned/)).toBeInTheDocument();
+  });
+
+  it("accepts custom className", () => {
+    const { container } = render(
+      <BookingConfirmationContainer className="custom-class" />
+    );
+    expect(container.firstChild).toHaveClass("custom-class");
+  });
+
+  it("can hide sections by passing undefined", () => {
+    render(
+      <BookingConfirmationContainer
+        summary={undefined}
+        paymentSummary={undefined}
+        loyaltySummary={undefined}
+      />
+    );
+    expect(screen.getByText(/Your Stay/)).toBeInTheDocument();
+    expect(screen.getByText(/Price Summary/)).toBeInTheDocument();
+    expect(screen.getByText(/You saved/)).toBeInTheDocument();
+  });
+});

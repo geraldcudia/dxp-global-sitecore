@@ -1,0 +1,46 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\renderingsSocial\DCASocial.yml
+ID: "4e34ce2a-d22a-4dfa-9da4-91a4599a602d"
+Parent: "a9d733a9-7b9f-49fa-a043-080e8f6b8666"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCASocial
+Signature: LmKA0rUEhjOaheQQOA3Wpt8oz44ppExClRSWNJv6Pv8=
+Modified: 639201916921308813
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\renderingsSocial\DCASocial\DCASocialShare.yml
+ID: "9ca704ca-3294-4c4c-b368-4e23daf4c5b8"
+Parent: "4e34ce2a-d22a-4dfa-9da4-91a4599a602d"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCASocial/DCASocialShare
+Signature: 3z3Wm4GI4k8YuCFPgmgC7AA9idfQagLcDizc7GkFuBI=
+Modified: 639201916921420072
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\renderingsSocial\DCASocial\DCATwitterPost.yml
+ID: "f3edba61-f7d7-4345-9222-a6a654f9b0f4"
+Parent: "4e34ce2a-d22a-4dfa-9da4-91a4599a602d"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCASocial/DCATwitterPost
+Signature: GSJRmcuOEusMsb9GwlK40fn8l30LQN2Z28ZXTjh/FLk=
+Modified: 639201916921420072
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\renderingsSocial\DCASocial\DCAFacebookPost.yml
+ID: "63af3e99-034f-42a9-ab69-f173b2423482"
+Parent: "4e34ce2a-d22a-4dfa-9da4-91a4599a602d"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCASocial/DCAFacebookPost
+Signature: WgMC86uEYQ8+2gbUdJVR1kF9N1AB68XijzgQJFiGgFg=
+Modified: 639201916921374425
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Social\items\renderingsSocial\DCASocial\DCASocialLinks.yml
+ID: "bc904c21-8525-4fb7-a35b-c0dfcd034142"
+Parent: "4e34ce2a-d22a-4dfa-9da4-91a4599a602d"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCASocial/DCASocialLinks
+Signature: 5GFcc0/is0RUxLECV+wYUpaPWKEGjINHt3mPLi+r410=
+Modified: 639201916921374425

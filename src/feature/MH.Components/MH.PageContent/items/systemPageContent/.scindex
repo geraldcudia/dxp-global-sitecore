@@ -1,0 +1,73 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent.yml
+ID: "9f392a06-67ff-41fd-bf71-05cd37cc5357"
+Parent: "20a01319-ec47-4fc3-9d5b-06146937e951"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/MH/PageContent
+Signature: ZoUSQqZQiCwiQnzIxGQ5izJnLJ4iy6CkKRR5Y2et77w=
+Modified: 639201916935433447
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\PageContent Headless Site Collection Setup.yml
+ID: "cb52f3ac-2b7a-4b69-879d-744ea0183f44"
+Parent: "9f392a06-67ff-41fd-bf71-05cd37cc5357"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/PageContent Headless Site Collection Setup
+Signature: HgIFZA53Wm5aLLa/OTHvZyEQUwuiAqzqb+QztJOsntg=
+Modified: 639201916935594216
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\PageContent Headless Site Setup.yml
+ID: "92241bdc-d009-4688-9438-c7458f409bc6"
+Parent: "9f392a06-67ff-41fd-bf71-05cd37cc5357"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/PageContent Headless Site Setup
+Signature: Fn3VH0PjXlg5CGk45EP+AoR2lxDbhS7+ViaiP1OzdWY=
+Modified: 639201916935643332
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\Rendering Variants.yml
+ID: "8b5ee532-e019-4061-8490-f1d037f5934c"
+Parent: "9f392a06-67ff-41fd-bf71-05cd37cc5357"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/Rendering Variants
+Signature: JS+cS7LCrI273iBraVyQ19xa9GchcK9cV3npVxmVvvg=
+Modified: 639201916935777317
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\Rendering Variants\Title.yml
+ID: "858bbcba-8973-4137-9562-d4e6a9d389c9"
+Parent: "8b5ee532-e019-4061-8490-f1d037f5934c"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/Rendering Variants/Title
+Signature: t4HK6XK5sePeBzSp1QtzSp6SxsAAjR+Wjin2DXFPYbA=
+Modified: 639201916935837387
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\PageContent Headless Site Setup\Add MHContentImages Data Item.yml
+ID: "9ef6aa67-6a20-4e15-b7a6-0c71e7382d27"
+Parent: "92241bdc-d009-4688-9438-c7458f409bc6"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/PageContent Headless Site Setup/Add MHContentImages Data Item
+Signature: uLONBZdwUXD/H7eD0WyJOmIsL977JEcagFbMwVnG0kw=
+Modified: 639201916935691050
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\PageContent Headless Site Setup\Add MHTitle Data Item.yml
+ID: "8de2e1c7-831b-420f-8e3d-1990fc55729e"
+Parent: "92241bdc-d009-4688-9438-c7458f409bc6"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/PageContent Headless Site Setup/Add MHTitle Data Item
+Signature: ZOvxECW93LJVAdQpb/s0FST/Wtb0s8pMyTqAdCA/1so=
+Modified: 639201916935777317
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.PageContent\items\systemPageContent\PageContent\PageContent Headless Site Setup\Add Available Renderings.yml
+ID: "337bf05a-446e-4468-90b4-15fbf19bb343"
+Parent: "92241bdc-d009-4688-9438-c7458f409bc6"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/MH/PageContent/PageContent Headless Site Setup/Add Available Renderings
+Signature: eEhJ5SQ5G+DHVpnTypPphYgGacra5KZGwq3Tp7jXpyg=
+Modified: 639201916935691050

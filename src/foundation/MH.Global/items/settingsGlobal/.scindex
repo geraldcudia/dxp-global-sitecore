@@ -1,0 +1,1450 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonSize\small.yml
+ID: "a76159e6-fe09-4565-9468-37444040afe6"
+Parent: "5c028aab-8237-4dcc-8aba-b50020e231a4"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonSize/small
+Signature: chPlp03T3OQgkbNaHu2dswVIZZUMleVqWoX5er26miU=
+Modified: 639201916961338701
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Carousel Variants\variable-width.yml
+ID: "03fdf51a-d713-4121-a4a6-5433ffc70cbe"
+Parent: "71cb6970-0462-4471-9295-605a1493eff8"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/Carousel Variants/variable-width"
+Signature: 5ituCy4hUWT0/Iw45gayzB3BNUfIc+1428L0ZiMtHwE=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Size.yml
+ID: "4a1336bf-2983-4059-861f-fb24dfaf2767"
+Parent: "429be8d8-6700-4c96-9c17-a29c20d2f311"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Size
+Signature: j47mCVxsD1Rxdi9HrqKBsSKp4y0oP3ngHRYBqSzgE/0=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\SortValues\top-guest-rating.yml
+ID: "243068c0-b18d-40ad-ab64-f2ac97b9588a"
+Parent: "d76934c5-5f71-4d38-b2a9-5bc0e8f2017c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/SortValues/top-guest-rating"
+Signature: Ol3xYdEuW327EpNdQvW9f5RGQ5Xd75N8c/gJ2yllNVA=
+Modified: 639201916964353066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Theme\dark.yml
+ID: "cd85435f-b204-4679-adf7-13816814cac7"
+Parent: "db3ade38-aac6-4da8-aca7-9055aab37b3f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Theme/dark
+Signature: H6er3z9QVz0//8goVJdgRxsgwBvf8M8w+9MJZYgQROU=
+Modified: 639201916964433353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Theme\light.yml
+ID: "a4ec2305-27eb-4e4f-afe8-fa0950847da3"
+Parent: "db3ade38-aac6-4da8-aca7-9055aab37b3f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Theme/light
+Signature: 5t7d7aknpSqC4KCtPjvEYOaPSzcgh8HPzyZutjg4bmw=
+Modified: 639201916964433353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color.yml
+ID: "1e7227dd-b302-4abb-a888-3cb942214667"
+Parent: "13238fe7-c1d9-4f92-9b89-bc9aa8ff23af"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color
+Signature: NmVJj2goWqTFvX2P2+5hKSOesersjLm14lpvLGsTBTs=
+Modified: 639201916964519977
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Alignment\Center.yml
+ID: "2edb2da2-f052-4ba8-b32f-78e549aca787"
+Parent: "152ff0e4-a068-47f9-99d0-c5ba5c1c3979"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Alignment/Center
+Signature: AkqmMy3mp6uEUHN1yO2FIk0TeRzDjZMPkuJ9CkXYd2A=
+Modified: 639201916961607040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Alignment\Default.yml
+ID: "5360b4b6-69ee-4220-8e4b-e8051d105bc1"
+Parent: "152ff0e4-a068-47f9-99d0-c5ba5c1c3979"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Alignment/Default
+Signature: zgf7kFFIEJpv8yJpGhyJj7UgcTCjAeoGNJCp6fMrYGU=
+Modified: 639201916961682485
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Alignment\Right.yml
+ID: "e892d062-a23b-4694-b351-83a24b899d6c"
+Parent: "152ff0e4-a068-47f9-99d0-c5ba5c1c3979"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Alignment/Right
+Signature: BmOMHMgUKrYau8ju6XxcUxn6m0Vu7Q3fPuazhIUl4/Y=
+Modified: 639201916961682485
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\100.yml
+ID: "c2693e58-82fa-4e12-98e2-d72e04d19508"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/100
+Signature: BbpE4Zgd5OyIfQPI6yTKOYcN2RcHUcslwfPFyIhbHz4=
+Modified: 639201916961783944
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\25 25 25 25.yml
+ID: "600e986a-8cdd-40e3-8c8f-3eab4abaae0e"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/25 25 25 25
+Signature: s/dILrztWek64a3QTjnFiH1ynoG3um54IAKrhKJFXGM=
+Modified: 639201916961783944
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Refund\FreeCancellation.yml
+ID: "9cc364b9-9bff-4a7b-be0a-57d78227c56b"
+Parent: "d2028b71-d28b-459f-8074-aff9d7668bfc"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Refund/FreeCancellation
+Signature: m/Bi3XBAXDq7GfW9YKZef8YeUebu/JhJvVuS/gIbMAk=
+Modified: 639201916963699183
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Refund\NonRefundable.yml
+ID: "0d45c095-7dab-42fc-83db-bc3df300930f"
+Parent: "d2028b71-d28b-459f-8074-aff9d7668bfc"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Refund/NonRefundable
+Signature: YvS6YSGma0ybCLPoWPCJzSSiLUO9+Od7YNrZNbZjj8U=
+Modified: 639201916963772896
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Room Type\Deluxe.yml
+ID: "a93cd829-ea7a-444c-aef7-bf69e9fdceca"
+Parent: "5cb7fd80-d89b-4bfa-8ae0-cf83cf1952ee"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Room Type/Deluxe
+Signature: b1x8BVRncbSqjr3+tljvp6D4qbUcfTEZbbZt5nMZMME=
+Modified: 639201916963825417
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Room Type\Standard.yml
+ID: "12f22349-7707-4cc2-a11e-30baba01ddd4"
+Parent: "5cb7fd80-d89b-4bfa-8ae0-cf83cf1952ee"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Room Type/Standard
+Signature: 01OWlVYCJFCnlVPODGTc6bWXaXSi8BMTHM0r7Jjq3ao=
+Modified: 639201916963866220
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Room Type\Superior.yml
+ID: "5b58a5ee-d673-41f4-a6b4-429e96a2b77d"
+Parent: "5cb7fd80-d89b-4bfa-8ae0-cf83cf1952ee"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Room Type/Superior
+Signature: 8m7pnSsmqQUllDSqbAtM07haggkKkH9uK5inwU0VLXo=
+Modified: 639201916963866220
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Position\Block.yml
+ID: "64d80c20-d723-4163-b279-6f4454d52abc"
+Parent: "589ca569-c7db-4fe2-b0ce-3a75fbaae0b9"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Position/Block
+Signature: ulQxbUckqOMEH/uPiyisowm2FFNcp4wwoa/nJlYtPl4=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Position\Overlay.yml
+ID: "70a0602f-47cc-43db-8776-b6e284675a89"
+Parent: "589ca569-c7db-4fe2-b0ce-3a75fbaae0b9"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Position/Overlay
+Signature: GxzYVXEmWEB7l8T4qr2kVhsSFoyziirZ4pLxcdDuehw=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Position\Sticky.yml
+ID: "4812e04a-f665-4551-8c13-b7edfbce083b"
+Parent: "589ca569-c7db-4fe2-b0ce-3a75fbaae0b9"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Position/Sticky
+Signature: K1d0D6eXbzx8eC23ItFJiXLljhA+K2AWHnhzydT1+Tc=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Size\Big.yml
+ID: "19956036-35a9-40bf-a8a7-105b8bcf989e"
+Parent: "4a1336bf-2983-4059-861f-fb24dfaf2767"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Size/Big
+Signature: t4YGly4dsQN9U2IBRRmuVc7nKsSUQ8uJSSEnqAPCl9I=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Size\Small.yml
+ID: "edf2438c-ace6-4641-9c48-fa5c2f79cc08"
+Parent: "4a1336bf-2983-4059-861f-fb24dfaf2767"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Size/Small
+Signature: 2Dp2e4Xrw/aNdvFk7UIpfaUL87+9Ys5KJjs0tatH9wM=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Theme\Dark.yml
+ID: "cba97a4a-9023-4a08-bfe4-2424bdb8ce2d"
+Parent: "4e15e6ae-57ea-46e8-8dcf-db2d35d12f13"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Theme/Dark
+Signature: 7a7OkydXSkvVPDtjyvH+KIolUhy4gU/5O29Zd96o2CA=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Theme\Light.yml
+ID: "518cb99b-44c5-42b3-a175-d9ea7bf5460f"
+Parent: "4e15e6ae-57ea-46e8-8dcf-db2d35d12f13"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Theme/Light
+Signature: yaXHM6kjlVxTpp2zBWFvqMg7W6zMrU20avFmH0jnjK8=
+Modified: 639201916964106130
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Media Type\MediaType\Image.yml
+ID: "d960a56b-4a90-48a8-97fc-06a86757f66c"
+Parent: "56d18d5f-0bed-4cf6-b832-a536e83bd953"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Media Type/MediaType/Image
+Signature: OigE8AuEa1ntx9vcxMRfxXuVE08iUlRx3cPYNbpjPzk=
+Modified: 639201916964268891
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Media Type\MediaType\Video.yml
+ID: "f76a1a89-44b7-42c4-be00-c3f56a0c7388"
+Parent: "56d18d5f-0bed-4cf6-b832-a536e83bd953"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Media Type/MediaType/Video
+Signature: VptxYD/To3jPF4c4OOcGwENfvjtKsDmBtYMQB2hZQqo=
+Modified: 639201916964275751
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\brass.yml
+ID: "dc11c2a4-cdcb-4ca2-9b4e-17233958c248"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/brass
+Signature: RO4Y4tJtGmwzTzqpiYmk8WayjxXUuYnaeLVQkjddTMk=
+Modified: 639201916964519977
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\inherit.yml
+ID: "6db1b075-5fc3-48ce-b202-1ecf77fcff99"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/inherit
+Signature: xYbz9EQ3dJMH/4FOPz5vO6jzbRCBnoLLJQeHv7Hobf8=
+Modified: 639201916964519977
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\ink.yml
+ID: "f2eddded-2eaa-4bd3-8de4-8bc9c95430ed"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/ink
+Signature: ZiUUlleA6UqD8qRWxHOJNrMYayDx+EIOiKroV/p3Qx4=
+Modified: 639201916964600253
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\linen.yml
+ID: "6f132860-dfb7-4166-88af-c90902c7124b"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/linen
+Signature: NdV3bFzP8joctpx2W/ppY2lNr1HHjOBYpujGSv3izkA=
+Modified: 639201916964610110
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\misty.yml
+ID: "74610160-f772-42da-9dcf-c85ffeb7620b"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/misty
+Signature: j+MPAjZmgVwDaDTrTwMPjCf/psMI9ASOFM83WTZ9Ubc=
+Modified: 639201916964610110
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\primary.yml
+ID: "862edf50-67ca-4442-b412-9f690a705199"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/primary
+Signature: SCGhpWKSCv5s24sN3QjgJ7wJrMoh3ojVU4fxabrETRA=
+Modified: 639201916964610110
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\secondary.yml
+ID: "83cc505b-7e4c-4011-80ba-d2efe6ee44e3"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/secondary
+Signature: 91r9CSYXZG2kdKJ5JF6/6aJs5OkjCtXI57EwOTMN7Ls=
+Modified: 639201916964610110
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\slate.yml
+ID: "17b1aace-81af-4fe6-924f-6214b9c26ccd"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/slate
+Signature: sJPA0yWYewY1nohmIxOEmPdfSAbuszCVmVZR8P5acqI=
+Modified: 639201916964682840
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\tertiary.yml
+ID: "25be7557-dfc5-4d93-a337-1eeb997954d5"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/tertiary
+Signature: EOGikIS2wgblumRQDDv7IB/b9/pne8bntGvbkWXPb7E=
+Modified: 639201916964682840
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography\Color\white.yml
+ID: "7ef45d83-fb85-4f8a-8fc8-9e256acc17c6"
+Parent: "1e7227dd-b302-4abb-a888-3cb942214667"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography/Color/white
+Signature: 8ibhsuuZu3dJt4q1vb0NKE/BmiNV8W1RIJ5QrFSGwWU=
+Modified: 639201916964682840
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Carousel Variants\badge-price-overlay.yml
+ID: "a1e1d6c8-5195-4c67-9e67-c4ce803c917f"
+Parent: "71cb6970-0462-4471-9295-605a1493eff8"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/Carousel Variants/badge-price-overlay"
+Signature: CK0vnvb36Uxe2EWACZGjCqlxA5wHO/b2RGVfSF11VMk=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Rate Type.yml
+ID: "b16cf742-22ee-41f4-95b4-0b2918b1f28c"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Rate Type
+Signature: SAD0WkraMEMbp3elI6Kh1hqANEps+bTjTPxtZKmkPDY=
+Modified: 639201944736521024
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\SortValues\recommendation.yml
+ID: "16e4c509-5982-4bcf-9231-98d50113ea91"
+Parent: "d76934c5-5f71-4d38-b2a9-5bc0e8f2017c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/SortValues/recommendation
+Signature: hO03uzXXCzUiVhx21N/F9iR+xGy3rlVDPpY9ezHwjoE=
+Modified: 639201916964353066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\25 25 50.yml
+ID: "d5891120-e9e8-4fde-9327-cc54dc3f5cb8"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/25 25 50
+Signature: y+VNRVL8WnCEH/ggr0+heqJng3pBW9pQ69FMjqxzGrQ=
+Modified: 639201916961783944
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\40 60.yml
+ID: "bfb7ca63-6ee0-4b57-ae7f-08fa46ca2c13"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/40 60
+Signature: qeJjR9QCa0xMOQWP2yiIoAyAWzojvEtJ4fWtVekCOxE=
+Modified: 639201916961939975
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\60 40.yml
+ID: "e809fee3-10c9-4228-bdaa-150d4d0f1699"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/60 40
+Signature: Q7Ph5aJutDwNBC0FIbJ5vTMyR9oCLk6yswYdNHXXgW8=
+Modified: 639201916962006073
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\70 30.yml
+ID: "017fb9c7-1698-41d0-9359-dbc4bfaa8c1f"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/70 30
+Signature: Kd7/iB+TWN4+OSBtQcsVw5f/Z8xJaY2+nxeARYLmucw=
+Modified: 639201916962006073
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\75 25.yml
+ID: "beecad2f-e4ee-48ec-976d-2c1c327f86ca"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/75 25
+Signature: ihn+oL5acRSaEULbhd6N14Di/lSSUPY95JgTfXwESro=
+Modified: 639201916962006073
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand\Anantara.yml
+ID: "dbb5790a-a094-4774-ae55-6778148394df"
+Parent: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand/Anantara
+Signature: zSHfNm73AS8snyU73vESZqSaGuMF5H0smK+LQ+5rsbc=
+Modified: 639201916963140304
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand\Elewana.yml
+ID: "c81d9558-a025-4dc5-b8db-83fc242e6d6a"
+Parent: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand/Elewana
+Signature: 48GuVPDP2CWEYTGGxV6pxFWCGr9A6bIiryOeR3G6E00=
+Modified: 639201916963140304
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand\MinorReserve.yml
+ID: "f3d4143d-752b-4564-b19c-6556b5b63248"
+Parent: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand/MinorReserve
+Signature: 510umHmNS8/5trYfJBXrQIw00JrhqEqQpgU1TiGuPtE=
+Modified: 639201916963140304
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand\NHCollection.yml
+ID: "995e27d0-4e5a-4934-ba56-5287a102a86d"
+Parent: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand/NHCollection
+Signature: RkO4AIt2+blcTUAwm/6tcExSYv6bowXt9jtsEfAEZ5s=
+Modified: 639201916963299742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand\TheWolseley.yml
+ID: "fd1d680e-0bf3-4d13-96a9-033cbd64c01a"
+Parent: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand/TheWolseley
+Signature: iNd+TH5EDb74X2IwRj/IGweNbB+bbElygqDJCDoEnJk=
+Modified: 639201916963299742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand\Tivoli.yml
+ID: "f75364aa-ac3e-4319-8639-061f94b5afd6"
+Parent: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand/Tivoli
+Signature: 5SD2dABxAyXzEQdRVIbLWDDxEFGlS08XcTaiqypLM4I=
+Modified: 639201916963299742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Minor Discovery Member\MemberPrice.yml
+ID: "468f3388-63bf-4642-b393-21487d5f7b53"
+Parent: "74330705-8802-497d-a301-7631923159f2"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Minor Discovery Member/MemberPrice
+Signature: OYPgw/NxoREyXk5NXkH5V7djrR20SiYweSQ5Xxvvse0=
+Modified: 639201916963299742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Minor Discovery Member\NonMemberPrice.yml
+ID: "f5d1ba4b-96d8-4874-ad13-5cff78631991"
+Parent: "74330705-8802-497d-a301-7631923159f2"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Minor Discovery Member/NonMemberPrice
+Signature: za4iLzeoI8y2cOldDTvONybC3mOyp8+bcTVAuyvpVLQ=
+Modified: 639201916963299742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Payment Term\PayAtHotel.yml
+ID: "ecdda510-99fe-4bcc-a3fa-fc4a8a13666a"
+Parent: "c5836407-17ca-4fce-9376-48491946494f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Payment Term/PayAtHotel
+Signature: iwpq8aQfnXTa1O9CVGMNkg+Z/EXuoLOAN+NClm5AK9E=
+Modified: 639201944736579748
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Payment Term\PayNow.yml
+ID: "71eddfa9-d22f-48d5-be9e-61bacac780d1"
+Parent: "c5836407-17ca-4fce-9376-48491946494f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Payment Term/PayNow
+Signature: 7udA5pz8WkDlUUejYRCLcKWf2YmSguDuYfOjnLFEhB0=
+Modified: 639201944736579748
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Carousel Variants\things-to-do.yml
+ID: "4d1c6f3e-6808-4334-8133-2d9d4573325e"
+Parent: "71cb6970-0462-4471-9295-605a1493eff8"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/Carousel Variants/things-to-do"
+Signature: rv1oVxYz2GFcq4wl5REFIsKAL3K4tw4TTictPZUktUs=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Height.yml
+ID: "254f7da6-b955-44ad-93e3-2695388f4021"
+Parent: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Height
+Signature: ppS0gheUo5Yg8BVc/YxRig5gM18dGI0tE/C4Bqi0Xs8=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Padding.yml
+ID: "436f9083-0500-4f88-b7dd-e6b92b7642fe"
+Parent: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Padding
+Signature: ppS0gheUo5Yg8BVc/YxRig5gM18dGI0tE/C4Bqi0Xs8=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues.yml
+ID: "f455a532-6552-4531-8eb0-dc224a58a129"
+Parent: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues
+Signature: K++gerpBMKu6894xv1BCcm1oWdToeO+NhWCqhaRcOEU=
+Modified: 639201916962572621
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Width.yml
+ID: "0cacdf4d-d79e-4c75-9e94-523094647e6f"
+Parent: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Width
+Signature: ppS0gheUo5Yg8BVc/YxRig5gM18dGI0tE/C4Bqi0Xs8=
+Modified: 639201916962814743
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities.yml
+ID: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities
+Signature: SAD0WkraMEMbp3elI6Kh1hqANEps+bTjTPxtZKmkPDY=
+Modified: 639201916962942651
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Bed Type.yml
+ID: "4fb8d803-ee96-4201-8c64-4388e13a26e0"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Bed Type
+Signature: Jsxk3tkywDcbrJEPTKLn5RTbCkf9UVqDsI+NCZrj3CM=
+Modified: 639201944736499158
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Refund.yml
+ID: "d2028b71-d28b-459f-8074-aff9d7668bfc"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Refund
+Signature: A9sAjB0cNNJEV9PSEAkXY6dk8rwKd4YuCBt1uhl+yCg=
+Modified: 639201916963699183
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Room Type.yml
+ID: "5cb7fd80-d89b-4bfa-8ae0-cf83cf1952ee"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Room Type
+Signature: xjM5oWJ2QY20mK1PBGob0wAWjEixNbApK3yOqnAt1fY=
+Modified: 639201916963783006
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Position.yml
+ID: "589ca569-c7db-4fe2-b0ce-3a75fbaae0b9"
+Parent: "429be8d8-6700-4c96-9c17-a29c20d2f311"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Position
+Signature: j47mCVxsD1Rxdi9HrqKBsSKp4y0oP3ngHRYBqSzgE/0=
+Modified: 639201916963939263
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Media Type\MediaType.yml
+ID: "56d18d5f-0bed-4cf6-b832-a536e83bd953"
+Parent: "15ca65c9-0c4b-4888-ba68-62f32bbd3c33"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Media Type/MediaType
+Signature: OXkE7B2Aif09BErmEg1j/ANyWtwOlDraI5lMKnoiODE=
+Modified: 639201916964188039
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\SortValues\best-match.yml
+ID: "742a5c08-b7eb-4133-85a3-a13cb3744346"
+Parent: "d76934c5-5f71-4d38-b2a9-5bc0e8f2017c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/SortValues/best-match"
+Signature: gFQBnAInaSUOq9uTPiyi/WpI4BIeXpAi939w3UrvR+s=
+Modified: 639201916964275751
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\SortValues\price-high-to-low.yml
+ID: "a343bf89-5ef7-48f5-9352-90a0381850d7"
+Parent: "d76934c5-5f71-4d38-b2a9-5bc0e8f2017c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/SortValues/price-high-to-low"
+Signature: G5pRpGg+B6pBSRbLYY6gYN1gB1IWxThW6CpLQLtOlFI=
+Modified: 639201916964353066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\SortValues\price-low-to-high.yml
+ID: "13b27f09-740f-420f-a37b-04250d0a1e07"
+Parent: "d76934c5-5f71-4d38-b2a9-5bc0e8f2017c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/SortValues/price-low-to-high"
+Signature: aFZJKo6RJjYFgComiyRs77w2HU2aki31Mt2a1PJwBaE=
+Modified: 639201916964353066
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\50 25 25.yml
+ID: "da651d35-7ce2-48d2-a363-21f3b597f852"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/50 25 25
+Signature: d9FER5YmPRH3C1bL5AeXloF1i4zMze2g3pUo40F0aGQ=
+Modified: 639201916961939975
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\50 50.yml
+ID: "029de28b-be4b-484f-8655-02f53deff990"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/50 50
+Signature: aj/C3YfsE/MTTeUV9VX/kq9EaYpgDECAHLys5bznnJw=
+Modified: 639201916962006073
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Alignment\Center.yml
+ID: "8337e154-2a98-4f84-9e40-10a0c52763a7"
+Parent: "f344439d-1d05-4513-9823-0dddd629830e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Alignment/Center
+Signature: O7VgzrNFVlBVHRZfJpJUg9QTRwdnB4djhgyUBb8lT60=
+Modified: 639201916962168941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Alignment\Left.yml
+ID: "77acc702-cd34-4df7-a187-e524a432f060"
+Parent: "f344439d-1d05-4513-9823-0dddd629830e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Alignment/Left
+Signature: fdVVqyyyA2CtjX40lA0R5KZ0NUlYKvOPuoqxPf/x96c=
+Modified: 639201916962168941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Alignment\Right.yml
+ID: "028586d6-554c-46ff-869d-0cc740eb036c"
+Parent: "f344439d-1d05-4513-9823-0dddd629830e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Alignment/Right
+Signature: 8W9D5QrXSzgI1FHeY7OaSPaH6QTtyPqzD/Wodb9oAZM=
+Modified: 639201916962168941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Border\Border Dashed.yml
+ID: "4d75fc27-f52a-4ac5-95b6-ef4a3e025309"
+Parent: "067dac70-87d4-4fda-94fb-dec3d87328d7"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Border/Border Dashed
+Signature: F9B2dBqqhTd4cHj5rzcVtTja+aSKvKI03asII9QjyzM=
+Modified: 639201916962249404
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Border\Border Dotted.yml
+ID: "94e2f9e6-f20f-4c4d-b4a7-4807995dce80"
+Parent: "067dac70-87d4-4fda-94fb-dec3d87328d7"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Border/Border Dotted
+Signature: G1aiX/xGXcd9jB7AKRVwlaroFh8UhRe8z62mNN/0Gd4=
+Modified: 639201916962249404
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Border\Border Hidden.yml
+ID: "f3b66477-8aee-49f2-aebd-5a19d0ad2936"
+Parent: "067dac70-87d4-4fda-94fb-dec3d87328d7"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Border/Border Hidden
+Signature: sApJSXc/AJffAxw5gPTbNWyPnJjE5JYYteP5V+0m46I=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Border\Border Solid.yml
+ID: "e6fe278f-acb4-45f2-ab57-1824c70b96e0"
+Parent: "067dac70-87d4-4fda-94fb-dec3d87328d7"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Border/Border Solid
+Signature: fAdkncU6aZe97IeRHNoWmADaHEAWm0NUYozULzqfqSA=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Height\Full Screen.yml
+ID: "136effa6-c5c4-452d-96cd-d117ab1882dc"
+Parent: "254f7da6-b955-44ad-93e3-2695388f4021"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Height/Full Screen
+Signature: J2nqp+QBEceSgcxBFaxVpVYut2jjk6XMVzxD3EZrwac=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Height\Medium.yml
+ID: "b606eb72-4a2c-452f-846c-1e3a29d2545b"
+Parent: "254f7da6-b955-44ad-93e3-2695388f4021"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Height/Medium
+Signature: caMSj5wZ/t0xP3G7S7gR0om9acpJnCrZgSUGN/atZlY=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Height\Small.yml
+ID: "a150dbe0-32b8-4ace-a28a-e5c250edc85e"
+Parent: "254f7da6-b955-44ad-93e3-2695388f4021"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Height/Small
+Signature: a29pfzQ57UvKfYbppoKs5vdgEuRRQMb2YmooRJhNqzw=
+Modified: 639201916962330325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Padding\Default.yml
+ID: "59ff5479-01e4-4140-a78a-69a6e1a16ba4"
+Parent: "436f9083-0500-4f88-b7dd-e6b92b7642fe"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Padding/Default
+Signature: /bvUwkIyuQUmfH5e9vV2SUm8keyW9YS9QlmB1mw4WwU=
+Modified: 639201916962492309
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Padding\Left Right.yml
+ID: "54a7451b-a0bf-4414-96bc-53abfca78a35"
+Parent: "436f9083-0500-4f88-b7dd-e6b92b7642fe"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Padding/Left Right
+Signature: 9mw3T4bC138qM50dEvkOnRJQmNNlah+A1g7AImKZk8Q=
+Modified: 639201916962492309
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Padding\Top Bottom.yml
+ID: "b3fe23e4-c13d-4466-a393-f7f8b43ec147"
+Parent: "436f9083-0500-4f88-b7dd-e6b92b7642fe"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Padding/Top Bottom
+Signature: aP7RyK1A2qq6iQsNU0U0Q30Fy0csTi2gs0/bdvwALiE=
+Modified: 639201916962492309
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Padding\Top Right Bottom Left.yml
+ID: "691b89c9-07e2-444e-ba57-45f24c1509a1"
+Parent: "436f9083-0500-4f88-b7dd-e6b92b7642fe"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Padding/Top Right Bottom Left
+Signature: e9HdkVZGB6r3Q8kj79F9JQ6UT9JErDYvXfKwjFZflC4=
+Modified: 639201916962572621
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\10 Percent.yml
+ID: "276c5545-2bfa-4aee-a82c-80b8821a6f99"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/10 Percent
+Signature: V6BZMiuLO2/GnDcfrWPyxjyOxXX+ak8X6Budhj+DUUc=
+Modified: 639201916962610347
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\10px.yml
+ID: "bf7a57cd-118d-4741-ac02-de9a842878de"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/10px
+Signature: lwI1+7SnRKaVUDYJGFVcNSthYks2yRlLhrXKO6QIdH4=
+Modified: 639201916962610347
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\15 Percent.yml
+ID: "8f0588fa-6e89-4d48-b09a-30ec23bd4743"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/15 Percent
+Signature: LqvvbNH37AfZzrH/7I6aAHd0I4tT/8YT2rE4BzNXYPE=
+Modified: 639201916962610347
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\20 Percent.yml
+ID: "8c231009-8182-4b0e-8e95-1bdbdefd2263"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/20 Percent
+Signature: yFvlVi5Ja7o8x5X1rjASUCMdRSXMIy0yWXT0IVYB2Wo=
+Modified: 639201916962682006
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\20px.yml
+ID: "80d09ecf-72cf-465f-b0e6-bc6fc91fdefb"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/20px
+Signature: nTU11Qnhgvh5DLHjF+FIv2CkgwhtjLYVw77efqwcQmo=
+Modified: 639201916962682006
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\25 Percent.yml
+ID: "4ba90c5e-011d-4de5-ae7d-dfde33052ef3"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/25 Percent
+Signature: HnGtkbDrt7syEhvkyjONmf/J9L3jYO627lnRq+qXc88=
+Modified: 639201916962732859
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\30 Percent.yml
+ID: "0a3f2e05-cfc3-4fe5-8024-b2746e0f16a9"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/30 Percent
+Signature: xPNw/T41kpCRli+X17jP2iNoxrMsjrjP8tx5AIgGrpw=
+Modified: 639201916962732859
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\30px.yml
+ID: "56edaed8-d523-4e1a-84d7-941bc9e65a51"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/30px
+Signature: BWrbpiQMliILLXG2BcWI6KCqGrgKId39KAGHCSWcykI=
+Modified: 639201916962772798
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\5 Percent.yml
+ID: "0def886a-1b50-49c4-ba23-5ee1137c319f"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/5 Percent
+Signature: 5y62ZeowhnQ6La6VxO4F/va8f8Rz/ao18E+GhePPm/0=
+Modified: 639201916962772798
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\PaddingValues\Default.yml
+ID: "ae5db761-a5d4-43f5-a8b7-6294a3d5d793"
+Parent: "f455a532-6552-4531-8eb0-dc224a58a129"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/PaddingValues/Default
+Signature: aPbG4ICXc8H+7L7F9RNS6TdtgfRttD26t8KBxUN6SLY=
+Modified: 639201916962814743
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Width\Fixed Container.yml
+ID: "f88034ae-8bf5-4596-b7d0-6655ba7fb543"
+Parent: "0cacdf4d-d79e-4c75-9e94-523094647e6f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Width/Fixed Container
+Signature: dehrAl2FLdUu59c6N+in4ocdTpNjqR4KPnWQflxyfCw=
+Modified: 639201916962814743
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Width\Fluid.yml
+ID: "3b89b453-8ebf-42d2-a373-144edd0949bd"
+Parent: "0cacdf4d-d79e-4c75-9e94-523094647e6f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Width/Fluid
+Signature: wGaHZNUfIz7mGXNlTeChebcu+Ji/9+NF4ssZZW65z58=
+Modified: 639201916962814743
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Width\Full Width.yml
+ID: "e61f2e66-c56b-4d30-bbb2-28636dbf27f0"
+Parent: "0cacdf4d-d79e-4c75-9e94-523094647e6f"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Width/Full Width
+Signature: STvBTd1zJ4y7kSB4YX54pshvvan+bNjH18no1BU6nU8=
+Modified: 639201916962894988
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\EVCharger.yml
+ID: "fd3b36ba-1ccf-4514-a401-bab0aa804f1f"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/EVCharger
+Signature: 3DvqWjrp4e3SeHySi+L0em3DLDiyQc65vOrTZ0o7yAo=
+Modified: 639201916962979353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\FreeWifi.yml
+ID: "1ac7735e-c7e1-424e-a73e-25ae883f3fb3"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/FreeWifi
+Signature: 7I+1c2ecFh93FgXYF0VipG1PRN4HZzzNPEjb6OZsDrw=
+Modified: 639201916962979353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\Gym.yml
+ID: "9a6e1cd2-1fb7-4eb8-ad54-250564eb7ff2"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/Gym
+Signature: Ia/Xcg09E6Y4Efnged78N6qb22846Ws9f/i8GLguXg8=
+Modified: 639201916962979353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\KidsClub.yml
+ID: "e6708537-5e5a-44e2-964e-07ebf3f07f41"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/KidsClub
+Signature: ve80T/j7HJjF36ZOktM3nf+AUVgYa12u8bTbBIKyAEY=
+Modified: 639201916962979353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\MeetingRoom.yml
+ID: "bf4136a8-92cb-40b7-8088-e14927406bd3"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/MeetingRoom
+Signature: KI8QwCWYsq3U+D6cFWUCC4Q/+I6QtcwfZxp1GCm0iqg=
+Modified: 639201916963059998
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\Pool.yml
+ID: "36d89ee0-d629-43a8-af11-f0611ae9b0c5"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/Pool
+Signature: OCVgN+VrRHkFN7NnPseaRGFDN/aqDFQI5s/GThKdKtA=
+Modified: 639201916963059998
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Amenities\Spa.yml
+ID: "a5947b9c-2408-4ff4-9331-a8c7a863a2e4"
+Parent: "05bd5016-50db-4d14-b407-161e5de6aeb1"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Amenities/Spa
+Signature: 1Z+93fwbRP4JI2lbjSMIjbkrriNnnMh/qcESvSoWpe4=
+Modified: 639201916963059998
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Bed Type\KingBed.yml
+ID: "656c3430-6aa7-479f-a883-41f85000ab67"
+Parent: "4fb8d803-ee96-4201-8c64-4388e13a26e0"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Bed Type/KingBed
+Signature: uYsNOPAc5u11Q7qXS9aFoZmd17V5a9esAdVauZu/Sck=
+Modified: 639201944736521024
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Bed Type\TwinBed.yml
+ID: "1e4229a0-49c8-41ce-9e90-0324695e6a9c"
+Parent: "4fb8d803-ee96-4201-8c64-4388e13a26e0"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Bed Type/TwinBed
+Signature: p+/vsOA5roz6GI3z8HsEEH7L0nnQsVPmgbs+EGUbV40=
+Modified: 639201944736521024
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global.yml
+ID: "8c6db86d-388e-4cc8-8780-4c690eb3d40c"
+Parent: "31c85853-d86d-46b0-a418-86df28f7294f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global
+Signature: w0YKvOhlnWUCMwHhh9zL/Hklzf24bIa+XAWCKUw4CDA=
+Modified: 639201916960942524
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies.yml
+ID: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Parent: "8c6db86d-388e-4cc8-8780-4c690eb3d40c"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies
+Signature: JviiwIKGmGKHhSk9tRC+5If32NFfky46CSVQfQAel2I=
+Modified: 639201916960942524
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums.yml
+ID: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Parent: "8c6db86d-388e-4cc8-8780-4c690eb3d40c"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums
+Signature: YhbdFyvnrLOT9rWf7EoJvM6iu+p0HUx6Na462SK9IX8=
+Modified: 639201916961180486
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\AUD.yml
+ID: "691c3dfb-3834-430d-91e9-bf7c4460d864"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/AUD
+Signature: X2f6onaeklcP31l7+g4UTtkiEvDRPLNr9F1J0QRCzaM=
+Modified: 639201916961019374
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\BritishPoundSterling.yml
+ID: "dd1be761-be09-42ba-b8e2-128ccd62b2b6"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/BritishPoundSterling
+Signature: 4dQcKYHidl1fXc4603jvtVx3As9LSms7f6b0Lc4PHDY=
+Modified: 639201916961019374
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\CanadianDollar.yml
+ID: "f104104c-38e1-4c94-b75e-8ba0097b4660"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/CanadianDollar
+Signature: 8EYYTz0Y3QCnitQ3ekDcRb2Tiuy8NTOQ2sAsjwlyJW4=
+Modified: 639201916961019374
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\ChineseYuan.yml
+ID: "2451f297-ad1f-4de1-b809-3fb51ce8ec58"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/ChineseYuan
+Signature: /JE0nlZkIV+oGZnmrapacqX2x3oEY15yaptAao1YHN0=
+Modified: 639201916961019374
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\Euro.yml
+ID: "b9bab830-1462-4c8f-9db3-fec4f832c2d3"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/Euro
+Signature: 3SmY2KfujSse7R9e7tl1VEoRYxb1AttDhYSzSH8CF20=
+Modified: 639201916961100193
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\HongKongDollar.yml
+ID: "dc58bdfa-f327-4bcb-8a15-8869bae9608e"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/HongKongDollar
+Signature: NxhJf2NYAlYYZFDgb5OoM1tdN1bzRLIJ7ZYhzzZj9Ww=
+Modified: 639201916961100193
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\JapaneseYen.yml
+ID: "cfccf041-a67a-48ef-9b3f-c6afbe035845"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/JapaneseYen
+Signature: lku53iujl55QA8ZiroR5XECOM9JmP+zF/0FuIY/Azx8=
+Modified: 639201916961100193
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\NewZealandDollar.yml
+ID: "dbcaf704-b20c-41a6-a55e-b5c11ec805fa"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/NewZealandDollar
+Signature: ZrzfylQAFykf+UUq7P7XfyikcZI6Bt5Z3gHXjEuVgsI=
+Modified: 639201916961100193
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\SwissFranc.yml
+ID: "4c1a1492-6238-452f-be69-265e730eda33"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/SwissFranc
+Signature: QsNo1KkpNCq9Z3lWWVmFaSoLD9d82RNRMVYEowlA5jw=
+Modified: 639201916961100193
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Currencies\USD.yml
+ID: "6f789b72-86a0-430b-b365-2b7db91a6faa"
+Parent: "5fb78a94-b7cf-4b38-825f-c0099c5646fc"
+Template: "5c3ceff5-405a-4386-b2a9-aa41ed82d029"
+Path: /sitecore/system/Settings/Foundation/Global/Currencies/USD
+Signature: eo1bsGIZnyBHqxkiVR4Fqtegvr3qtojj5tEZjhmv2uA=
+Modified: 639201916961180486
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonSize.yml
+ID: "5c028aab-8237-4dcc-8aba-b50020e231a4"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonSize
+Signature: mTZk3cPvuWp2dlx3qjsp0es2xDiFgMpI7T3eeS68feY=
+Modified: 639201916961180486
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonType.yml
+ID: "6df58337-78d7-4794-b57c-152eab8ebeb5"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonType
+Signature: nwPDQpNxNgZdR7GXXU0P1jQR1SBba2lA6OrwkeiwCWQ=
+Modified: 639201916961365631
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Carousel Variants.yml
+ID: "71cb6970-0462-4471-9295-605a1493eff8"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Carousel Variants
+Signature: XBq/AcLIazPQOwVLFbunnmP++/n2+C9c1sb2D4em9tU=
+Modified: 639201916961453589
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control.yml
+ID: "04e01d9a-70d1-4541-a720-aa9b9465ae9a"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control
+Signature: pXp0oAfMVkg59O6AArtbVzD5jydCU2umghMqeON5MsQ=
+Modified: 639201916961453589
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container.yml
+ID: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container
+Signature: RCpUptEw/vJeqvuzRmi7b0nT3jvNMgQanULxJ7hDfU8=
+Modified: 639201916962086338
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter.yml
+ID: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter
+Signature: rq3rHv+CDj3J7hu4Px87IaUjKay5mDZp1SB8mhdWsjk=
+Modified: 639201916962894988
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header.yml
+ID: "429be8d8-6700-4c96-9c17-a29c20d2f311"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header
+Signature: ogHhd9HH/XpzD4vFgCjLomyLFxf4ibRmktfYivYkAdU=
+Modified: 639201916963866220
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\HtmlType.yml
+ID: "2ab50bb0-6b2f-4ce3-9b7b-5e4b0ff2dd84"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/HtmlType
+Signature: 8IF3rDLxpUzmb+cq1kXJ54kYUaS2joXjSMY7G8qRXIc=
+Modified: 639201916964106130
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Media Type.yml
+ID: "15ca65c9-0c4b-4888-ba68-62f32bbd3c33"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Media Type
+Signature: poHtGCbrZCddkUqoxkIVJQMzptYyASB2+TkefwFuex8=
+Modified: 639201916964188039
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\SortValues.yml
+ID: "d76934c5-5f71-4d38-b2a9-5bc0e8f2017c"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/SortValues
+Signature: Ow404yxvxWISUxP9FG37y34UVIb+WcAaaXir/ZBLx0w=
+Modified: 639201916964275751
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Theme.yml
+ID: "db3ade38-aac6-4da8-aca7-9055aab37b3f"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Theme
+Signature: wN8PIN7UWG6SOX/B9EGT6r1P6p8i7AS76IFBdLWT5ok=
+Modified: 639201916964433353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Typography.yml
+ID: "13238fe7-c1d9-4f92-9b89-bc9aa8ff23af"
+Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Typography
+Signature: jVEwxUwI7L4eghpqFjj12e4xVGstQabjN45Yb3keY0k=
+Modified: 639201916964433353
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonSize\large.yml
+ID: "a49d6bff-aae3-4ac8-bb26-081413acb87e"
+Parent: "5c028aab-8237-4dcc-8aba-b50020e231a4"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonSize/large
+Signature: 9UD1d9oV5gMVZwyumNsb1EE+v2RmoEWbCB1KtG2SUls=
+Modified: 639201916961180486
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonSize\medium.yml
+ID: "ac1fc9e9-9137-464e-814f-7777a0e1193d"
+Parent: "5c028aab-8237-4dcc-8aba-b50020e231a4"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonSize/medium
+Signature: kFzALIKTeBNCfk6dJEhTCOuu3y+Z4211AQRmM3r8Ick=
+Modified: 639201916961180486
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonType\ghost.yml
+ID: "1792f87e-cb02-46e1-b401-852693f9bdc1"
+Parent: "6df58337-78d7-4794-b57c-152eab8ebeb5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonType/ghost
+Signature: 6K5BpMTCzda/6MB4eV77ckQZfpeXmKguKWNcCHDBnyY=
+Modified: 639201916961365631
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonType\link.yml
+ID: "7575db5d-3d7f-4091-b7ce-e53e8ce04a55"
+Parent: "6df58337-78d7-4794-b57c-152eab8ebeb5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonType/link
+Signature: 8mMa8C4pcv5oszTyTY2edwrs+BGX0PYueEOgmLxU6eQ=
+Modified: 639201916961365631
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\ButtonType\primary.yml
+ID: "17ec7779-c89c-4eae-8a05-d6817df8bfca"
+Parent: "6df58337-78d7-4794-b57c-152eab8ebeb5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonType/primary
+Signature: 27wtSPyRvOweg3oTd83HBlrAwSp62q7eFPgtX56q0qo=
+Modified: 639201916961453589
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Carousel Variants\autoplay-overlay.yml
+ID: "12ff6d03-32da-472d-9b08-aa3fa843fb04"
+Parent: "71cb6970-0462-4471-9295-605a1493eff8"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: "/sitecore/system/Settings/Foundation/Global/Enums/Carousel Variants/autoplay-overlay"
+Signature: pggzY1tHXK0HmoWpRoWxfhEEOlBIo+FjJXp9tMvj7QU=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Alignment.yml
+ID: "152ff0e4-a068-47f9-99d0-c5ba5c1c3979"
+Parent: "04e01d9a-70d1-4541-a720-aa9b9465ae9a"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Alignment
+Signature: ppS0gheUo5Yg8BVc/YxRig5gM18dGI0tE/C4Bqi0Xs8=
+Modified: 639201916961607040
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns.yml
+ID: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Parent: "04e01d9a-70d1-4541-a720-aa9b9465ae9a"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns
+Signature: XTVFbl19ki0zvn7kzmdFi0CXUNne/N1wkikJR+XhdQk=
+Modified: 639201916961682485
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Alignment.yml
+ID: "f344439d-1d05-4513-9823-0dddd629830e"
+Parent: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Alignment
+Signature: ppS0gheUo5Yg8BVc/YxRig5gM18dGI0tE/C4Bqi0Xs8=
+Modified: 639201916962106438
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Container\Border.yml
+ID: "067dac70-87d4-4fda-94fb-dec3d87328d7"
+Parent: "80a648b5-fb1c-46d4-b4a4-49db153e9548"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Container/Border
+Signature: ppS0gheUo5Yg8BVc/YxRig5gM18dGI0tE/C4Bqi0Xs8=
+Modified: 639201916962168941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Brand.yml
+ID: "8a19d9d1-c56a-4264-a84c-6110d7a68d2d"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Brand
+Signature: OnMYUk9NN8KtsWy+Shn0TO4GY0CHR6vTEbH03H+4nxc=
+Modified: 639201916963140304
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Minor Discovery Member.yml
+ID: "74330705-8802-497d-a301-7631923159f2"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Minor Discovery Member
+Signature: AGS0hYJyUaazYw2Ww74MHa6fjK9Nz13dT/Vmie3xC9o=
+Modified: 639201916963299742
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Payment Term.yml
+ID: "c5836407-17ca-4fce-9376-48491946494f"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Payment Term
+Signature: Xrzu1KRjn7m3809kyWmmSe5Mf19i/KDVyBoA/+fwMF0=
+Modified: 639201944736499158
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Property Type.yml
+ID: "b1ec8037-cff1-413f-aa84-150bf63b34a5"
+Parent: "3be7b426-3222-48eb-a22d-0487b1ae8063"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Property Type
+Signature: Jsxk3tkywDcbrJEPTKLn5RTbCkf9UVqDsI+NCZrj3CM=
+Modified: 639201916963462786
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Header\Theme.yml
+ID: "4e15e6ae-57ea-46e8-8dcf-db2d35d12f13"
+Parent: "429be8d8-6700-4c96-9c17-a29c20d2f311"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Header/Theme
+Signature: j47mCVxsD1Rxdi9HrqKBsSKp4y0oP3ngHRYBqSzgE/0=
+Modified: 639201916963949416
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\HtmlType\button.yml
+ID: "69d8e34f-71e5-4bca-9f10-5f4460aa980a"
+Parent: "2ab50bb0-6b2f-4ce3-9b7b-5e4b0ff2dd84"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/HtmlType/button
+Signature: xoD1PaFYMQ48BDxorvlF+Ej9crRFnwKMGDHjDSca22A=
+Modified: 639201916964106130
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\HtmlType\reset.yml
+ID: "bc16b451-189e-4972-94bf-7a9924a84378"
+Parent: "2ab50bb0-6b2f-4ce3-9b7b-5e4b0ff2dd84"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/HtmlType/reset
+Signature: 0GGQzppvUqgAnrAEht7lLaI3aAoXvb8KYwqQhOvRAPE=
+Modified: 639201916964106130
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\HtmlType\submit.yml
+ID: "707f0c90-c558-4088-a179-f56e13f8b7fb"
+Parent: "2ab50bb0-6b2f-4ce3-9b7b-5e4b0ff2dd84"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/HtmlType/submit
+Signature: 9r7ZYEnBbz7vWRqX3nQQXGAr0uVqB8efYWLVlZDITiQ=
+Modified: 639201916964188039
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\25 50 25.yml
+ID: "3810424c-9c47-4474-a62d-2955a7562e81"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/25 50 25
+Signature: UsZbbZ7aJWxyFNoQ+p3+UsjGba0TYhdj9G2uYXPw8hc=
+Modified: 639201916961783944
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\25 75.yml
+ID: "5cb1c011-29eb-49cb-9759-008ace43bb9e"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/25 75
+Signature: Qpo+u+KmT1aQc+s1J1bDpjif6ku4A/+6gEzPLmYDoEw=
+Modified: 639201916961783944
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\30 70.yml
+ID: "c5fce727-c651-423e-8749-c1a66a9d89bb"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/30 70
+Signature: KOXgneX850VIrMfei+6hwX96/xU5pWFK2nLsS5TrHhI=
+Modified: 639201916961783944
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Column Control\Columns\33 33 33.yml
+ID: "722a945e-5ebd-4683-bffd-3fa7462d43e7"
+Parent: "0984b8e7-2584-4fef-8a78-d8ac2290075e"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Column Control/Columns/33 33 33
+Signature: UQjCUqDW7dm9w08JD8/p88KDc3XEJwcoHIuJwQPcXuM=
+Modified: 639201916961924110
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Property Type\Hotel.yml
+ID: "6dd21d34-1293-4296-9775-847ae3203f93"
+Parent: "b1ec8037-cff1-413f-aa84-150bf63b34a5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Property Type/Hotel
+Signature: a4LJo+2mnwcS/cLZWw4/hY48XEjT5+Q/bcnSayWndQc=
+Modified: 639201916963538085
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Property Type\Pool Villa.yml
+ID: "c2dced30-5a2f-4149-8e93-57a17a23d4d4"
+Parent: "b1ec8037-cff1-413f-aa84-150bf63b34a5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Property Type/Pool Villa
+Signature: Z2SMph8K2qL+rupUxgf+6z7cz2/L2ViBa3JVavfNnvs=
+Modified: 639201916963538085
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Property Type\Resort.yml
+ID: "70258ea1-09f9-47b5-b7b6-88206dddba7b"
+Parent: "b1ec8037-cff1-413f-aa84-150bf63b34a5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Property Type/Resort
+Signature: +kf8gvU0hWkTvGshJYB4eGLNG8p3G6lF/zZAcGdXKDI=
+Modified: 639201916963538085
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Property Type\Villa.yml
+ID: "9bc30b3a-ab6b-480d-a93f-bf8b33973a72"
+Parent: "b1ec8037-cff1-413f-aa84-150bf63b34a5"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Property Type/Villa
+Signature: 2jCPP1WGKDmtqpJmYnDikBNtBn6GGNyb5dQjo+h35NY=
+Modified: 639201916963606670
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Rate Type\Flexible.yml
+ID: "e0ef34a0-aba2-457f-a79b-85e60852f538"
+Parent: "b16cf742-22ee-41f4-95b4-0b2918b1f28c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Rate Type/Flexible
+Signature: 6SfHcJAwR/K2wXtXTjbbQMC4uENlSCHKSfCti2GbmVc=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Rate Type\WithBreakfast.yml
+ID: "f7ed19de-c835-41b0-9df1-77de18a73459"
+Parent: "b16cf742-22ee-41f4-95b4-0b2918b1f28c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Rate Type/WithBreakfast
+Signature: LsCIlJFe9KjNM3j9m37fZtxDs5/1DQEZ85FDgo1NkZE=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Rate Type\WithBreakfastAndDinner.yml
+ID: "b877d6cb-0043-4678-8c14-aabd68a3ad0b"
+Parent: "b16cf742-22ee-41f4-95b4-0b2918b1f28c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Rate Type/WithBreakfastAndDinner
+Signature: TWt//ICpOTpJbhRfTybqq/DpDIoJxGMmEq3almsHL2Q=
+Modified: 639201944736610237
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\MH.Global\items\settingsGlobal\Global\Enums\Filter\Rate Type\WithSpa.yml
+ID: "ed46eefb-8808-43cd-808a-1f2581fa3959"
+Parent: "b16cf742-22ee-41f4-95b4-0b2918b1f28c"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Rate Type/WithSpa
+Signature: PnXxOLDxp26CPhDCwKmgY7uA+ccRyEcXAl5PxhkO4ec=
+Modified: 639201944736610237

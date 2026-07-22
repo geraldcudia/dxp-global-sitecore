@@ -1,0 +1,55 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\branchesTheming\DCATheming\Default DCAOveridableThemes Variant.yml
+ID: "b75af07d-8a99-4b7e-877f-caf704146093"
+Parent: "9bd4d229-de50-468b-82a5-f8d8be81589e"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCATheming/Default DCAOveridableThemes Variant
+Signature: zZBxI46p1gOEykeIIf4oi2mwXjIwGO2gXmq2N5U4iM0=
+Modified: 639201916924408441
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\branchesTheming\DCATheming\Available Headless DCATheming Renderings.yml
+ID: "dc0989f7-306b-45b9-b43b-b60ca3d0c388"
+Parent: "9bd4d229-de50-468b-82a5-f8d8be81589e"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Feature/DCA/DCATheming/Available Headless DCATheming Renderings
+Signature: E7CxeK8uLKYbdqBkrae/Is0+zRYiBfvtyKUErskK6eY=
+Modified: 639201916924278684
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\branchesTheming\DCATheming.yml
+ID: "9bd4d229-de50-468b-82a5-f8d8be81589e"
+Parent: "de108c45-3f0d-4557-89fb-d076cdf93da5"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Feature/DCA/DCATheming
+Signature: WRruAGO2Cf9eKcLUtWszBDpXCzEBoupbDmlfiIvCrCc=
+Modified: 639201916924245736
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\branchesTheming\DCATheming\Available Headless DCATheming Renderings\#name.yml
+ID: "623dd3c0-edd7-4ae9-b182-65ffa51d8e76"
+Parent: "dc0989f7-306b-45b9-b43b-b60ca3d0c388"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/templates/Branches/Feature/DCA/DCATheming/Available Headless DCATheming Renderings/$name
+Signature: 8z0tUkEAYm4mNQrh1UBjB44Cx5wF8q7KQZI/QbHFAo4=
+Modified: 639201916924372930
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\branchesTheming\DCATheming\Default DCAOveridableThemes Variant\#name.yml
+ID: "c60c817e-e963-469c-a7d0-fd3af4960dc0"
+Parent: "b75af07d-8a99-4b7e-877f-caf704146093"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/templates/Branches/Feature/DCA/DCATheming/Default DCAOveridableThemes Variant/$name
+Signature: HEhxdc2Nb/DwHXP61+ldjGC9k0miaqBKQ66mCE34y2M=
+Modified: 639201916924447892
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Theming\items\branchesTheming\DCATheming\Default DCAOveridableThemes Variant\#name\Default.yml
+ID: "33f44f8f-983b-4912-a735-864e2a14b622"
+Parent: "c60c817e-e963-469c-a7d0-fd3af4960dc0"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/templates/Branches/Feature/DCA/DCATheming/Default DCAOveridableThemes Variant/$name/Default
+Signature: c+EIfyh9HTcPTGaKYLLQpsBlAmClVbnVwUqkqmO929g=
+Modified: 639201916924489043

@@ -1,0 +1,190 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Accordion.yml
+ID: "f34767f0-95d9-4e99-96cd-1e933b0ba548"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Accordion
+Signature: u1zPMoBYvyq5IA0FfezmEVdN99hpDltc8vZln2yLjKc=
+Modified: 639201916928804170
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Dynamic Form.yml
+ID: "7cb4e37a-d5b8-4f1a-9e11-17c6220fffda"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Dynamic Form
+Signature: F5ndyq5Y6z88TUtkqCVsoehoiJK/caMsEkhDJBYzbDA=
+Modified: 639201916929150292
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Feature Content.yml
+ID: "f1750d53-3f32-4532-bae8-b4ac62722e40"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Feature Content
+Signature: gtIW0gxi/EMMqpwU9WsrFGi8UVeIGDSaHsHFjmafTgg=
+Modified: 639201916929178894
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Hero Banner.yml
+ID: "e64540ce-d70b-4c25-9b34-4d3fcb8c8661"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Hero Banner
+Signature: 48DOnB74P6c9RYptkw+P3hFzTa6WibAdWc3G7l6Bk88=
+Modified: 639201916929264409
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\MHLinkImage.yml
+ID: "70051cb9-7b5d-4880-9402-f37644cdd6fd"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/MHLinkImage
+Signature: qAx78aDU45VrkleQP3J+GXMKQIYuxQaN4KjHWhs8GB4=
+Modified: 639201916929358285
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Divider.yml
+ID: "baabd03d-8ac3-4203-86ca-59d797ecd41f"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Divider
+Signature: i6i53fAg8kzjPguhg14oJ2snYDOaLJ8xv66k24G+vkg=
+Modified: 639201916929092480
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Hello Component.yml
+ID: "532714e2-c124-4c10-8148-4247c291e311"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Hello Component
+Signature: AB+tSrzcXR8cRJs7lDsFukv0Z3dkbRpdZ5u09OLHCeA=
+Modified: 639201916929203156
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Hero Banner Slider.yml
+ID: "fadcacef-6051-4967-9872-a701813c304b"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Hero Banner Slider
+Signature: 76t3Y1AnmZNmltogdwXJYt2ElBpjhc6HPw0n54f4Li0=
+Modified: 639201916929223264
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content.yml
+ID: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Parent: "b58a5ad4-1939-4ce7-afaa-3af3dbb72821"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/Content
+Signature: tGioyC9MHOWCQjxd4HFoRY8NSJNYM7QZWcJSAUMACUo=
+Modified: 639201916928720882
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Article Listing.yml
+ID: "e0a6de9c-7839-4465-a52f-f381408fdeb4"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Article Listing
+Signature: 5bw1ZdtNl/fBBgsJt7jSNuq0snq89Y/GnWmKQhnnJQk=
+Modified: 639201916928922076
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\BenefitsHighlights.yml
+ID: "8685bb71-ba66-4b01-8968-0e5ce5f26d54"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/BenefitsHighlights
+Signature: RyxuHhOIKoRknpKxTHy3uPGTYKwU5AynFD/21ioSF7I=
+Modified: 639201916928988642
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Button.yml
+ID: "cb6b9952-e2a3-4c30-b0d6-26fcb51df39d"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Button
+Signature: 8gv6poU87s1Njno+FaEz6ExDDpM3EB0sNP3Q4gmZhvg=
+Modified: 639201916929034697
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Carousel.yml
+ID: "930fb7eb-446d-4500-a783-09980d47526f"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Carousel
+Signature: VexFhQovXKaaq48VK5P+qVU5ZQFz9maLqqpjZwe2CyM=
+Modified: 639201916929052245
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\CarouselSpotlight.yml
+ID: "c6ce03b8-f249-4cf1-bcb2-7976275d3e64"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/CarouselSpotlight
+Signature: M80/jRmqtPj2S8kb9oCtrCZxB+Ycg9Q3lUscOe5R22w=
+Modified: 639201916929072363
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Trusted By Travelers.yml
+ID: "1e042879-73b0-497f-ba0b-9e262122ee0a"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Trusted By Travelers
+Signature: 5tk6qGL9MlFv7KGmQkrp05ahxi6XU3QA18aouIlsSaw=
+Modified: 639201916929459598
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Traveller Stories\TravelerStories.yml
+ID: "f3dd648d-c77c-43d4-acd3-59142b48d545"
+Parent: "6d2999af-1a37-49ce-95f2-726fe39906e6"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Traveller Stories/TravelerStories
+Signature: suuknhqoGQdTnqeLJdoLGbo8trkoOW09GGv7fIRZa+g=
+Modified: 639201916929424297
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\HeroSlider.yml
+ID: "125aab92-a4e9-49cb-8777-e809f1059911"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/HeroSlider
+Signature: Z2qTDP9TgVIj8731mF5JbngV6scezfjVzmS00TK1zRc=
+Modified: 639201916929289289
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\MH Rich Text.yml
+ID: "68321d04-7984-4925-bb4a-3b61c923650d"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/MH Rich Text
+Signature: L9mvSPWOPlBOA7C/pVt8c6cuYdu7aLRvF+tXvpXtWg8=
+Modified: 639201916929309386
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Traveller Stories.yml
+ID: "6d2999af-1a37-49ce-95f2-726fe39906e6"
+Parent: "54397d6c-1e4c-4d11-a6ea-c9177c30c1e5"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Traveller Stories
+Signature: NjD6gF8ecIfO78tPIJNM3nGTrI+LEhMJ2LYVita6Nyw=
+Modified: 639201916929378431
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Accordion\Accordion.yml
+ID: "b7866f72-f0c9-4632-bbf9-17e657e7a912"
+Parent: "f34767f0-95d9-4e99-96cd-1e933b0ba548"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Accordion/Accordion
+Signature: 40QtMExg9Wx6N0RNFAt5Nu16Y3H++ail4n70GtR6byk=
+Modified: 639201916928884583
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Content\items\renderingsContent\Content\Accordion\Accordion Item.yml
+ID: "08f22ed2-fd7b-4292-b60b-02d336961208"
+Parent: "f34767f0-95d9-4e99-96cd-1e933b0ba548"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Content/Accordion/Accordion Item
+Signature: zU75vo8tn/8dG2G0MPemAYx1ql6CwXq2lY40zXNxGwE=
+Modified: 639201916928864478

@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataPropertyOverviewMHBase\PropertyOverview.yml
+ID: "17c65200-c649-473c-8abf-083494a8058e"
+Parent: "d2bb8bf7-4d9b-41f3-8dd0-53d7fb7d68ca"
+Template: "abd39d45-c529-448a-a558-60baff14a85f"
+Path: "/sitecore/content/mh/mh-base/Data/PropertyOverview"
+Signature: Yr0Nmu4OR/NSHUmihnAx1YYDSoJd8E2yDhOaRZ+d7ME=
+Modified: 639201916967723330
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\dataPropertyOverviewMHBase\PropertyOverview\PropertyDetail.yml
+ID: "5dda88a1-20e2-49e3-bf23-bbb28dcb52eb"
+Parent: "17c65200-c649-473c-8abf-083494a8058e"
+Template: "fc80b6cd-e3f0-4248-aac7-ee3e90ca78a9"
+Path: "/sitecore/content/mh/mh-base/Data/PropertyOverview/PropertyDetail"
+Signature: q1ZoH1cYvmyv+RXlJUTE3R1UdczaZpFjUMfL89HovmA=
+Modified: 639201916967773210

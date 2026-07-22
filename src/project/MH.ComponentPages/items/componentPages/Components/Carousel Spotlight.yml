@@ -48,7 +48,7 @@ Languages:
               p:after="*[1=2]"
               s:ds="5253526a-42e4-40cc-9ec3-522fa98e6b36"
               s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
-              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;leftRatio=100&amp;FieldNames=%7B3D0F4F65-3087-4898-933C-1C717B1FF4A4%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;leftRatio=50&amp;FieldNames=%7B3D0F4F65-3087-4898-933C-1C717B1FF4A4%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
               s:ph="/headless-main/row-3-1" />
           </d>
         </r>
@@ -71,11 +71,11 @@ Languages:
       Value: Test Page
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "4e7c884f-e045-4d96-afd2-da45236a6ce8"
+      Value: "b7df010b-57f8-4297-b05c-9ce135abbd89"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260710T072042Z
+      Value: 20260715T014708Z

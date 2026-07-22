@@ -1,0 +1,46 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\settingsTheming\DCATheming\DCATheming Headless Site Setup.yml
+ID: "4d2666dd-4604-4cfa-b359-fa4e64e49dec"
+Parent: "ef41bcc1-0638-4dfe-9fd9-0a4827907749"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATheming/DCATheming Headless Site Setup
+Signature: ahiyJUcvyCMAk8FGzK2dvWHT4IfwXG6+Fq638VVCM3U=
+Modified: 639201916959776289
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\settingsTheming\DCATheming\DCATheming Headless Site Collection Setup.yml
+ID: "de1890e2-f737-44c1-b9f6-33ff4b40a9e6"
+Parent: "ef41bcc1-0638-4dfe-9fd9-0a4827907749"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATheming/DCATheming Headless Site Collection Setup
+Signature: hsrabZzbkN5OY3CuxmjT4mpBuft9kum2Swh9JpPNyAY=
+Modified: 639201916959776289
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\settingsTheming\DCATheming\DCATheming Headless Site Setup\Add DCAThemes Data Item.yml
+ID: "146fc863-4a17-4833-9327-7f8539380b21"
+Parent: "4d2666dd-4604-4cfa-b359-fa4e64e49dec"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATheming/DCATheming Headless Site Setup/Add DCAThemes Data Item
+Signature: W4N9yIsrSiaaolkBwI49LsOZbuwserWF+07LH6Jj1sQ=
+Modified: 639201916959847325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\settingsTheming\DCATheming\DCATheming Headless Site Setup\Setup Theme Settings.yml
+ID: "f408678f-f7f4-425d-b1ce-e17497eae631"
+Parent: "4d2666dd-4604-4cfa-b359-fa4e64e49dec"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATheming/DCATheming Headless Site Setup/Setup Theme Settings
+Signature: RWRrclsfRL6Aj1gYsuLUKq4et3M/qGBH6rPXXmF0n7U=
+Modified: 639201916959847325
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Theming\items\settingsTheming\DCATheming.yml
+ID: "ef41bcc1-0638-4dfe-9fd9-0a4827907749"
+Parent: "855a3820-af20-447e-9e13-6bf39e56db7f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/DCA/DCATheming
+Signature: VAIO63/RmBQ7z1ezbYJxVL8dwwiW/gxlRXJn0Thwric=
+Modified: 639201916959682746

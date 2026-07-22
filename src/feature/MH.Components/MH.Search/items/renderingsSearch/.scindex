@@ -1,0 +1,19 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\renderingsSearch\Search.yml
+ID: "fe414570-6446-4141-a444-6acfb295bd29"
+Parent: "b58a5ad4-1939-4ce7-afaa-3af3dbb72821"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/MH/Search
+Signature: JH0vIy23Hn4f/QixwItrAaIiBSbSBbnPRwAnoAuFJUw=
+Modified: 639201916937914008
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\MH.Components\MH.Search\items\renderingsSearch\Search\SearchPanel.yml
+ID: "289d339a-6f10-44be-9487-20dcf50b0b9b"
+Parent: "fe414570-6446-4141-a444-6acfb295bd29"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/MH/Search/SearchPanel
+Signature: tuYZ5uRYziqzKPfqYGMGPVfON8Tu+Tp8HpUmaCeqq/I=
+Modified: 639201916937942786

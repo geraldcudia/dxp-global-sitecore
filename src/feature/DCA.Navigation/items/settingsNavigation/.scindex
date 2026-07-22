@@ -1,0 +1,100 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Add DCALinkLists Data Item.yml
+ID: "64a983c9-4d5d-4bd9-9336-216c6fda43a3"
+Parent: "48c607ea-b47d-4872-b56e-7f0ac586624b"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Add DCALinkLists Data Item
+Signature: 489lS/7UuBoCDFqzoV1P+e/qfr5C+eMr9ZhW3EpB9xE=
+Modified: 639201916918676307
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation.yml
+ID: "90262030-fada-4e0b-8388-b1cccc5a51e6"
+Parent: "aa5b9428-9647-48ea-b4f5-080529748ddb"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation
+Signature: sGU1NfPtrBiiEtDIMATbiuaMDBnAUlHvL7GKxh5YVuc=
+Modified: 639201916918522244
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Add Styles Folder.yml
+ID: "09d9f65d-1258-4778-a40c-d68cc729b40a"
+Parent: "48c607ea-b47d-4872-b56e-7f0ac586624b"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Add Styles Folder
+Signature: CB49gsiBWE8gt7kjCRyH3cWq8NXeNuefdqNYK6cInNo=
+Modified: 639201916918774322
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Collection Setup.yml
+ID: "6b2cca6b-44f7-4058-96b1-c8b2a1b1b3e2"
+Parent: "90262030-fada-4e0b-8388-b1cccc5a51e6"
+Template: "f036b5e0-37fb-4537-9d36-ef84e5bd41b7"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Collection Setup
+Signature: 8RjbGquQaImAY9ig9dv9CwiZaxBYQnulrX89VGtSO3I=
+Modified: 639201916918562506
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Rendering Variants.yml
+ID: "17fdce53-3e30-4563-be97-8b63ebb50d41"
+Parent: "48c607ea-b47d-4872-b56e-7f0ac586624b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Rendering Variants
+Signature: vkllPY2HvRls0XK9s1eCbxev/vq9OMC9lEB4nzWHX/8=
+Modified: 639201916918774322
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup.yml
+ID: "48c607ea-b47d-4872-b56e-7f0ac586624b"
+Parent: "90262030-fada-4e0b-8388-b1cccc5a51e6"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup
+Signature: ltW5BC/m6qxiOo//3UFWtbO5qeecD9F96TtqLaDxek8=
+Modified: 639201916918602718
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Rendering Variants\DCABreadcrumbs.yml
+ID: "c2929614-3f3e-4606-9358-18601479f8b8"
+Parent: "17fdce53-3e30-4563-be97-8b63ebb50d41"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Rendering Variants/DCABreadcrumbs
+Signature: 4oiRGStWKuFjN8bFzH8pA7wUpv9wGNw+QO/aBs7YWlE=
+Modified: 639201916918841988
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Add DCAButtons Data Item.yml
+ID: "163936d6-adbe-4f46-9b79-67819f782554"
+Parent: "48c607ea-b47d-4872-b56e-7f0ac586624b"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Add DCAButtons Data Item
+Signature: wSLCf81YpiOBoTGaISvGiwu4xZMZ6aCJADlHLkwwGHY=
+Modified: 639201916918676307
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Add Available Renderings.yml
+ID: "9731df62-1ce5-467e-b944-81d76d7705dd"
+Parent: "48c607ea-b47d-4872-b56e-7f0ac586624b"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Add Available Renderings
+Signature: bivWjlXDLxv7NivVdY2uLXdFaFQGA5fQM2HaUpTb9rA=
+Modified: 639201916918676307
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Rendering Variants\DCAButton.yml
+ID: "3918f504-51d6-476f-9ca6-93a843ee5282"
+Parent: "17fdce53-3e30-4563-be97-8b63ebb50d41"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Rendering Variants/DCAButton
+Signature: pqyQrN2xwpY/UjKZppRJ8gLEGAfLjawnav9B9q4o8O0=
+Modified: 639201916918885772
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Navigation\items\settingsNavigation\DCANavigation\DCANavigation Headless Site Setup\Rendering Variants\DCALinkList.yml
+ID: "60d0bed3-3e4e-4235-af0d-d3e6ec37cad2"
+Parent: "17fdce53-3e30-4563-be97-8b63ebb50d41"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: /sitecore/system/Settings/Feature/DCA/DCANavigation/DCANavigation Headless Site Setup/Rendering Variants/DCALinkList
+Signature: i34P3k1BSRFtklaFpVIC8mZoFI9zyZmm50tLBNje//U=
+Modified: 639201916918922553

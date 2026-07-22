@@ -1,0 +1,739 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\arrowUpRight.yml
+ID: "b2f1a082-ceb4-4bee-b733-5f37a816f734"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/arrowUpRight
+Signature: zicqgRb+D/KxJ+rmi4Qax4KCDzJKGxmPKftBxeqAVQ8=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\arrowRight.yml
+ID: "1107459a-7d01-4780-9e5d-247b9d80eafd"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/arrowRight
+Signature: cx/v0cFdFpOXw5HH5d8R7ionSve64Y8fmi5SKwX7XWE=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent.yml
+ID: "63aad8f6-3009-4186-a2ed-ceb20639bb75"
+Parent: "855a3820-af20-447e-9e13-6bf39e56db7f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent
+Signature: A2IholO67XNzMRU+jHLqsTfbXg19GypwCuPNVROOYeM=
+Modified: 639201916953138206
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\heart.yml
+ID: "f91df5ca-cdc6-4156-8c36-246687a50a96"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/heart
+Signature: D+ffQrabbYCobWFDfshZXxMOZlAE+cXvJdyQJMckEjI=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\exit.yml
+ID: "608bae62-8b12-49a8-9a21-c370e09cccb4"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/exit
+Signature: wtaaQelNzbeTyinfuD90pyiu77s6JhE6XBkUxKwcf7Q=
+Modified: 639201916953667595
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\caretUp.yml
+ID: "1be6d2b5-1a2f-4b3b-94ea-ccdc489d94e9"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/caretUp
+Signature: Kt6OdgElcl2FY9z1eFzCgqiXx/6xYQWAeKYppVz+iVk=
+Modified: 639201916953461488
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\tick.yml
+ID: "e14b9691-28b2-400e-ba98-93d5e1b09a19"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/tick
+Signature: CblrnGH2IEu5ulVJypVnP3oHd+eW5RSyXirnpzrBMMg=
+Modified: 639201916954106115
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\playMedia.yml
+ID: "9d1ebed7-3c61-41ff-ae1b-2cbad046ccb2"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/playMedia
+Signature: Jhncf+ysJKgepAizolRNRhj3p6/lxO0ElZFoRRKfwYc=
+Modified: 639201916953954393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\cross.yml
+ID: "dba5c306-8d8e-4f28-9511-a90743df1bc2"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/cross
+Signature: spv8dvNJsjgo92gOPBIKhxJKkphcB2QCcl5iMATingg=
+Modified: 639201916953610234
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonTypes\SecondaryButton.yml
+ID: "8ed22fb8-0602-498f-98fc-0d25410bc182"
+Parent: "8c96b2f9-13f9-4764-bff3-7857ae5475db"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonTypes/secondaryButton
+Signature: IHR8XyWNMYcn4t0uHm3QMiBRS4gX1N0Tv417TTK+gp4=
+Modified: 639201916954507941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityMobile.yml
+ID: "a0da7c60-7ac5-4066-bbab-1c1f9b7d9d82"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityMobile
+Signature: 2C9eHihszNNPYNgOCXZy17LT0Bb5I8jRPGS4XUsM9Yw=
+Modified: 639201916954346930
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\Pause.yml
+ID: "3882b63a-f023-4e32-b217-a0e86ef67f5e"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/Pause
+Signature: 1aDGsSbiqt+fsEH2DMzdj+zgwZwWNobU0WUUdE/owbw=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonTypes\TertiaryButton.yml
+ID: "8a612cdc-a55b-413f-818d-44881fc0e9cd"
+Parent: "8c96b2f9-13f9-4764-bff3-7857ae5475db"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonTypes/tertiaryButton
+Signature: OfrHo+XQ+9zMzEsMwuj37Px9osjgkrg3C9z1sekHOis=
+Modified: 639201916954507941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\Account.yml
+ID: "cc5e1c29-0502-4b96-897c-22bfcce508ac"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/account
+Signature: PfdPXLRpilYBbfEfmqCXUjtPRev9omVfl4G756S/jAo=
+Modified: 639201916954674987
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityTicket.yml
+ID: "cedc75f5-c7c9-4864-875e-46930fbf918d"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityTicket
+Signature: EHKsoPun6ykU5TjWiOAv7Dt3ytKDBuJ+AwxAvTLcls8=
+Modified: 639201916954427209
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\Mail.yml
+ID: "da3efdb7-4db3-4f95-a3a5-e19fb505a8e8"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/Mail
+Signature: 9k0irZ0ZcFHG0klq8UiFQOzSuL10mdeQD2XGkPcU54Q=
+Modified: 639201916954773600
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\Notification.yml
+ID: "0d71ca0a-c020-4331-86e0-5571dc3fec55"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/notification
+Signature: 4otNBlaKPCx7VITAtRIlWAQyCa+uGST+Yq2jE19o/YA=
+Modified: 639201916954773600
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\audio.yml
+ID: "b3da895f-a299-494a-97fb-610e02e2b521"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/audio
+Signature: iSEtSIsmvB7ZDj8eVBEl4sD3FevYOoNY3g1FWHk1AEs=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\email.yml
+ID: "de70686c-342b-448c-a6b3-a2f1a7437bf3"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/email
+Signature: 39LjHeoMW6cQM3AwdnjD/82yX7A+FLW8tAm00A+Kb+4=
+Modified: 639201916953610234
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\notification.yml
+ID: "f36fcd6e-7886-48be-a40e-f538153f061c"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/notification
+Signature: UgG33zwnhgP+PmXRcZgg/YNykJMZ3KxnAh1nxS0+L4g=
+Modified: 639201916953954393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityCalendar.yml
+ID: "9b41abb0-c6ee-4afd-826d-573825259fa4"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityCalendar
+Signature: cGz9Hr4IYpMp0IQsp19SenLLrZ6l2BT/pWewBtvaHUo=
+Modified: 639201916954275972
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\Phone.yml
+ID: "f768d83f-689a-4c21-8226-0a60a59bc13d"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/phone
+Signature: xxYSEptMk9oRirgLMFDL0ysGvPVdeYQniYLXYmuO2GA=
+Modified: 639201916954773600
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\caretLeft.yml
+ID: "76bf53d6-d5e8-4d88-9997-bbb2a988d56b"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/caretLeft
+Signature: fLZrWg2XdmE4oZL0P9fB/1AmUxejqMfeasCOiUkPLsE=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon.yml
+ID: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Parent: "63aad8f6-3009-4186-a2ed-ceb20639bb75"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon
+Signature: SQAfe7iFqqIXqqcTMSd2J9DalEp4KiytoWviLu1x6YE=
+Modified: 639201916953138206
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons.yml
+ID: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Parent: "63aad8f6-3009-4186-a2ed-ceb20639bb75"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons
+Signature: s4o9XO5uBUMwDuoAJO6B5CeFLEItmdtKsn0Ykdx9yK0=
+Modified: 639201916954895714
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\mail.yml
+ID: "0043fea6-3ac9-4bd2-b345-29fa08398f99"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/mail
+Signature: kuYii0BkmOBf095uOvZ2cOK6LRLdNTBuKb0UxkaZBTQ=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\caretUpDown.yml
+ID: "5294677d-899e-48af-8021-42531761f151"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/caretUpDown
+Signature: OSmb2PbiO1tlZJ7Wr8l0zcby2qB1AqRlP1O43v7Hqbo=
+Modified: 639201916953461488
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\cartFilled.yml
+ID: "44e652fd-0262-43b4-9b48-96b6d1930407"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/cartFilled
+Signature: oqtoSYsSdOwTmNemTMB/JKw+Op01kKKVLv2gE0ylH8s=
+Modified: 639201916953541925
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\trash.yml
+ID: "fb7c04e8-88eb-4119-86aa-77cd262cadd3"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/trash
+Signature: yUSYjSJDHlSJjRECj30adSrTWj3kJWcFCEPKK5Pe4jg=
+Modified: 639201916954181688
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\facebook.yml
+ID: "6ea2902d-ce8a-438a-9caf-9d8b3fa5df3b"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/facebook
+Signature: Yk4yPcgAAp56t3cthcy0LG7Ih68rXSE9eCWqFbWiLEA=
+Modified: 639201916953714363
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\filter.yml
+ID: "95e78440-7c10-4c77-8bfc-bc7984875ac3"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/filter
+Signature: vNaS/W2P4qNAgUSIoamBiffblpoPRhbeF5PIh/lUEFA=
+Modified: 639201916953714363
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\video.yml
+ID: "01d54f12-11bb-4071-960f-0623fc20000b"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/video
+Signature: wh8T3BvhzH8jjC2MfU/u21ITyR6WbksBIOPeWUrEOjk=
+Modified: 639201916954427209
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\plusFilled.yml
+ID: "d84ca971-dcbd-4320-bd05-321bce8b10c8"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/plusFilled
+Signature: iUJ9Ra+avK/7G0I7cxIS6R7FUrC3veDpqbs201tOgr0=
+Modified: 639201916953954393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\playVideo.yml
+ID: "9c9ed586-45c2-403d-878f-a0221be28ca7"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/playVideo
+Signature: MQvyqvl+QZGA+4VkIRxxbquOkXJBqXXOm+sSDYXAVck=
+Modified: 639201916953954393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityBookmark.yml
+ID: "07f1703d-786c-4dfc-ad86-99b38b3c79f9"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityBookmark
+Signature: M5xdTIN0s/RF01CC0MBUFnB5GW5++gETPUPr33ygtIw=
+Modified: 639201916954950820
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityPlay.yml
+ID: "a002a91b-fe79-44f8-aa38-85d2972bbbae"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityPlay
+Signature: HWK8fxvZlBAC7t3qa9cFZUZBJSuKFSNxt3WlA4xxMrc=
+Modified: 639201916954346930
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityBookmark.yml
+ID: "6cabe4e1-ce2c-4dfe-a16d-a174e3292555"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityBookmark
+Signature: bqhsIZ7pXsnHJyXOEiZqxkdlzhS0DgL9WmN5+3K9gdw=
+Modified: 639201916954275972
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\playMedia.yml
+ID: "3fbc2a17-67b3-472a-acda-14d6a1d6c96e"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/playMedia
+Signature: Z3ZG7IVzuGrN6qj8hNvWTgAFzCsM4A8T4aVQWOnvvrs=
+Modified: 639201916954895714
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\Cart.yml
+ID: "1def3fea-adf1-4232-9006-d3eae7a9c111"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/cart
+Signature: rU1Y0T9phe/ySSpd6Yspw2vvrzFu5hAhDI3AkxBYtbA=
+Modified: 639201916954674987
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\caretDown.yml
+ID: "1ce62a4b-8c7e-42ed-b3a0-d290e87fa7c1"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/caretDown
+Signature: QzwmNMHR1xvvK37unNWnvGePjwVAOjEM9xze6UCBMiY=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\instagram.yml
+ID: "782271c8-bb61-4c0e-856b-6619161c1bad"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/instagram
+Signature: ruPYtyEeAuSbBm5jD4Emf6dmabmlO77J1/WvwzmTJa4=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\search.yml
+ID: "e4b98526-4067-4e6a-890d-c8b421ba92a7"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/search
+Signature: fGr/tzKZ5YH2OEihhS2Ztt6PjZkIcnS6Et0zHSW1mj8=
+Modified: 639201916954106115
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\warning.yml
+ID: "59a91d28-abed-40ba-a27d-f0e2769a7455"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/warning
+Signature: aQ3jj2ExsxYl3OUktQwMF12flOIlH0XVHRGGuOQrjjM=
+Modified: 639201916954507941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityMail.yml
+ID: "ea05347b-344c-4ffa-b41f-cb51a8820854"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityMail
+Signature: QSDuj2JDv7okdQVpKb1n/nmUB3v1EMOj9MgKHdgirHU=
+Modified: 639201916954950820
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon.yml
+ID: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Parent: "63aad8f6-3009-4186-a2ed-ceb20639bb75"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon
+Signature: yPbq0nl30MQOl/n0dAredO0ZOaThFwBzliXWm4kPGb0=
+Modified: 639201916954674987
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\cart.yml
+ID: "76d360dd-4d83-4154-8e14-32c9d29e09f8"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/cart
+Signature: zY9gzEVAlGwEH6kCpsj4v7zp5iIv4hdBMwGc0bbE9Ik=
+Modified: 639201916953461488
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\External.yml
+ID: "efdd6ed4-4d91-418e-bc6a-ceaedd45da93"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/External
+Signature: HFelbrOgbSt4hAK8O+8ZO0Ofp42oJqzGyr369hgTPIg=
+Modified: 639201916953138206
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\phone.yml
+ID: "4e3c791e-e6f3-4b3f-95d1-931c33e945a2"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/phone
+Signature: VC7lFY+hO2ddivJiV9A0G1nPuhGFhoRDXKcF7yPHCzQ=
+Modified: 639201916953954393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityAudio.yml
+ID: "b88c2cb8-082e-40ee-bc3c-9b59fa558c7a"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityAudio
+Signature: G+Ky+zR4B4a4k7iTmQ8f3xb9f7P4Gq+7EeW9QEG3v9A=
+Modified: 639201916954262060
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonTypes\TextButton.yml
+ID: "1ded3308-034c-4d65-bb95-89431bfa7205"
+Parent: "8c96b2f9-13f9-4764-bff3-7857ae5475db"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonTypes/textButton
+Signature: LUIyOi+dpqGKHe3VbXUWphTjL+Wbe2PMveVEuFxOIlA=
+Modified: 639201916954674987
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityContent.yml
+ID: "459ea119-3597-4adb-9d00-f8d41a6380d4"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityContent
+Signature: MFkA3O+Ukv5OmS1GymwKaeQoRzzGv0RqWq5oiVqJ8GU=
+Modified: 639201916954950820
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\caretRight.yml
+ID: "2672ab6e-b1a9-4424-9190-cede7fa8e1bc"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/caretRight
+Signature: dS0L11Z3AyX+RavxWD5m3ruSP3xBGma6lfAmbUlDTuY=
+Modified: 639201916953461488
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\info.yml
+ID: "6d11afd2-bc6c-4d8e-9422-ef4069116cd3"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/info
+Signature: yiCkRqJM1YD7J95T7WU8Qs4a7tgpLna72uLW2njXxYs=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\threads.yml
+ID: "7857b0e8-db2a-44ae-adb9-90262d2d190d"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/threads
+Signature: 3PlxBVUr7KrLoi0AlCfSyhOdzhLndjiDqb9bY/q57b4=
+Modified: 639201916954106115
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\x.yml
+ID: "68da3d0c-b8d3-48db-81d2-82d3f574524c"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/x
+Signature: QdXft25ASHHQkg7c0b6mG9iY3UA8ETOlXyaHbUAAHN4=
+Modified: 639201916954507941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityCalendar.yml
+ID: "e3de2934-f082-4bd0-8f4f-56bdd66fb972"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityCalendar
+Signature: hNU/QzL7qUihht9zI5IPn5/dAxARTePSUI7qaae5PhA=
+Modified: 639201916954950820
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonTypes.yml
+ID: "8c96b2f9-13f9-4764-bff3-7857ae5475db"
+Parent: "63aad8f6-3009-4186-a2ed-ceb20639bb75"
+Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonTypes
+Signature: SQAfe7iFqqIXqqcTMSd2J9DalEp4KiytoWviLu1x6YE=
+Modified: 639201916954507941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\arrowLeft.yml
+ID: "b6c64033-e373-4308-9ac0-c86e24e9be46"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/arrowLeft
+Signature: Td89bii2K7sgBv8MMvm/vQaTgy67/JJQuQiVFZSBzG4=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\Download.yml
+ID: "aac7fd46-62df-4930-9a18-fcb09ae45e63"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/download
+Signature: HT7PUjh4iLULnmJ1e6nQwbq/AwufHALiR6/c0uSmDF8=
+Modified: 639201916953138206
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\minus.yml
+ID: "40039917-3406-4dc1-8783-c563b1715eda"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/minus
+Signature: IoWCo8f9xDlJZ/gEoAzXsjgOGG+gHRJxQnOJg2e01oo=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityContent.yml
+ID: "ca2c2b9c-3960-4893-85e9-c4b74c7a6897"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityContent
+Signature: eZ3UuJX8Y4aqSrSfif1Wr7Xczt1TLCcTsvTZ4SF8LoI=
+Modified: 639201916954275972
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityAudio.yml
+ID: "08aa29c8-9f27-4935-b38f-d7f566070006"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityAudio
+Signature: z19fSlazmY961VCbRshHZA47ERd0cDPX6btK0jS6H/g=
+Modified: 639201916954950820
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityPlay.yml
+ID: "ea732ddd-f907-43b1-9d22-6629916b760c"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityPlay
+Signature: yYOtf2NRFf7IJHMCLif069fy8r51QCR45VaQZNaNDUw=
+Modified: 639201916955131584
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\accountFilled.yml
+ID: "7bb2a410-8840-4aae-9a80-3870d715b65f"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/accountFilled
+Signature: jU0lQj6FTpmQnFqhbC0z5LgNQJV2xPWRjN6qq6wDyus=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\account.yml
+ID: "9701283d-28fd-42ff-b03a-46540a946119"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/account
+Signature: JhvaNuHv7PquR31qrZ/fKQwyIqNrS3fw1Sbp+Q4qzyk=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\arrowDownTriangle.yml
+ID: "e5189b9a-30f0-436b-b99d-5b034658b613"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/arrowDownTriangle
+Signature: /qEmsfsFJ/YpUEEn/RIeLblYQ7bP4ZAWM1FD6G3wpe4=
+Modified: 639201916953295984
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\copyFilled.yml
+ID: "8ecf91c9-810b-45c6-b306-d0c0b7d1a52f"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/copyFilled
+Signature: BEhgsb0qH9+EYpEdipZve/D9u3fwtFmoegg0qivsa0s=
+Modified: 639201916953610234
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\copy.yml
+ID: "193f8a01-ad5f-4449-a94e-140412ae7d0e"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/copy
+Signature: xqh8pVSXIbmhk1XZNKxeFc41Giit+uxulfOFAD99MME=
+Modified: 639201916953541925
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\link.yml
+ID: "fc6b2e77-0987-4e96-8081-0e8bf4ba35f7"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/link
+Signature: SChC16QO++4c/RsaDWLODjVtiT4jY/L9NWNGQeFGnNg=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\linkedin.yml
+ID: "891f6a9e-ad8a-4f67-8929-f66f5e3d93e9"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/linkedin
+Signature: uwZFfC1T2cJyQ19Qm0jMardrCzQq8K89W4m3NLd5eB8=
+Modified: 639201916953795044
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\hamburger.yml
+ID: "1946ac06-7bf9-42c2-a60c-c7d8cd956131"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/hamburger
+Signature: ZzBllM2Bs5HbBaIgwN9e9w9ZDvvJ9Vr8oUCN9SSTBHw=
+Modified: 639201916953714363
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityAccount.yml
+ID: "2d30456d-7461-42c9-8fc8-983ccce2fcf2"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityAccount
+Signature: MspHTXesbjMe9BV73PvHlZVfFQVp9DaLrUX3KJXCaBQ=
+Modified: 639201916954181688
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\tiktok.yml
+ID: "313110e9-cb32-442e-951b-fc0301cd0e3f"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/tiktok
+Signature: quo5ggBH5E9Vze/Xqc9+VSK5tMjcklIN/lE1F7be4lU=
+Modified: 639201916954181688
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\plus.yml
+ID: "98fc8b92-28b2-4269-82dc-4e144fa9cb31"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/plus
+Signature: EgikKSYu47m0qsmyNCTQWE0eL1lQmTcNyE327uNrVX0=
+Modified: 639201916953954393
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\youtube.yml
+ID: "27584875-34af-4192-8add-b86293e0f0b6"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/youtube
+Signature: Rd5ZiQ/HEgHR3TScHu9Dm3ia9nc868LSGB+J0e4e/L4=
+Modified: 639201916954507941
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityVideo.yml
+ID: "ad4b365a-84af-4424-a961-08c319262d90"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityVideo
+Signature: rrFfWZ/uFewLO/abg9FJUcEox04/LS9HBQJsJukUySs=
+Modified: 639201916954427209
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\ButtonIcon\utilityMail.yml
+ID: "7ae0b174-21f8-4cb2-b182-3e2140f7402c"
+Parent: "f8ed10ad-3ac1-4b02-b6dd-7b169204b95d"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/ButtonIcon/utilityMail
+Signature: bAeiflrJS+xMmryojfs9CnB4WcN/SNGweH+ny4Cso5c=
+Modified: 639201916954346930
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityMobile.yml
+ID: "0b3aa498-f5f2-4f59-b995-74a50a3f1d04"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityMobile
+Signature: SkNq9KZT8XJYzQDcFu0gQHrK4dA/9xMdhet7gZunPs4=
+Modified: 639201916955096499
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityAccount.yml
+ID: "b78426bd-1b80-4ae0-8a98-8a91a394b029"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityAccount
+Signature: 7eDALVIlNClmFexVqSqJ372FYd/r1JL8NOTAYs2tY9Y=
+Modified: 639201916954950820
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\HeaderIcon\heart.yml
+ID: "a808b372-79b0-4bb6-8136-243f0d3c1821"
+Parent: "aba6d384-e821-4c00-b924-be010e0d3a31"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/HeaderIcon/heart
+Signature: DH3JOF+0ULZkVf8DXgRlKVAmmLgNzzWdEv1FEXqao+E=
+Modified: 639201916954855669
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityTicket.yml
+ID: "f981fed6-9b72-45f8-9241-31be0e2315a6"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityTicket
+Signature: nHfsQ6lYF3VNzdQShKEGKdj+0u7PJ9v6cQ70GH4BOWs=
+Modified: 639201916955131584
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\foundation\DCA.Content\items\settingsContent\DCAContent\UtilityIcons\utilityVideo.yml
+ID: "55d3e4cc-e90b-4364-8222-be3c1b65823d"
+Parent: "30f6ba09-0f56-45b3-9ed7-144778a80311"
+Template: "d2923fee-da4e-49be-830c-e27764dfa269"
+Path: /sitecore/system/Settings/Foundation/DCA/DCAContent/UtilityIcons/utilityVideo
+Signature: J14hZOuC46TZr/X9dhK5fxKd7ezJzfQpSOUGremPRp4=
+Modified: 639201916955180072

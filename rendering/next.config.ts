@@ -5,6 +5,10 @@ import path from "path";
 const mhWebCorePath = path.resolve(__dirname, "src/mh-web-core");
 
 const nextConfig: NextConfig = {
+  // Produce a standalone build (.next/standalone) so the custom
+  // scripts/prepare-standalone.mjs step has output to package for deployment.
+  output: "standalone",
+
   // Webpack aliases to resolve @mhadm/* imports to local mh-web-core sources
   webpack: (config) => {
     config.resolve.alias = {

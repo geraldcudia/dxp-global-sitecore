@@ -1,0 +1,37 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\renderingsMedia\DCAMedia.yml
+ID: "3db9c37b-d18b-417f-8427-5f281680e92f"
+Parent: "a9d733a9-7b9f-49fa-a043-080e8f6b8666"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCAMedia
+Signature: 0p2mP6IFTtEtWsi47WEy0xIjiHTkADMiTi8DEn/XVN8=
+Modified: 639201916914274783
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\renderingsMedia\DCAMedia\DCAVideo.yml
+ID: "44c58429-89cb-4fce-b3f0-d47ec194ac9b"
+Parent: "3db9c37b-d18b-417f-8427-5f281680e92f"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCAMedia/DCAVideo
+Signature: /R7cohnW5G9QXHSYT7HfHz7t1LyKnZgQsvF1jnbkWJU=
+Modified: 639201916914387335
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\renderingsMedia\DCAMedia\DCAImage.yml
+ID: "57f1c006-c463-444c-bdd3-cacce3d32509"
+Parent: "3db9c37b-d18b-417f-8427-5f281680e92f"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCAMedia/DCAImage
+Signature: MqA0kWgTac0aQKnta3Fn7Hll0b5FEg+rIrZOTNMUPpw=
+Modified: 639201916914347103
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\feature\DCA.Media\items\renderingsMedia\DCAMedia\DCAVideoCard.yml
+ID: "02fcfcb9-0861-4b27-96ab-0bb4d33fccfd"
+Parent: "3db9c37b-d18b-417f-8427-5f281680e92f"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/DCA/DCAMedia/DCAVideoCard
+Signature: Ra6SHvd906R0HH5nTGQ12kfFsCmxIlzWqp23Wci5RhA=
+Modified: 639201916914407465

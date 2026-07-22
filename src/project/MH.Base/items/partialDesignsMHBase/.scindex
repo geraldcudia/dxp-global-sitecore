@@ -1,0 +1,163 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Global\Global Footer.yml
+ID: "e06cd1d0-7500-4adc-9137-46662fca7d46"
+Parent: "c9184210-a0c8-472b-b332-1161ca21a8c2"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Global/Global Footer"
+Signature: anH8jxD1RYS5pxWOdg1Mbbk1FnwfmDpMDgaxOsWCrHI=
+Modified: 639201916981952083
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Global\Global Header.yml
+ID: "d47a30cd-5cbe-4a8a-ae65-8c7dcc88a872"
+Parent: "c9184210-a0c8-472b-b332-1161ca21a8c2"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Global/Global Header"
+Signature: IpsSIH/okMqz1VSj3r0xN5XPmTqqd885EGVRIkOCJjw=
+Modified: 639201916981952083
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Landing Page Header.yml
+ID: "ae30dfa4-e423-442f-b77a-eae9677ed986"
+Parent: "e1d0368c-cb5f-4038-831a-923e5a300647"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Landing Page Header"
+Signature: TbotfpFesrk3+O4fKi0OjhxQuCg2xKZsJKZFN9yEyII=
+Modified: 639201916982106419
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs.yml
+ID: "d03eaa58-e228-4163-aec2-2db905516d92"
+Parent: "d5d11a4d-33f0-42bb-9847-503ced7ff9d7"
+Template: "aca29f0e-52f3-4af4-8b6f-81575a3ae881"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs"
+Signature: 7o2LIH/RTGjPyWQWjcBl01On2aoi+NFQ4qFRtJxWz54=
+Modified: 639201916981794485
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Property Detail Page Header.yml
+ID: "6e681448-e31e-44a6-b543-0d76bb9c03f5"
+Parent: "e1d0368c-cb5f-4038-831a-923e5a300647"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Property Detail Page Header"
+Signature: TUZYmmoQalnAgtytdBY5s3YOOZki+n+c3M3jU8GmJ5o=
+Modified: 639201916982181831
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Property Listing Page Header.yml
+ID: "65db9b7e-420b-4c30-a653-2dec9e09f82d"
+Parent: "e1d0368c-cb5f-4038-831a-923e5a300647"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Property Listing Page Header"
+Signature: GPbMUJ0U2qNl6ZJQohxFXsBEMNu8aM2uhfaVQXzUzxI=
+Modified: 639201916982262235
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Forms\Booking Form\Data.yml
+ID: "fe65d854-a124-46c6-8623-60fba461df43"
+Parent: "8c47f270-fa9f-419a-9336-538f6d095608"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Forms/Booking Form/Data"
+Signature: WdfxSSwD6IY4DOcgLPd8D40M1lu3wVsOLHx7viMBx8U=
+Modified: 639201944861204832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Forms\Booking Form.yml
+ID: "8c47f270-fa9f-419a-9336-538f6d095608"
+Parent: "137ffa26-a853-4c0d-8e29-684e095b8edd"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Forms/Booking Form"
+Signature: WEaIahbX5mBltSd+SD1H9z6AVk/AX1obi61VYDIdH2Q=
+Modified: 639201944861204832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Forms.yml
+ID: "137ffa26-a853-4c0d-8e29-684e095b8edd"
+Parent: "d03eaa58-e228-4163-aec2-2db905516d92"
+Template: "fb00a5bf-b465-45b3-9442-66c9da1905e6"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Forms"
+Signature: uLJrK4LNTlp7mxg+JRsRxZlSqOJQagOut8mkVOoBaTw=
+Modified: 639201916981794485
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers.yml
+ID: "e1d0368c-cb5f-4038-831a-923e5a300647"
+Parent: "d03eaa58-e228-4163-aec2-2db905516d92"
+Template: "fb00a5bf-b465-45b3-9442-66c9da1905e6"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers"
+Signature: lMU//mje03bdaBRA7qrhjVd+DpfjPWFRextuyfjUsTk=
+Modified: 639201916982106419
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Global.yml
+ID: "c9184210-a0c8-472b-b332-1161ca21a8c2"
+Parent: "d03eaa58-e228-4163-aec2-2db905516d92"
+Template: "fb00a5bf-b465-45b3-9442-66c9da1905e6"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Global"
+Signature: 8nEq450hFgWqjfp4GDMJui10IiyT5rcYC4sUZ37FnRU=
+Modified: 639201916981952083
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Global\Global Footer\Data.yml
+ID: "c70428ce-efdd-4177-ac0c-3f5cf8dc2557"
+Parent: "e06cd1d0-7500-4adc-9137-46662fca7d46"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Global/Global Footer/Data"
+Signature: sP0X6CPmDvPODZ2V9Sc/dx+t5syVgLbuzW9AmshJnYk=
+Modified: 639201916981952083
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Global\Global Header\Data.yml
+ID: "1092c0dd-6953-4296-8910-1237d8c060cd"
+Parent: "d47a30cd-5cbe-4a8a-ae65-8c7dcc88a872"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Global/Global Header/Data"
+Signature: WjbWF/k/dpAxa66QYQNBV3J3Q6XtK8VekVR7N8oLEMo=
+Modified: 639201916981952083
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Landing Page Header\Data.yml
+ID: "b41ed07b-18bb-4526-a0c8-8e3c319d14fc"
+Parent: "ae30dfa4-e423-442f-b77a-eae9677ed986"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Landing Page Header/Data"
+Signature: +26WFKV3oi9+7qJ7Dn8hF+715jygkMeqIhHLKkn/5RM=
+Modified: 639201916982106419
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Property Detail Page Header\Data.yml
+ID: "5821090f-833f-457d-9008-9e1efe27d3ea"
+Parent: "6e681448-e31e-44a6-b543-0d76bb9c03f5"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Property Detail Page Header/Data"
+Signature: zKsif68AkqidOICFeUwnIUN6v8NH2QYnixT51mj0W7A=
+Modified: 639201916982181831
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Property Listing Page Header\Data.yml
+ID: "ddd5f1f3-3d7e-4ccd-82f3-bbebb2f880e7"
+Parent: "65db9b7e-420b-4c30-a653-2dec9e09f82d"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Property Listing Page Header/Data"
+Signature: QCaIbDdsPLgyOKMCTm5rlGAuwS6Q8CEBubOcJ9F4dQo=
+Modified: 639201916982275889
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Forms\Booking Form\Data\Booking 1.yml
+ID: "a6fe265e-f126-4f06-baff-01a53d4dc3a7"
+Parent: "fe65d854-a124-46c6-8623-60fba461df43"
+Template: "c8f9db56-23b9-4ef2-a89c-d04b6b7a2d81"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Forms/Booking Form/Data/Booking 1"
+Signature: 9UTlX3PaP4So36AAKyKRQl0zez/u5+SPUC3RZT6/YvU=
+Modified: 639201944861204832
+---
+File: |
+  C:\Users\lumali\dev\dxp-global-sitecore\src\project\MH.Base\items\partialDesignsMHBase\Partial Designs\Headers\Landing Page Header\Data\HeroBanner 1.yml
+ID: "5ebf406a-9ae0-4c65-8733-c94fd8755cd6"
+Parent: "b41ed07b-18bb-4526-a0c8-8e3c319d14fc"
+Template: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Path: "/sitecore/content/mh/mh-base/Presentation/Partial Designs/Headers/Landing Page Header/Data/HeroBanner 1"
+Signature: ELAjW0SZIFAL1DpIt8WLOt+bWK6fMjKfu7YgCgCTSr0=
+Modified: 639201944861204832

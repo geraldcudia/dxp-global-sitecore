@@ -282,10 +282,10 @@ export const PropertyDetailContainer: React.FC<
 
   return (
     <div className={cn("w-full", className)}>
-      {/* PropertyDetailSummary (horizontal layout with hero images) */}
+      {/* PropertyDetailSummary (vertical layout with hero images) */}
       <PropertyDetailSummary
         {...summary}
-        layout="horizontal"
+        layout="vertical"
         brandLogoAlt={brandLogoAlt}
         prevSlideAriaLabel={prevSlideAriaLabel}
         nextSlideAriaLabel={nextSlideAriaLabel}
