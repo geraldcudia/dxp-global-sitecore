@@ -10,6 +10,7 @@
 .sitecore/package-cache/
 
 # Ephemeral index caches used by serialization, do not commit
+.scindex
 **/.scindex
 
 # Don't commit packages
