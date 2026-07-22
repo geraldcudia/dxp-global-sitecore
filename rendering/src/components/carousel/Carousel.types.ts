@@ -55,6 +55,26 @@ export interface CarouselFields {
   Eyebrow?: {
     jsonValue: Field<string>;
   };
+  /** Toggle — placeholder flag for future BFF dynamic data integration */
+  IsDynamic?: {
+    jsonValue: Field<string>;
+  };
+  /** Accessible label for the carousel region */
+  AriaLabel?: {
+    jsonValue: Field<string>;
+  };
+  /** Empty state message */
+  EmptyStateText?: {
+    jsonValue: Field<string>;
+  };
+  /** Previous button label */
+  PreviousLabel?: {
+    jsonValue: Field<string>;
+  };
+  /** Next button label */
+  NextLabel?: {
+    jsonValue: Field<string>;
+  };
   Items?: {
     results: CarouselItemField[];
   };
@@ -71,9 +91,10 @@ export interface CarouselParams {
   CSSStyles?: string;
   Background?: string;
   TitleColor?: string;
-  ComponentID?: string; // Will be use to fetch information from an external API.
-  PropertyID?: string; // Will be use to fetch information from an external API.
-  ExperienceID?: string; // Will be use to fetch information from an external API.
+  ShowCounter?: string;
+  ComponentID?: string;
+  PropertyID?: string;
+  ExperienceID?: string;
 }
 
 /**

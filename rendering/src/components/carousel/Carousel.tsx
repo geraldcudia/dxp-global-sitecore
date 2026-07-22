@@ -10,7 +10,7 @@ const FALLBACKS = {
   title: "Beach Escapes",
   autoplayInterval: 4000,
   visibleCards: 3,
-  primary: [
+  "primary": [
     {
       id: "fallback-ao-1",
       title: "Beach Escapes",
@@ -52,7 +52,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  secondary: [
+  "tertiary": [
     {
       id: "fallback-bp-1",
       title: "Anantara Kihavah",
@@ -96,7 +96,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  tertiary: [
+  "secondary": [
     {
       id: "fallback-vw-1",
       title: "Anantara Koh Yao Yai Resort & Villas",
@@ -126,7 +126,7 @@ const FALLBACKS = {
       href: "#",
     },
   ] as CarouselItem[],
-  quaternary: [
+  "quaternary": [
     {
       id: "fallback-td-1",
       title: "Phang Nga Bay",
@@ -208,6 +208,18 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
     : FALLBACKS.visibleCards;
   const background = params?.Background || "";
   const titleColor = params?.TitleColor || "";
+
+  // Parse ShowCounter flag from Sitecore checkbox/toggle parameter
+  const showCounter = params?.ShowCounter === "1";
+
+  // Parse isDynamic flag from Sitecore checkbox/toggle field (placeholder for future BFF integration)
+  const isDynamic = datasourceFields?.IsDynamic?.jsonValue?.value === "1";
+
+  // Resolve Sitecore label fields with fallbacks
+  const ariaLabel = datasourceFields?.AriaLabel?.jsonValue?.value;
+  const emptyStateText = datasourceFields?.EmptyStateText?.jsonValue?.value;
+  const previousLabel = datasourceFields?.PreviousLabel?.jsonValue?.value;
+  const nextLabel = datasourceFields?.NextLabel?.jsonValue?.value;
 
   // Resolve Title and Eyebrow with fallbacks
   const title = datasourceFields?.Title?.jsonValue?.value || FALLBACKS.title;
@@ -490,6 +502,12 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
             visibleCards={visibleCards}
             background={background}
             titleColor={titleColor}
+            ariaLabel={ariaLabel}
+            emptyStateText={emptyStateText}
+            previousLabel={previousLabel}
+            nextLabel={nextLabel}
+            isDynamic={isDynamic}
+            showCounter={showCounter}
           />
         </div>
       </div>
@@ -508,6 +526,12 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
         visibleCards={visibleCards}
         background={background}
         titleColor={titleColor}
+        ariaLabel={ariaLabel}
+        emptyStateText={emptyStateText}
+        previousLabel={previousLabel}
+        nextLabel={nextLabel}
+        isDynamic={isDynamic}
+        showCounter={showCounter}
       />
     </div>
   );
