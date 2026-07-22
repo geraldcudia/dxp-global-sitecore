@@ -1,6 +1,5 @@
 import React from "react";
 import { SearchStep } from "./types";
-import { Typography } from "../Typography/typography";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import { Button } from "../Button/button";
 
@@ -25,9 +24,7 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
   showBack,
 }) => {
   return (
-    <div className="bg-[#13213c] text-white flex justify-between items-center px-4 py-4 relative w-full shrink-0 select-none sticky top-0 z-50 shadow-md gap-[12px]">
-      {/* Back Arrow Option */}
-
+    <div className="bg-[#13213c] text-white flex justify-between items-center px-4 py-3 md:py-4 relative w-full shrink-0 select-none sticky top-0 z-50 shadow-md gap-[12px]">
       <div className="flex items-center justify-center">
         {showBack ? (
           <Button
@@ -43,8 +40,8 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
         )}
       </div>
 
-      <div className="flex-1 text-center">
-        <Typography variant="h4">{STEP_TITLES[step]}</Typography>
+      <div className="flex-1 text-center font-display md:text-[54px] text-[30px] leading-display-md font-bold tracking-normal">
+        {STEP_TITLES[step]}
       </div>
 
       {/* Close Icon Option */}

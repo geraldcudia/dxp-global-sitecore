@@ -9,6 +9,7 @@ import { GuestStep } from "./GuestStep";
 import { SummaryStep } from "./SummaryStep";
 import { useClickOutside } from "./hooks";
 import { getNightsCount } from "./utils";
+import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
 interface SearchModalProps {
   isOpen: boolean;
@@ -32,11 +33,19 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   maxMonth,
 }) => {
   const [mounted, setMounted] = useState(false);
+  const [isCustomGuestActive, setIsCustomGuestActive] = useState(false);
   const modalRef = useClickOutside<HTMLDivElement>(onClose, isOpen);
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  // Reset custom guest active state when modal closes
+  useEffect(() => {
+    if (!isOpen) {
+      setIsCustomGuestActive(false);
+    }
+  }, [isOpen]);
 
   // Prevent background scroll when modal is open
   useEffect(() => {
@@ -56,7 +65,11 @@ export const SearchModal: React.FC<SearchModalProps> = ({
     if (currentStep === "dates") {
       setCurrentStep("destination");
     } else if (currentStep === "guests") {
-      setCurrentStep("dates");
+      if (isCustomGuestActive) {
+        setIsCustomGuestActive(false);
+      } else {
+        setCurrentStep("dates");
+      }
     } else if (currentStep === "summary") {
       setCurrentStep("guests");
     }
@@ -77,93 +90,111 @@ export const SearchModal: React.FC<SearchModalProps> = ({
         ref={modalRef}
         className="relative w-full md:w-[714px] h-full bg-white shadow-2xl flex flex-col z-10 transition-transform duration-300 transform translate-x-0"
       >
-        {/* Dynamic header - Hide for Summary Step since it renders its own title */}
-        {currentStep !== "summary" && (
-          <ModalHeader
-            step={currentStep}
+        {currentStep !== "summary" ? (
+          <>
+            {/* Dynamic header - Hide for Summary Step */}
+            <ModalHeader
+              step={currentStep}
+              onBack={handleBack}
+              onClose={onClose}
+              showBack={showBack}
+            />
+
+            {/* Step Content */}
+            <div className="flex-1 overflow-y-auto">
+              {currentStep === "destination" && (
+                <DestinationStep
+                  searchData={searchData}
+                  onChange={(dest: string, experience?: string) => {
+                    setSearchData((prev) => ({
+                      ...prev,
+                      destination: dest,
+                      selectedExperience: experience,
+                    }));
+                  }}
+                  onContinue={() => setCurrentStep("dates")}
+                />
+              )}
+
+              {currentStep === "dates" && (
+                <DateStep
+                  searchData={searchData}
+                  onChange={(inDate: string, outDate: string) => {
+                    setSearchData((prev) => ({
+                      ...prev,
+                      checkIn: inDate,
+                      checkOut: outDate,
+                    }));
+                  }}
+                  maxMonth={maxMonth}
+                />
+              )}
+
+              {currentStep === "guests" && (
+                <GuestStep
+                  searchData={searchData}
+                  onChange={(
+                    rooms: number,
+                    adults: number,
+                    children: number,
+                    roomList: RoomSelection[],
+                  ) => {
+                    setSearchData((prev) => ({
+                      ...prev,
+                      rooms,
+                      adults,
+                      children,
+                      roomList,
+                    }));
+                  }}
+                  showCustomEditor={isCustomGuestActive}
+                  onCustomEditorToggle={setIsCustomGuestActive}
+                  onClose={onClose}
+                  onContinue={() => setCurrentStep("summary")}
+                />
+              )}
+            </div>
+
+            {/* Dynamic Step Footer */}
+            {currentStep === "dates" && (
+              <ModalFooter
+                onContinue={() => setCurrentStep("guests")}
+                continueLabel={
+                  getNightsCount(searchData.checkIn, searchData.checkOut) > 0
+                    ? `Select ${getNightsCount(searchData.checkIn, searchData.checkOut)} ${getNightsCount(searchData.checkIn, searchData.checkOut) === 1 ? "night" : "nights"}`
+                    : "Choose dates"
+                }
+                isContinueDisabled={!searchData.checkIn || !searchData.checkOut}
+              />
+            )}
+
+            {currentStep === "guests" && (
+              <ModalFooter onContinue={() => setCurrentStep("summary")}>
+                {isCustomGuestActive && (
+                  <div className="flex items-center gap-2 py-1">
+                    <DynamicIcon
+                      name="info"
+                      className="w-6 h-6 text-[#13213c] shrink-0"
+                    />
+                    <span className="font-sans font-normal text-[#13213c] text-[14px] leading-[20px] tracking-normal">
+                      Age-based rates may be available
+                    </span>
+                  </div>
+                )}
+              </ModalFooter>
+            )}
+          </>
+        ) : (
+          <SummaryStep
+            searchData={searchData}
+            onEdit={(step) => setCurrentStep(step)}
             onBack={handleBack}
             onClose={onClose}
-            showBack={showBack}
+            onSearch={(data) => {
+              onSearch(data);
+              onClose();
+            }}
           />
-        )}
-
-        {/* Step Content */}
-        <div className="flex-1 overflow-y-auto">
-          {currentStep === "destination" && (
-            <DestinationStep
-              searchData={searchData}
-              onChange={(dest: string, experience?: string) => {
-                setSearchData((prev) => ({
-                  ...prev,
-                  destination: dest,
-                  selectedExperience: experience,
-                }));
-              }}
-              onContinue={() => setCurrentStep("dates")}
-            />
-          )}
-
-          {currentStep === "dates" && (
-            <DateStep
-              searchData={searchData}
-              onChange={(inDate: string, outDate: string) => {
-                setSearchData((prev) => ({
-                  ...prev,
-                  checkIn: inDate,
-                  checkOut: outDate,
-                }));
-              }}
-              maxMonth={maxMonth}
-            />
-          )}
-
-          {currentStep === "guests" && (
-            <GuestStep
-              searchData={searchData}
-              onChange={(
-                rooms: number,
-                adults: number,
-                children: number,
-                roomList: RoomSelection[],
-              ) => {
-                setSearchData((prev) => ({
-                  ...prev,
-                  rooms,
-                  adults,
-                  children,
-                  roomList,
-                }));
-              }}
-            />
-          )}
-
-          {currentStep === "summary" && (
-            <SummaryStep
-              searchData={searchData}
-              onEdit={() => setCurrentStep("destination")}
-              onSearch={(data) => {
-                onSearch(data);
-                onClose();
-              }}
-            />
-          )}
-        </div>
-
-        {/* Dynamic Step Footer */}
-        {currentStep === "dates" && (
-          <ModalFooter
-            onContinue={() => setCurrentStep("guests")}
-            continueLabel={
-              getNightsCount(searchData.checkIn, searchData.checkOut) > 0
-                ? `Select ${getNightsCount(searchData.checkIn, searchData.checkOut)} ${getNightsCount(searchData.checkIn, searchData.checkOut) === 1 ? "night" : "nights"}`
-                : "Choose dates"
-            }
-            isContinueDisabled={!searchData.checkIn || !searchData.checkOut}
-          />
-        )}
-
-        {currentStep === "guests" && (
-          <ModalFooter onContinue={() => setCurrentStep("summary")} />
         )}
       </div>
     </div>,

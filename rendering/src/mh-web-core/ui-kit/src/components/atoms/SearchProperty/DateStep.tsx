@@ -27,8 +27,8 @@ export const DateStep: React.FC<DateStepProps> = ({
   const checkOutDate = searchData.checkOut ? dayjs(searchData.checkOut) : null;
 
   return (
-    <div className="flex flex-col items-center py-[32px] px-[48px] gap-[24px] select-none">
-      <div className="mx-6 inline-flex items-center rounded-[8px] bg-[#f5f5f5] p-1">
+    <div className="flex flex-col items-center py-[24px] px-[16px] sm:py-[32px] sm:px-[48px] gap-[24px] select-none">
+      <div className="mx-6 flex w-full rounded-[8px] bg-[#f5f5f5] p-1 sm:inline-flex sm:w-auto">
         {DATE_MODE_TABS.map((tab) => {
           const active = activeTab === tab.key;
 
@@ -38,20 +38,23 @@ export const DateStep: React.FC<DateStepProps> = ({
               type="button"
               onClick={() => setActiveTab(tab.key)}
               className={`
-              rounded-[4px]
-              px-[16px]
-              py-[8px]
-              text-sm
-              font-medium
-              whitespace-nowrap
-              transition-all
-              duration-200
-              ${
-                active
-                  ? "bg-white text-[#13213c] shadow-[0_2px_8px_rgba(0,0,0,0.08)]"
-                  : "bg-transparent text-[#13213c]/60 hover:text-[#13213c]"
-              }
-            `}
+    flex-1
+    rounded-[4px]
+    px-[16px]
+    py-[8px]
+    text-sm
+    font-medium
+    text-center
+    whitespace-nowrap
+    transition-all
+    duration-200
+    sm:flex-none
+    ${
+      active
+        ? "bg-white text-[#13213c] shadow-[0_2px_8px_rgba(0,0,0,0.08)]"
+        : "bg-transparent text-[#13213c]/60 hover:text-[#13213c]"
+    }
+  `}
             >
               {tab.label}
             </button>

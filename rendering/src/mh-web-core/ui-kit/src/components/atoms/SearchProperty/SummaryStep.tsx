@@ -1,24 +1,64 @@
 import React, { useState } from "react";
-import { SearchData } from "./types";
-import { formatDateRange, formatGuests, getNightsCount } from "./utils";
-import {
-  CalendarIcon,
-  GuestsIcon,
-  MarkerPin_01Icon,
-} from "../../../assets/icons/generated";
+import { SearchData, SearchStep } from "./types";
+import { formatDateRange, formatGuests } from "./utils";
+import { ModalHeader } from "./ModalHeader";
+import { ModalFooter } from "./ModalFooter";
+import { ChevronDownIcon } from "../../../assets/icons/generated";
 
 interface SummaryStepProps {
   searchData: SearchData;
-  onEdit: () => void;
+  onEdit: (step: SearchStep) => void;
+  onBack: () => void;
+  onClose: () => void;
   onSearch: (data: SearchData) => void;
 }
+
+const getDestinationImage = (destination: string) => {
+  const dest = (destination || "").toLowerCase();
+  if (dest.includes("phuket")) {
+    return "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80";
+  }
+  if (dest.includes("bangkok")) {
+    return "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=800&q=80";
+  }
+  if (dest.includes("bali")) {
+    return "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80";
+  }
+  return "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80";
+};
+
+const getCountryFromDestination = (destination: string) => {
+  if (!destination) return "Thailand";
+  const parts = destination.split(",");
+  if (parts.length > 1) {
+    return parts[parts.length - 1].trim();
+  }
+  const destLower = destination.toLowerCase();
+  if (destLower.includes("phuket") || destLower.includes("bangkok") || destLower.includes("samui")) {
+    return "Thailand";
+  }
+  if (destLower.includes("bali") || destLower.includes("jakarta")) {
+    return "Indonesia";
+  }
+  return "Thailand";
+};
+
+const getCityFromDestination = (destination: string) => {
+  if (!destination) return "Phuket";
+  const parts = destination.split(",");
+  return parts[0].trim();
+};
 
 export const SummaryStep: React.FC<SummaryStepProps> = ({
   searchData,
   onEdit,
+  onBack,
+  onClose,
   onSearch,
 }) => {
-  const [promoCode, setPromoCode] = useState("");
+  const [promoCode, setPromoCode] = useState(searchData.promoCode || "");
+  const [isPromoExpanded, setIsPromoExpanded] = useState(!!searchData.promoCode);
+  const [includeTaxes, setIncludeTaxes] = useState(false);
 
   const handleSearchClick = () => {
     onSearch({
@@ -27,120 +67,182 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
     });
   };
 
-  const nights = getNightsCount(searchData.checkIn, searchData.checkOut);
+  const Toggle = ({ checked, onChange }: { checked: boolean; onChange: () => void }) => {
+    return (
+      <button
+        type="button"
+        onClick={onChange}
+        className={`relative inline-flex h-[32px] w-[56px] shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${
+          checked ? "bg-[#13213c]" : "bg-[#e4e4e4]"
+        }`}
+      >
+        <span
+          className={`pointer-events-none inline-block h-[28px] w-[28px] transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out ${
+            checked ? "translate-x-[24px]" : "translate-x-0"
+          }`}
+        />
+      </button>
+    );
+  };
+
+  const destination = searchData.destination || "Phuket";
+  const country = getCountryFromDestination(destination);
+  const city = getCityFromDestination(destination);
 
   return (
-    <div className="flex flex-col h-full select-none bg-white p-6">
-      {/* Title */}
-      <h3 className="font-bold text-neutral-800 text-lg uppercase tracking-wider mb-6 border-b pb-4">
-        RESERVATION SUMMARY
-      </h3>
+    <div className="flex flex-col h-full bg-white select-none">
+      <ModalHeader
+        step="summary"
+        onBack={onBack}
+        onClose={onClose}
+        showBack={true}
+      />
 
-      {/* Summary Cards */}
-      <div className="space-y-4 flex-1">
-        {/* Destination Card */}
-        <div className="flex items-start gap-4 p-4 bg-neutral-50 rounded-xl border border-neutral-100">
-          <MarkerPin_01Icon className="w-5 h-5 text-neutral-500 mt-1 shrink-0" />
-          <div className="min-w-0">
-            <div className="text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-1">
-              Destination
+      {/* Main scrollable body matching exact spacing, colors, and margins from Figma */}
+      <div className="flex-1 overflow-y-auto px-[16px] md:px-[24px] py-[16px] md:py-[24px]">
+        <div className="flex flex-col gap-[16px] max-w-[440px] mx-auto w-full">
+          
+          {/* Image Card Navigation */}
+          <div className="relative w-full aspect-[343/228.6] md:h-[293px] md:aspect-none bg-[#13213c] overflow-clip rounded-[8px] shrink-0 shadow-sm">
+            <img
+              alt={destination}
+              className="absolute inset-0 max-w-none object-cover pointer-events-none size-full animate-fade-in"
+              src={getDestinationImage(destination)}
+            />
+            {/* Dark overlay with gradience exactly matching Figma */}
+            <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0.1)] via-[rgba(0,0,0,0.2)] to-[rgba(0,0,0,0.4)] inset-0" />
+            
+            {/* Top Region Title: Country Name */}
+            <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center">
+              <span className="font-sans font-semibold text-[16px] leading-[24px] text-white tracking-[1.6px] uppercase text-center drop-shadow-sm">
+                {country}
+              </span>
             </div>
-            <div className="font-semibold text-neutral-800 text-base">
-              {searchData.destination || "Not selected"}
+
+            {/* Bottom Region Title: City Name */}
+            <div className="absolute bottom-0 left-0 right-0 pb-[32px] pt-[16px] px-[12px] flex flex-col items-center">
+              <span className="font-header md:text-[72px] text-[30px] md:leading-[64px] leading-[27px] font-semibold text-white tracking-normal text-center uppercase drop-shadow-md">
+                {city}
+              </span>
+              <div className="h-[20px] w-[1px] bg-white/60 mt-2" />
             </div>
-            {searchData.selectedExperience && (
-              <div className="text-xs text-amber-600 font-semibold uppercase tracking-wider mt-1">
-                Experience: {searchData.selectedExperience}
-              </div>
-            )}
           </div>
-        </div>
 
-        {/* Dates Card */}
-        <div className="flex items-start gap-4 p-4 bg-neutral-50 rounded-xl border border-neutral-100">
-          <CalendarIcon className="w-5 h-5 text-neutral-500 mt-1 shrink-0" />
-          <div className="min-w-0">
-            <div className="text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-1">
-              Stay Dates
-            </div>
-            <div className="font-semibold text-neutral-800 text-base">
-              {formatDateRange(searchData.checkIn, searchData.checkOut)}
-            </div>
-            {nights > 0 && (
-              <div className="text-xs text-neutral-500 font-semibold mt-1">
-                {nights} {nights === 1 ? "Night" : "Nights"}
+          {/* Selections Section matching Figma layout precisely */}
+          <div className="flex flex-col gap-[4px] w-full">
+            {/* Destination Selection Row */}
+            <div className="flex justify-between items-center py-[8px] w-full border-b border-neutral-100/40">
+              <div className="flex flex-col gap-[4px] items-start min-w-0">
+                <span className="text-[14px] font-medium text-[#7a7a7a] tracking-[1.4px] uppercase leading-[20px]">
+                  DESTINATION
+                </span>
+                <span className="text-[16px] font-bold text-[#13213c] leading-[24px] truncate max-w-full">
+                  {destination}
+                </span>
               </div>
-            )}
-          </div>
-        </div>
-
-        {/* Guests Card */}
-        <div className="flex items-start gap-4 p-4 bg-neutral-50 rounded-xl border border-neutral-100">
-          <GuestsIcon className="w-5 h-5 text-neutral-500 mt-1 shrink-0" />
-          <div className="min-w-0 flex-1">
-            <div className="text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-1">
-              Rooms & Guests
+              <button
+                type="button"
+                onClick={() => onEdit("destination")}
+                className="text-[14px] font-medium text-[#13213c] tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
+              >
+                Edit
+              </button>
             </div>
-            <div className="font-semibold text-neutral-800 text-base">
-              {formatGuests(
-                searchData.rooms,
-                searchData.adults,
-                searchData.children,
+
+            {/* Stay Dates Selection Row */}
+            <div className="flex justify-between items-center py-[8px] w-full border-b border-neutral-100/40">
+              <div className="flex flex-col gap-[4px] items-start min-w-0">
+                <span className="text-[14px] font-medium text-[#7a7a7a] tracking-[1.4px] uppercase leading-[20px]">
+                  DATES
+                </span>
+                <span className="text-[16px] font-bold text-[#13213c] leading-[24px] truncate max-w-full">
+                  {formatDateRange(searchData.checkIn, searchData.checkOut)}
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => onEdit("dates")}
+                className="text-[14px] font-medium text-[#13213c] tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
+              >
+                Edit
+              </button>
+            </div>
+
+            {/* Rooms and Guests Selection Row */}
+            <div className="flex justify-between items-center py-[8px] w-full">
+              <div className="flex flex-col gap-[4px] items-start min-w-0">
+                <span className="text-[14px] font-medium text-[#7a7a7a] tracking-[1.4px] uppercase leading-[20px]">
+                  ROOMS
+                </span>
+                <span className="text-[16px] font-bold text-[#13213c] leading-[24px] truncate max-w-full">
+                  {formatGuests(
+                    searchData.rooms,
+                    searchData.adults,
+                    searchData.children,
+                  )}
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => onEdit("guests")}
+                className="text-[14px] font-medium text-[#13213c] tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
+              >
+                Edit
+              </button>
+            </div>
+          </div>
+
+          {/* Divider */}
+          <div className="w-full h-[1px] bg-neutral-200/80 my-2" />
+
+          {/* Accordion and Switch Settings */}
+          <div className="flex flex-col gap-[4px] w-full">
+            {/* Promo Code Accordion */}
+            <div className="w-full">
+              <button
+                type="button"
+                onClick={() => setIsPromoExpanded(!isPromoExpanded)}
+                className="flex justify-between items-center w-full py-[12px] text-left focus:outline-none"
+              >
+                <span className="text-[16px] font-semibold text-[#13213c] leading-[24px]">
+                  Add promo code
+                </span>
+                <ChevronDownIcon
+                  className={`w-5 h-5 text-[#13213c] transition-transform duration-200 ${
+                    isPromoExpanded ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+              {isPromoExpanded && (
+                <div className="pb-[12px] pt-1 transition-all duration-200">
+                  <input
+                    id="promo"
+                    type="text"
+                    value={promoCode}
+                    onChange={(e) => setPromoCode(e.target.value)}
+                    placeholder="ENTER PROMO CODE"
+                    className="w-full bg-[#fcfcfc] border border-neutral-200 rounded-[8px] px-4 py-3 text-sm font-semibold uppercase tracking-wider text-[#13213c] placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#13213c]/20 focus:border-[#13213c] transition-all font-sans"
+                  />
+                </div>
               )}
             </div>
-            {searchData.roomList && searchData.roomList.length > 0 && (
-              <div className="text-xs text-neutral-500 mt-2 space-y-1 border-t border-neutral-200/60 pt-2">
-                {searchData.roomList.map((room, idx) => (
-                  <div key={idx} className="flex justify-between">
-                    <span>Room {idx + 1}:</span>
-                    <span className="font-medium text-neutral-700">
-                      {room.adults} {room.adults === 1 ? "Adult" : "Adults"}
-                      {room.children > 0 &&
-                        `, ${room.children} ${room.children === 1 ? "Child" : "Children"}`}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
+
+            {/* Include taxes and fees Switch Toggle */}
+            <div className="flex justify-between items-center py-[12px] w-full">
+              <span className="text-[16px] font-semibold text-[#13213c] leading-[24px]">
+                Include taxes and fees
+              </span>
+              <Toggle checked={includeTaxes} onChange={() => setIncludeTaxes(!includeTaxes)} />
+            </div>
           </div>
-        </div>
 
-        {/* Promotional Code Section */}
-        <div className="pt-4 border-t border-neutral-100">
-          <label
-            htmlFor="promo"
-            className="block text-xs uppercase tracking-wider text-gray-neutral-400 font-bold mb-2"
-          >
-            Promo Code (Optional)
-          </label>
-          <input
-            id="promo"
-            type="text"
-            value={promoCode}
-            onChange={(e) => setPromoCode(e.target.value)}
-            placeholder="ENTER PROMO CODE"
-            className="w-full bg-neutral-50 border border-neutral-200 rounded-lg px-4 py-3 text-sm font-semibold uppercase tracking-wider text-neutral-800 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 transition-all"
-          />
         </div>
       </div>
 
-      {/* Buttons */}
-      <div className="flex flex-col gap-3 pt-6 border-t mt-6">
-        <button
-          type="button"
-          onClick={onEdit}
-          className="w-full py-3.5 border border-neutral-300 rounded-full font-bold text-sm text-neutral-700 tracking-wider uppercase hover:border-neutral-400 active:bg-neutral-50 transition-all focus:outline-none"
-        >
-          Edit Selections
-        </button>
-        <button
-          type="button"
-          onClick={handleSearchClick}
-          className="w-full py-4 bg-[#111111] text-white rounded-full font-bold text-sm tracking-widest uppercase hover:bg-neutral-800 active:bg-black shadow-md transition-all focus:outline-none"
-        >
-          Search Properties
-        </button>
-      </div>
+      <ModalFooter
+        onContinue={handleSearchClick}
+        continueLabel="Search properties"
+      />
     </div>
   );
 };

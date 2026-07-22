@@ -92,16 +92,31 @@ export const Calendar: React.FC<CalendarProps> = ({
           {monthsSlider.map((m, idx) => {
             const isCurrent = m.isSame(baseMonth, "month");
             const isPastMonth = m.isBefore(currentMonth, "month");
-            const isFutureMonth = m.isAfter(currentMonth.add(maxMonth, "month"), "month");
+            const isFutureMonth = m.isAfter(
+              currentMonth.add(maxMonth, "month"),
+              "month",
+            );
             const isDisabledMonth = isPastMonth || isFutureMonth;
+
+            // To center the current month visually on mobile with 1 month on left and 2 on right,
+            // we use index 2 (baseMonth - 2) as an invisible counterweight.
+            let responsiveClass = "";
+            if (idx === 2) {
+              responsiveClass =
+                "invisible md:visible pointer-events-none md:pointer-events-auto";
+            } else if (idx < 2 || idx > 6) {
+              responsiveClass = "hidden md:block";
+            }
 
             return (
               <button
                 key={idx}
                 type="button"
                 disabled={isDisabledMonth}
-                onClick={() => !isDisabledMonth && setBaseMonth(m.startOf("month"))}
-                className={`relative shrink-0 pb-2 transition-all duration-300 ${
+                onClick={() =>
+                  !isDisabledMonth && setBaseMonth(m.startOf("month"))
+                }
+                className={`relative shrink-0 pb-3 transition-all duration-300 ${responsiveClass} ${
                   isDisabledMonth
                     ? "text-white pointer-events-none"
                     : isCurrent

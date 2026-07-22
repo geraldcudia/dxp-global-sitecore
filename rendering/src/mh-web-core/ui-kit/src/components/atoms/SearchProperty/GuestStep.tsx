@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import { SearchData, RoomSelection } from "./types";
-import { GuestCounter } from "./GuestCounter";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
 interface GuestStepProps {
@@ -11,6 +10,10 @@ interface GuestStepProps {
     children: number,
     roomList: RoomSelection[],
   ) => void;
+  showCustomEditor?: boolean;
+  onCustomEditorToggle?: (active: boolean) => void;
+  onClose?: () => void;
+  onContinue?: () => void;
 }
 
 interface PresetOption {
@@ -57,6 +60,8 @@ const PRESETS: PresetOption[] = [
 export const GuestStep: React.FC<GuestStepProps> = ({
   searchData,
   onChange,
+  showCustomEditor = false,
+  onCustomEditorToggle,
 }) => {
   const [roomList, setRoomList] = useState<RoomSelection[]>(
     searchData.roomList && searchData.roomList.length > 0
@@ -64,7 +69,6 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       : [{ adults: 2, children: 0 }],
   );
 
-  const [showCustomEditor, setShowCustomEditor] = useState<boolean>(false);
   const [selectedPreset, setSelectedPreset] = useState<string | null>(() => {
     // Attempt to match initial roomList with one of the presets
     const match = PRESETS.find(
@@ -79,9 +83,19 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList),
     );
     if (!isMatched) {
-      setShowCustomEditor(true);
+      onCustomEditorToggle?.(true);
     }
-  }, [roomList]);
+  }, [roomList, onCustomEditorToggle]);
+
+  // If we transition to preset view (showCustomEditor === false) but no preset is selected,
+  // default back to "Two of us"
+  useEffect(() => {
+    if (!showCustomEditor && !selectedPreset) {
+      const twoOfUs = PRESETS.find((p) => p.id === "two-of-us")!;
+      setSelectedPreset(twoOfUs.id);
+      setRoomList(twoOfUs.roomList);
+    }
+  }, [showCustomEditor, selectedPreset]);
 
   useEffect(() => {
     const totalRooms = roomList.length;
@@ -93,12 +107,12 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   const handlePresetSelect = (preset: PresetOption) => {
     setSelectedPreset(preset.id);
     setRoomList(preset.roomList);
-    setShowCustomEditor(false);
+    onCustomEditorToggle?.(false);
   };
 
   const handleCustomClick = () => {
     setSelectedPreset(null);
-    setShowCustomEditor(true);
+    onCustomEditorToggle?.(true);
   };
 
   const handleAddRoom = () => {
@@ -138,145 +152,189 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
   if (showCustomEditor) {
     return (
-      <div className="flex flex-col gap-6 py-8 px-6 w-full bg-white select-none animate-fadeIn h-full">
-        {/* Editor Title and Back CTA */}
-        <div className="flex justify-between items-center mb-6">
-          <button
-            type="button"
-            onClick={() => {
-              setShowCustomEditor(false);
-              // Default back to "Two of us" if no selection was made
-              if (!selectedPreset) {
-                const twoOfUs = PRESETS.find((p) => p.id === "two-of-us")!;
-                handlePresetSelect(twoOfUs);
-              }
-            }}
-            className="text-[12px] font-bold text-[#13213c] tracking-widest uppercase hover:text-amber-500 transition-colors flex items-center gap-1.5 focus:outline-none"
-          >
-            <svg
-              className="w-4 h-4"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={2.5}
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M15 19l-7-7 7-7"
-              />
-            </svg>
-            Quick presets
-          </button>
-          <span className="text-[12px] font-bold text-neutral-400 uppercase tracking-widest">
-            Custom setup
-          </span>
+      <div className="w-full mx-auto flex flex-col gap-[20px] md:gap-[32px] px-[16px] md:px-0 py-[24px] md:py-[32px] max-w-[343px] md:max-w-[440px] select-none animate-fadeIn bg-white">
+        {/* Subtitle / Heading 1 */}
+        <div className="w-full px-[24px] text-center flex flex-col items-center shrink-0">
+          <p className="font-sans font-normal text-[16px] leading-[24px] text-[#13213c]">
+            Who’s staying?
+          </p>
         </div>
 
-        <div className="space-y-6 flex-1 overflow-y-auto max-h-[calc(100vh-280px)] pr-1 -mr-1">
+        {/* Rooms list */}
+        <div className="flex flex-col gap-4 md:gap-[16px] w-full">
           {roomList.map((room, index) => (
             <div
               key={index}
-              className="border-b border-neutral-100 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0"
+              className="flex flex-col gap-2 py-2 border-b border-neutral-100 last:border-b-0 w-full"
             >
               {/* Room Header with Optional Remove CTA */}
-              <div className="flex justify-between items-center mb-4">
-                <h4 className="font-bold text-[#13213c] text-[14px] tracking-widest uppercase">
+              <div className="flex justify-between items-center w-full py-2">
+                <h4 className="font-sans font-bold text-[#13213c] text-[16px] leading-[24px] tracking-[1.6px] uppercase">
                   Room {index + 1}
                 </h4>
                 {roomList.length > 1 && (
                   <button
                     type="button"
                     onClick={() => handleRemoveRoom(index)}
-                    className="text-[12px] font-bold text-[#13213c] tracking-widest uppercase border-b border-[#13213c] hover:text-amber-600 hover:border-amber-600 transition-colors"
+                    className="group flex flex-col items-center justify-center relative focus:outline-none"
                   >
-                    Remove
+                    <span className="font-sans font-medium text-[#13213c] text-[14px] leading-[20px] tracking-[1.4px] uppercase whitespace-nowrap border-b border-[#13213c] group-hover:text-amber-600 group-hover:border-amber-600 transition-colors">
+                      Remove
+                    </span>
                   </button>
                 )}
               </div>
 
-              {/* Adults Counter for this Room */}
-              <GuestCounter
-                label="Adults"
-                value={room.adults}
-                onIncrement={() => handleAdultChange(index, 1)}
-                onDecrement={() => handleAdultChange(index, -1)}
-                min={1}
-                max={10}
-              />
+              {/* Guests Controls */}
+              <div className="flex flex-col gap-3 w-full mt-1">
+                {/* Adults Row */}
+                <div className="flex items-center justify-between w-full py-1">
+                  <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
+                    Adults
+                  </span>
+                  <div className="flex items-center gap-4">
+                    {/* Minus Button */}
+                    <div className="flex items-center justify-center p-[4px] relative shrink-0">
+                      <button
+                        type="button"
+                        disabled={room.adults <= 1}
+                        onClick={() => handleAdultChange(index, -1)}
+                        className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
+                          room.adults <= 1
+                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
+                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                        }`}
+                        aria-label="Decrease Adults"
+                      >
+                        <div className="bg-current h-px w-3 relative shrink-0" />
+                      </button>
+                    </div>
 
-              {/* Children Counter for this Room */}
-              <GuestCounter
-                label="Children"
-                value={room.children}
-                onIncrement={() => handleChildrenChange(index, 1)}
-                onDecrement={() => handleChildrenChange(index, -1)}
-                min={0}
-                max={10}
-              />
+                    {/* Value */}
+                    <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 size-[32px]">
+                      <span className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px] text-center select-none">
+                        {room.adults}
+                      </span>
+                    </div>
+
+                    {/* Plus Button */}
+                    <div className="flex items-center justify-center p-[4px] relative shrink-0">
+                      <button
+                        type="button"
+                        disabled={room.adults >= 10}
+                        onClick={() => handleAdultChange(index, 1)}
+                        className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
+                          room.adults >= 10
+                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
+                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                        }`}
+                        aria-label="Increase Adults"
+                      >
+                        <div className="bg-current h-px w-3 absolute" />
+                        <div className="bg-current w-px h-3 absolute" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Children Row */}
+                <div className="flex items-center justify-between w-full py-1">
+                  <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
+                    Children
+                  </span>
+                  <div className="flex items-center gap-4">
+                    {/* Minus Button */}
+                    <div className="flex items-center justify-center p-[4px] relative shrink-0">
+                      <button
+                        type="button"
+                        disabled={room.children <= 0}
+                        onClick={() => handleChildrenChange(index, -1)}
+                        className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
+                          room.children <= 0
+                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
+                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                        }`}
+                        aria-label="Decrease Children"
+                      >
+                        <div className="bg-current h-px w-3 relative shrink-0" />
+                      </button>
+                    </div>
+
+                    {/* Value */}
+                    <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 size-[32px]">
+                      <span className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px] text-center select-none">
+                        {room.children}
+                      </span>
+                    </div>
+
+                    {/* Plus Button */}
+                    <div className="flex items-center justify-center p-[4px] relative shrink-0">
+                      <button
+                        type="button"
+                        disabled={room.children >= 10}
+                        onClick={() => handleChildrenChange(index, 1)}
+                        className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
+                          room.children >= 10
+                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
+                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                        }`}
+                        aria-label="Increase Children"
+                      >
+                        <div className="bg-current h-px w-3 absolute" />
+                        <div className="bg-current w-px h-3 absolute" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           ))}
+        </div>
 
-          {/* Add Another Room CTA */}
-          {roomList.length < 10 && (
-            <button
-              type="button"
-              onClick={handleAddRoom}
-              className="w-full py-4 border border-dashed border-neutral-300 hover:border-neutral-400 text-[#13213c] hover:text-amber-600 rounded-lg text-[14px] font-bold uppercase tracking-widest flex items-center justify-center gap-2 transition-colors focus:outline-none"
-            >
+        {/* Add Another Room Button */}
+        {roomList.length < 10 && (
+          <button
+            type="button"
+            onClick={handleAddRoom}
+            className="w-full flex items-center justify-center gap-[8px] py-4 text-[#13213c] transition-colors focus:outline-none shrink-0"
+          >
+            <div className="size-[24px] flex items-center justify-center shrink-0">
               <svg
-                className="w-5 h-5"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
                 fill="none"
-                stroke="currentColor"
-                strokeWidth={2}
-                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
               >
                 <path
+                  d="M7 1V13M1 7H13"
+                  stroke="currentColor"
+                  strokeWidth="2"
                   strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 6v6m0 0v6m0-6h6m-6 0H6"
                 />
               </svg>
-              Add another room
-            </button>
-          )}
-        </div>
-
-        {/* Info notification */}
-        <div className="mt-6 flex items-center gap-2 p-3 bg-neutral-50 rounded-lg border border-neutral-100">
-          <svg
-            className="w-5 h-5 text-neutral-400 shrink-0"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={1.5}
-            viewBox="0 0 24 24"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-            />
-          </svg>
-          <span className="text-[12px] text-neutral-600 font-medium leading-normal">
-            Age-based rates and promotions may be available for child guests.
-          </span>
-        </div>
+            </div>
+            <span className="font-sans font-medium text-[#13213c] text-[16px] leading-[24px] tracking-[1.6px] uppercase whitespace-nowrap">
+              add another room
+            </span>
+          </button>
+        )}
       </div>
     );
   }
 
   // Pre-sets View Mode (Figma node-id 2024:31514)
   return (
-    <div className="flex flex-col gap-[24px] py-[32px] px-[137px] w-full bg-white select-none animate-fadeIn h-full">
+    <div className="flex flex-col gap-[20px] md:gap-[24px] py-[24px] md:py-[32px] px-[16px] md:px-[137px] w-full bg-white select-none animate-fadeIn h-full">
       {/* Title */}
-      <div className="flex flex-col items-center w-full">
+      <div className="flex flex-col items-center w-full px-[24px] md:px-0">
         <p className="text-[16px] font-normal leading-[24px] text-[#13213c] text-center w-full">
           Who’s staying?
         </p>
       </div>
 
       {/* Preset List */}
-      <div className="flex flex-col gap-[16px] w-full">
+      <div className="flex flex-col gap-0 md:gap-[16px] w-full">
         {PRESETS.map((preset) => {
           const isSelected = selectedPreset === preset.id;
           return (
@@ -316,7 +374,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       {/* OR Divider separator */}
       <div className="flex items-center w-full">
         <div className="h-px bg-[#d4d4d4] flex-1" />
-        <span className="px-[16px] text-[12px] font-normal leading-[18px] text-[#7a7a7a] uppercase tracking-wider whitespace-nowrap">
+        <span className="px-[16px] text-[12px] font-normal leading-[18px] text-[#7a7a7a] uppercase tracking-normal md:tracking-wider whitespace-nowrap">
           Or
         </span>
         <div className="h-px bg-[#d4d4d4] flex-1" />
