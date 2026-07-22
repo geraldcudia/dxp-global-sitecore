@@ -503,7 +503,7 @@ function SecondaryLayout({
         >
           {visibleItems.map((item, itemIndex) => (
             <SecondaryCard
-              key={item.id}
+              key={`${item.id}-${itemIndex}`}
               item={item}
               isActive={item.id === items[nav.currentIndex].id}
               exploreMoreLabel={exploreMoreLabel}

@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
+import { render, screen, fireEvent } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { RoomCards } from "./room-cards";
 
@@ -70,5 +70,27 @@ describe("RoomCards", () => {
   it("shows empty state when no images", () => {
     render(<RoomCards {...defaultProps} images={[]} />);
     expect(screen.getByText("No image available")).toBeInTheDocument();
+  });
+
+  it("handles next and previous image clicks in gallery", async () => {
+    const user = userEvent.setup();
+    render(<RoomCards {...defaultProps} />);
+
+    const nextBtn = screen.getByLabelText("Next image");
+    const prevBtn = screen.getByLabelText("Previous image");
+
+    // Click next image
+    await user.click(nextBtn);
+    // Click prev image
+    await user.click(prevBtn);
+  });
+
+  it("triggers hover enter and leave events on card", () => {
+    const { container } = render(<RoomCards {...defaultProps} />);
+    const outerCard = container.firstChild;
+    expect(outerCard).toBeInTheDocument();
+
+    fireEvent.mouseEnter(outerCard!);
+    fireEvent.mouseLeave(outerCard!);
   });
 });

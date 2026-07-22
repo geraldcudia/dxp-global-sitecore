@@ -1,5 +1,6 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
+import { render, screen, fireEvent } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { CarouselSpotlight } from "./CarouselSpotlight";
 import type { CarouselSpotlightProps } from "./CarouselSpotlight.types";
 import "./mockData";
@@ -33,57 +34,100 @@ describe("CarouselSpotlight", () => {
 
   it("renders empty state when no items", () => {
     const { container } = render(
-      <CarouselSpotlight {...defaultProps} items={[]} />,
+      <CarouselSpotlight {...defaultProps} items={[]} emptyStateText="No items" />,
     );
+    expect(screen.getByText("No items")).toBeInTheDocument();
     expect(container.querySelector('[role="region"]')).not.toBeInTheDocument();
   });
 
-  it("renders section title", () => {
+  it("renders section title and eyebrow", () => {
     render(
       <CarouselSpotlight
         {...defaultProps}
         sectionTitle="Featured Destinations"
+        eyebrow="Discover"
       />,
     );
     expect(screen.getByText("Featured Destinations")).toBeInTheDocument();
-  });
-
-  it("renders eyebrow", () => {
-    render(<CarouselSpotlight {...defaultProps} eyebrow="Discover" />);
     expect(screen.getByText("Discover")).toBeInTheDocument();
   });
 
-  it("renders navigation buttons", () => {
+  it("renders section link", () => {
     render(
       <CarouselSpotlight
         {...defaultProps}
-        previousLabel="Previous item"
-        nextLabel="Next item"
+        sectionLink={{ label: "View All", href: "/destinations" }}
       />,
     );
-    expect(screen.getByLabelText("Previous item")).toBeInTheDocument();
-    expect(screen.getByLabelText("Next item")).toBeInTheDocument();
+    const link = screen.getByText("View All");
+    expect(link).toBeInTheDocument();
+    expect(link).toHaveAttribute("href", "/destinations");
   });
 
-  it("renders split layout", () => {
+  it("triggers onSlideChange and next/prev navigation click actions", async () => {
+    const user = userEvent.setup();
+    const onSlideChange = jest.fn();
     render(
+      <CarouselSpotlight
+        {...defaultProps}
+        onSlideChange={onSlideChange}
+        previousLabel="Prev"
+        nextLabel="Next"
+      />,
+    );
+
+    const nextBtn = screen.getByLabelText("Next");
+    const prevBtn = screen.getByLabelText("Prev");
+
+    // Click next
+    await user.click(nextBtn);
+    expect(onSlideChange).toHaveBeenCalledWith(1);
+
+    // Click prev
+    await user.click(prevBtn);
+    expect(onSlideChange).toHaveBeenCalledWith(0);
+  });
+
+  it("handles left and right arrow key presses", () => {
+    const { container } = render(<CarouselSpotlight {...defaultProps} />);
+    const region = container.querySelector('[role="region"]');
+    expect(region).toBeInTheDocument();
+
+    fireEvent.keyDown(region!, { key: "ArrowRight" });
+    fireEvent.keyDown(region!, { key: "ArrowLeft" });
+  });
+
+  it("supports clicking items and triggers onItemClick", async () => {
+    const user = userEvent.setup();
+    const onItemClick = jest.fn();
+    render(<CarouselSpotlight {...defaultProps} onItemClick={onItemClick} />);
+
+    // Click card (rendered with role group and name Phuket (current))
+    const card = screen.getByRole("group", { name: /Phuket/i });
+    await user.click(card);
+    expect(onItemClick).toHaveBeenCalled();
+  });
+
+  it("renders alternative layouts: split and primary", () => {
+    // Render split layout
+    const { rerender } = render(
       <CarouselSpotlight
         layout="split"
         items={defaultProps.items}
-        splitAriaLabel="Showcase"
+        splitAriaLabel="Split showcase"
       />,
     );
     expect(screen.getByText("Thailand")).toBeInTheDocument();
-  });
 
-  it("renders custom empty state text", () => {
-    render(
+    // Render primary layout
+    rerender(
       <CarouselSpotlight
-        {...defaultProps}
-        items={[]}
-        emptyStateText="Nothing to show"
+        layout="primary"
+        items={defaultProps.items}
+        backgroundImage={{ src: "/bg.jpg", alt: { value: "Background" } }}
       />,
     );
-    expect(screen.getByText("Nothing to show")).toBeInTheDocument();
+    // Phuket is rendered as the image alt text in PrimaryLayout
+    expect(screen.getAllByAltText("Phuket")[0]).toBeInTheDocument();
   });
 });

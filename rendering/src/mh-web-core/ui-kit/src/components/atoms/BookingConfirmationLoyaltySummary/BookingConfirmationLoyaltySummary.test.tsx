@@ -59,4 +59,14 @@ describe("BookingConfirmationLoyaltySummary", () => {
     expect(screen.getByText("Points Earned")).toBeInTheDocument();
     expect(screen.getByText("View Benefits")).toBeInTheDocument();
   });
+
+  it("handles negative currentPoints by falling back to index 0", () => {
+    const negativeData = {
+      ...defaultProps.data,
+      currentPoints: -100,
+    };
+    render(<BookingConfirmationLoyaltySummary data={negativeData} />);
+    // Silver (index 0) is still rendered as current because index 0 is returned
+    expect(screen.getByText("Silver")).toBeInTheDocument();
+  });
 });

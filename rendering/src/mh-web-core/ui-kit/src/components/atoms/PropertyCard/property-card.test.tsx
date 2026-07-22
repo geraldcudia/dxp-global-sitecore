@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
+import { render, screen, fireEvent } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { PropertyCard } from "./property-card";
 
@@ -82,5 +82,43 @@ describe("PropertyCard", () => {
     render(<PropertyCard {...defaultProps} onClick={onClick} />);
     await user.click(screen.getByText("Anantara Resort"));
     expect(onClick).toHaveBeenCalledTimes(1);
+  });
+
+  it("handles next and previous image button clicks in gallery controls", async () => {
+    const user = userEvent.setup();
+    render(<PropertyCard {...defaultProps} />);
+
+    const nextBtn = screen.getByLabelText("Next image");
+    const prevBtn = screen.getByLabelText("Previous image");
+
+    // Click next image
+    await user.click(nextBtn);
+    // Click prev image
+    await user.click(prevBtn);
+  });
+
+  it("triggers mouseEnter and mouseLeave hover states on card", () => {
+    const { container } = render(<PropertyCard {...defaultProps} />);
+    const outerCard = container.firstChild;
+    expect(outerCard).toBeInTheDocument();
+
+    fireEvent.mouseEnter(outerCard!);
+    fireEvent.mouseLeave(outerCard!);
+  });
+
+  it("stops propagation when booking button is clicked", async () => {
+    const user = userEvent.setup();
+    const onClick = jest.fn();
+    render(
+      <PropertyCard
+        {...defaultProps}
+        onClick={onClick}
+        bookingLabel="View Room Rate"
+      />
+    );
+
+    const bookingBtn = screen.getByRole("button", { name: "View Room Rate" });
+    await user.click(bookingBtn);
+    expect(onClick).not.toHaveBeenCalled();
   });
 });

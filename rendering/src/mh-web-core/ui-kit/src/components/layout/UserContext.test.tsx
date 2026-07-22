@@ -1,6 +1,6 @@
 import React from "react";
 import { render, screen } from "@testing-library/react";
-import { UserContextProvider, useUserContext } from "./UserContext";
+import { UserContextProvider, useUserContext } from "../UserContext";
 
 const TestComponent = () => {
   const user = useUserContext();
