@@ -223,7 +223,7 @@ export function PropertyDetailSummary({
         className={cn(
           "bg-white",
           isVertical
-            ? "flex flex-1 flex-col gap-[24px] p-[48px] justify-center min-w-0"
+            ? "flex flex-1 flex-col gap-[24px] p-[48px] min-w-0"
             : "flex gap-[48px] px-[48px] py-[32px]",
         )}
       >

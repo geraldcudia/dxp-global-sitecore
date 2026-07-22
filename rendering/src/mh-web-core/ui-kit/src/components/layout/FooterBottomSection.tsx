@@ -101,10 +101,10 @@ export function FooterLanguageSelector({
   pathname,
 }: FooterLanguageSelectorProps) {
   const pathForLocale =
-    typeof window !== "undefined"
-      ? window.location.pathname
-      : typeof pathname === "string" && pathname.length > 0
-        ? pathname
+    typeof pathname === "string" && pathname.length > 0
+      ? pathname
+      : typeof window !== "undefined"
+        ? window.location.pathname
         : "";
   const localeFromPath = getLocaleFromPath(pathForLocale);
   const resolvedLocale =
