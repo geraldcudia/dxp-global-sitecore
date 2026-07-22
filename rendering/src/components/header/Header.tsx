@@ -16,6 +16,7 @@ const FALLBACKS = {
   logoAlt: "Company Logo",
   myBookingText: "My Booking",
   loginText: "Login",
+  globalNavText: "Global",
   languages: [
     {
       iso: { jsonValue: { value: "en" } },
@@ -55,6 +56,9 @@ const HeaderContent = (props: HeaderProps) => {
   const myBookingText =
     myBookingLinkField?.value?.text || FALLBACKS.myBookingText;
   const loginText = loginLinkField?.value?.text || FALLBACKS.loginText;
+  const globalNavText =
+    headerFields?.globalNavLink?.jsonValue?.value?.text ||
+    FALLBACKS.globalNavText;
 
   const languages = headerFields?.languageSelector?.targetItems?.length
     ? headerFields.languageSelector.targetItems

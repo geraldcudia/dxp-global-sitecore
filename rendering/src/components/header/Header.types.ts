@@ -27,6 +27,9 @@ export interface HeaderFields {
   loginLink: {
     jsonValue: LinkField;
   };
+  globalNavLink: {
+    jsonValue: LinkField;
+  };
   languageSelector?: { targetItems: LanguageItem[] };
 }
 

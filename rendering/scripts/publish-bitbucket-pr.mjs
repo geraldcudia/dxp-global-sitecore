@@ -86,10 +86,19 @@ try {
   console.log(`📖 Reading PR summary from: ${summaryPath}`);
   const summaryContent = fs.readFileSync(summaryPath, 'utf-8');
 
-  // 3. Extract the Title (first non-empty line) and body description
-  const lines = summaryContent.split('\n').map(l => l.trim()).filter(Boolean);
-  const title = lines[0].replace(/^#+\s*/, '') || `Pull Request: ${currentBranch}`;
-  const description = summaryContent;
+  // 3. Retrieve the Pull Request Title from the latest Git commit message
+  let title = `Pull Request: ${currentBranch}`;
+  try {
+    const lastCommitSubject = execSync('git log -1 --pretty=%s').toString().trim();
+    if (lastCommitSubject) {
+      title = lastCommitSubject;
+    }
+  } catch (e) {
+    console.warn('⚠️ Warning: Failed to retrieve last commit message, falling back to default.');
+  }
+
+  // Remove all HTML comments from the description body before passing to Bitbucket API payload
+  const description = summaryContent.replace(/<!--[\s\S]*?-->/g, '').trim();
 
   console.log(`\n🚀 Creating Pull Request for branch: "${currentBranch}"...`);
   console.log(`📌 Title: "${title}"`);
