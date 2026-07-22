@@ -503,7 +503,7 @@ function SpotlightLayout({
         >
           {visibleItems.map((item, itemIndex) => (
             <SpotlightCard
-              key={item.id}
+              key={`${item.id}-${itemIndex}`}
               item={item}
               isActive={item.id === items[nav.currentIndex].id}
               exploreMoreLabel={exploreMoreLabel}

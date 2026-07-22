@@ -89,4 +89,23 @@ describe("RoomRate", () => {
     expect(screen.getByText("Add breakfast")).toBeInTheDocument();
     expect(screen.getByText("+500")).toBeInTheDocument();
   });
+
+  it("calls onBreakfastToggle when breakfast checkbox is toggled", async () => {
+    const user = userEvent.setup();
+    const onBreakfastToggle = jest.fn();
+    const rates = [
+      {
+        ...defaultProps.rates[0],
+        breakfastAddonPrice: 500,
+        breakfastAddonLabel: "Add breakfast",
+        onBreakfastToggle,
+      },
+    ];
+    render(<RoomRate {...defaultProps} rates={rates} />);
+    const checkbox = screen.getByRole("checkbox");
+    await user.click(checkbox);
+    expect(onBreakfastToggle).toHaveBeenCalledWith(true);
+    await user.click(checkbox);
+    expect(onBreakfastToggle).toHaveBeenCalledWith(false);
+  });
 });

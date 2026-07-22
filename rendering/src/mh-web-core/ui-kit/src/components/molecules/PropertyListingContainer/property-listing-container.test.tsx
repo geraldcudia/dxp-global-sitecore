@@ -17,20 +17,28 @@ describe("PropertyListingContainer", () => {
   const defaultProperties = [
     {
       id: "1",
+      searchId: "search-1",
       title: "Anantara Resort",
       rating: 4.8,
       reviewCount: 342,
-      location: "Phuket",
+      location: {
+        address: { fullAddress: "Phuket" },
+        coordinates: { latitude: 7.8804, longitude: 98.3922 },
+      },
       images: ["/hotel1.jpg"],
       currency: "THB",
       pricePerNight: 5000,
     },
     {
       id: "2",
+      searchId: "search-2",
       title: "Avani Hotel",
       rating: 4.5,
       reviewCount: 200,
-      location: "Bangkok",
+      location: {
+        address: { fullAddress: "Bangkok" },
+        coordinates: { latitude: 13.7563, longitude: 100.5018 },
+      },
       images: ["/hotel2.jpg"],
       currency: "THB",
       pricePerNight: 3000,

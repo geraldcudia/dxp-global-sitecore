@@ -2,6 +2,7 @@ import React from "react";
 import { render, screen } from "@testing-library/react";
 import { Carousel } from "./Carousel";
 import type { CarouselProps } from "./Carousel.types";
+import "./mockData";
 
 jest.mock("embla-carousel-react", () => {
   return jest.fn(() => [

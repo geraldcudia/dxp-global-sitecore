@@ -23,30 +23,30 @@
         <div class='clearfix'>
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">59.61% </span>
+                <span class="strong">65.38% </span>
                 <span class="quiet">Statements</span>
-                <span class='fraction'>31/52</span>
+                <span class='fraction'>34/52</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">38.18% </span>
+                <span class="strong">55.45% </span>
                 <span class="quiet">Branches</span>
-                <span class='fraction'>42/110</span>
+                <span class='fraction'>61/110</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">50% </span>
+                <span class="strong">61.11% </span>
                 <span class="quiet">Functions</span>
-                <span class='fraction'>9/18</span>
+                <span class='fraction'>11/18</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">59.18% </span>
+                <span class="strong">65.3% </span>
                 <span class="quiet">Lines</span>
-                <span class='fraction'>29/49</span>
+                <span class='fraction'>32/49</span>
             </div>
         
             
@@ -61,7 +61,7 @@
             </div>
         </template>
     </div>
-    <div class='status-line medium'></div>
+    <div class='status-line high'></div>
     <pre><table class="coverage">
 <tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
 <a name='L2'></a><a href='#L2'>2</a>
@@ -535,8 +535,8 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-no">&nbsp;</span>
-<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -632,9 +632,9 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">10x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">16x</span>
-<span class="cline-any cline-yes">16x</span>
-<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-no">&nbsp;</span>
@@ -664,7 +664,7 @@
 <span class="cline-any cline-yes">8x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -927,9 +927,9 @@ export interface PropertyListingContainerProps {
   propertiesTrackedTemplate?: string;
 }
 &nbsp;
-const formatPrice = <span class="fstat-no" title="function not covered" >(a</span>mount: number, currency: string): string =&gt; {
-<span class="cstat-no" title="statement not covered" >  try {</span>
-<span class="cstat-no" title="statement not covered" >    return new Intl.NumberFormat("en-US", {</span>
+const formatPrice = (amount: number, currency: string): string =&gt; {
+  try {
+    return new Intl.NumberFormat("en-US", {
       style: "currency",
       currency,
       minimumFractionDigits: 0,
@@ -1054,19 +1054,19 @@ export const PropertyListingContainer: React.FC&lt;
       filteredProperties
         .filter(
           (p) =&gt;
-            typeof p.location<span class="branch-0 cbranch-no" title="branch not covered" >?.c</span>oordinates<span class="branch-1 cbranch-no" title="branch not covered" >?.latitude </span>=== "number" &amp;&amp;
-<span class="branch-1 cbranch-no" title="branch not covered" >            typeof p.location?.coordinates?.longitude === "number",</span>
+            typeof p.location<span class="branch-0 cbranch-no" title="branch not covered" >?.c</span>oordinates<span class="branch-0 cbranch-no" title="branch not covered" >?.l</span>atitude === "number" &amp;&amp;
+            typeof p.location<span class="branch-0 cbranch-no" title="branch not covered" >?.c</span>oordinates<span class="branch-0 cbranch-no" title="branch not covered" >?.l</span>ongitude === "number",
         )
-        .map(<span class="fstat-no" title="function not covered" >(p</span>) =&gt; <span class="cstat-no" title="statement not covered" >({</span>
+        .map((p) =&gt; ({
           id: p.propertyId || p.propertyCode || p.searchId,
           latitude: p.location!.coordinates!.latitude,
           longitude: p.location!.coordinates!.longitude,
           variant: "compact" as const,
           rate: formatPrice(p.pricePerNight, p.currency),
           currency: p.currency,
-          hotelName: p.title || "",
+          hotelName: p.title || <span class="branch-1 cbranch-no" title="branch not covered" >"",</span>
           images:
-            p.media?.gallery?.map(<span class="fstat-no" title="function not covered" >(i</span>mg) =&gt; (<span class="cstat-no" title="statement not covered" >{</span>
+            p.media<span class="branch-1 cbranch-no" title="branch not covered" >?.gallery<span class="branch-1 cbranch-no" title="branch not covered" >?</span>.map(<span class="fstat-no" title="function not covered" >(i</span>mg) =&gt; (<span class="cstat-no" title="statement not covered" >{</span></span>
               id: img.id,
               url: img.url,
               alt: img.altText,
@@ -1249,7 +1249,7 @@ export default PropertyListingContainer;
             <div class='footer quiet pad2 space-top1 center small'>
                 Code coverage generated by
                 <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
-                at 2026-07-22T04:54:50.625Z
+                at 2026-07-22T05:20:51.704Z
             </div>
         <script src="../../../prettify.js"></script>
         <script>

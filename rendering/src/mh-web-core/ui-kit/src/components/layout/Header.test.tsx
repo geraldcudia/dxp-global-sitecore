@@ -1,16 +1,19 @@
 import React from "react";
 import { render, screen, fireEvent } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import Link from "next/link";
 import { Header } from "./Header";
 
 jest.mock("next/link", () => {
-  return React.forwardRef<HTMLAnchorElement, { href: string; children: React.ReactNode; className?: string; "aria-label"?: string; onClick?: () => void }>(
-    ({ href, children, className, "aria-label": ariaLabel, onClick }, ref) => (
-      <a ref={ref} href={href} className={className} aria-label={ariaLabel} onClick={onClick}>
+  const MockLink = React.forwardRef<HTMLAnchorElement, any>(
+    ({ href, children, className, "aria-label": ariaLabel, onClick, ...rest }, ref) => (
+      <a ref={ref} href={href} className={className} aria-label={ariaLabel} onClick={onClick} {...rest}>
         {children}
       </a>
     ),
   );
+  MockLink.displayName = "MockLink";
+  return MockLink;
 });
 
 jest.mock("../../assets/icons/DynamicIcon", () => ({
@@ -137,7 +140,7 @@ describe("Header", () => {
 
     it("renders custom myBookingLink instead of default button", () => {
       renderHeader({
-        myBookingLink: <a href="/bookings" data-testid="custom-booking">Book Now</a>,
+        myBookingLink: <Link href="/bookings" data-testid="custom-booking">Book Now</Link>,
       });
       expect(screen.getByTestId("custom-booking")).toBeInTheDocument();
       expect(screen.queryByText("My Bookings")).not.toBeInTheDocument();
@@ -145,7 +148,7 @@ describe("Header", () => {
 
     it("renders custom loginLink instead of default button", () => {
       renderHeader({
-        loginLink: <a href="/signin" data-testid="custom-login">Sign In</a>,
+        loginLink: <Link href="/signin" data-testid="custom-login">Sign In</Link>,
       });
       expect(screen.getByTestId("custom-login")).toBeInTheDocument();
       expect(screen.queryByText("Login")).not.toBeInTheDocument();
@@ -201,7 +204,7 @@ describe("Header", () => {
 
     it("renders custom ReactNode support link", () => {
       renderHeader({
-        supportLink: <a href="/support" data-testid="custom-support">Custom Help</a>,
+        supportLink: <Link href="/support" data-testid="custom-support">Custom Help</Link>,
       });
       expect(screen.getByTestId("custom-support")).toBeInTheDocument();
     });

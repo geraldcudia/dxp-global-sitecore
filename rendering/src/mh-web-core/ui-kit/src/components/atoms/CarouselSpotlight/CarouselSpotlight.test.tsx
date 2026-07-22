@@ -2,6 +2,7 @@ import React from "react";
 import { render, screen } from "@testing-library/react";
 import { CarouselSpotlight } from "./CarouselSpotlight";
 import type { CarouselSpotlightProps } from "./CarouselSpotlight.types";
+import "./mockData";
 
 const defaultProps: CarouselSpotlightProps = {
   layout: "spotlight",
