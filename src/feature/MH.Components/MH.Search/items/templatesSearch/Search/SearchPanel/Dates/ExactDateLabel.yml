@@ -1,18 +1,18 @@
 ﻿---
-ID: "3cd12648-c01a-4a13-8a79-ade1d48b0787"
-Parent: "bd93d1ca-cda0-4337-bda3-c3968ecd6055"
+ID: "a4f6ce86-980a-4003-bc4b-bb101d459ced"
+Parent: "80f00287-c8dd-44a6-9f24-141e57faf13d"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Rooms and Guests Content/ChildHelpText
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Dates/ExactDateLabel
 SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
   Value: "Single-Line Text"
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 400
+  Value: 200
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "773e39fd-8be7-4b47-a626-04f44ecfed62"
+  Value: "8cbe9f1a-f341-499a-bdaf-495ed67a4670"
 Languages:
 - Language: en
   Versions:
@@ -20,7 +20,7 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: 20260702T043909Z
+      Value: 20260722T012352Z
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -31,11 +31,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "46859b48-d02f-4fcc-b71e-ccf8347b614a"
+      Value: "a36f2f4c-3f68-4acd-b413-fdf7fa6374b1"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260702T073808Z
+      Value: 20260722T012353Z

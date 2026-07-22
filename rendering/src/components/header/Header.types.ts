@@ -17,26 +17,9 @@ export interface LanguageItem {
   displayName: string;
 }
 
-export interface CurrencyItem {
-  currencyCode: {
-    jsonValue?: TextField;
-  };
-  name: string;
-  displayName: string;
-}
-
-export interface NavMenuItem {
-  link: {
-    jsonValue: LinkField;
-  };
-}
-
 export interface HeaderFields {
   companyLogo: {
     jsonValue: ImageField;
-  };
-  supportLink: {
-    jsonValue: LinkField;
   };
   myBookingLink: {
     jsonValue: LinkField;
@@ -44,9 +27,10 @@ export interface HeaderFields {
   loginLink: {
     jsonValue: LinkField;
   };
+  globalNavLink: {
+    jsonValue: LinkField;
+  };
   languageSelector?: { targetItems: LanguageItem[] };
-  currencySelector?: { targetItems: CurrencyItem[] };
-  children?: { results: NavMenuItem[] };
 }
 
 export interface HeaderParams extends ComponentParams {
