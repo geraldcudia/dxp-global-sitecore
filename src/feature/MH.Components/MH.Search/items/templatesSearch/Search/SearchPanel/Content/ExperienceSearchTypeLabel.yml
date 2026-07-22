@@ -1,51 +1,41 @@
 ﻿---
-ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
-Parent: "fcb42ad0-c1a3-4402-ab7f-07c21226dabf"
+ID: "415177fb-9859-476a-afbc-9fb3a0a730b3"
+Parent: "3167062c-9e58-474e-b8cf-10a6fd8d8427"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/Feature/Global/Header/Data/SupportLink
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Content/ExperienceSearchTypeLabel
 SharedFields:
-- ID: "1eb8ae32-e190-44a6-968d-ed904c794ebf"
-  Hint: Source
-  Value: "query:$linkableHomes"
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
-  Value: General Link
+  Value: "Single-Line Text"
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 300
+  Value: 1000
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "91ff570f-e826-4426-99b3-08f751a86142"
+  Value: "f8fe4277-d0d4-4cb9-8fef-904600c12017"
 Languages:
 - Language: en
-  Fields:
-  - ID: "19a69332-a23e-4e70-8d16-b2640cb24cc8"
-    Hint: Title
-    Value: Support Link
-  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
-    Hint: __Unversioned revision
-    Value: "b41dcd39-5298-4a52-8432-60d8a36689f0"
   Versions:
   - Version: 1
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: 20260622T020034Z
+      Value: 20260722T012348Z
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
     - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
       Hint: __Created by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "0b413527-7017-4a67-a4d8-c6073e537b5d"
+      Value: "cd1176dd-793f-4bbb-a67f-594e9dda7daa"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260622T041845Z
+      Value: 20260722T012348Z
