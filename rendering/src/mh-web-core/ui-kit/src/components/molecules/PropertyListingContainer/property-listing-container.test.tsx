@@ -1,0 +1,73 @@
+import React from "react";
+import { render, screen } from "@testing-library/react";
+import { PropertyListingContainer } from "./property-listing-container";
+
+jest.mock("next/navigation", () => ({
+  useRouter: () => ({
+    push: jest.fn(),
+    prefetch: jest.fn(),
+  }),
+}));
+
+jest.mock("../../atoms/Maps/maps", () => ({
+  Maps: () => <div data-testid="maps-mock">Maps</div>,
+}));
+
+describe("PropertyListingContainer", () => {
+  const defaultProperties = [
+    {
+      id: "1",
+      title: "Anantara Resort",
+      rating: 4.8,
+      reviewCount: 342,
+      location: "Phuket",
+      images: ["/hotel1.jpg"],
+      currency: "THB",
+      pricePerNight: 5000,
+    },
+    {
+      id: "2",
+      title: "Avani Hotel",
+      rating: 4.5,
+      reviewCount: 200,
+      location: "Bangkok",
+      images: ["/hotel2.jpg"],
+      currency: "THB",
+      pricePerNight: 3000,
+    },
+  ];
+
+  it("renders property cards", () => {
+    render(<PropertyListingContainer properties={defaultProperties} />);
+    expect(screen.getByText("Anantara Resort")).toBeInTheDocument();
+    expect(screen.getByText("Avani Hotel")).toBeInTheDocument();
+  });
+
+  it("renders empty state when no properties", () => {
+    render(<PropertyListingContainer properties={[]} />);
+    expect(screen.getByText(/no properties/i)).toBeInTheDocument();
+  });
+
+  it("renders view mode toggle", () => {
+    render(<PropertyListingContainer properties={defaultProperties} />);
+    const listElements = screen.getAllByText("list");
+    const mapElements = screen.getAllByText("map");
+    expect(listElements.length).toBeGreaterThanOrEqual(1);
+    expect(mapElements.length).toBeGreaterThanOrEqual(1);
+  });
+
+  it("renders filter button", () => {
+    render(<PropertyListingContainer properties={defaultProperties} />);
+    expect(screen.getByText("Filters")).toBeInTheDocument();
+  });
+
+  it("accepts custom className", () => {
+    const { container } = render(
+      <PropertyListingContainer
+        properties={defaultProperties}
+        className="custom-class"
+      />
+    );
+    expect(container.firstChild).toHaveClass("custom-class");
+  });
+});
