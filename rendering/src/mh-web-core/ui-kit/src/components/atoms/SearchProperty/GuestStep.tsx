@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { SearchData, RoomSelection } from "./types";
+import { SearchData, RoomSelection, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
 interface GuestStepProps {
@@ -14,6 +14,7 @@ interface GuestStepProps {
   onCustomEditorToggle?: (active: boolean) => void;
   onClose?: () => void;
   onContinue?: () => void;
+  labels: Required<SearchPropertyLabels>;
 }
 
 interface PresetOption {
@@ -23,45 +24,12 @@ interface PresetOption {
   roomList: RoomSelection[];
 }
 
-const PRESETS: PresetOption[] = [
-  {
-    id: "from-last-booking",
-    name: "From your last booking",
-    subtitle: "3 Rooms, 6 Adults",
-    roomList: [
-      { adults: 2, children: 0 },
-      { adults: 2, children: 0 },
-      { adults: 2, children: 0 },
-    ],
-  },
-  {
-    id: "just-me",
-    name: "Just me",
-    subtitle: "1 Room, 1 Adult",
-    roomList: [{ adults: 1, children: 0 }],
-  },
-  {
-    id: "two-of-us",
-    name: "Two of us",
-    subtitle: "1 Room, 2 Adults",
-    roomList: [{ adults: 2, children: 0 }],
-  },
-  {
-    id: "group-of-friends",
-    name: "Group of friends",
-    subtitle: "2 Rooms, 4 Adults",
-    roomList: [
-      { adults: 2, children: 0 },
-      { adults: 2, children: 0 },
-    ],
-  },
-];
-
 export const GuestStep: React.FC<GuestStepProps> = ({
   searchData,
   onChange,
   showCustomEditor = false,
   onCustomEditorToggle,
+  labels,
 }) => {
   const [roomList, setRoomList] = useState<RoomSelection[]>(
     searchData.roomList && searchData.roomList.length > 0
@@ -69,9 +37,43 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       : [{ adults: 2, children: 0 }],
   );
 
+  const presets: PresetOption[] = [
+    {
+      id: "from-last-booking",
+      name: labels.presetLastBookingName,
+      subtitle: labels.presetLastBookingSubtitle,
+      roomList: [
+        { adults: 2, children: 0 },
+        { adults: 2, children: 0 },
+        { adults: 2, children: 0 },
+      ],
+    },
+    {
+      id: "just-me",
+      name: labels.presetJustMeName,
+      subtitle: labels.presetJustMeSubtitle,
+      roomList: [{ adults: 1, children: 0 }],
+    },
+    {
+      id: "two-of-us",
+      name: labels.presetTwoOfUsName,
+      subtitle: labels.presetTwoOfUsSubtitle,
+      roomList: [{ adults: 2, children: 0 }],
+    },
+    {
+      id: "group-of-friends",
+      name: labels.presetGroupFriendsName,
+      subtitle: labels.presetGroupFriendsSubtitle,
+      roomList: [
+        { adults: 2, children: 0 },
+        { adults: 2, children: 0 },
+      ],
+    },
+  ];
+
   const [selectedPreset, setSelectedPreset] = useState<string | null>(() => {
     // Attempt to match initial roomList with one of the presets
-    const match = PRESETS.find(
+    const match = presets.find(
       (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList),
     );
     return match ? match.id : null;
@@ -79,23 +81,23 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
   // If a preset is not matched initially, we should default to custom editor
   useEffect(() => {
-    const isMatched = PRESETS.some(
+    const isMatched = presets.some(
       (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList),
     );
     if (!isMatched) {
       onCustomEditorToggle?.(true);
     }
-  }, [roomList, onCustomEditorToggle]);
+  }, [roomList, onCustomEditorToggle, presets]);
 
   // If we transition to preset view (showCustomEditor === false) but no preset is selected,
   // default back to "Two of us"
   useEffect(() => {
     if (!showCustomEditor && !selectedPreset) {
-      const twoOfUs = PRESETS.find((p) => p.id === "two-of-us")!;
+      const twoOfUs = presets.find((p) => p.id === "two-of-us")!;
       setSelectedPreset(twoOfUs.id);
       setRoomList(twoOfUs.roomList);
     }
-  }, [showCustomEditor, selectedPreset]);
+  }, [showCustomEditor, selectedPreset, presets]);
 
   useEffect(() => {
     const totalRooms = roomList.length;
@@ -156,7 +158,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         {/* Subtitle / Heading 1 */}
         <div className="w-full px-[24px] text-center flex flex-col items-center shrink-0">
           <p className="font-sans font-normal text-[16px] leading-[24px] text-[#13213c]">
-            Who’s staying?
+            {labels.whosStayingHeading}
           </p>
         </div>
 
@@ -170,7 +172,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
               {/* Room Header with Optional Remove CTA */}
               <div className="flex justify-between items-center w-full py-2">
                 <h4 className="font-sans font-bold text-[#13213c] text-[16px] leading-[24px] tracking-[1.6px] uppercase">
-                  Room {index + 1}
+                  {labels.roomHeaderPrefix} {index + 1}
                 </h4>
                 {roomList.length > 1 && (
                   <button
@@ -179,7 +181,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                     className="group flex flex-col items-center justify-center relative focus:outline-none"
                   >
                     <span className="font-sans font-medium text-[#13213c] text-[14px] leading-[20px] tracking-[1.4px] uppercase whitespace-nowrap border-b border-[#13213c] group-hover:text-amber-600 group-hover:border-amber-600 transition-colors">
-                      Remove
+                      {labels.removeLabel}
                     </span>
                   </button>
                 )}
@@ -190,7 +192,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                 {/* Adults Row */}
                 <div className="flex items-center justify-between w-full py-1">
                   <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
-                    Adults
+                    {labels.adultsLabel}
                   </span>
                   <div className="flex items-center gap-4">
                     {/* Minus Button */}
@@ -204,7 +206,6 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                             ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
                             : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
-                        aria-label="Decrease Adults"
                       >
                         <div className="bg-current h-px w-3 relative shrink-0" />
                       </button>
@@ -228,7 +229,6 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                             ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
                             : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
-                        aria-label="Increase Adults"
                       >
                         <div className="bg-current h-px w-3 absolute" />
                         <div className="bg-current w-px h-3 absolute" />
@@ -240,7 +240,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                 {/* Children Row */}
                 <div className="flex items-center justify-between w-full py-1">
                   <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
-                    Children
+                    {labels.childrenLabel}
                   </span>
                   <div className="flex items-center gap-4">
                     {/* Minus Button */}
@@ -254,7 +254,6 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                             ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
                             : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
-                        aria-label="Decrease Children"
                       >
                         <div className="bg-current h-px w-3 relative shrink-0" />
                       </button>
@@ -278,7 +277,6 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                             ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
                             : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
-                        aria-label="Increase Children"
                       >
                         <div className="bg-current h-px w-3 absolute" />
                         <div className="bg-current w-px h-3 absolute" />
@@ -315,7 +313,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
               </svg>
             </div>
             <span className="font-sans font-medium text-[#13213c] text-[16px] leading-[24px] tracking-[1.6px] uppercase whitespace-nowrap">
-              add another room
+              {labels.addAnotherRoomLabel}
             </span>
           </button>
         )}
@@ -329,13 +327,13 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       {/* Title */}
       <div className="flex flex-col items-center w-full px-[24px] md:px-0">
         <p className="text-[16px] font-normal leading-[24px] text-[#13213c] text-center w-full">
-          Who’s staying?
+          {labels.whosStayingHeading}
         </p>
       </div>
 
       {/* Preset List */}
       <div className="flex flex-col gap-0 md:gap-[16px] w-full">
-        {PRESETS.map((preset) => {
+        {presets.map((preset) => {
           const isSelected = selectedPreset === preset.id;
           return (
             <button
@@ -375,7 +373,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       <div className="flex items-center w-full">
         <div className="h-px bg-[#d4d4d4] flex-1" />
         <span className="px-[16px] text-[12px] font-normal leading-[18px] text-[#7a7a7a] uppercase tracking-normal md:tracking-wider whitespace-nowrap">
-          Or
+          {labels.orLabel}
         </span>
         <div className="h-px bg-[#d4d4d4] flex-1" />
       </div>
@@ -388,10 +386,10 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       >
         <div className="flex flex-col items-start">
           <p className="text-[16px] font-semibold leading-[24px] text-[#13213c] tracking-[0px]">
-            Custom
+            {labels.customLabel}
           </p>
           <p className="text-[14px] font-normal leading-[20px] text-[#5c5c5c] tracking-[0px] mt-0.5">
-            Set rooms, adults and children
+            {labels.customSubtitle}
           </p>
         </div>
         <DynamicIcon

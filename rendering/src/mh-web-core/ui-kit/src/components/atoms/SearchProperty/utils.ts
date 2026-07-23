@@ -1,13 +1,22 @@
 import dayjs from "dayjs";
+import { DEFAULT_LABELS } from "./types";
 
-export const formatDateRange = (checkIn?: string, checkOut?: string): string => {
-  if (!checkIn || !checkOut) return "Select dates";
+export const formatDateRange = (
+  checkIn?: string,
+  checkOut?: string,
+  selectDatesLabel: string = DEFAULT_LABELS.selectDatesLabel,
+  monthLabels?: string[]
+): string => {
+  if (!checkIn || !checkOut) return selectDatesLabel;
   const start = dayjs(checkIn);
   const end = dayjs(checkOut);
-  if (!start.isValid() || !end.isValid()) return "Select dates";
+  if (!start.isValid() || !end.isValid()) return selectDatesLabel;
 
-  const startStr = start.format("D MMM");
-  const endStr = end.format("D MMM");
+  const startMonth = monthLabels && monthLabels[start.month()] ? monthLabels[start.month()] : start.format("MMM");
+  const endMonth = monthLabels && monthLabels[end.month()] ? monthLabels[end.month()] : end.format("MMM");
+
+  const startStr = `${start.date()} ${startMonth}`;
+  const endStr = `${end.date()} ${endMonth}`;
   return `${startStr} - ${endStr}`;
 };
 
@@ -20,10 +29,18 @@ export const getNightsCount = (checkIn?: string, checkOut?: string): number => {
   return diff > 0 ? diff : 0;
 };
 
-export const formatGuests = (rooms: number, adults: number, children: number): string => {
+export const formatGuests = (
+  rooms: number,
+  adults: number,
+  children: number,
+  roomSingle: string = DEFAULT_LABELS.roomSingleLabel,
+  roomsPlural: string = DEFAULT_LABELS.roomPluralLabel,
+  guestSingle: string = DEFAULT_LABELS.guestSingleLabel,
+  guestsPlural: string = DEFAULT_LABELS.guestPluralLabel
+): string => {
   const totalGuests = adults + children;
-  const roomText = rooms === 1 ? "1 Room" : `${rooms} Rooms`;
-  const guestText = totalGuests === 1 ? "1 Guest" : `${totalGuests} Guests`;
+  const roomText = rooms === 1 ? roomSingle : `${rooms} ${roomsPlural}`;
+  const guestText = totalGuests === 1 ? guestSingle : `${totalGuests} ${guestsPlural}`;
   return `${roomText}, ${guestText}`;
 };
 

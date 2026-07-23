@@ -8,6 +8,7 @@ import * as CloudSDKInit from 'src/components/CloudSDKInit';
 import * as button from 'src/components/ui/button';
 import * as Title from 'src/components/title-sxa/Title';
 import * as Title_2 from 'src/components/title/Title';
+import * as SearchPanel from 'src/components/search-panel/SearchPanel';
 import * as RowSplitter from 'src/components/row-splitter/RowSplitter';
 import * as RichText from 'src/components/rich-text/RichText';
 import * as PropertyShared from 'src/components/property-shared/PropertyShared';
@@ -60,6 +61,7 @@ import * as ConfirmationDetailstypes from 'src/components/confirmation-details/C
 import * as ConfirmationDetails from 'src/components/confirmation-details/ConfirmationDetails';
 import * as ColumnSplitter from 'src/components/column-splitter/ColumnSplitter';
 import * as ColumnControl from 'src/components/column-control/ColumnControl';
+import * as CarouselSpotlighttypes from 'src/components/carousel-spotlight/CarouselSpotlight.types';
 import * as CarouselSpotlight from 'src/components/carousel-spotlight/CarouselSpotlight';
 import * as Carouseltypes from 'src/components/carousel/Carousel.types';
 import * as Carousel from 'src/components/carousel/Carousel';
@@ -79,6 +81,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['button', { ...button }],
   ['Title', { ...Title }],
   ['Title', { ...Title_2 }],
+  ['SearchPanel', { ...SearchPanel, componentType: 'client' }],
   ['RowSplitter', { ...RowSplitter }],
   ['RichText', { ...RichText, componentType: 'client' }],
   ['PropertyShared', { ...PropertyShared, componentType: 'client' }],
@@ -127,7 +130,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['ConfirmationDetails', { ...ConfirmationDetailstypes, ...ConfirmationDetails, componentType: 'client' }],
   ['ColumnSplitter', { ...ColumnSplitter }],
   ['ColumnControl', { ...ColumnControl, componentType: 'client' }],
-  ['CarouselSpotlight', { ...CarouselSpotlight, componentType: 'client' }],
+  ['CarouselSpotlight', { ...CarouselSpotlighttypes, ...CarouselSpotlight, componentType: 'client' }],
   ['Carousel', { ...Carouseltypes, ...Carousel, componentType: 'client' }],
   ['Button', { ...Button, componentType: 'client' }],
   ['Booking', { ...Bookingtypes, ...Booking, componentType: 'client' }],

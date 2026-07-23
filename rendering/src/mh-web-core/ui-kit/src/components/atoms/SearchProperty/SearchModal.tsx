@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { SearchData, SearchStep, RoomSelection } from "./types";
+import { SearchData, SearchStep, RoomSelection, SearchPropertyLabels } from "./types";
 import { ModalHeader } from "./ModalHeader";
 import { ModalFooter } from "./ModalFooter";
 import { DestinationStep } from "./DestinationStep";
@@ -20,6 +20,7 @@ interface SearchModalProps {
   setCurrentStep: (step: SearchStep) => void;
   onSearch: (data: SearchData) => void;
   maxMonth?: number;
+  labels: Required<SearchPropertyLabels>;
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({
@@ -31,6 +32,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   setCurrentStep,
   onSearch,
   maxMonth,
+  labels,
 }) => {
   const [mounted, setMounted] = useState(false);
   const [isCustomGuestActive, setIsCustomGuestActive] = useState(false);
@@ -77,6 +79,11 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 
   const showBack = currentStep !== "destination";
 
+  const nightsCount = getNightsCount(searchData.checkIn, searchData.checkOut);
+  const dateStepContinueLabel = nightsCount > 0
+    ? `Select ${nightsCount} ${nightsCount === 1 ? labels.nightSingleLabel : labels.nightPluralLabel}`
+    : labels.chooseDatesLabel;
+
   return createPortal(
     <div className="fixed inset-0 z-[100] flex justify-end">
       {/* Backdrop */}
@@ -98,6 +105,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
               onBack={handleBack}
               onClose={onClose}
               showBack={showBack}
+              labels={labels}
             />
 
             {/* Step Content */}
@@ -113,6 +121,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                     }));
                   }}
                   onContinue={() => setCurrentStep("dates")}
+                  labels={labels}
                 />
               )}
 
@@ -127,6 +136,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                     }));
                   }}
                   maxMonth={maxMonth}
+                  labels={labels}
                 />
               )}
 
@@ -151,6 +161,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                   onCustomEditorToggle={setIsCustomGuestActive}
                   onClose={onClose}
                   onContinue={() => setCurrentStep("summary")}
+                  labels={labels}
                 />
               )}
             </div>
@@ -159,17 +170,14 @@ export const SearchModal: React.FC<SearchModalProps> = ({
             {currentStep === "dates" && (
               <ModalFooter
                 onContinue={() => setCurrentStep("guests")}
-                continueLabel={
-                  getNightsCount(searchData.checkIn, searchData.checkOut) > 0
-                    ? `Select ${getNightsCount(searchData.checkIn, searchData.checkOut)} ${getNightsCount(searchData.checkIn, searchData.checkOut) === 1 ? "night" : "nights"}`
-                    : "Choose dates"
-                }
+                continueLabel={dateStepContinueLabel}
                 isContinueDisabled={!searchData.checkIn || !searchData.checkOut}
+                labels={labels}
               />
             )}
 
             {currentStep === "guests" && (
-              <ModalFooter onContinue={() => setCurrentStep("summary")}>
+              <ModalFooter onContinue={() => setCurrentStep("summary")} labels={labels}>
                 {isCustomGuestActive && (
                   <div className="flex items-center gap-2 py-1">
                     <DynamicIcon
@@ -177,7 +185,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                       className="w-6 h-6 text-[#13213c] shrink-0"
                     />
                     <span className="font-sans font-normal text-[#13213c] text-[14px] leading-[20px] tracking-normal">
-                      Age-based rates may be available
+                      {labels.ageBasedRatesLabel}
                     </span>
                   </div>
                 )}
@@ -194,6 +202,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
               onSearch(data);
               onClose();
             }}
+            labels={labels}
           />
         )}
       </div>

@@ -39,7 +39,6 @@ export const GuestCounter: React.FC<GuestCounterProps> = ({
               ? "border-neutral-200 text-neutral-300 cursor-not-allowed"
               : "border-neutral-300 text-neutral-700 hover:border-neutral-400 active:bg-neutral-50"
           }`}
-          aria-label={`Decrease ${label}`}
         >
           <MinusIcon className="w-4 h-4" />
         </button>
@@ -55,7 +54,6 @@ export const GuestCounter: React.FC<GuestCounterProps> = ({
               ? "border-neutral-200 text-neutral-300 cursor-not-allowed"
               : "border-neutral-300 text-neutral-700 hover:border-neutral-400 active:bg-neutral-50"
           }`}
-          aria-label={`Increase ${label}`}
         >
           <PlusIcon className="w-4 h-4" />
         </button>

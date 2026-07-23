@@ -2,34 +2,38 @@ import React, { useState } from "react";
 import dayjs from "dayjs";
 
 import { Calendar } from "./Calendar";
-import { SearchData } from "./types";
+import { SearchData, SearchPropertyLabels } from "./types";
 import { Typography } from "../Typography/typography";
-
-const DATE_MODE_TABS = [
-  { key: "exact", label: "Exact Date" },
-  { key: "flexible", label: "I'm Flexible" },
-] as const;
 
 interface DateStepProps {
   searchData: SearchData;
   onChange: (checkIn: string, checkOut: string) => void;
   maxMonth?: number;
+  labels: Required<SearchPropertyLabels>;
 }
 
 export const DateStep: React.FC<DateStepProps> = ({
   searchData,
   onChange,
   maxMonth,
+  labels,
 }) => {
   const [activeTab, setActiveTab] = useState<"exact" | "flexible">("exact");
 
   const checkInDate = searchData.checkIn ? dayjs(searchData.checkIn) : null;
   const checkOutDate = searchData.checkOut ? dayjs(searchData.checkOut) : null;
 
+  const dateModeTabs = [
+    { key: "exact", label: labels.exactDateTabLabel },
+    { key: "flexible", label: labels.flexibleTabLabel },
+  ] as const;
+
+  const destination = searchData.destination || labels.phuketFallbackLabel;
+
   return (
     <div className="flex flex-col items-center py-[24px] px-[16px] sm:py-[32px] sm:px-[48px] gap-[24px] select-none">
       <div className="mx-6 flex w-full rounded-[8px] bg-[#f5f5f5] p-1 sm:inline-flex sm:w-auto">
-        {DATE_MODE_TABS.map((tab) => {
+        {dateModeTabs.map((tab) => {
           const active = activeTab === tab.key;
 
           return (
@@ -65,7 +69,7 @@ export const DateStep: React.FC<DateStepProps> = ({
       {/* Heading Title */}
       <div className="w-full text-center py-[8px] px-6 shrink-0">
         <Typography variant="body-m">
-          When are you staying in {searchData.destination || "Phuket"}?
+          {labels.whenAreYouStayingHeading}{destination}?
         </Typography>
       </div>
 
@@ -74,7 +78,7 @@ export const DateStep: React.FC<DateStepProps> = ({
         {/* Check-In Column */}
         <div className="flex-1 text-center">
           <Typography variant="caption" color="muted" className="uppercase">
-            Check-in
+            {labels.checkInLabel}
           </Typography>
 
           <Typography variant="body-l" className="font-bold">
@@ -88,7 +92,7 @@ export const DateStep: React.FC<DateStepProps> = ({
         {/* Check-Out Column */}
         <div className="flex-1 text-center">
           <Typography variant="caption" color="muted" className="uppercase">
-            Check-out
+            {labels.checkOutLabel}
           </Typography>
           <Typography variant="body-l" className="font-bold">
             {checkOutDate ? checkOutDate.format("D MMM") : "--"}
@@ -102,6 +106,7 @@ export const DateStep: React.FC<DateStepProps> = ({
           checkOut={searchData.checkOut}
           onChange={onChange}
           maxMonth={maxMonth}
+          labels={labels}
         />
       </div>
     </div>

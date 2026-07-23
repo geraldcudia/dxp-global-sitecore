@@ -1,5 +1,5 @@
 import React from "react";
-import { SearchStep } from "./types";
+import { SearchStep, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import { Button } from "../Button/button";
 
@@ -8,21 +8,31 @@ interface ModalHeaderProps {
   onBack: () => void;
   onClose: () => void;
   showBack: boolean;
+  labels: Required<SearchPropertyLabels>;
 }
-
-const STEP_TITLES: Record<SearchStep, string> = {
-  destination: "Search",
-  dates: "Dates",
-  guests: "Room & Guest",
-  summary: "Review details",
-};
 
 export const ModalHeader: React.FC<ModalHeaderProps> = ({
   step,
   onBack,
   onClose,
   showBack,
+  labels,
 }) => {
+  const getStepTitle = (stepName: SearchStep): string => {
+    switch (stepName) {
+      case "destination":
+        return labels.headerSearchTitle;
+      case "dates":
+        return labels.headerDatesTitle;
+      case "guests":
+        return labels.headerRoomGuestTitle;
+      case "summary":
+        return labels.headerReviewDetailsTitle;
+      default:
+        return "";
+    }
+  };
+
   return (
     <div className="bg-[#13213c] text-white flex justify-between items-center px-4 py-3 md:py-4 relative w-full shrink-0 select-none sticky top-0 z-50 shadow-md gap-[12px]">
       <div className="flex items-center justify-center">
@@ -30,7 +40,6 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
           <Button
             type="ghost"
             onClick={onBack}
-            aria-label="Go back"
             className="p-[14px]"
           >
             <DynamicIcon name="arrow-left" className="text-white" />
@@ -41,7 +50,7 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
       </div>
 
       <div className="flex-1 text-center font-display md:text-[54px] text-[30px] leading-display-md font-bold tracking-normal">
-        {STEP_TITLES[step]}
+        {getStepTitle(step)}
       </div>
 
       {/* Close Icon Option */}
@@ -49,7 +58,6 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
         <Button
           type="ghost"
           onClick={onClose}
-          aria-label="Close search"
           className="p-[14px]"
         >
           <DynamicIcon name="close" className="text-white" />

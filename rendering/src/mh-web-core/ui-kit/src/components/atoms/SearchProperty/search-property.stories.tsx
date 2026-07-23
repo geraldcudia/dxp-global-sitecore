@@ -32,6 +32,10 @@ const meta = {
       description: "Maximum number of months in the future allowed for date selection.",
       defaultValue: 18,
     },
+    labels: {
+      control: "object",
+      description: "Custom UI labels for localizing the component strings.",
+    },
   },
 } satisfies Meta<typeof SearchProperty>;
 
@@ -128,3 +132,98 @@ export const RestrictedMonthsBooking: Story = {
   },
 };
 
+export const SpanishTranslation: Story = {
+  args: {
+    isEdit: false,
+    initialSearchData: {
+      destination: "",
+      rooms: 1,
+      adults: 2,
+      children: 0,
+      roomList: [{ adults: 2, children: 0 }],
+    },
+    labels: {
+      editLabel: "EDITAR",
+      continueLabel: "Continuar",
+      chooseDatesLabel: "Elegir fechas",
+      selectDatesLabel: "Seleccionar fechas",
+      roomSingleLabel: "1 Habitación",
+      roomPluralLabel: "Habitaciones",
+      guestSingleLabel: "1 Huésped",
+      guestPluralLabel: "Huéspedes",
+      nightSingleLabel: "noche",
+      nightPluralLabel: "noches",
+      searchPropertiesLabel: "Buscar propiedades",
+      ageBasedRatesLabel: "Tasas basadas en la edad pueden estar disponibles",
+      orLabel: "O",
+      customLabel: "Personalizado",
+      customSubtitle: "Establecer habitaciones, adultos y niños",
+      removeLabel: "Eliminar",
+
+      headerSearchTitle: "Buscar",
+      headerDatesTitle: "Fechas",
+      headerRoomGuestTitle: "Habitación y Huésped",
+      headerReviewDetailsTitle: "Revisar detalles",
+
+      searchInputPlaceholders: [
+        "¿A DÓNDE PODEMOS LLEVARTE?",
+        "ESCAPADA DE FIN DE SEMANA EN BALI",
+        "SNORKEL EN TAILANDIA",
+        "UNA ESTANCIA ELEGANTE EN MILÁN",
+      ],
+      phuketFallbackLabel: "Phuket",
+      bangkokFallbackLabel: "Bangkok, Tailandia",
+      nearBangkokLabel: "Cerca de Bangkok, Tailandia",
+      whereCanWeTakeYouLabel: "¿A DÓNDE PODEMOS LLEVARTE?",
+      findWhatMovesYouLabel: "Encuentra lo que te mueve",
+
+      byDestinationLabel: "Por Destino",
+      byExperienceLabel: "Por Experiencia",
+      destinationsSectionTitle: "DESTINOS",
+      propertiesSectionTitle: "PROPIEDADES",
+      pointsOfInterestSectionTitle: "PUNTOS DE INTERÉS",
+      noMatchingDestinationsLabel: "No se encontraron destinos coincidentes.",
+      useCurrentLocationLabel: "Usar mi ubicación actual",
+      recentSearchesSectionTitle: "búsquedas recientes",
+      exploreTheWorldSectionTitle: "EXPLORAR EL MUNDO",
+      curatedExperiencesSectionTitle: "Experiencias Curadas",
+
+      exactDateTabLabel: "Fecha Exacta",
+      flexibleTabLabel: "Soy Flexible",
+      whenAreYouStayingHeading: "¿Cuándo te quedarás en ",
+      checkInLabel: "Entrada",
+      checkOutLabel: "Salida",
+
+      whosStayingHeading: "¿Quién se queda?",
+      roomHeaderPrefix: "Habitación",
+      adultsLabel: "Adultos",
+      childrenLabel: "Niños",
+      addAnotherRoomLabel: "agregar otra habitación",
+      presetLastBookingName: "De tu última reserva",
+      presetLastBookingSubtitle: "3 Habitaciones, 6 Adultos",
+      presetJustMeName: "Solo yo",
+      presetJustMeSubtitle: "1 Habitación, 1 Adulto",
+      presetTwoOfUsName: "Nosotros dos",
+      presetTwoOfUsSubtitle: "1 Habitación, 2 Adultos",
+      presetGroupFriendsName: "Grupo de amigos",
+      presetGroupFriendsSubtitle: "2 Habitaciones, 4 Adultos",
+
+      destinationLabel: "DESTINO",
+      datesLabel: "FECHAS",
+      roomsLabel: "HABITACIONES",
+      addPromoCodeLabel: "Añadir código promocional",
+      enterPromoCodePlaceholder: "INGRESAR CÓDIGO PROMOCIONAL",
+      includeTaxesLabel: "Incluir impuestos y tasas",
+
+      weekdayLabels: ["Lu", "Ma", "Mi", "Ju", "Vi", "Sá", "Do"],
+      monthLabels: ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+    },
+  },
+  parameters: {
+    docs: {
+      description: {
+        story: "Spanish translation demonstration showing custom labels and placeholders passed down through all multi-step workflows.",
+      },
+    },
+  },
+};

@@ -1,12 +1,13 @@
 /* eslint-disable @next/next/no-img-element */
 import React, { useState, useEffect, useRef } from "react";
-import { SearchData } from "./types";
+import { SearchData, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
 interface DestinationStepProps {
   searchData: SearchData;
   onChange: (destination: string, selectedExperience?: string) => void;
   onContinue: () => void;
+  labels: Required<SearchPropertyLabels>;
 }
 
 const RECENT_SEARCHES = [
@@ -94,6 +95,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
   searchData,
   onChange,
   onContinue,
+  labels,
 }) => {
   const [activeTab, setActiveTab] = useState<"destination" | "experience">(
     searchData.selectedExperience ? "experience" : "destination",
@@ -209,7 +211,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 : "font-normal opacity-80"
             }`}
           >
-            By Destination
+            {labels.byDestinationLabel}
           </span>
           <div className="flex h-[9px] items-center justify-center relative shrink-0 w-[16px]">
             {activeTab === "destination" && (
@@ -238,7 +240,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 : "font-normal opacity-80"
             }`}
           >
-            By Experience
+            {labels.byExperienceLabel}
           </span>
           <div className="flex h-[9px] items-center justify-center relative shrink-0 w-[16px]">
             {activeTab === "experience" && (
@@ -271,8 +273,8 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
           <div className="flex-1 min-w-0 flex flex-col gap-[4px] items-start">
             <span className="font-sans font-medium text-[14px] leading-[20px] text-[#7a7a7a] tracking-[1.4px] uppercase w-full">
               {activeTab === "destination"
-                ? "WHERE CAN WE TAKE YOU?"
-                : "Find what moves you"}
+                ? labels.whereCanWeTakeYouLabel
+                : labels.findWhatMovesYouLabel}
             </span>
 
             <input
@@ -310,7 +312,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   {filteredResults.some((r) => r.type === "destination") && (
                     <div className="flex flex-col gap-[8px] items-start w-full">
                       <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
-                        DESTINATIONS
+                        {labels.destinationsSectionTitle}
                       </span>
                       <div className="flex flex-col gap-[4px] w-full">
                         {filteredResults
@@ -343,7 +345,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   {filteredResults.some((r) => r.type === "property") && (
                     <div className="flex flex-col gap-[8px] items-start w-full">
                       <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
-                        PROPERTIES
+                        {labels.propertiesSectionTitle}
                       </span>
                       <div className="flex flex-col gap-[4px] w-full">
                         {filteredResults
@@ -376,7 +378,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   {filteredResults.some((r) => r.type === "poi") && (
                     <div className="flex flex-col gap-[8px] items-start w-full">
                       <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
-                        POINTS OF INTEREST
+                        {labels.pointsOfInterestSectionTitle}
                       </span>
                       <div className="flex flex-col gap-[4px] w-full">
                         {filteredResults
@@ -407,7 +409,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 </div>
               ) : (
                 <div className="text-center py-12 text-[#7a7a7a] text-[16px]">
-                  No matching destinations found.
+                  {labels.noMatchingDestinationsLabel}
                 </div>
               )
             ) : (
@@ -416,7 +418,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 {/* Use my current location */}
                 <button
                   type="button"
-                  onClick={() => handleOptionSelect("Bangkok, Thailand")}
+                  onClick={() => handleOptionSelect(labels.nearBangkokLabel || "Bangkok, Thailand")}
                   className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
                 >
                   <div className="flex gap-[8px] items-center min-h-[44px] w-full">
@@ -426,10 +428,10 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                     />
                     <div className="flex-1 min-w-0 flex flex-col justify-center">
                       <span className="font-sans font-medium text-[16px] leading-[24px] text-[#13213c]">
-                        Use my current location
+                        {labels.useCurrentLocationLabel}
                       </span>
                       <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
-                        Near Bangkok, Thailand
+                        {labels.nearBangkokLabel}
                       </span>
                     </div>
                   </div>
@@ -438,7 +440,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 {/* RECENT SEARCHES */}
                 <div className="flex flex-col gap-[8px] items-start w-full">
                   <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
-                    recent searches
+                    {labels.recentSearchesSectionTitle}
                   </span>
                   <div className="flex flex-col gap-[4px] w-full">
                     {RECENT_SEARCHES.map((item) => (
@@ -467,7 +469,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 {/* TRENDING WORLDWIDE */}
                 <div className="flex flex-col gap-[8px] items-start w-full">
                   <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
-                    EXPLORE THE WORLD
+                    {labels.exploreTheWorldSectionTitle}
                   </span>
                   <div className="grid grid-cols-2 gap-[11px] sm:gap-[12px] w-full">
                     {TRENDING_WORLDWIDE.map((item) => (
@@ -509,7 +511,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               {/* Use my current location (also shown on Experience tab in Figma) */}
               <button
                 type="button"
-                onClick={() => handleOptionSelect("Bangkok, Thailand")}
+                onClick={() => handleOptionSelect(labels.nearBangkokLabel || "Bangkok, Thailand")}
                 className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
               >
                 <div className="flex gap-[8px] items-center min-h-[44px] w-full">
@@ -519,10 +521,10 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   />
                   <div className="flex-1 min-w-0 flex flex-col justify-center">
                     <span className="font-sans font-medium text-[16px] leading-[24px] text-[#13213c]">
-                      Use my current location
+                      {labels.useCurrentLocationLabel}
                     </span>
                     <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
-                      Near Bangkok, Thailand
+                      {labels.nearBangkokLabel}
                     </span>
                   </div>
                 </div>
@@ -532,7 +534,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               {filteredExperiences.length > 0 && (
                 <div className="flex flex-col gap-[8px] items-start w-full">
                   <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
-                    CURATED Experiences
+                    {labels.curatedExperiencesSectionTitle}
                   </span>
 
                   <div className="grid grid-cols-2 gap-[11px] sm:gap-[12px] w-full">

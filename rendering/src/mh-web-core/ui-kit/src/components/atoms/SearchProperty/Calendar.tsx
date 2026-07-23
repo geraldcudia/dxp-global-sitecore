@@ -3,12 +3,14 @@ import dayjs from "dayjs";
 import { getDaysInMonth, isOutOfRange } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import { Typography } from "../Typography/typography";
+import { SearchPropertyLabels } from "./types";
 
 interface CalendarProps {
   checkIn: string;
   checkOut: string;
   onChange: (checkIn: string, checkOut: string) => void;
   maxMonth?: number;
+  labels: Required<SearchPropertyLabels>;
 }
 
 export const Calendar: React.FC<CalendarProps> = ({
@@ -16,6 +18,7 @@ export const Calendar: React.FC<CalendarProps> = ({
   checkOut,
   onChange,
   maxMonth = 18,
+  labels,
 }) => {
   const currentMonth = dayjs().startOf("month");
   const [baseMonth, setBaseMonth] = useState(dayjs().startOf("month"));
@@ -68,6 +71,30 @@ export const Calendar: React.FC<CalendarProps> = ({
     return false;
   };
 
+  const isStayNight = (dateStr: string) => {
+    if (!checkIn) return false;
+    const d = dayjs(dateStr);
+    const start = dayjs(checkIn);
+
+    if (checkOut) {
+      const end = dayjs(checkOut);
+      return d.isSame(start, "day") || (d.isAfter(start) && d.isBefore(end));
+    }
+
+    if (hoverDate) {
+      const hover = dayjs(hoverDate);
+      if (hover.isBefore(start)) return d.isSame(start, "day");
+      return d.isSame(start, "day") || (d.isAfter(start) && d.isBefore(hover));
+    }
+
+    return d.isSame(start, "day");
+  };
+
+  const shouldShowPrice = (dateStr: string) => {
+    if (!checkIn) return true; // Show prices for all dates if no check-in is selected yet
+    return isStayNight(dateStr); // Only show on selected stay nights (excluding checkout) once check-in has been clicked
+  };
+
   // Procedural mock fare pricing like Figma (e.g. 12.5K, with occasional lower fare gold highlight)
   const getMockFare = (dateStr: string) => {
     const d = dayjs(dateStr).date();
@@ -78,6 +105,8 @@ export const Calendar: React.FC<CalendarProps> = ({
   };
 
   const days = getDaysInMonth(activeYear, activeMonthIndex);
+
+  const weekdayLabels = labels.weekdayLabels || ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
 
   return (
     <div className="w-full select-none flex flex-col gap-[8px]">
@@ -124,7 +153,7 @@ export const Calendar: React.FC<CalendarProps> = ({
                       : "text-base text-gray-neutral-400 opacity-60 hover:opacity-90"
                 }`}
               >
-                {m.format("MMM")}
+                {labels.monthLabels[m.month()]}
 
                 {isCurrent && (
                   <DynamicIcon
@@ -140,7 +169,7 @@ export const Calendar: React.FC<CalendarProps> = ({
 
       {/* Weekday Row Header */}
       <div className="grid grid-cols-7 gap-y-1 text-center">
-        {["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"].map((day) => (
+        {weekdayLabels.map((day) => (
           <span key={day} className="py-1">
             <Typography variant="body-s" color="muted">
               {day}
@@ -196,7 +225,7 @@ export const Calendar: React.FC<CalendarProps> = ({
             >
               <span className="font-semibold">{dayjs(dateStr).date()}</span>
 
-              {!disabled && (
+              {!disabled && shouldShowPrice(dateStr) && (
                 <span
                   className={`text-xs px-[4px] uppercase self-center ${
                     selected

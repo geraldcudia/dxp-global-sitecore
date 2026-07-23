@@ -1,14 +1,18 @@
 import React, { useState } from "react";
-import { SearchData, SearchStep } from "./types";
+import { SearchData, SearchStep, SearchPropertyLabels, DEFAULT_LABELS } from "./types";
 import { SearchInput } from "./SearchInput";
 import { SearchModal } from "./SearchModal";
 import dayjs from "dayjs";
+
+export type { SearchPropertyLabels, SearchData, RoomSelection } from "./types";
+export { DEFAULT_LABELS } from "./types";
 
 export interface SearchPropertyProps {
   isEdit?: boolean;
   initialSearchData?: Partial<SearchData>;
   onSearch?: (data: SearchData) => void;
   maxMonth?: number;
+  labels?: SearchPropertyLabels;
 }
 
 const DEFAULT_SEARCH_DATA: SearchData = {
@@ -26,6 +30,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
   initialSearchData,
   onSearch,
   maxMonth = 18,
+  labels,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [currentStep, setCurrentStep] = useState<SearchStep>("destination");
@@ -33,6 +38,8 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
     ...DEFAULT_SEARCH_DATA,
     ...initialSearchData,
   });
+
+  const mergedLabels = { ...DEFAULT_LABELS, ...labels };
 
   const handleOpen = (step: SearchStep = "destination") => {
     setCurrentStep(step);
@@ -58,7 +65,8 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
         rooms={searchData.rooms}
         adults={searchData.adults}
         childrenCount={searchData.children}
-        onClick={() => handleOpen("destination")}
+        onClick={() => handleOpen(isEdit ? "summary" : "destination")}
+        labels={mergedLabels}
       />
 
       {/* Multistep Search Modal overlay */}
@@ -71,6 +79,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
         setCurrentStep={setCurrentStep}
         onSearch={handleSearchSubmit}
         maxMonth={maxMonth}
+        labels={mergedLabels}
       />
     </div>
   );
