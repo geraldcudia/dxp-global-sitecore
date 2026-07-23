@@ -31,10 +31,13 @@ describe("BookingConfirmationLoyaltySummary", () => {
     expect(screen.getByText("Platinum")).toBeInTheDocument();
   });
 
-  it("renders logo image", () => {
-    render(<BookingConfirmationLoyaltySummary {...defaultProps} />);
-    const logo = screen.getByAltText("Logo");
-    expect(logo).toHaveAttribute("src", "/logo.png");
+  it("renders brand logo icon", () => {
+    const { container } = render(
+      <BookingConfirmationLoyaltySummary {...defaultProps} />
+    );
+    const svg = container.querySelector("svg");
+    expect(svg).toBeInTheDocument();
+    expect(svg).toHaveClass("w-[201px]");
   });
 
   it("returns null when data is not provided", () => {

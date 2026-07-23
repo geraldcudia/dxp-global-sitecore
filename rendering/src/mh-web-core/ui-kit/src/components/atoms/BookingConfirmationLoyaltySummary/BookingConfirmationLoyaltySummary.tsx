@@ -7,7 +7,6 @@ import type {
   BookingConfirmationLoyaltySummaryProps,
   FieldLike,
   TierItem,
-  ImageSource,
 } from "./BookingConfirmationLoyaltySummary.types";
 
 function resolveValue(value: FieldLike<string> | undefined): string {
