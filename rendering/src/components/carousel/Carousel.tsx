@@ -1,62 +1,9 @@
 "use client";
 
 import React, { JSX } from "react";
-import { Text, Image, Link } from "@sitecore-content-sdk/nextjs";
+import { Text, Image, Link, useSitecore } from "@sitecore-content-sdk/nextjs";
 import { Carousel, CarouselVariant, CarouselItem } from "@mhadm/ui-kit";
 import { CarouselSitecoreProps } from "./Carousel.types";
-
-/**
- * INTEGRATED GRAPHQL QUERY FOR SITECORE XM CLOUD
- *
- * Copy and configure this query on the Sitecore rendering item.
- *
- * query CarouselQuery($datasource: String!, $language: String!) {
- *   datasource: item(path: $datasource, language: $language) {
- *     id
- *     name
- *     Title: field(name: "Title") {
- *       jsonValue
- *     }
- *     Eyebrow: field(name: "Eyebrow") {
- *       jsonValue
- *     }
- *     # Children represents the list of Carousel child items under the datasource
- *     Items: children {
- *       results {
- *         id
- *         name
- *         Title: field(name: "Title") {
- *           jsonValue
- *         }
- *         Image: field(name: "Image") {
- *           jsonValue
- *         }
- *         Link: field(name: "Link") {
- *           jsonValue
- *         }
- *         Eyebrow: field(name: "Eyebrow") {
- *           jsonValue
- *         }
- *         BadgeLabel: field(name: "BadgeLabel") {
- *           jsonValue
- *         }
- *         Price: field(name: "Price") {
- *           jsonValue
- *         }
- *         Currency: field(name: "Currency") {
- *           jsonValue
- *         }
- *         PriceLabelPrefix: field(name: "PriceLabelPrefix") {
- *           jsonValue
- *         }
- *         PriceLabelSuffix: field(name: "PriceLabelSuffix") {
- *           jsonValue
- *         }
- *       }
- *     }
- *   }
- * }
- */
 
 // Unified fallback data reflecting UI Kit mock designs
 const FALLBACKS = {
@@ -224,9 +171,20 @@ const FALLBACKS = {
 };
 
 export const Default = (props: CarouselSitecoreProps): JSX.Element => {
-  const [isEditorExpanded, setIsEditorExpanded] = React.useState(false);
+  const { page: sitecorePage } = useSitecore();
 
-  // Defensive check against missing props object
+  const fields = props?.fields;
+  const params = props?.params;
+  const propsPage = props?.page;
+
+  const datasourceFields = fields?.data?.datasource || {};
+  const page = sitecorePage || propsPage;
+  const isEditing = page?.mode?.isEditing || params?.isPageEditing === "1" || params?.isPageEditing === "true";
+
+  // Default the editor accordion to expanded (true) when in edit mode so Sitecore JSS/EE can render inline-editing frames cleanly
+  const [isEditorExpanded, setIsEditorExpanded] = React.useState(!!isEditing);
+
+  // Defensive check against missing props object (evaluated safely after hook declarations)
   if (!props) {
     return (
       <div className="p-4 bg-gray-100 text-red-500 text-xs font-sans">
@@ -234,10 +192,6 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
       </div>
     );
   }
-
-  const { fields, params, page } = props;
-  const datasourceFields = fields?.data?.datasource || {};
-  const isEditing = page?.mode?.isEditing;
 
   // Extract Rendering Parameters with defensive defaults
   const rawVariant = params?.Variant;
@@ -282,30 +236,30 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
 
   const formattedItems: CarouselItem[] = resultsList.map((item) => {
     // Pricing parsing logic
-    const priceRaw = item.Price?.jsonValue?.value;
+    const priceRaw = item.price?.jsonValue?.value;
     const priceNum = priceRaw
       ? parseFloat(String(priceRaw).replace(/[^0-9.]/g, ""))
       : undefined;
 
     return {
       id: item.id,
-      title: item.Title?.jsonValue?.value || "Slide Title",
+      title: item.title?.jsonValue?.value || "Slide Title",
       imageUrl:
-        item.Image?.jsonValue?.value?.src ||
+        item.image?.jsonValue?.value?.src ||
         "https://placehold.co/440x587/c9bfb4/7a6e65?text=Image",
-      href: item.Link?.jsonValue?.value?.href || "#",
-      eyebrow: item.Eyebrow?.jsonValue?.value || undefined,
-      badgeLabel: item.BadgeLabel?.jsonValue?.value || undefined,
+      href: item.link?.jsonValue?.value?.href || "#",
+      eyebrow: item.eyebrow?.jsonValue?.value || undefined,
+      badgeLabel: item.badgeLabel?.jsonValue?.value || undefined,
       price: priceNum != null && !isNaN(priceNum) ? priceNum : undefined,
-      currency: item.Currency?.jsonValue?.value || undefined,
-      priceLabelPrefix: item.PriceLabelPrefix?.jsonValue?.value || undefined,
-      priceLabelSuffix: item.PriceLabelSuffix?.jsonValue?.value || undefined,
+      currency: item.currency?.jsonValue?.value || undefined,
+      priceLabelPrefix: item.priceLabelPrefix?.jsonValue?.value || undefined,
+      priceLabelSuffix: item.priceLabelSuffix?.jsonValue?.value || undefined,
       // Map tag, description, and rating to existing fields for "things-to-do" variant
-      tag: item.BadgeLabel?.jsonValue?.value || undefined,
-      description: item.Eyebrow?.jsonValue?.value || undefined,
+      tag: item.tag?.jsonValue?.value || undefined,
+      description: item.description?.jsonValue?.value || undefined,
       rating:
-        item.Currency?.jsonValue?.value != null
-          ? String(item.Currency.jsonValue.value)
+        item.rating?.jsonValue?.value != null
+          ? String(item.rating.jsonValue.value)
           : undefined,
     };
   });
@@ -415,7 +369,17 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                             Title:
                           </span>
                           <div className="font-semibold text-sm border border-slate-200 p-1.5 rounded bg-white">
-                            <Text field={item.Title?.jsonValue} />
+                            <Text field={item.title?.jsonValue} />
+                          </div>
+                        </div>
+
+                        {/* Description */}
+                        <div className="flex flex-col gap-1 mt-2">
+                          <span className="text-[10px] text-slate-400 uppercase font-semibold">
+                            Description:
+                          </span>
+                          <div className="font-medium text-sm border border-slate-200 p-1.5 rounded bg-white">
+                            <Text field={item.description?.jsonValue} />
                           </div>
                         </div>
 
@@ -426,7 +390,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                           </span>
                           <div className="border border-slate-200 p-1.5 rounded bg-white flex items-center justify-center min-h-[100px]">
                             <Image
-                              field={item.Image?.jsonValue}
+                              field={item.image?.jsonValue}
                               className="max-h-20 object-contain"
                             />
                           </div>
@@ -440,7 +404,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                           <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
                             <Link
                               field={
-                                item.Link?.jsonValue || { value: { href: "#" } }
+                                item.link?.jsonValue || { value: { href: "#" } }
                               }
                               className="text-blue-500 underline"
                             />
@@ -453,7 +417,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                             Eyebrow:
                           </span>
                           <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
-                            <Text field={item.Eyebrow?.jsonValue} />
+                            <Text field={item.eyebrow?.jsonValue} />
                           </div>
                         </div>
 
@@ -464,7 +428,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                               Badge Label:
                             </span>
                             <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
-                              <Text field={item.BadgeLabel?.jsonValue} />
+                              <Text field={item.badgeLabel?.jsonValue} />
                             </div>
                           </div>
                           <div className="flex flex-col gap-1">
@@ -472,7 +436,27 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                               Price (Numeric):
                             </span>
                             <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
-                              <Text field={item.Price?.jsonValue} />
+                              <Text field={item.price?.jsonValue} />
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Rating & Tag */}
+                        <div className="grid grid-cols-2 gap-2">
+                          <div className="flex flex-col gap-1">
+                            <span className="text-[10px] text-slate-400 uppercase font-semibold">
+                              Rating:
+                            </span>
+                            <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
+                              <Text field={item.rating?.jsonValue} />
+                            </div>
+                          </div>
+                          <div className="flex flex-col gap-1">
+                            <span className="text-[10px] text-slate-400 uppercase font-semibold">
+                              Tag:
+                            </span>
+                            <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
+                              <Text field={item.tag?.jsonValue} />
                             </div>
                           </div>
                         </div>
@@ -484,7 +468,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                               Currency:
                             </span>
                             <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
-                              <Text field={item.Currency?.jsonValue} />
+                              <Text field={item.currency?.jsonValue} />
                             </div>
                           </div>
                           <div className="flex flex-col gap-1">
@@ -492,7 +476,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                               Prefix:
                             </span>
                             <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
-                              <Text field={item.PriceLabelPrefix?.jsonValue} />
+                              <Text field={item.priceLabelPrefix?.jsonValue} />
                             </div>
                           </div>
                           <div className="flex flex-col gap-1">
@@ -500,7 +484,7 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
                               Suffix:
                             </span>
                             <div className="border border-slate-200 p-1.5 rounded bg-white text-xs">
-                              <Text field={item.PriceLabelSuffix?.jsonValue} />
+                              <Text field={item.priceLabelSuffix?.jsonValue} />
                             </div>
                           </div>
                         </div>
