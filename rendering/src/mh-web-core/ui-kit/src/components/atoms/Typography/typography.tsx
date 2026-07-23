@@ -27,10 +27,10 @@ const typographyVariants = cva(
           "font-sans text-[clamp(10px,3vw,16px)] font-medium tracking-wider uppercase",
 
         // Body styles (Plus Jakarta Sans, regular)
-        "body-l": "font-sans text-lg font-regular tracking-normal",
-        "body-m": "font-sans text-md font-regular tracking-normal",
-        "body-s": "font-sans text-sm font-regular tracking-normal",
-        caption: "font-sans text-xs font-regular tracking-normal",
+        "body-l": "font-sans text-lg tracking-normal",
+        "body-m": "font-sans text-md tracking-normal",
+        "body-s": "font-sans text-sm tracking-normal",
+        caption: "font-sans text-xs tracking-normal",
       },
       color: {
         ink: "text-brand-1000",
@@ -43,6 +43,7 @@ const typographyVariants = cva(
         secondary: "text-text-secondary",
         tertiary: "text-text-tertiary",
         inherit: "text-inherit",
+        muted: "text-gray-neutral-600",
       },
     },
     defaultVariants: {

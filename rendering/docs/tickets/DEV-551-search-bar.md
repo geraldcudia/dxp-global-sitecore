@@ -3,7 +3,7 @@ Focus only on the search bar.
 
 Figma link :
 
-https://www.figma.com/design/aTZrVcKNBAsEbhJWPWsIbY/Design-Presentations?node-id=1408-42288&m=dev
+https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=1819-30093&m=dev
 
 Requirements:
 
@@ -80,30 +80,23 @@ Do not introduce a new styling approach if one already exists.
 
 Notes :
 
-SearchBar currently have 4 input, make the width ratio 1:1:1:1, on mobile, make each of column stack with 100% width.
-There are 2 behaviour : main searchbar and popped searchbar. if user click the main searchbar, it will show modal pop up showing the popped searchbar. when each segment of the popped searchbar click, it will show each of the dropdown.
+add props : isEdit if true, show the main bar :
+https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2151-53816&m=dev
 
-## 2 variant of main search bar : light and dark - refer to this figma : https://www.figma.com/design/aTZrVcKNBAsEbhJWPWsIbY/Design-Presentations?node-id=1404-28122&m=dev
+else : show only input :
+https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=1583-72959&m=dev
 
-when main user scroll, it will stick to the top of screen. when user click, it will show search modal that show the popped search bar.
+on click of the main bar or input it will show modal on the right side half screen (desktop), full screen (mobile)
 
-## 4 segment in popped search bar:
+the modal will have 4 steps :
 
-### 1. destination list : dropdown search.
-
-3 group in the dropdown list :
-
-- use current location (DynamicIcon : marker-pin-01)
-- DESTINATION (DynamicIcon : marker-pin-01)
-- PROPERTIES (DynamicIcon : city)
-
-this is the menu item : https://www.figma.com/design/aTZrVcKNBAsEbhJWPWsIbY/Design-Presentations?node-id=1404-28105&m=dev
-
-### 2. date range picker : 2 calender left is current month and right is next month. there are apply button. use dayjs to create this
-
-### 3. room and guest picker :
-
-room and guest picker structure is :
-https://www.figma.com/design/aTZrVcKNBAsEbhJWPWsIbY/Design-Presentations?node-id=1404-27690&m=dev
-
-### 4. promocode & button search :
+1. destination :
+   ## tab by destination :
+   ### input empty : https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2024-30776&m=dev
+   ### input filled : https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2024-27269&m=dev
+   ## tab by experience :
+   ### input empty : https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2024-30168&m=dev
+2. dates : https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2024-36452&m=dev
+3. rooms & guest : https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=2024-31510&m=dev
+   ## custom : https://www.figma.com/design/So0nWnnDqIiwBm6rl4UFMn/Design-Calibration?node-id=40001284-70870&m=dev
+4. summary and promo code :https://www.figma.com/design/So0nWnnDqIiwBm6rl4UFMn/Design-Calibration?node-id=40000950-23888&m=dev

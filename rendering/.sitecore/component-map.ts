@@ -61,6 +61,7 @@ import * as ConfirmationDetailstypes from 'src/components/confirmation-details/C
 import * as ConfirmationDetails from 'src/components/confirmation-details/ConfirmationDetails';
 import * as ColumnSplitter from 'src/components/column-splitter/ColumnSplitter';
 import * as ColumnControl from 'src/components/column-control/ColumnControl';
+import * as CarouselSpotlighttypes from 'src/components/carousel-spotlight/CarouselSpotlight.types';
 import * as CarouselSpotlight from 'src/components/carousel-spotlight/CarouselSpotlight';
 import * as Carouseltypes from 'src/components/carousel/Carousel.types';
 import * as Carousel from 'src/components/carousel/Carousel';
@@ -129,7 +130,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['ConfirmationDetails', { ...ConfirmationDetailstypes, ...ConfirmationDetails, componentType: 'client' }],
   ['ColumnSplitter', { ...ColumnSplitter }],
   ['ColumnControl', { ...ColumnControl, componentType: 'client' }],
-  ['CarouselSpotlight', { ...CarouselSpotlight, componentType: 'client' }],
+  ['CarouselSpotlight', { ...CarouselSpotlighttypes, ...CarouselSpotlight, componentType: 'client' }],
   ['Carousel', { ...Carouseltypes, ...Carousel, componentType: 'client' }],
   ['Button', { ...Button, componentType: 'client' }],
   ['Booking', { ...Bookingtypes, ...Booking, componentType: 'client' }],

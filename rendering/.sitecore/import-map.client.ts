@@ -13,9 +13,10 @@ import React from 'react';
 import { CloudSDK } from '@sitecore-cloudsdk/core/browser';
 import { pageView } from '@sitecore-cloudsdk/events/browser';
 import { useSitecore, RichText, Text, Link, Image, NextImage, AppPlaceholder, CdpHelper, Placeholder } from '@sitecore-content-sdk/nextjs';
-import { useSearchParams, useRouter, usePathname } from 'next/navigation';
-import { SearchBar, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
-import { PropertyListingContainer, PropertyDetailContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
+import { useSearchParams, useRouter, usePathname, useParams } from 'next/navigation';
+import { SearchProperty, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
+import dayjs from 'dayjs';
+import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
 import { usePropertyListing } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
 import { PropertyListingRouteSync } from 'src/app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync';
@@ -33,6 +34,7 @@ import componentMap from '.sitecore/component-map';
 import { useLocale } from 'next-intl';
 import client from 'src/lib/sitecore-client';
 import config from 'sitecore.config';
+import { useBookingConfirmation } from 'src/app/[site]/[locale]/confirmation/_state/useBookingConfirmationState';
 import { useBookingState } from 'src/app/[site]/[locale]/booking/_state/useBookingState';
 import { confirmReservation } from 'src/mh-web-core/sdk-api/src/booking-reservation-api';
 
@@ -81,12 +83,13 @@ const importMap = [
       { name: 'useSearchParams', value: useSearchParams },
       { name: 'useRouter', value: useRouter },
       { name: 'usePathname', value: usePathname },
+      { name: 'useParams', value: useParams },
     ]
   },
   {
     module: '@mhadm/ui-kit',
     exports: [
-      { name: 'SearchBar', value: SearchBar },
+      { name: 'SearchProperty', value: SearchProperty },
       { name: 'Hero', value: Hero },
       { name: 'Typography', value: Typography },
       { name: 'Button', value: Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4 },
@@ -94,10 +97,17 @@ const importMap = [
     ]
   },
   {
+    module: 'dayjs',
+    exports: [
+      { name: 'default', value: dayjs },
+    ]
+  },
+  {
     module: '@mhadm/ui-kit/components/molecules',
     exports: [
       { name: 'PropertyListingContainer', value: PropertyListingContainer },
       { name: 'PropertyDetailContainer', value: PropertyDetailContainer },
+      { name: 'BookingConfirmationContainer', value: BookingConfirmationContainer },
       { name: 'BookingContainer', value: BookingContainer },
     ]
   },
@@ -204,6 +214,12 @@ const importMap = [
     module: 'sitecore.config',
     exports: [
       { name: 'default', value: config },
+    ]
+  },
+  {
+    module: 'src/app/[site]/[locale]/confirmation/_state/useBookingConfirmationState',
+    exports: [
+      { name: 'useBookingConfirmation', value: useBookingConfirmation },
     ]
   },
   {

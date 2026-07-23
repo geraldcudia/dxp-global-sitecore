@@ -594,7 +594,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 ? redeemedDiscoveryDollars
                 : discoveryDollarsBalance}
             </p>
-            <p className="font-medium text-[#7a7a7a] text-[14px] leading-[20px]">
+            <p className="font-medium text-gray-neutral-600 text-[14px] leading-[20px]">
               (
               {(
                 (useDiscoveryDollars

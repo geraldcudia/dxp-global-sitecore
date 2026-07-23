@@ -2,8 +2,8 @@
 
 import { Header } from "@mhadm/ui-kit/components/layout/Header";
 import { ensureDevLandingEnabled } from "../_utils";
-import { SearchBar } from "@mhadm/ui-kit/components/atoms/SearchBar/search-bar";
-import { Hero } from "@mhadm/ui-kit";
+import { Hero, SearchProperty } from "@mhadm/ui-kit";
+import { truncate } from "fs";
 
 export default function MinorHotelPage() {
   ensureDevLandingEnabled();
@@ -29,16 +29,42 @@ export default function MinorHotelPage() {
 
   return (
     <main>
-      <Header theme="dark" position="overlay" navItems={MOCK_NAV_ITEMS} />
+      <Header theme="light" position="block" navItems={MOCK_NAV_ITEMS} />
+      {/* <SearchProperty
+        initialSearchData={{
+          adults: 2,
+          children: 0,
+          destination: "",
+          roomList: [
+            {
+              adults: 2,
+              children: 0,
+            },
+          ],
+          rooms: 1,
+        }}
+        onSearch={() => {}}
+        isEdit={true}
+      /> */}
       <Hero items={items}>
-        <div className="w-full h-full flex flex-col justify-end">
-          <SearchBar variant="dark" />
-        </div>
+        <SearchProperty
+          initialSearchData={{
+            adults: 2,
+            children: 0,
+            destination: "",
+            roomList: [
+              {
+                adults: 2,
+                children: 0,
+              },
+            ],
+            rooms: 1,
+          }}
+          onSearch={() => {}}
+        />
       </Hero>
 
       <div className="p-8 background-gray-100 flex flex-col gap-8">
-        <SearchBar variant="light" />
-
         <h2 className="text-2xl font-bold mb-4">Welcome to Minor Hotel</h2>
         <p className="mb-4">
           The standard Lorem Ipsum passage, used since 1966 &quot;Lorem ipsum
