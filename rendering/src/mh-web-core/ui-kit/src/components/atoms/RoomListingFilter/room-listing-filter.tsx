@@ -88,10 +88,26 @@ const DEFAULT_ROOM_TYPES: RoomTypeOption[] = [
 ];
 
 const DEFAULT_ROOM_AMENITIES: RoomAmenityOption[] = [
-  { id: "desk", label: "Desk", iconComponent: <DynamicIcon name="desk" className="size-5 shrink-0" /> },
-  { id: "alarm", label: "Alarm clock", iconComponent: <DynamicIcon name="alarm" className="size-5 shrink-0" /> },
-  { id: "iron", label: "Iron and ironing board", iconComponent: <DynamicIcon name="iron" className="size-5 shrink-0" /> },
-  { id: "speaker", label: "Bluetooth speaker", iconComponent: <DynamicIcon name="speaker" className="size-5 shrink-0" /> },
+  {
+    id: "desk",
+    label: "Desk",
+    iconComponent: <DynamicIcon name="desk" className="size-5 shrink-0" />,
+  },
+  {
+    id: "alarm",
+    label: "Alarm clock",
+    iconComponent: <DynamicIcon name="alarm" className="size-5 shrink-0" />,
+  },
+  {
+    id: "iron",
+    label: "Iron and ironing board",
+    iconComponent: <DynamicIcon name="iron" className="size-5 shrink-0" />,
+  },
+  {
+    id: "speaker",
+    label: "Bluetooth speaker",
+    iconComponent: <DynamicIcon name="speaker" className="size-5 shrink-0" />,
+  },
 ];
 
 export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
@@ -365,7 +381,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
               <div className="flex justify-between items-center w-full">
                 {/* Min price display */}
                 <div className="flex flex-col items-start">
-                  <span className="font-body font-normal text-sm text-[#7a7a7a] leading-[20px] select-none">
+                  <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {minPriceLabel}
                   </span>
                   <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
@@ -380,7 +396,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
 
                 {/* Max price display */}
                 <div className="flex flex-col items-end">
-                  <span className="font-body font-normal text-sm text-[#7a7a7a] leading-[20px] select-none">
+                  <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {maxPriceLabel}
                   </span>
                   <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
@@ -563,7 +579,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
           <div className="w-full bg-white border-t border-[#e8e8e8] flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
             <button
               onClick={handleClearAll}
-              className="font-body font-medium text-[16px] leading-[24px] text-[#7a7a7a] hover:text-[#13213c] transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
+              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-[#13213c] transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
             >
               {clearAllLabel}
             </button>

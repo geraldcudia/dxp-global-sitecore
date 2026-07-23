@@ -420,7 +420,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
               <div className="flex justify-between items-center w-full">
                 {/* Min Price Display */}
                 <div className="flex flex-col">
-                  <span className="font-body font-normal text-sm text-[#7a7a7a] leading-[20px] select-none">
+                  <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {minPriceLabel}
                   </span>
                   <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
@@ -435,7 +435,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
 
                 {/* Max Price Display */}
                 <div className="flex flex-col items-end">
-                  <span className="font-body font-normal text-sm text-[#7a7a7a] leading-[20px] select-none">
+                  <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {maxPriceLabel}
                   </span>
                   <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
@@ -621,7 +621,9 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                       className="flex gap-2 items-center text-left hover:opacity-80 cursor-pointer select-none outline-none group shrink-0 mt-1 self-start"
                     >
                       <span className="font-body font-medium text-[14px] leading-[20px] text-[#13213c] tracking-[1.4px] uppercase">
-                        {showAllBrands ? showLessBrandsLabel : showMoreBrandsLabel}
+                        {showAllBrands
+                          ? showLessBrandsLabel
+                          : showMoreBrandsLabel}
                       </span>
                       <DynamicIcon
                         name="chevron-down"
@@ -725,7 +727,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
           <div className="w-full bg-white border-t border-[#e8e8e8] flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
             <button
               onClick={handleClearAll}
-              className="font-body font-medium text-[16px] leading-[24px] text-[#7a7a7a] hover:text-[#13213c] transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
+              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-[#13213c] transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
             >
               {clearAllLabel}
             </button>

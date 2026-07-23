@@ -3,7 +3,6 @@
 import React, { useState, useCallback, useMemo } from "react";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 import { cn } from "../../../lib/utils";
-import type { SearchBarProps } from "../../atoms/SearchBar/search-bar.types";
 import {
   PropertyDetailSummary,
   type PropertyDetailSummaryProps,
@@ -67,9 +66,6 @@ export type PropertyDetailContainerProps = {
 
   rooms?: RoomItem[];
   filterConfig?: FilterConfig;
-
-  // SearchBar passthrough
-  searchBarProps?: Partial<SearchBarProps>;
 
   // Room card labels
   viewDetailsLabel?: string;

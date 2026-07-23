@@ -71,7 +71,7 @@
   --colors-brand-700: #323d5e;
   --colors-brand-800: #202b47;
   --colors-brand-900: #161f38;
-  --colors-brand-1000: #0e1934;
+  --colors-brand-1000: #13213c;
 
   /* Brand Core Aliases */
   --colors-ink: var(--colors-brand-1000);

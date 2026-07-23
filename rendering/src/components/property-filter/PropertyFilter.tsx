@@ -361,7 +361,7 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
       {/* 2. ALL FILTERS DRAWER (SLIDE-OUT OVERLAY) */}
       <div
-        className={`fixed inset-0 z-50 flex justify-end transition-opacity duration-300 select-none ${
+        className={`fixed inset-0 z-[100] flex justify-end transition-opacity duration-300 select-none ${
           isDrawerOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >

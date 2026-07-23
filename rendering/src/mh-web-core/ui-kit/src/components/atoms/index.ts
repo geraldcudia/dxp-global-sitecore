@@ -2,7 +2,6 @@ export * from "./Button/button";
 export * from "./Typography/typography";
 export * from "./Hero/hero";
 export * from "./PropertyCard";
-export * from "./SearchBar";
 export * from "./Modal";
 export * from "./PropertyListingFilter/property-listing-filter";
 export * from "./PropertyDetailSummary";
@@ -26,3 +25,5 @@ export type {
 } from "./RoomDetail";
 export * from "./BookingConfirmationBanner";
 export * from "./BookingConfirmationSummary";
+export * from "./SearchProperty/SearchProperty";
+

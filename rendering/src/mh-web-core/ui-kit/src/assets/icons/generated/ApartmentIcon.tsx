@@ -18,7 +18,7 @@ const ApartmentIcon = (
   >
     <path
       fill="currentColor"
-      d="M3 21V6h5V1h9v9h4v11h-8v-5h-3v5zm1.5-1.5h3V15h-3zm0-6h3v-3h-3zm0-6h3v-3h-3zm5 6h3v-3h-3zm0-6h3v-3h-3zm0-5h3V1h-3zm5 11h3v-3h-3zm0-6h3v-3h-3zm0-5h3V1h-3zm4 17h3V15h-3zm0-6h3v-3h-3z"
+      d="M3.5 20.154v-13h4v-4h9v8h4v9h-7v-4h-3v4zm1-1h3v-3h-3zm0-4h3v-3h-3zm0-4h3v-3h-3zm4 4h3v-3h-3zm0-4h3v-3h-3zm0-4h3v-3h-3zm4 8h3v-3h-3zm0-4h3v-3h-3zm0-4h3v-3h-3zm4 12h3v-3h-3zm0-4h3v-3h-3z"
     />
   </svg>
 );
