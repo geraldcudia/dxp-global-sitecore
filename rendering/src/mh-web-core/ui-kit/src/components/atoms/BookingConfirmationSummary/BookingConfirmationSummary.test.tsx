@@ -58,7 +58,11 @@ describe("BookingConfirmationSummary", () => {
     const onModify = jest.fn();
     render(
       <BookingConfirmationSummary
-        fields={{ sectionLabel: "Details", hotelName: "Resort" }}
+        fields={{
+          sectionLabel: "Details",
+          hotelName: "Resort",
+          modifyBookingLabel: "Modify Booking",
+        }}
         onModifyBooking={onModify}
       />
     );

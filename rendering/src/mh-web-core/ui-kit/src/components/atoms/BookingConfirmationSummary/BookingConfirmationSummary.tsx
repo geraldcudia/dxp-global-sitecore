@@ -22,13 +22,13 @@ function SummaryColumn({ item }: { item?: SummaryItem }) {
   if (!label && !value) return null;
 
   return (
-    <div className="flex flex-1 flex-col gap-2">
+    <div className="flex flex-row md:flex-col items-start md:gap-2 gap-6 w-full md:flex-1">
       {label && (
-        <p className="font-body text-md font-medium uppercase tracking-[1.6px] text-primary leading-6">
+        <p className="font-body text-md font-medium uppercase tracking-[1.6px] text-primary leading-6 shrink-0 w-28 md:w-auto">
           {label}
         </p>
       )}
-      <div className="flex flex-col gap-1">
+      <div className="flex flex-col gap-1 items-start text-left">
         {value && (
           <p className="font-body text-md font-bold text-primary leading-6">
             {value}
@@ -53,15 +53,14 @@ export function BookingConfirmationSummary({
   const sectionLabel = resolveValue(fields?.sectionLabel);
   const hotelName = resolveValue(fields?.hotelName);
   const locationText = resolveValue(fields?.locationLabel) || data?.location;
-  const modifyBookingLabel =
-    resolveValue(fields?.modifyBookingLabel) || "Modify Booking";
+  const modifyBookingLabel = resolveValue(fields?.modifyBookingLabel);
 
   if (!sectionLabel && !hotelName) {
     return null;
   }
 
   return (
-    <div className={cn("flex w-full flex-col gap-6 py-10", className)}>
+    <div className={cn("flex w-full flex-col gap-6 py-6 md:py-10", className)}>
       <div className="flex gap-3">
         <div className="flex flex-1 flex-col gap-3">
           {sectionLabel && (
@@ -91,7 +90,7 @@ export function BookingConfirmationSummary({
         </div>
       </div>
 
-      <div className="flex gap-3">
+      <div className="flex flex-col gap-6 md:flex-row md:gap-3">
         <SummaryColumn item={data?.checkIn} />
         <SummaryColumn item={data?.checkOut} />
         <SummaryColumn item={data?.rooms} />

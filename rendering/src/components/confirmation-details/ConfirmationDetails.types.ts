@@ -5,7 +5,7 @@ import { Field, RichTextField, ImageField } from "@sitecore-content-sdk/nextjs";
  * Represents the flat authorable fields of the ConfirmationDetails component in Sitecore
  */
 export interface ConfirmationDetailsFields {
-  // Banner Labels
+  // Banner Labels (owned by ConfirmationCard, kept for datasource compatibility)
   BookingConfirmedLabel?: Field<string>;
   BookingTitleLabel?: Field<string>;
   BookingRefLabel?: Field<string>;

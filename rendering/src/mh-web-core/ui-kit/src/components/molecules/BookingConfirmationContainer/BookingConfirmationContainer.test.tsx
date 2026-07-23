@@ -3,6 +3,11 @@ import { render, screen } from "@testing-library/react";
 import { BookingConfirmationContainer } from "./BookingConfirmationContainer";
 
 describe("BookingConfirmationContainer", () => {
+  it("renders banner section", () => {
+    render(<BookingConfirmationContainer />);
+    expect(screen.getByText(/Your Phuket Countdown Starts Now./)).toBeInTheDocument();
+  });
+
   it("renders summary section", () => {
     render(<BookingConfirmationContainer />);
     expect(screen.getByText(/Your Stay/)).toBeInTheDocument();
