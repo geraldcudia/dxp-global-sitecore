@@ -159,6 +159,12 @@
         "allowedPushOperations": "CreateOnly"
       },
       {
+        "name": "headlessVariantsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Presentation/Headless Variants",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
         "name": "pageBranchesMHBase",
         "path": "/sitecore/content/mh/mh-base/Presentation/Page Branches",
         "scope": "ItemAndDescendants",

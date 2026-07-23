@@ -20,6 +20,9 @@ Languages:
     - ID: "47ee302b-a1dd-4da8-9e19-87117f087f16"
       Hint: PriceLabelPrefix
       Value: From
+    - ID: "4d0a9714-dbb1-48b6-9922-29466c967655"
+      Hint: Rating
+      Value: 4.9/5
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -33,7 +36,7 @@ Languages:
       Value: 6200
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "1d156954-0e2a-4d0f-a63e-ed3c029b8ad2"
+      Value: "b9b3ac23-39b0-4573-8b1d-82d48e11c21a"
     - ID: "a382adff-2dbf-444c-a311-f748d94b195c"
       Hint: PriceLabelSuffix
       Value: / night
@@ -41,9 +44,15 @@ Languages:
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
+    - ID: "bb6cc7c3-a15a-4d04-9cd0-af5b758eee6c"
+      Hint: Description
+      Value: Famous limestone cliffs
+    - ID: "bd01ac95-de94-4137-8468-468b15eb1940"
+      Hint: Tag
+      Value: Nature
     - ID: "d7f50bbe-9e87-41f1-bee7-0ada5dc5caa9"
       Hint: Eyebrow
       Value: 99 properties
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T082810Z
+      Value: 20260722T080449Z

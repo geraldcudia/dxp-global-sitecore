@@ -7,31 +7,40 @@ import { Field, LinkField, ImageField } from "@sitecore-content-sdk/nextjs";
 export interface CarouselItemField {
   id: string;
   name?: string;
-  Title: {
+  title: {
     jsonValue: Field<string>;
   };
-  Image: {
+  image: {
     jsonValue: ImageField;
   };
-  Link?: {
+  link?: {
     jsonValue: LinkField;
   };
-  Eyebrow?: {
+  eyebrow?: {
     jsonValue: Field<string>;
   };
-  BadgeLabel?: {
+  badgeLabel?: {
     jsonValue: Field<string>;
   };
-  Price?: {
+  price?: {
     jsonValue: Field<number | string>;
   };
-  Currency?: {
+  currency?: {
     jsonValue: Field<string>;
   };
-  PriceLabelPrefix?: {
+  priceLabelPrefix?: {
     jsonValue: Field<string>;
   };
-  PriceLabelSuffix?: {
+  priceLabelSuffix?: {
+    jsonValue: Field<string>;
+  };
+  rating?: {
+    jsonValue: Field<string>;
+  };
+  tag?: {
+    jsonValue: Field<string>;
+  };
+  description?: {
     jsonValue: Field<string>;
   };
 }
@@ -76,12 +85,9 @@ export interface CarouselFields {
  */
 export interface CarouselParams {
   [key: string]: string | undefined;
-  Variant?:
-    | "primary"
-    | "secondary"
-    | "tertiary"
-    | "quaternary";
-  AutoplayInterval?: string;
+  isDynamic?: string; // String parameter that we parse as boolean
+  Variant?: "primary" | "secondary" | "tertiary" | "quaternary";
+  AutoplayInterval?: string; // String parameter that we parse as integer
   CSSStyles?: string;
   Background?: string;
   TitleColor?: string;
