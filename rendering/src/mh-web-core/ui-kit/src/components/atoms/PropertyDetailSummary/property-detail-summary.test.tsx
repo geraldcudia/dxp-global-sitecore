@@ -154,7 +154,7 @@ describe("PropertyDetailSummary", () => {
       { icon: "pool", label: "Pool" },
       { icon: "wifi", label: "Wi-Fi" },
     ];
-    render(<PropertyDetailSummary {...makeProps({ amenities })} />);
+    render(<PropertyDetailSummary {...makeProps({ amenities, moreAmenities: [] })} />);
     expect(screen.queryByText("All amenities")).not.toBeInTheDocument();
   });
 
