@@ -6,7 +6,7 @@ import type { CarouselSpotlightProps } from "./CarouselSpotlight.types";
 import "./mockData";
 
 const defaultProps: CarouselSpotlightProps = {
-  layout: "spotlight",
+  layout: "secondary",
   items: [
     {
       id: "1",
@@ -112,9 +112,9 @@ describe("CarouselSpotlight", () => {
     // Render split layout
     const { rerender } = render(
       <CarouselSpotlight
-        layout="split"
+        layout="secondary"
         items={defaultProps.items}
-        splitAriaLabel="Split showcase"
+        secondaryAriaLabel="Split showcase"
       />,
     );
     expect(screen.getByText("Thailand")).toBeInTheDocument();
@@ -124,7 +124,7 @@ describe("CarouselSpotlight", () => {
       <CarouselSpotlight
         layout="primary"
         items={defaultProps.items}
-        backgroundImage={{ src: "/bg.jpg", alt: { value: "Background" } }}
+        backgroundImage="/bg.jpg"
       />,
     );
     // Phuket is rendered as the image alt text in PrimaryLayout
