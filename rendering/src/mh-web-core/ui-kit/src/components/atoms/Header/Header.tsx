@@ -43,6 +43,8 @@ export interface HeaderProps {
   myBookingLink?: React.ReactNode;
   /** Custom rendered link/node for "Login" */
   loginLink?: React.ReactNode;
+  /** Link for global navigation link */
+  globalNavLink?: string;
 }
 
 export function Header({
@@ -68,6 +70,7 @@ export function Header({
   theme = "transparent",
   myBookingLink,
   loginLink,
+  globalNavLink,
 }: HeaderProps) {
   const [isLangOpen, setIsLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -132,9 +135,18 @@ export function Header({
             <span className={cn("w-[22px] h-[2px] block transition-colors duration-200", barBgClass)}></span>
             <span className={cn("w-[28px] h-[2px] block transition-colors duration-200", barBgClass)}></span>
           </button>
-          <span className={cn("hidden md:block", typographyClass)}>
-            {globalText}
-          </span>
+          {globalNavLink ? (
+            <a
+              href={globalNavLink}
+              className={cn("hidden md:block hover:opacity-80 transition-opacity", typographyClass)}
+            >
+              {globalText}
+            </a>
+          ) : (
+            <span className={cn("hidden md:block", typographyClass)}>
+              {globalText}
+            </span>
+          )}
 
           {/* Interactive Language Selector */}
           <div className="relative hidden md:block" ref={langRef}>

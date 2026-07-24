@@ -58,6 +58,8 @@ const HeaderContent = (props: HeaderProps) => {
   const globalNavText =
     headerFields?.globalNavLink?.jsonValue?.value?.text ||
     FALLBACKS.globalNavText;
+  const globalNavLinkUrl =
+    headerFields?.globalNavLink?.jsonValue?.value?.href || "";
 
   const languages = headerFields?.languageSelector?.targetItems?.length
     ? headerFields.languageSelector.targetItems
@@ -174,6 +176,7 @@ const HeaderContent = (props: HeaderProps) => {
         myBookingLink={myBookingLinkNode}
         loginLink={loginLinkNode}
         globalText={globalNavText}
+        globalNavLink={globalNavLinkUrl}
       />
     </div>
   );
