@@ -32,12 +32,12 @@ const buttonVariants = cva(
     variants: {
       type: {
         primary:
-          "uppercase tracking-wide border-0 bg-brand-1000 text-white font-medium hover:bg-brand-600 disabled:bg-gray-neutral-200 disabled:text-gray-neutral-600",
+          "uppercase tracking-wide border-0 bg-base-brand text-white font-medium hover:bg-brand-600 disabled:bg-gray-neutral-200 disabled:text-gray-neutral-600",
         default:
-          "uppercase tracking-wide border border-brand-1000 bg-white text-brand-1000 font-medium hover:border-brand-600 hover:text-brand-600 disabled:text-gray-neutral-600 disabled:border-gray-neutral-600",
+          "uppercase tracking-wide border border-base-brand bg-white text-base-brand font-medium hover:border-brand-600 hover:text-brand-600 disabled:text-gray-neutral-600 disabled:border-gray-neutral-600",
         ghost:
-          "uppercase tracking-wide border border-transparent bg-transparent text-brand-1000 hover:bg-gray-light-50 hover:text-brand-1000 active:border-transparent active:bg-transparent disabled:border-transparent disabled:bg-transparent disabled:text-gray-neutral-600",
-        link: "uppercase tracking-wide border-0 bg-transparent text-brand-1000 hover:underline hover:text-brand-600 active:text-brand-1000 disabled:text-gray-neutral-600",
+          "uppercase tracking-wide border border-transparent bg-transparent text-base-brand hover:bg-gray-light-50 hover:text-base-brand active:border-transparent active:bg-transparent disabled:border-transparent disabled:bg-transparent disabled:text-gray-neutral-600",
+        link: "uppercase tracking-wide border-0 bg-transparent text-base-brand hover:underline hover:text-brand-600 active:text-base-brand disabled:text-gray-neutral-600",
       },
       size: {
         small: "gap-1 px-[12px] py-[8px] text-sm leading-[1.1]",
@@ -149,12 +149,12 @@ function Button({
   const isInteractionDisabled = isDisabled || isLoading;
   const loadingClass = isLoading
     ? type === "primary"
-      ? "border-0 bg-brand-1000 text-white"
+      ? "border-0 bg-base-brand text-white"
       : type === "default"
-        ? "border-brand-1000 bg-[#fafafa] text-brand-1000"
+        ? "border-base-brand bg-[#fafafa] text-base-brand"
         : type === "ghost"
-          ? "border-transparent bg-[#fafafa] text-brand-1000"
-          : "border-transparent bg-transparent text-brand-1000"
+          ? "border-transparent bg-[#fafafa] text-base-brand"
+          : "border-transparent bg-transparent text-base-brand"
     : null;
 
   const finalPrefix = leadingIcon ?? prefix;

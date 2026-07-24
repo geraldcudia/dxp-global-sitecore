@@ -49,7 +49,7 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
         )}
       </div>
 
-      <div className="flex-1 text-center font-display md:text-[54px] text-[30px] leading-display-md font-bold tracking-normal">
+      <div className="flex-1 text-center typography-h4">
         {getStepTitle(step)}
       </div>
 

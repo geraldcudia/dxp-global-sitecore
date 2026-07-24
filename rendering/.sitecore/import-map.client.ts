@@ -25,7 +25,7 @@ import { PropertyDetailsStateProvider } from 'src/app/[site]/[locale]/property-d
 import { PropertyDetailsRouteSync } from 'src/app/[site]/[locale]/property-details/_components/PropertyDetailsRouteSync';
 import { usePropertyDetails, usePropertySearchParams } from 'src/app/[site]/[locale]/property-details/_state/usePropertyDetailsState';
 import { createNewReservation } from 'src/mh-web-core/sdk-api/src/reservation-api';
-import { Button, Header, CarouselSpotlight } from '@mhadm/core';
+import { Button, HeaderAtom, CarouselSpotlight } from '@mhadm/core';
 import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
 import { cn } from 'lib/utils';
@@ -164,7 +164,7 @@ const importMap = [
     module: '@mhadm/core',
     exports: [
       { name: 'Button', value: Button },
-      { name: 'Header', value: Header },
+      { name: 'HeaderAtom', value: HeaderAtom },
       { name: 'CarouselSpotlight', value: CarouselSpotlight },
     ]
   },

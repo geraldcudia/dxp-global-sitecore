@@ -95,7 +95,15 @@ export const Calendar: React.FC<CalendarProps> = ({
 
   const days = getDaysInMonth(activeYear, activeMonthIndex);
 
-  const weekdayLabels = labels.weekdayLabels || ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
+  const weekdayLabels = labels.weekdayLabels || [
+    "Mo",
+    "Tu",
+    "We",
+    "Th",
+    "Fr",
+    "Sa",
+    "Su",
+  ];
 
   return (
     <div className="w-full select-none flex flex-col gap-[8px]">
@@ -138,7 +146,7 @@ export const Calendar: React.FC<CalendarProps> = ({
                   isDisabledMonth
                     ? "text-white pointer-events-none"
                     : isCurrent
-                      ? "scale-105 text-[30px] font-semibold text-ink"
+                      ? "scale-105 text-[30px] font-semibold text-base-brand"
                       : "text-base text-gray-neutral-400 opacity-60 hover:opacity-90"
                 }`}
               >

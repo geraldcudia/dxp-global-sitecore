@@ -20,6 +20,10 @@
   --color-base-surface: var(--color-base-surface);
   --color-base-raised: var(--color-base-raised);
   --color-base-brand: var(--color-base-brand);
+  --colors-ink: var(--color-base-brand);
+  --colors-slate: var(--colors-brand-minor-navy-700);
+  --colors-misty: var(--colors-brand-minor-navy-200);
+
   --color-base-primary-lower: var(--color-base-primary-lower);
   --color-base-secondary-lower: var(--color-base-secondary-lower);
   --color-base-highlight-lower: var(--color-base-highlight-lower);
@@ -137,253 +141,255 @@
   --border-width-lg: var(--outline-lg);
 }
 
-/* ==========================================================================
+@layer utilities {
+  /* ==========================================================================
    3. SEMANTIC RESPONSIVE TYPOGRAPHY UTILITIES
    ========================================================================== */
 
-/* Headings Collection (Manuka Bold) */
-@utility text-hero {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 10.625rem; /* 170px */
-  line-height: 9.625rem; /* 154px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
+  /* Headings Collection (Manuka Bold) */
+  .typography-hero {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 10.625rem; /* 170px */
+    line-height: 9.625rem; /* 154px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 6rem; /* 96px */
+      line-height: 5.375rem; /* 86px */
+    }
+  }
+
+  .typography-h1 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 8rem; /* 128px */
+    line-height: 7.25rem; /* 116px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 4.5rem; /* 72px */
+      line-height: 4rem; /* 64px */
+    }
+  }
+
+  .typography-h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
     font-size: 6rem; /* 96px */
     line-height: 5.375rem; /* 86px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 3.375rem; /* 54px */
+      line-height: 3rem; /* 48px */
+    }
   }
-}
 
-@utility text-h1 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 8rem; /* 128px */
-  line-height: 7.25rem; /* 116px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
+  .typography-h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
     font-size: 4.5rem; /* 72px */
     line-height: 4rem; /* 64px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 2.5rem; /* 40px */
+      line-height: 2.25rem; /* 36px */
+    }
   }
-}
 
-@utility text-h2 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 6rem; /* 96px */
-  line-height: 5.375rem; /* 86px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
-    font-size: 3.375rem; /* 54px */
+  .typography-h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 3.5rem; /* 56px */
     line-height: 3rem; /* 48px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 1.75rem; /* 28px */
+    }
   }
-}
 
-@utility text-h3 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 4.5rem; /* 72px */
-  line-height: 4rem; /* 64px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
+  .typography-h5 {
+    font-family: var(--font-heading);
+    font-weight: 700;
     font-size: 2.5rem; /* 40px */
     line-height: 2.25rem; /* 36px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 1.75rem; /* 28px */
+    }
   }
-}
 
-@utility text-h4 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 3.5rem; /* 56px */
-  line-height: 3rem; /* 48px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
-    font-size: 1.875rem; /* 30px */
-    line-height: 1.75rem; /* 28px */
+  /* Subheadings Collection (Plus Jakarta Sans Semibold) */
+  .typography-subheading-sm {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 1.4px;
   }
-}
 
-@utility text-h5 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 2.5rem; /* 40px */
-  line-height: 2.25rem; /* 36px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
-    font-size: 1.875rem; /* 30px */
-    line-height: 1.75rem; /* 28px */
-  }
-}
-
-/* Subheadings Collection (Plus Jakarta Sans Semibold) */
-@utility text-subheading-sm {
-  font-family: var(--font-subheading);
-  font-weight: 600;
-  font-size: 0.875rem; /* 14px */
-  line-height: 1.25rem; /* 20px */
-  letter-spacing: 1.4px;
-}
-
-@utility text-subheading-md {
-  font-family: var(--font-subheading);
-  font-weight: 600;
-  font-size: 1rem; /* 16px */
-  line-height: 1.5rem; /* 24px */
-  letter-spacing: 1.6px;
-}
-
-@utility text-subheading-lg {
-  font-family: var(--font-subheading);
-  font-weight: 600;
-  font-size: 1.375rem; /* 22px */
-  line-height: 1.875rem; /* 30px */
-  letter-spacing: 2.2px;
-  @media (max-width: 992px) {
+  .typography-subheading-md {
+    font-family: var(--font-subheading);
+    font-weight: 600;
     font-size: 1rem; /* 16px */
     line-height: 1.5rem; /* 24px */
     letter-spacing: 1.6px;
   }
-}
 
-@utility text-subheading-xl {
-  font-family: var(--font-subheading);
-  font-weight: 600;
-  font-size: 1.875rem; /* 30px */
-  line-height: 2.625rem; /* 42px */
-  letter-spacing: 3px;
-  @media (max-width: 992px) {
+  .typography-subheading-lg {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.875rem; /* 30px */
+    letter-spacing: 2.2px;
+    @media (max-width: 992px) {
+      font-size: 1rem; /* 16px */
+      line-height: 1.5rem; /* 24px */
+      letter-spacing: 1.6px;
+    }
+  }
+
+  .typography-subheading-xl {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 1.875rem; /* 30px */
+    line-height: 2.625rem; /* 42px */
+    letter-spacing: 3px;
+    @media (max-width: 992px) {
+      font-size: 1.375rem; /* 22px */
+      line-height: 1.75rem; /* 28px */
+      letter-spacing: 2.2px;
+    }
+  }
+
+  .typography-subheading-2xl {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 2.5rem; /* 40px */
+    line-height: 3.5rem; /* 56px */
+    letter-spacing: 4px;
+    @media (max-width: 992px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 2.625rem; /* 42px */
+      letter-spacing: 3px;
+    }
+  }
+
+  /* Body Collection (Plus Jakarta Sans Regular/Medium) */
+  .typography-body-xs {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 0.75rem; /* 12px */
+    line-height: 1.125rem; /* 18px */
+    letter-spacing: 0;
+  }
+
+  .typography-body-sm {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 0;
+  }
+
+  .typography-body-md {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 0;
+  }
+
+  .typography-body-lg {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.875rem; /* 30px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 1rem; /* 16px */
+      line-height: 1.5rem; /* 24px */
+    }
+  }
+
+  .typography-body-xl {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 1.875rem; /* 30px */
+    line-height: 2.625rem; /* 42px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 1.375rem; /* 22px */
+      line-height: 2.25rem; /* 36px */
+    }
+  }
+
+  .typography-body-2xl {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 2.5rem; /* 40px */
+    line-height: 3.5rem; /* 56px */
+    letter-spacing: 0;
+    @media (max-width: 992px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 2.625rem; /* 42px */
+    }
+  }
+
+  /* Specialized Interactive & Metadata Collection (Plus Jakarta Sans Medium) */
+  .typography-button-sm {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 0;
+  }
+
+  .typography-button-md {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 0;
+  }
+
+  .typography-button-lg {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.75rem; /* 28px */
+    letter-spacing: 0;
+  }
+
+  .typography-button-wide-sm {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 1.4px;
+  }
+
+  .typography-button-wide-md {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 1.6px;
+  }
+
+  .typography-button-wide-lg {
+    font-family: var(--font-button);
+    font-weight: 500;
     font-size: 1.375rem; /* 22px */
     line-height: 1.75rem; /* 28px */
     letter-spacing: 2.2px;
   }
-}
 
-@utility text-subheading-2xl {
-  font-family: var(--font-subheading);
-  font-weight: 600;
-  font-size: 2.5rem; /* 40px */
-  line-height: 3.5rem; /* 56px */
-  letter-spacing: 4px;
-  @media (max-width: 992px) {
-    font-size: 1.875rem; /* 30px */
-    line-height: 2.625rem; /* 42px */
-    letter-spacing: 3px;
+  .typography-caption {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px */
+    line-height: 1.125rem; /* 18px */
+    letter-spacing: 0;
   }
-}
-
-/* Body Collection (Plus Jakarta Sans Regular/Medium) */
-@utility text-body-xs {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 0.75rem; /* 12px */
-  line-height: 1.125rem; /* 18px */
-  letter-spacing: 0;
-}
-
-@utility text-body-sm {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 0.875rem; /* 14px */
-  line-height: 1.25rem; /* 20px */
-  letter-spacing: 0;
-}
-
-@utility text-body-md {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 1rem; /* 16px */
-  line-height: 1.5rem; /* 24px */
-  letter-spacing: 0;
-}
-
-@utility text-body-lg {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 1.375rem; /* 22px */
-  line-height: 1.875rem; /* 30px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
-    font-size: 1rem; /* 16px */
-    line-height: 1.5rem; /* 24px */
-  }
-}
-
-@utility text-body-xl {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 1.875rem; /* 30px */
-  line-height: 2.625rem; /* 42px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
-    font-size: 1.375rem; /* 22px */
-    line-height: 2.25rem; /* 36px */
-  }
-}
-
-@utility text-body-2xl {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-size: 2.5rem; /* 40px */
-  line-height: 3.5rem; /* 56px */
-  letter-spacing: 0;
-  @media (max-width: 992px) {
-    font-size: 1.875rem; /* 30px */
-    line-height: 2.625rem; /* 42px */
-  }
-}
-
-/* Specialized Interactive & Metadata Collection (Plus Jakarta Sans Medium) */
-@utility text-button-sm {
-  font-family: var(--font-button);
-  font-weight: 500;
-  font-size: 0.875rem; /* 14px */
-  line-height: 1.25rem; /* 20px */
-  letter-spacing: 0;
-}
-
-@utility text-button-md {
-  font-family: var(--font-button);
-  font-weight: 500;
-  font-size: 1rem; /* 16px */
-  line-height: 1.5rem; /* 24px */
-  letter-spacing: 0;
-}
-
-@utility text-button-lg {
-  font-family: var(--font-button);
-  font-weight: 500;
-  font-size: 1.375rem; /* 22px */
-  line-height: 1.75rem; /* 28px */
-  letter-spacing: 0;
-}
-
-@utility text-button-wide-sm {
-  font-family: var(--font-button);
-  font-weight: 500;
-  font-size: 0.875rem; /* 14px */
-  line-height: 1.25rem; /* 20px */
-  letter-spacing: 1.4px;
-}
-
-@utility text-button-wide-md {
-  font-family: var(--font-button);
-  font-weight: 500;
-  font-size: 1rem; /* 16px */
-  line-height: 1.5rem; /* 24px */
-  letter-spacing: 1.6px;
-}
-
-@utility text-button-wide-lg {
-  font-family: var(--font-button);
-  font-weight: 500;
-  font-size: 1.375rem; /* 22px */
-  line-height: 1.75rem; /* 28px */
-  letter-spacing: 2.2px;
-}
-
-@utility text-caption {
-  font-family: var(--font-body);
-  font-weight: 500;
-  font-size: 0.75rem; /* 12px */
-  line-height: 1.125rem; /* 18px */
-  letter-spacing: 0;
 }

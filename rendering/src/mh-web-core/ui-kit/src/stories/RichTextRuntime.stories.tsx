@@ -13,13 +13,13 @@ function RichTextRuntime() {
     <main className="mx-auto flex max-w-6xl flex-col gap-10 px-6 py-10">
       <header className="flex flex-col gap-2">
         <p className="text-text-tertiary text-sm font-medium">DEV-1195</p>
-        <h1 className="text-text-primary text-3xl font-semibold">
+        <h1 className="text-text-base-brand text-3xl font-semibold">
           Sitecore Rich Text Runtime
         </h1>
       </header>
 
       <section className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <div className="rounded-lg border border-border-secondary bg-bg-primary p-6">
+        <div className="rounded-lg border border-border-secondary p-6">
           <div className="rich-text">
             <h1>Heading 1</h1>
             <h2>Heading 2</h2>
@@ -30,7 +30,7 @@ function RichTextRuntime() {
           </div>
         </div>
 
-        <div className="rounded-lg border border-border-secondary bg-bg-primary p-6">
+        <div className="rounded-lg border border-border-secondary p-6">
           <div className="rich-text">
             <h2>
               Heading with <span className="text-huge">text-huge</span> span
@@ -50,7 +50,7 @@ function RichTextRuntime() {
         </div>
       </section>
 
-      <section className="rounded-lg border border-border-secondary bg-bg-primary p-6">
+      <section className="rounded-lg border border-border-secondary p-6">
         <div className="rich-text">
           <h2>Text Size Classes</h2>
           <div className="grid gap-4 md:grid-cols-2">
@@ -63,7 +63,7 @@ function RichTextRuntime() {
         </div>
       </section>
 
-      <section className="rounded-lg border border-border-secondary bg-bg-primary p-6">
+      <section className="rounded-lg border border-border-secondary p-6">
         <div className="rich-text">
           <h2>Handwriting And Underline</h2>
           <p>

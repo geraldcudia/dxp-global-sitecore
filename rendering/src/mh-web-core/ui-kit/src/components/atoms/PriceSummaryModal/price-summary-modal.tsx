@@ -92,12 +92,12 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100">
           <div className="w-10 h-10 opacity-0" aria-hidden="true" />
-          <h2 className="flex-1 text-center font-display text-[32px] md:text-[36px] font-bold text-ink uppercase tracking-wider">
+          <h2 className="flex-1 text-center font-display text-[32px] md:text-[36px] font-bold text-base-brand uppercase tracking-wider">
             {titleLabel}
           </h2>
           <button
             onClick={onClose}
-            className="w-11 h-11 flex items-center justify-center text-ink/80 hover:text-ink transition-colors cursor-pointer border border-transparent hover:border-gray-200"
+            className="w-11 h-11 flex items-center justify-center text-base-brand/80 hover:text-base-brand transition-colors cursor-pointer border border-transparent hover:border-gray-200"
             aria-label="Close modal"
           >
             <DynamicIcon name="close" className="w-4 h-4" />
@@ -109,7 +109,7 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
           {/* Rooms Section */}
           <div className="flex flex-col gap-3">
             <div className="flex justify-between items-baseline border-b border-gray-100 pb-1">
-              <h3 className="text-sm font-bold tracking-[1.6px] uppercase text-ink">
+              <h3 className="text-sm font-bold tracking-[1.6px] uppercase text-base-brand">
                 {roomsHeaderLabel}
               </h3>
               <span className="text-sm font-bold text-slate">
@@ -117,11 +117,15 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
               </span>
             </div>
             <div className="flex justify-between items-start text-sm">
-              <div className="flex flex-col gap-1 text-ink">
+              <div className="flex flex-col gap-1 text-base-brand">
                 <span className="font-semibold">{roomName}</span>
-                <span className="text-gray-neutral-500 text-xs">{stayDetails}</span>
+                <span className="text-gray-neutral-500 text-xs">
+                  {stayDetails}
+                </span>
                 {breakfastIncluded && (
-                  <span className="text-gray-neutral-500 text-xs">{breakfastLabel}</span>
+                  <span className="text-gray-neutral-500 text-xs">
+                    {breakfastLabel}
+                  </span>
                 )}
               </div>
               <span className="text-gray-neutral-600 font-medium">
@@ -134,10 +138,13 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
           <div className="flex flex-col gap-3">
             <div className="flex justify-between items-baseline border-b border-gray-100 pb-1">
               <div className="flex items-center gap-1.5">
-                <h3 className="text-sm font-bold tracking-[1.6px] uppercase text-ink">
+                <h3 className="text-sm font-bold tracking-[1.6px] uppercase text-base-brand">
                   {taxesAndFeesHeaderLabel}
                 </h3>
-                <DynamicIcon name="info" className="w-4 h-4 text-ink/70" />
+                <DynamicIcon
+                  name="info"
+                  className="w-4 h-4 text-base-brand/70"
+                />
               </div>
               <span className="text-sm font-bold text-slate">
                 {taxesAndFees.toLocaleString()} {currency}
@@ -146,17 +153,21 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
 
             {/* VAT */}
             {vat !== undefined && (
-              <div className="flex justify-between text-sm text-ink">
+              <div className="flex justify-between text-sm text-base-brand">
                 <span>{vatLabel}</span>
-                <span className="text-gray-neutral-600 font-medium">{vat.toLocaleString()}</span>
+                <span className="text-gray-neutral-600 font-medium">
+                  {vat.toLocaleString()}
+                </span>
               </div>
             )}
 
             {/* Fees */}
             {fees !== undefined && (
-              <div className="flex justify-between text-sm text-ink">
+              <div className="flex justify-between text-sm text-base-brand">
                 <span>{feesLabel}</span>
-                <span className="text-gray-neutral-600 font-medium">{fees.toLocaleString()}</span>
+                <span className="text-gray-neutral-600 font-medium">
+                  {fees.toLocaleString()}
+                </span>
               </div>
             )}
           </div>
@@ -179,14 +190,14 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
           <div className="bg-base-primary-lower border border-base-highlight-lower rounded p-4 grid grid-cols-2 divide-x divide-base-highlight-lower">
             {/* Pay Today */}
             <div className="flex flex-col gap-1 pr-4">
-              <span className="text-xs font-bold text-ink uppercase tracking-wider">
+              <span className="text-xs font-bold text-base-brand uppercase tracking-wider">
                 {payTodayHeaderLabel}
               </span>
               <div className="flex flex-col mt-1">
                 <span className="text-xs font-medium text-gray-neutral-500 uppercase">
                   {currency}
                 </span>
-                <span className="text-brass font-bold text-2xl md:text-3xl leading-none my-1">
+                <span className="text-brand-minor-gold-700 font-bold text-2xl md:text-3xl leading-none my-1">
                   {payToday.toLocaleString()}
                 </span>
                 <span className="text-xs text-gray-neutral-500">
@@ -197,14 +208,14 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
 
             {/* Pay At Hotel */}
             <div className="flex flex-col gap-1 pl-4">
-              <span className="text-xs font-bold text-ink uppercase tracking-wider">
+              <span className="text-xs font-bold text-base-brand uppercase tracking-wider">
                 {payAtHotelHeaderLabel}
               </span>
               <div className="flex flex-col mt-1">
                 <span className="text-xs font-medium text-gray-neutral-500 uppercase">
                   {currency}
                 </span>
-                <span className="text-ink font-bold text-2xl md:text-3xl leading-none my-1">
+                <span className="text-base-brand font-bold text-2xl md:text-3xl leading-none my-1">
                   {payAtHotel.toLocaleString()}
                 </span>
                 <span className="text-xs text-gray-neutral-500">
@@ -217,20 +228,25 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
           {/* Total Cost Section */}
           <div className="flex justify-between items-center py-2 border-t border-b border-gray-100">
             <div className="flex flex-col">
-              <span className="font-semibold text-ink text-base">{totalCostHeaderLabel}</span>
-              <span className="text-gray-neutral-500 text-xs">{totalCostSubLabel}</span>
+              <span className="font-semibold text-base-brand text-base">
+                {totalCostHeaderLabel}
+              </span>
+              <span className="text-gray-neutral-500 text-xs">
+                {totalCostSubLabel}
+              </span>
             </div>
-            <span className="text-xl md:text-2xl font-bold text-ink">
+            <span className="text-xl md:text-2xl font-bold text-base-brand">
               {totalCost.toLocaleString()} {currency}
             </span>
           </div>
 
           {/* Disclaimers Info */}
-          <div className="flex gap-2 text-xs text-ink/75 leading-relaxed bg-blue-50/20 p-3 rounded">
-            <DynamicIcon name="info" className="w-4 h-4 text-ink shrink-0 mt-0.5" />
-            <p>
-              {disclaimerLabel}
-            </p>
+          <div className="flex gap-2 text-xs text-base-brand/75 leading-relaxed bg-blue-50/20 p-3 rounded">
+            <DynamicIcon
+              name="info"
+              className="w-4 h-4 text-base-brand shrink-0 mt-0.5"
+            />
+            <p>{disclaimerLabel}</p>
           </div>
         </div>
       </div>

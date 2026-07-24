@@ -77,7 +77,9 @@ export function PropertyDetailSummary({
   const showReadMore = hasExpandableContent;
 
   return (
-    <div className={cn(isVertical ? "flex flex-col md:flex-row" : "flex flex-col")}>
+    <div
+      className={cn(isVertical ? "flex flex-col md:flex-row" : "flex flex-col")}
+    >
       {/* Hero image slider section */}
       {hasHeroImages && (
         <div
@@ -123,7 +125,8 @@ export function PropertyDetailSummary({
               <Typography
                 as="h1"
                 variant="h3"
-                className="text-center text-white text-[40px] leading-[44px] md:text-display-lg md:leading-display-lg"
+                color="white"
+                className="text-center"
               >
                 {resolveValue(fields.hero.hotelName)}
               </Typography>
@@ -285,7 +288,13 @@ export function PropertyDetailSummary({
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-[32px] text-text-on-light-strong"
-                        fallback={<DynamicIcon name="info" className="size-[32px] text-text-on-light-strong" aria-hidden />}
+                        fallback={
+                          <DynamicIcon
+                            name="info"
+                            className="size-[32px] text-text-on-light-strong"
+                            aria-hidden
+                          />
+                        }
                         aria-hidden
                       />
                       <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-text-on-light-strong break-words">
@@ -441,7 +450,7 @@ export function PropertyDetailSummary({
 
             {/* Right column */}
             <div className="flex min-w-px flex-1 flex-col gap-[16px]">
-{/* Amenities row */}
+              {/* Amenities row */}
               {hasAmenities && (
                 <div className="flex items-start gap-[24px] overflow-x-auto md:justify-between md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
                   <div className="flex items-start gap-[24px] shrink-0">
@@ -453,7 +462,13 @@ export function PropertyDetailSummary({
                         <DynamicIcon
                           name={amenity.icon}
                           className="size-[32px] text-text-on-light-strong"
-                          fallback={<DynamicIcon name="info" className="size-[32px] text-text-on-light-strong" aria-hidden />}
+                          fallback={
+                            <DynamicIcon
+                              name="info"
+                              className="size-[32px] text-text-on-light-strong"
+                              aria-hidden
+                            />
+                          }
                           aria-hidden
                         />
                         <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-text-on-light-strong break-words">
@@ -572,9 +587,9 @@ export function PropertyDetailSummary({
             <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-ui-ghost px-8">
               <div className="size-[44px]" />
               <Typography
-                  variant="h4"
-                  className="text-text-primary text-[30px] leading-[36px] md:text-display-md md:leading-display-md"
-                >
+                variant="h4"
+                color="on-light-strong"
+              >
                 {resolveValue(fields.modalTitle)}
               </Typography>
               <button
@@ -600,7 +615,13 @@ export function PropertyDetailSummary({
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-8 shrink-0 text-text-primary"
-                        fallback={<DynamicIcon name="info" className="size-8 shrink-0 text-text-primary" aria-hidden />}
+                        fallback={
+                          <DynamicIcon
+                            name="info"
+                            className="size-8 shrink-0 text-text-primary"
+                            aria-hidden
+                          />
+                        }
                         aria-hidden
                       />
                       <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
@@ -620,11 +641,20 @@ export function PropertyDetailSummary({
                     </h4>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 md:gap-x-[24px] gap-y-4 md:gap-y-[16px]">
                       {moreAmenities.map((amenity, idx) => (
-                        <div key={idx} className="flex items-center gap-1 min-w-0">
+                        <div
+                          key={idx}
+                          className="flex items-center gap-1 min-w-0"
+                        >
                           <DynamicIcon
                             name={amenity.icon}
                             className="size-6 shrink-0 text-text-primary"
-                            fallback={<DynamicIcon name="info" className="size-6 shrink-0 text-text-primary" aria-hidden />}
+                            fallback={
+                              <DynamicIcon
+                                name="info"
+                                className="size-6 shrink-0 text-text-primary"
+                                aria-hidden
+                              />
+                            }
                             aria-hidden
                           />
                           <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">

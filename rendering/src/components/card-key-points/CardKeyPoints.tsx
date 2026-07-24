@@ -2,10 +2,7 @@
 
 import React, { JSX } from "react";
 import { Text, RichText, Image, Link } from "@sitecore-content-sdk/nextjs";
-import {
-  CardKeyPointsProps,
-  KeypointItem,
-} from "./CardKeyPoints.types";
+import { CardKeyPointsProps, KeypointItem } from "./CardKeyPoints.types";
 
 /**
  * INTEGRATED GRAPHQL QUERY FOR SITECORE XM CLOUD
@@ -114,16 +111,18 @@ export const Default = (props: CardKeyPointsProps): JSX.Element => {
 
   // Theme-based style maps
   const isDark = theme === "dark";
-  const containerClasses = isDark ? "bg-ink text-white" : "bg-sand text-ink";
+  const containerClasses = isDark
+    ? "bg-base-brand text-white"
+    : "bg-sand text-base-brand";
 
-  const textMutedClasses = isDark ? "text-white/80" : "text-ink/80";
-  const textMutedSubClasses = isDark ? "text-white/60" : "text-ink/60";
+  const textMutedClasses = isDark ? "text-white/80" : "text-base-brand/80";
+  const textMutedSubClasses = isDark ? "text-white/60" : "text-base-brand/60";
 
   const buttonBorderClasses = isDark
-    ? "border-white text-white hover:bg-white hover:text-ink"
-    : "border-ink text-ink hover:bg-ink hover:text-white";
+    ? "border-white text-white hover:bg-white hover:text-base-brand"
+    : "border-base-brand text-base-brand hover:bg-base-brand hover:text-white";
 
-  const keypointHeadingClasses = isDark ? "text-white" : "text-ink";
+  const keypointHeadingClasses = isDark ? "text-white" : "text-base-brand";
 
   // Fallback bindings with defensive structure guards
   const eyebrowField = datasourceFields?.Eyebrow?.jsonValue || {

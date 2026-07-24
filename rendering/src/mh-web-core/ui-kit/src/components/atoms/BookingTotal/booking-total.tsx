@@ -112,7 +112,7 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
 
             <button
               onClick={onOpenPriceSummary}
-              className="text-ink font-bold tracking-[1.4px] text-sm uppercase underline hover:opacity-85 cursor-pointer bg-transparent border-0 p-0"
+              className="text-base-brand font-bold tracking-[1.4px] text-sm uppercase underline hover:opacity-85 cursor-pointer bg-transparent border-0 p-0"
             >
               {priceBreakdownLinkLabel}
             </button>
@@ -124,7 +124,7 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
                   {payTodayLabel}
                 </span>
                 <div className="flex items-baseline gap-1">
-                  <span className="text-brass font-bold text-3xl leading-none">
+                  <span className="text-brand-minor-gold-700 font-bold text-3xl leading-none">
                     {payToday.toLocaleString()}
                   </span>
                   <span className="text-xs font-semibold text-gray-neutral-600 uppercase">
@@ -154,7 +154,7 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
                   {payTodayLabel}
                 </span>
                 <div className="flex items-baseline gap-1">
-                  <span className="text-brass font-bold text-2xl leading-none">
+                  <span className="text-brand-minor-gold-700 font-bold text-2xl leading-none">
                     {payToday.toLocaleString()}
                   </span>
                   <span className="text-xs font-semibold text-gray-neutral-600 uppercase">
@@ -178,7 +178,7 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
             {priceBreakdownLinkLabel || (
               <button
                 onClick={onOpenPriceSummary}
-                className="text-center w-full uppercase tracking-[1.4px] text-xs font-bold text-ink underline pt-2 hover:opacity-85 cursor-pointer bg-transparent border-0"
+                className="text-center w-full uppercase tracking-[1.4px] text-xs font-bold text-base-brand underline pt-2 hover:opacity-85 cursor-pointer bg-transparent border-0"
               >
                 {priceBreakdownLinkLabel}
               </button>

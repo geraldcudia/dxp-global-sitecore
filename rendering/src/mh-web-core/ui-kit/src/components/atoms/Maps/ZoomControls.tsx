@@ -22,7 +22,7 @@ export const ZoomControls = React.memo(function ZoomControls() {
 
   return (
     <div
-      className="flex flex-col items-center gap-1.5 rounded-full bg-ink px-1.5 py-2"
+      className="flex flex-col items-center gap-1.5 rounded-full bg-base-brand px-1.5 py-2"
       role="group"
       aria-label="Map zoom controls"
     >
@@ -34,7 +34,7 @@ export const ZoomControls = React.memo(function ZoomControls() {
       >
         <DynamicIcon
           name="plus"
-          className="h-3 w-3 text-ink"
+          className="h-3 w-3 text-base-brand"
           aria-hidden="true"
         />
       </button>
@@ -46,7 +46,7 @@ export const ZoomControls = React.memo(function ZoomControls() {
       >
         <DynamicIcon
           name="minus"
-          className="h-3 w-3 text-ink"
+          className="h-3 w-3 text-base-brand"
           aria-hidden="true"
         />
       </button>

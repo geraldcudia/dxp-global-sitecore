@@ -29,8 +29,7 @@ const ConfirmationCardInner = (props: ConfirmationCardProps): JSX.Element => {
     searchParams?.get("id") ||
     searchParams?.get("ref");
   const rawEmail =
-    searchParams?.get("email") ||
-    searchParams?.get("confirmationSentTo");
+    searchParams?.get("email") || searchParams?.get("confirmationSentTo");
   const rawDestination =
     searchParams?.get("destination") || searchParams?.get("location");
 
@@ -47,8 +46,7 @@ const ConfirmationCardInner = (props: ConfirmationCardProps): JSX.Element => {
   const bookingRefLabel =
     fields?.BookingRefLabel?.value ?? FALLBACKS.bookingRefLabel;
   const confirmationSentToLabel =
-    fields?.ConfirmationSentToLabel?.value ??
-    FALLBACKS.confirmationSentToLabel;
+    fields?.ConfirmationSentToLabel?.value ?? FALLBACKS.confirmationSentToLabel;
   const bgImageSrc =
     fields?.BackgroundImage?.value?.src ?? FALLBACKS.backgroundImage;
 
@@ -89,7 +87,7 @@ export const Default = (props: ConfirmationCardProps): JSX.Element => {
   return (
     <Suspense
       fallback={
-        <div className="min-h-[428px] w-full animate-pulse bg-brand-1000" />
+        <div className="min-h-[428px] w-full animate-pulse bg-base-brand" />
       }
     >
       <ConfirmationCardInner {...props} />

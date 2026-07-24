@@ -17,7 +17,7 @@ function PaymentPill({ icon, label }: { icon: string; label: string }) {
   return (
     <div className="flex w-full items-center gap-3 bg-white p-3">
       <DynamicIcon name={icon} className="size-6 shrink-0" aria-hidden />
-      <p className="font-body text-sm text-primary leading-5">{label}</p>
+      <p className="font-body text-sm text-base-brand leading-5">{label}</p>
     </div>
   );
 }
@@ -42,7 +42,7 @@ export function BookingConfirmationPaymentSummary({
   return (
     <div className={cn("flex w-full flex-col gap-4 py-6 md:py-10", className)}>
       {title && (
-        <h2 className="font-display text-display-md font-bold text-primary leading-[64px]">
+        <h2 className="typography-h3 font-bold text-text-on-light-strong">
           {title}
         </h2>
       )}
@@ -132,7 +132,7 @@ export function BookingConfirmationPaymentSummary({
                   }
                 : undefined
             }
-            className="flex md:hidden w-full items-center justify-center bg-transparent border border-primary text-primary font-body text-sm font-medium uppercase tracking-[0.1em] text-center cursor-pointer px-6 py-3 outline-none transition-colors duration-200 hover:bg-primary hover:text-white focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
+            className="flex md:hidden w-full items-center justify-center bg-transparent border border-base-brand text-base-brand font-body text-sm font-medium uppercase tracking-[0.1em] text-center cursor-pointer px-6 py-3 outline-none transition-colors duration-200 hover:bg-base-brand hover:text-white focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -151,7 +151,7 @@ export function BookingConfirmationPaymentSummary({
                     }
                   : undefined
               }
-              className="font-body text-sm font-medium uppercase tracking-[1.4px] text-primary text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
+              className="font-body text-sm font-medium uppercase tracking-[1.4px] text-base-brand text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
               target="_blank"
               rel="noopener noreferrer"
             >

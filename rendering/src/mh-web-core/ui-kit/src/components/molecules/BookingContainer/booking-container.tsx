@@ -272,7 +272,7 @@ export const BookingContainer: React.FC<BookingContainerProps> = ({
   };
 
   return (
-    <div className="relative font-body text-ink min-h-[calc(100vh-64px)] w-full flex flex-col">
+    <div className="relative font-body text-base-brand min-h-[calc(100vh-64px)] w-full flex flex-col">
       <div className="w-full flex-1 flex flex-col lg:flex-row relative">
         {/* 
           LEFT SIDEBAR (BookingSummary)

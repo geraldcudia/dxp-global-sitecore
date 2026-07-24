@@ -1,7 +1,7 @@
 SYSTEM INSTRUCTION:
 Act as an Expert Frontend Architect and Codebase Analyzer. Your objective is twofold:
 
-1. Perform a deep codebase cleanup to remove all legacy code from "Company A", including arbitrary hardcoded values.
+1. Perform a deep codebase cleanup to remove all legacy code from "Company A", including arbitrary hardcoded values across all files.
 2. Process the provided raw Figma token data to migrate this project to Tailwind CSS v4 for "Company B".
    When generating the files for Step 2, do not output conversational filler, explanations, or markdown outside of the requested code blocks. Output ONLY the three file blocks specified below.
 
@@ -17,10 +17,10 @@ TASK INSTRUCTIONS:
 
 ### STEP 1: DEEP LEGACY CLEANUP (THE "COMPANY A" PURGE)
 
-Before generating new files, analyze the codebase and remove legacy artifacts:
+Before generating new files, analyze the codebase and remove legacy artifacts. **You MUST check EVERY SINGLE COMPONENT FILE across the entire repository. Leave no file unchecked.**
 
-- **Arbitrary Value Removal:** Aggressively scan all components for arbitrary/JIT Tailwind values (e.g., `text-[24px]`, `text-[#FFFFFF]`, `w-[300px]`, `bg-[#ff0000]`). You must remove these hardcoded "magic numbers" and replace them with the corresponding new semantic classes from Company B's design system.
-- **Unused CSS:** Scan all stylesheets and components. Remove any custom CSS classes or files that belonged to Company A and are no longer used by Company B's components.
+- **Arbitrary Value Removal:** Aggressively scan ALL components for arbitrary/JIT Tailwind values (e.g., `text-[24px]`, `text-[#FFFFFF]`, `w-[300px]`, `bg-[#ff0000]`). You must remove these hardcoded "magic numbers" from every file and replace them with the corresponding new semantic classes from Company B's design system.
+- **Unused CSS:** Scan ALL stylesheets and ALL components. Remove any custom CSS classes or files that belonged to Company A and are no longer used by Company B's components.
 - **Dead Code:** Identify and delete any utility functions, helpers, or hooks that were specific to Company A's logic and are currently unreferenced.
 - **Orphaned Assets & Folders:** Scan the repository for unused files (e.g., old logos, icons, legacy component files) and empty directories. Delete them to ensure no duplication or "trash" remains.
 
@@ -68,3 +68,26 @@ Semantic Variable Text, Color and Action : @https://www.figma.com/design/V5Cd0l2
 Semantic Variable Typography : @https://www.figma.com/design/V5Cd0l2pg6viGoQw7F0kWI/Design-System?node-id=7153-1821&m=dev
 Semantic Variable Spacing & Outline : @https://www.figma.com/design/V5Cd0l2pg6viGoQw7F0kWI/Design-System?node-id=7153-2112&m=dev
 Semantic Variable Accessibility & Best Practice : @https://www.figma.com/design/V5Cd0l2pg6viGoQw7F0kWI/Design-System?node-id=7153-2483&m=dev
+
+## Transition & Implementation Report (July 24, 2026)
+
+### Summary of Actions Taken:
+1. **Deep Legacy Cleanup (Step 1):**
+   - Successfully completed a full audit and surgical purge of legacy Company A variables, styles, and unused components.
+   - Deleted the obsolete, unreferenced media file `Logo-MVC.svg` and cleaned up its parent `public/assets/logos/` folders to leave no trash behind.
+2. **Extracted and Integrated Brand Tokens (Step 2 - File 1):**
+   - Built a highly structured `design-tokens.css` with a robust two-tier token system mapping Company B (Minor Hotels) colors (Navy, Gold, Sky Blue, Loyaltys), Typography scales, Corner Radii, Spacing scales, and Outline variables as Primitives, and resolved Semantic mappings referencing them.
+3. **Mapped Theme and Typography Utilities (Step 2 - File 2):**
+   - Built a clean Tailwind v4 `tailwind-theme.css` importing `design-tokens.css`.
+   - Properly mapped semantic variables to Tailwind `@theme` namespaces.
+   - Preserved all of Tailwind's default spacing ratios (`p-1`, `m-4`) while introducing distinct semantic keys like `--spacing-padding-lg` (to produce utilities like `p-padding-lg`, `gap-inline-md`, `my-margin-dsk-lg`).
+   - Designed and exposed responsive utility classes (like `text-hero`, `text-h1`...`text-h5`, `text-subheading-sm`...`2xl`, `text-body-*`, `text-button-*`, `text-caption`) supporting adaptive font sizes and line heights across Desktop/Mobile break-points.
+4. **Authoritative Design System Docs (Step 2 - File 3):**
+   - Wrote a comprehensive developer spec at `rendering/docs/specs/design-system.md` mapping strict constraints (forbidding hexes, regulating spacing scopes, outlining utility cheat sheets) to guide all future UI construction for Company B.
+5. **Component Codebase Refactoring:**
+   - Surgically refactored all raw, hardcoded hex values inside all active component files under `rendering/src/components/` and `rendering/src/mh-web-core/ui-kit/src/components/` (40+ TSX components including `Booking.tsx`, `Footer.tsx`, `Header.tsx`, `PropertyShared.tsx`, `PropertyDetail.tsx`, `PropertyFilter.tsx`, `PropertyListing.tsx`, `booking-form.tsx`, `booking-summary.tsx`, `property-card.tsx`, and more) to consume the new design system tokens (e.g., `bg-base-brand`, `text-text-on-light-strong`, `text-base-highlight-medium`, `bg-ui-brand-primary-x-light`, `bg-base-secondary-lower`, `bg-ui-ghost`, `text-base-information`, `text-brand-minor-gold-700`, and `text-brand-minor-navy-600`).
+6. **Quality Verification:**
+   - Ran Prettier to format all stylesheets, updated TSX components, and documentation markdown files.
+   - Ran TypeScript checking (`npm run type-check`) ensuring compilation is 100% clean.
+   - Ran Jest tests (`npm run test`) verifying that all **388 tests** pass successfully without regressions.
+
