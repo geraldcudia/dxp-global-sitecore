@@ -52,6 +52,7 @@ export { default as LivingIcon } from "./LivingIcon";
 export { default as MapIcon } from "./MapIcon";
 export { default as MarkerPin_01Icon } from "./MarkerPin_01Icon";
 export { default as MeetingRoomIcon } from "./MeetingRoomIcon";
+export { default as MinorDiscoveryIcon } from "./MinorDiscoveryIcon";
 export { default as MinorHotelsLogoIcon } from "./MinorHotelsLogoIcon";
 export { default as MinusIcon } from "./MinusIcon";
 export { default as MountainIcon } from "./MountainIcon";

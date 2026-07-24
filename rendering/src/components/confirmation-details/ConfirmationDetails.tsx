@@ -1,7 +1,6 @@
 "use client";
 
-import React, { type JSX } from "react";
-import { useParams } from "next/navigation";
+import React, { type JSX, useEffect, useState } from "react";
 import { ConfirmationDetailsProps } from "./ConfirmationDetails.types";
 import { BookingConfirmationContainer } from "@mhadm/ui-kit/components/molecules";
 import type { BookingConfirmationContainerProps } from "src/mh-web-core/ui-kit/src/components/molecules/BookingConfirmationContainer/BookingConfirmationContainer.types";
@@ -10,10 +9,6 @@ import type { ReservationData } from "src/mh-web-core/sdk-api/src/reservation-ap
 
 // Standard unified static fallbacks matching design specs
 const FALLBACKS = {
-  bookingConfirmedLabel: "BOOKING CONFIRMED",
-  bookingTitleLabel: "Your stay is confirmed.",
-  bookingRefLabel: "Booking Ref: ",
-  confirmationEmailLabel: "Confirmation sent to ",
   modifyBookingLabel: "Modify Booking",
   downloadInvoiceLabel: "Download Invoice",
   yourStayLabel: "YOUR STAY",
@@ -83,16 +78,16 @@ const MOCK_RESERVATION: ReservationData = {
   roomPreferences: null,
 };
 
-const MOCK_CONFIRMATION_ID = "REF-2894107";
+const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const MONTHS = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
 
 function formatDate(iso: string): string {
   const d = new Date(iso);
   if (isNaN(d.getTime())) return iso;
-  return d.toLocaleDateString("en-US", {
-    weekday: "short",
-    day: "numeric",
-    month: "short",
-  });
+  return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`;
 }
 
 function formatCurrency(amount: number | undefined | null): string {
@@ -100,15 +95,11 @@ function formatCurrency(amount: number | undefined | null): string {
 }
 
 export const Default = (props: ConfirmationDetailsProps): JSX.Element => {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
   // Read reservation data from confirmation state (Jotai)
   const { reservationData } = useBookingConfirmation();
-
-  // Get confirmationId from URL params (matches BookingConfirmationRouteSync pattern)
-  const urlParams = useParams<{ confirmationId?: string }>();
-  const confirmationId =
-    typeof urlParams?.confirmationId === "string"
-      ? urlParams.confirmationId.trim()
-      : "";
 
   if (!props) {
     return (
@@ -122,36 +113,11 @@ export const Default = (props: ConfirmationDetailsProps): JSX.Element => {
   const isEditing = page?.mode?.isEditing;
   const cssStyles = params?.CSSStyles || "";
 
-  // Use real data when available, fall back to mock placeholder
-  const reservation = reservationData ?? MOCK_RESERVATION;
-  const bookingRef = confirmationId || MOCK_CONFIRMATION_ID;
-  const email = reservation.primaryGuest?.email ?? "";
+  // Use mock data during SSR and initial hydration to prevent mismatch;
+  // real client data takes over after mount
+  const reservation = mounted ? (reservationData ?? MOCK_RESERVATION) : MOCK_RESERVATION;
 
   // ---- Sitecore field resolution ----
-
-  const bookingConfirmedLabel = isEditing
-    ? fields?.BookingConfirmedLabel
-    : fields?.BookingConfirmedLabel?.value
-      ? fields.BookingConfirmedLabel
-      : { value: FALLBACKS.bookingConfirmedLabel };
-
-  const bookingTitleLabel = isEditing
-    ? fields?.BookingTitleLabel
-    : fields?.BookingTitleLabel?.value
-      ? fields.BookingTitleLabel
-      : { value: FALLBACKS.bookingTitleLabel };
-
-  const bookingRefLabel = isEditing
-    ? fields?.BookingRefLabel
-    : fields?.BookingRefLabel?.value
-      ? fields.BookingRefLabel
-      : { value: FALLBACKS.bookingRefLabel };
-
-  const confirmationEmailLabel = isEditing
-    ? fields?.ConfirmationEmailLabel
-    : fields?.ConfirmationEmailLabel?.value
-      ? fields.ConfirmationEmailLabel
-      : { value: FALLBACKS.confirmationEmailLabel };
 
   const modifyBookingLabel = isEditing
     ? fields?.ModifyBookingLabel
@@ -242,18 +208,6 @@ export const Default = (props: ConfirmationDetailsProps): JSX.Element => {
   const nights = reservation.room?.nights ?? 0;
 
   const containerProps: BookingConfirmationContainerProps = {
-    banner: {
-      fields: {
-        eyebrow: bookingConfirmedLabel,
-        title: bookingTitleLabel,
-        bookingRefLabel: bookingRefLabel,
-        confirmationEmailLabel: confirmationEmailLabel,
-      },
-      data: {
-        bookingRefNo: bookingRef,
-        memberEmail: email,
-      },
-    },
     summary: {
       fields: {
         sectionLabel: yourStayLabel,
