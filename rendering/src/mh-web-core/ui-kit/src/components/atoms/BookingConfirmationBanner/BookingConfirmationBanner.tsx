@@ -25,10 +25,8 @@ export function BookingConfirmationBanner({
 }: BookingConfirmationBannerProps) {
   const eyebrow = resolveValue(fields?.eyebrow);
   const title = resolveValue(fields?.title);
-  const bookingRefLabel =
-    resolveValue(fields?.bookingRefLabel) || "Booking Ref: ";
-  const confirmationEmailLabel =
-    resolveValue(fields?.confirmationEmailLabel) || "Confirmation sent to ";
+  const bookingRefLabel = resolveValue(fields?.bookingRefLabel);
+  const confirmationEmailLabel = resolveValue(fields?.confirmationEmailLabel);
   const backgroundImageSrc = fields?.backgroundImage?.src;
   const backgroundImageAlt = resolveImageAlt(fields?.backgroundImage);
 
@@ -42,7 +40,7 @@ export function BookingConfirmationBanner({
   return (
     <div
       className={cn(
-        "relative flex h-[400px] w-full flex-col items-center overflow-hidden bg-sand",
+        "relative flex w-full flex-col items-center overflow-hidden bg-sand aspect-[375/428] md:h-[400px] md:aspect-auto",
         className,
       )}
     >
@@ -57,7 +55,7 @@ export function BookingConfirmationBanner({
         </div>
       )}
 
-      <div className="relative z-10 pt-[40px] text-center">
+      <div className="relative z-10 pt-6 md:pt-[40px] text-center">
         {eyebrow && (
           <p className="font-body text-lg font-medium uppercase tracking-[2.2px] text-center text-white leading-[30px]">
             {eyebrow}
@@ -65,10 +63,10 @@ export function BookingConfirmationBanner({
         )}
       </div>
 
-      <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-[48px]">
+      <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-4 md:px-[48px]">
         <div className="flex flex-col items-center gap-[12px]">
           {title && (
-            <h2 className="font-display text-display-xl font-bold text-white text-center leading-[86px]">
+            <h2 className="font-display text-[54px] md:text-display-xl font-bold text-white text-center leading-[60px] md:leading-[86px]">
               {title}
             </h2>
           )}

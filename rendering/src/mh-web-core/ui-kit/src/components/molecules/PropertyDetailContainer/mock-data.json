@@ -3,14 +3,12 @@
     "fields": {
       "hero": {
         "hotelName": { "value": "Anantara Koh Yao Yai Resort & Villas" },
-        "photoLibraryLabel": { "value": "View photo gallery" },
-        "view360Label": { "value": "360 degree view" },
-        "shareLabel": { "value": "Share this hotel" }
+        "photoLibraryLabel": { "value": "" },
+        "view360Label": { "value": "" },
+        "shareLabel": { "value": "" }
       },
       "location": {
-        "addressLabel": {
-          "value": "88, 8, Koh Yao Yai, Ko Yao District, Phang Nga 82160, Thailand"
-        }
+        "addressLabel": { "value": "25/25 Moo 4, Koh Yao Yai, Phuket, Phang Nga, 82160, TH" }
       },
       "rating": {
         "value": { "value": "4.8/5" },
@@ -18,68 +16,46 @@
         "reviewsLabel": { "value": "reviews" }
       },
       "description": {
-        "value": "Perched on the pristine shores of Koh Yao Yai — one of Thailand's last unspoiled islands — this all-villa sanctuary offers an intimate escape into nature. Surrounded by emerald limestone cliffs, turquoise waters, and lush jungle."
+        "value": "At Anantara, we believe that every journey should live long in the memory. This all-villa sanctuary offers an intimate escape into nature, surrounded by emerald limestone cliffs, turquoise waters and lush jungle."
       },
-      "readMoreLabel": { "value": "READ MORE" },
-      "readLessLabel": { "value": "READ LESS" },
-      "allAmenitiesLabel": { "value": "ALL AMENITIES" },
-      "modalTitle": { "value": "All Amenities" },
-      "amenitiesYoullEnjoyTitleLabel": { "value": "AMENITIES YOU'LL ENJOY" },
-      "moreAmenitiesTitleLabel": { "value": "MORE AMENITIES" },
-      "closeLabel": { "value": "Close" },
-      "featuresTitleLabel": { "value": "FEATURES" },
-      "policiesTitleLabel": { "value": "POLICIES" },
-      "checkInLabel": { "value": "Check-in" },
-      "checkOutLabel": { "value": "Check-out" }
+      "readMoreLabel": { "value": "" },
+      "readLessLabel": { "value": "" },
+      "allAmenitiesLabel": { "value": "" },
+      "modalTitle": { "value": "" },
+      "amenitiesYoullEnjoyTitleLabel": { "value": "" },
+      "moreAmenitiesTitleLabel": { "value": "" },
+      "closeLabel": { "value": "" },
+      "featuresTitleLabel": { "value": "" },
+      "policiesTitleLabel": { "value": "" },
+      "checkInLabel": { "value": "" },
+      "checkOutLabel": { "value": "" }
     },
     "heroImages": [
       {
-        "src": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1440&q=80",
-        "alt": { "value": "Anantara Koh Yao Yai Resort & Villas exterior" }
+        "src": "https://xmc-deloittedig5e69-ddseamhpocdcef-dev71fb.sitecorecloud.io/-/media/Project/mh/mh-base/nh-boat-lagoon-phuket-resort.jpg?h=800&iar=0&w=1200&ttc=63919794914&tt=78C5935D8E1CF084B51D288C4D83DA49&hash=D7F6CCA536D53B7AB76DB1CAEF91E66D",
+        "alt": { "value": "Resort outdoor lounge" }
       },
       {
-        "src": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1440&q=80",
-        "alt": { "value": "Resort pool overlooking the ocean" }
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1440&q=80",
-        "alt": { "value": "Villa interior with sea view" }
+        "src": "https://xmc-deloittedig5e69-ddseamhpocdcef-dev71fb.sitecorecloud.io/-/media/Project/mh/mh-base/nh-boat-lagoon-phuket-resort.jpg?h=800&iar=0&w=1200&ttc=63919794914&tt=78C5935D8E1CF084B51D288C4D83DA49&hash=D7F6CCA536D53B7AB76DB1CAEF91E66D",
+        "alt": { "value": "Luxury beach villa" }
       }
     ],
     "hotelStarRating": 5,
-    "layout": "horizontal",
+    "brandLogoUrl": "https://cdn.example.com/brands/anantara.svg",
     "amenities": [
-      { "icon": "beach", "label": { "value": "Beachfront" } },
-      { "icon": "pool", "label": { "value": "Water sports centre" } },
+      { "icon": "private-beach", "label": { "value": "Private beach" } },
       { "icon": "pool", "label": { "value": "Private pool" } },
-      { "icon": "parking", "label": { "value": "Private beach" } },
-      { "icon": "wifi", "label": { "value": "Free WiFi" } },
-      { "icon": "restaurant", "label": { "value": "On-site Restaurant" } },
-      { "icon": "spa", "label": { "value": "Spa" } }
+      { "icon": "business-services", "label": { "value": "Business services" } },
+      { "icon": "watersports", "label": { "value": "Water sports" } }
     ],
     "moreAmenities": [
-      { "icon": "gym", "label": { "value": "Fitness Center" } },
-      { "icon": "concierge", "label": { "value": "Concierge" } },
-      { "icon": "laundry", "label": { "value": "Laundry" } },
-      { "icon": "meeting-room", "label": { "value": "Meeting Room" } },
-      { "icon": "room-service", "label": { "value": "Room Service" } }
+      { "icon": "car", "label": { "value": "Valet services" } },
+      { "icon": "spa", "label": { "value": "Anantara Spa" } }
     ],
     "features": [
-      {
-        "label": {
-          "value": "148 suites, including beachfront pool villas & sea-view penthouses with villa hosts"
-        }
-      },
-      {
-        "label": {
-          "value": "Winner of the TripAdvisor Travelers' Choice Award 2025"
-        }
-      },
-      {
-        "label": {
-          "value": "Named as one of TIME World's Greatest Places 2025"
-        }
-      }
+      { "label": { "value": "148 suites" } },
+      { "label": { "value": "42 villas" } },
+      { "label": { "value": "27 residences" } }
     ],
     "policies": {
       "checkInTime": { "value": "03:00 PM" },
@@ -87,184 +63,71 @@
     }
   },
   "filterConfig": {
-    "priceRangeLimit": { "min": 5000, "max": 50000, "currency": "THB" },
+    "priceRangeLimit": { "min": 12040, "max": 12040, "currency": "THB" },
     "roomTypeOptions": [
-      { "id": "deluxe", "label": "Deluxe" },
-      { "id": "superior", "label": "Superior" },
-      { "id": "suite", "label": "Suite" },
-      { "id": "villa", "label": "Villa" },
-      { "id": "pool-villa", "label": "Pool Villa" }
+      { "id": "villa", "label": "Villa" }
     ],
     "roomAmenityOptions": [
-      { "id": "desk", "label": "Desk", "iconName": "desk" },
-      { "id": "alarm", "label": "Alarm clock", "iconName": "alarm" },
-      { "id": "iron", "label": "Iron and ironing board", "iconName": "iron" },
-      { "id": "speaker", "label": "Bluetooth speaker", "iconName": "speaker" }
+      { "id": "WIFI", "label": "Free High-Speed Wi-Fi", "iconName": "wifi" },
+      { "id": "ORGANIC_TOILETRIES", "label": "Organic Luxury Toiletries", "iconName": "spa" }
     ]
   },
   "rooms": [
     {
-      "roomId": "room-1",
-      "roomName": "Deluxe Pool Villa",
+      "roomId": "SUITE-VILLA-01",
+      "roomName": "One Bedroom Luxury Oceanview Pool Villa",
       "images": [
-        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+        "https://xmc-deloittedig5e69-ddseamhpocdcef-dev71fb.sitecorecloud.io/-/media/Project/mh/mh-base/nh-boat-lagoon-phuket-resort.jpg?h=800&iar=0&w=1200&ttc=63919794914&tt=78C5935D8E1CF084B51D288C4D83DA49&hash=D7F6CCA536D53B7AB76DB1CAEF91E66D"
       ],
       "highlights": [
-        { "icon": "king-bed", "label": "King bed" },
-        { "icon": "guests", "label": "Max 2 guests" },
-        { "icon": "room-size", "label": "85 m\u00B2" }
-      ],
-      "facilities": [
-        "Kitchenette",
-        "Walk-in wardrobe",
-        "Indoor and outdoor showers"
-      ],
-      "badge": "Only 3 rooms left",
-      "price": 36120,
-      "currency": "THB",
-      "duration": "for 3 nights",
-      "brandId": "anantara",
-      "roomDetail": {
-        "roomName": "Deluxe Pool Villa",
-        "description": "Wake up to beautiful river views in this spacious room designed for comfort and relaxation.",
-        "images": [
-          "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80"
-        ],
-        "highlights": [
-          { "icon": "king-bed", "label": "King bed" },
-          { "icon": "guests", "label": "Max 2 guests" },
-          { "icon": "room-size", "label": "85 m\u00B2" }
-        ],
-        "amenityGroups": [
-          {
-            "label": "Highlights",
-            "items": [
-              { "icon": "kitchenette", "label": "Kitchenette" },
-              { "icon": "wifi", "label": "Complimentary WiFi" },
-              { "icon": "wardrobe", "label": "Walk-in wardrobe" },
-              { "icon": "private-pool", "label": "Private pool" },
-              { "icon": "shower", "label": "Indoor & outdoor showers" }
-            ]
-          },
-          {
-            "label": "Amenities & Services",
-            "items": [
-              { "icon": "sofa", "label": "Sofa & Chair" },
-              { "icon": "safe-box", "label": "Safe, in room" },
-              { "icon": "desk", "label": "Desk, writing/work" }
-            ]
-          }
-        ],
-        "modalTitle": "Room Details"
-      },
-      "rates": [
-        {
-          "rateName": "Rate name A",
-          "description": "Description",
-          "cancellationLabel": "Non-refundable",
-          "breakfastAddonPrice": 500,
-          "breakfastAddonCurrency": "THB",
-          "breakfastAddonLabel": "Add breakfast",
-          "earnPointsLabel": "Earn D$375",
-          "originalPrice": 39500,
-          "currentPrice": 37500,
-          "currency": "THB",
-          "duration": "for 3 nights",
-          "selectLabel": "Select"
-        },
-        {
-          "rateName": "Rate name B",
-          "description": "Description",
-          "cancellationLabel": "Free cancellation",
-          "breakfastAddonPrice": 500,
-          "breakfastAddonCurrency": "THB",
-          "breakfastAddonLabel": "Add breakfast",
-          "earnPointsLabel": "Earn D$375",
-          "originalPrice": 39500,
-          "currentPrice": 37500,
-          "currency": "THB",
-          "duration": "for 3 nights",
-          "selectLabel": "Select"
-        },
-        {
-          "rateName": "Rate name C",
-          "description": "Description",
-          "cancellationLabel": "Free cancellation",
-          "breakfastAddonPrice": 500,
-          "breakfastAddonCurrency": "THB",
-          "breakfastAddonLabel": "Add breakfast",
-          "earnPointsLabel": "Earn D$375",
-          "originalPrice": 39500,
-          "currentPrice": 37500,
-          "currency": "THB",
-          "duration": "for 3 nights",
-          "selectLabel": "Select"
-        }
-      ]
-    },
-    {
-      "roomId": "room-2",
-      "roomName": "Ocean View Suite",
-      "images": [
-        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "highlights": [
-        { "icon": "king-bed", "label": "King bed" },
+        { "icon": "king-bed", "label": "King Bed" },
         { "icon": "guests", "label": "Max 3 guests" },
-        { "icon": "room-size", "label": "120 m\u00B2" }
+        { "icon": "room-size", "label": "170 sqm" }
       ],
-      "facilities": ["Ocean view", "Balcony", "Butler service"],
-      "price": 45000,
+      "facilities": ["Free High-Speed Wi-Fi", "Organic Luxury Toiletries"],
+      "remainingRooms": 4,
+      "price": 12040,
       "currency": "THB",
-      "duration": "for 3 nights",
+      "duration": "for 1 night",
       "brandId": "anantara",
       "roomDetail": {
-        "roomName": "Ocean View Suite",
-        "description": "A premium suite offering panoramic ocean views with a private balcony and butler service.",
+        "roomName": "One Bedroom Luxury Oceanview Pool Villa",
+        "description": "An ultra-luxurious private pool villa overlooking the Andaman Sea.",
         "images": [
-          "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+          "https://xmc-deloittedig5e69-ddseamhpocdcef-dev71fb.sitecorecloud.io/-/media/Project/mh/mh-base/nh-boat-lagoon-phuket-resort.jpg?h=800&iar=0&w=1200&ttc=63919794914&tt=78C5935D8E1CF084B51D288C4D83DA49&hash=D7F6CCA536D53B7AB76DB1CAEF91E66D"
         ],
         "highlights": [
-          { "icon": "king-bed", "label": "King bed" },
+          { "icon": "king-bed", "label": "King Bed" },
           { "icon": "guests", "label": "Max 3 guests" },
-          { "icon": "room-size", "label": "120 m\u00B2" }
+          { "icon": "room-size", "label": "170 sqm" }
         ],
-        "amenityGroups": [
-          {
-            "label": "Highlights",
-            "items": [
-              { "icon": "balcony", "label": "Private balcony" },
-              { "icon": "wifi", "label": "Complimentary WiFi" },
-              { "icon": "ocean-view", "label": "Ocean view" }
-            ]
-          },
-          {
-            "label": "Amenities & Services",
-            "items": [
-              { "icon": "sofa", "label": "Sofa & Chair" },
-              { "icon": "safe-box", "label": "Safe, in room" },
-              { "icon": "desk", "label": "Desk, writing/work" }
-            ]
-          }
+        "highlightsItems": [
+          { "icon": "butler", "label": "24-Hour Butler Service" }
         ],
-        "modalTitle": "Room Details"
+        "amenitiesItems": [
+          { "icon": "wifi", "label": "Free High-Speed Wi-Fi" }
+        ],
+        "bathroomAmenitiesItems": [
+          { "icon": "spa", "label": "Organic Luxury Toiletries" }
+        ]
       },
       "rates": [
         {
-          "rateName": "Best Flexible Rate",
-          "description": "Includes breakfast for 2 guests",
-          "cancellationLabel": "Free cancellation",
-          "breakfastAddonPrice": 500,
-          "breakfastAddonCurrency": "THB",
-          "breakfastAddonLabel": "Add breakfast",
-          "earnPointsLabel": "Earn D$450",
-          "currentPrice": 45000,
+          "rateName": "Best Flexible Rate with Breakfast",
+          "description": "Includes breakfast. Cancel 3 days prior.",
+          "badges": ["FREE_CANCELLATION"],
+          "earnPointsLabel": "Earn D$1204",
+          "originalPrice": 12040,
+          "currentPrice": 12040,
           "currency": "THB",
-          "duration": "for 3 nights",
-          "selectLabel": "Select"
+          "duration": "for 1 night",
+          "selectLabel": "Select",
+          "codeForReservation": {
+            "propertyCode": "AN-TH-004",
+            "roomCode": "SUITE-VILLA-01",
+            "ratePlanCode": "BB-FLEX",
+            "rateGroupCode": "PUBLIC-FLEX"
+          }
         }
       ]
     }

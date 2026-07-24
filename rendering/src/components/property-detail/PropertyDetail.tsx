@@ -13,6 +13,11 @@ import {
 import { createNewReservation } from "src/mh-web-core/sdk-api/src/reservation-api";
 import type { PropertyDetailProps } from "./PropertyDetail.types";
 
+// ─── HELPERS ─────────────────────────────────────────────────────────────────
+function asFieldValue(value: string | undefined): { value: string } {
+  return { value: value ?? "" };
+}
+
 // ─── FALLBACK CONSTANTS ──────────────────────────────────────────────────────
 const FALLBACKS = {
   viewRoomDetailsLabel: { value: "VIEW ROOM DETAILS" },
@@ -42,7 +47,25 @@ const FALLBACKS = {
     },
   },
   propertyInfoCTALabel: { value: "READ MORE" },
-  propertyInfoAllAmenitiesLabel: { value: "All Amenities" }
+  propertyInfoAllAmenitiesLabel: { value: "All Amenities" },
+  amenitiesModalTitleLabel: { value: "All Amenities" },
+  amenitiesYoullEnjoyTitleLabel: { value: "Amenities You'll Enjoy" },
+  moreAmenitiesTitleLabel: { value: "More Amenities" },
+  closeLabel: { value: "Close" },
+  featuresTitleLabel: { value: "Features" },
+  readLessLabel: { value: "Read Less" },
+  policiesTitleLabel: { value: "Policies" },
+  checkInLabel: { value: "Check-in" },
+  checkOutLabel: { value: "Check-out" },
+  amenityHighlightsGroupLabel: { value: "Highlights" },
+  amenityServicesGroupLabel: { value: "Amenities & Services" },
+  amenityBathroomGroupLabel: { value: "Bath & Bathroom" },
+  memberTierPrefix: { value: "You are enjoying " },
+  memberTierSuffix: { value: " rate" },
+  benefit1Label: { value: "Direct booking earn up to 200 credits" },
+  benefit2Label: { value: "Best flexible rate guarantee" },
+  detailCloseAriaLabel: { value: "Close" },
+  remainingRoomsBadgeLabel: { value: "Only {count} rooms left" },
 };
 
 const PropertyDetailContent = (props: PropertyDetailProps) => {
@@ -84,9 +107,100 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     fields?.MaxPriceSliderAriaLabel ?? FALLBACKS.maxPriceSliderAriaLabel;
   const roomDetailsModalTitleLabel =
     fields?.RoomDetailsModalTitleLabel ?? FALLBACKS.roomDetailsModalTitleLabel;
+  const amenityHighlightsGroupLabel =
+    fields?.AmenityHighlightsGroupLabel ?? FALLBACKS.amenityHighlightsGroupLabel;
+  const amenityServicesGroupLabel =
+    fields?.AmenityServicesGroupLabel ?? FALLBACKS.amenityServicesGroupLabel;
+  const amenityBathroomGroupLabel =
+    fields?.AmenityBathroomGroupLabel ?? FALLBACKS.amenityBathroomGroupLabel;
+  const readMoreLabel =
+    fields?.PropertyInfoCTALabel ?? FALLBACKS.propertyInfoCTALabel;
+  const allAmenitiesLabel =
+    fields?.PropertyInfoAllAmenitiesLabel ?? FALLBACKS.propertyInfoAllAmenitiesLabel;
+  const amenitiesModalTitleLabel =
+    fields?.AmenitiesModalTitleLabel ?? FALLBACKS.amenitiesModalTitleLabel;
+  const amenitiesYoullEnjoyTitleLabel =
+    fields?.AmenitiesYoullEnjoyTitleLabel ?? FALLBACKS.amenitiesYoullEnjoyTitleLabel;
+  const moreAmenitiesTitleLabel =
+    fields?.MoreAmenitiesTitleLabel ?? FALLBACKS.moreAmenitiesTitleLabel;
+  const closeLabel =
+    fields?.AmenitiesCloseLabel ?? FALLBACKS.closeLabel;
+  const featuresTitleLabel =
+    fields?.FeaturesTitleLabel ?? FALLBACKS.featuresTitleLabel;
+  const readLessLabel =
+    fields?.ReadLessLabel ?? FALLBACKS.readLessLabel;
+  const policiesTitleLabel =
+    fields?.PoliciesTitleLabel ?? FALLBACKS.policiesTitleLabel;
+  const checkInLabel =
+    fields?.CheckInLabel ?? FALLBACKS.checkInLabel;
+  const checkOutLabel =
+    fields?.CheckOutLabel ?? FALLBACKS.checkOutLabel;
+  const fromLabel =
+    fields?.RatesFromLabel ?? FALLBACKS.ratesFromLabel;
+  const memberTierPrefix =
+    fields?.MemberTierPrefix ?? FALLBACKS.memberTierPrefix;
+  const memberTierSuffix =
+    fields?.MemberTierSuffix ?? FALLBACKS.memberTierSuffix;
+  const benefit1Label =
+    fields?.Benefit1Label ?? FALLBACKS.benefit1Label;
+  const benefit2Label =
+    fields?.Benefit2Label ?? FALLBACKS.benefit2Label;
+  const detailCloseAriaLabel =
+    fields?.DetailCloseAriaLabel ?? FALLBACKS.detailCloseAriaLabel;
+  const remainingRoomsBadgeLabel =
+    fields?.RemainingRoomsBadgeLabel ?? FALLBACKS.remainingRoomsBadgeLabel;
 
   const { containerProps, status, error } = usePropertyDetails();
   const { checkIn, checkOut, adults, children } = usePropertySearchParams();
+
+  // ─── SUMMARY WITH SITECORE LABEL OVERRIDES ────────────────────────────────
+  const summaryWithLabels = useMemo(() => {
+    if (!containerProps?.summary) return undefined;
+
+    return {
+      ...containerProps.summary,
+      fields: {
+        ...containerProps.summary.fields,
+        hero: {
+          ...containerProps.summary.fields.hero,
+          photoLibraryLabel: asFieldValue(
+            fields?.PhotoLibraryLabel?.value,
+          ),
+          view360Label: asFieldValue(fields?.View360Label?.value),
+          shareLabel: asFieldValue(fields?.ShareLabel?.value),
+        },
+        readMoreLabel: asFieldValue(readMoreLabel.value),
+        readLessLabel: asFieldValue(readLessLabel.value),
+        allAmenitiesLabel: asFieldValue(allAmenitiesLabel.value),
+        modalTitle: asFieldValue(amenitiesModalTitleLabel.value),
+        amenitiesYoullEnjoyTitleLabel: asFieldValue(
+          amenitiesYoullEnjoyTitleLabel.value,
+        ),
+        moreAmenitiesTitleLabel: asFieldValue(
+          moreAmenitiesTitleLabel.value,
+        ),
+        closeLabel: asFieldValue(closeLabel.value),
+        featuresTitleLabel: asFieldValue(featuresTitleLabel.value),
+        policiesTitleLabel: asFieldValue(policiesTitleLabel.value),
+        checkInLabel: asFieldValue(checkInLabel.value),
+        checkOutLabel: asFieldValue(checkOutLabel.value),
+      },
+    };
+  }, [
+    containerProps?.summary,
+    fields,
+    readMoreLabel,
+    readLessLabel,
+    allAmenitiesLabel,
+    amenitiesModalTitleLabel,
+    amenitiesYoullEnjoyTitleLabel,
+    moreAmenitiesTitleLabel,
+    closeLabel,
+    featuresTitleLabel,
+    policiesTitleLabel,
+    checkInLabel,
+    checkOutLabel,
+  ]);
 
   const handleRateSelect = useCallback(
     async (code: RateCardData["codeForReservation"]) => {
@@ -128,17 +242,24 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     [checkIn, checkOut, adults, children, router],
   );
 
-  // ─── ROOMS WITH ONSELECT WIRED ──────────────────────────────────────────────
+  // ─── ROOMS WITH ONSELECT WIRED + BADGE BUILT FROM TEMPLATE ────────────────
   const roomsWithHandlers = useMemo(() => {
     if (!containerProps?.rooms) return undefined;
+    const badgeTemplate = remainingRoomsBadgeLabel?.value;
     return containerProps.rooms.map((room) => ({
       ...room,
+      badge:
+        badgeTemplate &&
+        typeof room.remainingRooms === "number" &&
+        room.remainingRooms > 0
+          ? badgeTemplate.replace("{count}", String(room.remainingRooms))
+          : undefined,
       rates: room.rates?.map((rate: RateCardData) => ({
         ...rate,
         onSelect: () => handleRateSelect(rate.codeForReservation),
       })),
     }));
-  }, [containerProps?.rooms, handleRateSelect]);
+  }, [containerProps?.rooms, handleRateSelect, remainingRoomsBadgeLabel]);
 
   if (status === "loading") {
     return (
@@ -179,12 +300,15 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
 
   return (
     <PropertyDetailContainer
-      summary={containerProps.summary}
+      summary={summaryWithLabels}
       rooms={roomsWithHandlers}
       filterConfig={containerProps.filterConfig}
       viewDetailsLabel={viewRoomDetailsLabel?.value}
       showAllRatesLabel={showAllRatesLabel?.value}
       detailModalTitle={roomDetailsModalTitleLabel?.value}
+      amenityHighlightsGroupLabel={amenityHighlightsGroupLabel?.value}
+      amenityServicesGroupLabel={amenityServicesGroupLabel?.value}
+      amenityBathroomGroupLabel={amenityBathroomGroupLabel?.value}
       roomsHeadingLabel={roomsHeadingLabel?.value}
       noImageLabel={noImageLabel?.value}
       emptyStateLabel={emptyStateLabel?.value}
@@ -199,6 +323,12 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
       closeFiltersAriaLabel={closeFiltersAriaLabel?.value}
       minPriceSliderAriaLabel={minPriceSliderAriaLabel?.value}
       maxPriceSliderAriaLabel={maxPriceSliderAriaLabel?.value}
+      fromLabel={fromLabel?.value}
+      memberTierPrefix={memberTierPrefix?.value}
+      memberTierSuffix={memberTierSuffix?.value}
+      benefit1Label={benefit1Label?.value}
+      benefit2Label={benefit2Label?.value}
+      detailCloseAriaLabel={detailCloseAriaLabel?.value}
     />
   );
 };

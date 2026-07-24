@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
+import { Modal } from "../Modal/modal";
 import { cn } from "../../../lib/utils";
 
 export type RateCardCodeForReservation = {
@@ -16,8 +17,8 @@ export type RateCardData = {
   rateName: string;
   /** Short description of the rate */
   description: string;
-  /** Cancellation policy label (e.g. "Non-refundable", "Free cancellation") */
-  cancellationLabel?: string;
+  /** Badge labels from BFF (e.g. ["FREE_CANCELLATION", "BREAKFAST_INCLUDED"]) */
+  badges?: string[];
   /** Optional breakfast add-on price */
   breakfastAddonPrice?: number;
   /** Breakfast add-on currency code */
@@ -70,7 +71,7 @@ export type RoomRateProps = {
 function RateCard({
   rateName,
   description,
-  cancellationLabel,
+  badges,
   breakfastAddonPrice,
   breakfastAddonCurrency = "THB",
   breakfastAddonLabel = "Add breakfast",
@@ -95,7 +96,7 @@ function RateCard({
     <div className="flex flex-col isolate items-start shrink-0 w-full max-w-[440px]">
       {/* Rate header — skyblue bg */}
       <div className="bg-[#90cef1] flex flex-col gap-2 items-center justify-center px-6 py-4 w-full z-[2]">
-        <span className="font-sans font-semibold text-[22px] tracking-[2.2px] uppercase text-[#13213c] w-full leading-[30px]">
+        <span className="font-sans font-semibold text-[18px] md:text-[22px] tracking-[2.2px] uppercase text-[#13213c] w-full leading-[24px] md:leading-[30px] break-words">
           {rateName}
         </span>
         <span className="font-body font-normal text-sm text-[#13213c] w-full leading-[20px]">
@@ -105,28 +106,30 @@ function RateCard({
 
       {/* Card body — white bg */}
       <div className="bg-white drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] flex flex-col gap-4 items-start justify-center p-6 w-full z-[1]">
-        {/* Cancellation chip */}
-        {cancellationLabel && (
-          <div className="flex gap-2 items-start">
-            <div className="bg-[#e5e8f0] px-2 py-1 rounded-[4px]">
-              <span className="font-sans font-medium text-sm text-[#475377] whitespace-nowrap leading-[20px]">
-                {cancellationLabel}
-              </span>
-            </div>
+        {/* Badge chips */}
+        {badges && badges.length > 0 && (
+          <div className="flex flex-wrap gap-2 items-start">
+            {badges.map((badge) => (
+              <div key={badge} className="bg-[#e5e8f0] px-2 py-1 rounded-[4px]">
+                <span className="font-sans font-medium text-sm text-[#475377] whitespace-nowrap leading-[20px]">
+                  {badge}
+                </span>
+              </div>
+            ))}
           </div>
         )}
 
         {/* Breakfast add-on row */}
         {breakfastAddonPrice !== undefined && (
           <div className="flex gap-4 items-start w-full">
-            <label className="flex gap-2 items-center cursor-pointer shrink-0">
+            <label className="flex gap-2 items-center cursor-pointer min-w-0">
               <input
                 type="checkbox"
                 checked={breakfastChecked}
                 onChange={handleBreakfastChange}
                 className="size-[24px] accent-[#13213c] rounded-none cursor-pointer"
               />
-              <span className="font-body font-normal text-sm text-[#13213c] leading-[20px] whitespace-nowrap">
+              <span className="font-body font-normal text-sm text-[#13213c] leading-[20px] whitespace-normal md:whitespace-nowrap">
                 {breakfastAddonLabel}
               </span>
             </label>
@@ -160,7 +163,7 @@ function RateCard({
                   $
                 </span>
               </div>
-              <span className="font-body font-normal text-sm text-[#323d5e] leading-[20px] whitespace-nowrap">
+              <span className="font-body font-normal text-sm text-[#323d5e] leading-[20px] whitespace-normal md:whitespace-nowrap">
                 {earnPointsLabel}
               </span>
             </div>
@@ -181,7 +184,7 @@ function RateCard({
             )}
             {/* Current price */}
             <div className="flex gap-1 items-end">
-              <span className="font-sans font-bold text-[28px] leading-[28px] text-[#998b68]">
+              <span className="font-sans font-bold text-[22px] md:text-[28px] leading-[22px] md:leading-[28px] text-[#998b68] shrink-0">
                 {currentPrice.toLocaleString()}
               </span>
               <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px]">
@@ -208,6 +211,92 @@ function RateCard({
   );
 }
 
+function RoomRateContent({
+  rates,
+  memberTierName,
+  memberTierPrefix,
+  memberTierSuffix,
+  benefit1Label,
+  benefit2Label,
+  closeAriaLabel,
+  onClose,
+}: Omit<RoomRateProps, "isOpen" | "className">) {
+  return (
+    <>
+      {/* Header: member tier + close */}
+      <div className="flex items-center justify-between w-full">
+        <div className="flex flex-col items-start">
+          <div className="flex gap-2 items-start">
+            <span className="font-body font-normal text-base text-white leading-[24px]">
+              {memberTierPrefix}
+              <strong className="font-sans font-bold">
+                {memberTierName}
+              </strong>
+              {memberTierSuffix}
+            </span>
+          </div>
+        </div>
+        <button
+          onClick={onClose}
+          className="bg-white flex items-center justify-center size-10 p-2 cursor-pointer border-0 outline-none shrink-0"
+          aria-label={closeAriaLabel}
+        >
+          <DynamicIcon
+            name="close"
+            className="size-6 text-[#13213c]"
+            aria-hidden
+          />
+        </button>
+      </div>
+
+      {/* Rate cards grid */}
+      {rates.length > 0 && (
+        <div className="flex gap-3 items-start w-full overflow-x-auto pb-2">
+          {rates.map((rate, idx) => (
+            <RateCard key={idx} {...rate} />
+          ))}
+        </div>
+      )}
+
+      {/* Footer benefits bar */}
+      <div className="flex gap-6 items-center w-full">
+        <div className="flex-1 flex flex-col gap-6 items-start justify-center min-w-px">
+          <div className="flex flex-col items-start w-full">
+            <div className="flex gap-4 items-start w-full">
+              {/* Benefit 1 */}
+              <div className="flex gap-1 items-center justify-center">
+                <div className="size-6 flex items-center justify-center">
+                  <DynamicIcon
+                    name="gift"
+                    className="size-6 text-[#ffffff]"
+                    aria-hidden
+                  />
+                </div>
+                <span className="font-body font-normal text-sm md:text-base text-white leading-[20px] md:leading-[24px] whitespace-normal md:whitespace-nowrap min-w-0 break-words">
+                  {benefit1Label}
+                </span>
+              </div>
+              {/* Benefit 2 */}
+              <div className="flex gap-1 items-center justify-center">
+                <div className="size-6 flex items-center justify-center">
+                  <DynamicIcon
+                    name="verified"
+                    className="size-6 text-[#ffffff]"
+                    aria-hidden
+                  />
+                </div>
+                <span className="font-body font-normal text-sm md:text-base text-white leading-[20px] md:leading-[24px] whitespace-normal md:whitespace-pre min-w-0 break-words">
+                  {benefit2Label}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
 export const RoomRate = React.memo(function RoomRate({
   isOpen,
   onClose,
@@ -223,92 +312,58 @@ export const RoomRate = React.memo(function RoomRate({
   if (!isOpen) return null;
 
   return (
-    <div className={cn("flex flex-col items-center w-full", className)}>
-      {/* Up arrow indicator */}
-      <div className="flex items-center justify-center mb-[-4px] size-6 relative z-10">
-        <div className="-rotate-90">
-          <DynamicIcon
-            name="arrow-left"
-            className="size-5 text-[#13213c]"
-            aria-hidden
+    <>
+      {/* Mobile — full-screen modal (like All Amenities) */}
+      <div className="flex md:hidden">
+        <Modal
+          isOpen={isOpen}
+          onClose={onClose}
+          showCloseButton={false}
+          className="md:hidden"
+        >
+          <div className="h-full w-full bg-[#13213c] flex flex-col gap-6 items-start p-4 overflow-y-auto">
+            <RoomRateContent
+              rates={rates}
+              memberTierName={memberTierName}
+              memberTierPrefix={memberTierPrefix}
+              memberTierSuffix={memberTierSuffix}
+              benefit1Label={benefit1Label}
+              benefit2Label={benefit2Label}
+              closeAriaLabel={closeAriaLabel}
+              onClose={onClose}
+            />
+          </div>
+        </Modal>
+      </div>
+
+      {/* Desktop — inline navy overlay (current behavior) */}
+      <div className={cn("hidden md:flex flex-col items-center w-full", className)}>
+        {/* Up arrow indicator */}
+        <div className="flex items-center justify-center mb-[-4px] size-6 relative z-10">
+          <div className="-rotate-90">
+            <DynamicIcon
+              name="arrow-left"
+              className="size-5 text-[#13213c]"
+              aria-hidden
+            />
+          </div>
+        </div>
+
+        {/* Main overlay — navy background */}
+        <div className="bg-[#13213c] flex flex-col gap-6 items-start px-6 md:px-12 py-8 w-full">
+          <RoomRateContent
+            rates={rates}
+            memberTierName={memberTierName}
+            memberTierPrefix={memberTierPrefix}
+            memberTierSuffix={memberTierSuffix}
+            benefit1Label={benefit1Label}
+            benefit2Label={benefit2Label}
+            closeAriaLabel={closeAriaLabel}
+            onClose={onClose}
           />
         </div>
       </div>
-
-      {/* Main overlay — navy background */}
-      <div className="bg-[#13213c] flex flex-col gap-6 items-start px-6 md:px-12 py-8 w-full">
-        {/* Header: member tier + close */}
-        <div className="flex items-center justify-between w-full">
-          <div className="flex flex-col items-start">
-            <div className="flex gap-2 items-start">
-              <span className="font-body font-normal text-base text-white leading-[24px]">
-                {memberTierPrefix}
-                <strong className="font-sans font-bold">
-                  {memberTierName}
-                </strong>
-                {memberTierSuffix}
-              </span>
-            </div>
-          </div>
-          <button
-            onClick={onClose}
-            className="bg-white flex items-center justify-center size-10 p-2 cursor-pointer border-0 outline-none shrink-0"
-            aria-label={closeAriaLabel}
-          >
-            <DynamicIcon
-              name="close"
-              className="size-6 text-[#13213c]"
-              aria-hidden
-            />
-          </button>
-        </div>
-
-        {/* Rate cards grid */}
-        {rates.length > 0 && (
-          <div className="flex gap-3 items-start w-full overflow-x-auto pb-2">
-            {rates.map((rate, idx) => (
-              <RateCard key={idx} {...rate} />
-            ))}
-          </div>
-        )}
-
-        {/* Footer benefits bar */}
-        <div className="flex gap-6 items-center w-full">
-          <div className="flex-1 flex flex-col gap-6 items-start justify-center min-w-px">
-            <div className="flex flex-col items-start w-full">
-              <div className="flex gap-4 items-start w-full">
-                {/* Benefit 1 */}
-                <div className="flex gap-1 items-center justify-center">
-                  <div className="size-6 flex items-center justify-center">
-                    <DynamicIcon
-                      name="gift"
-                      className="size-6 text-[#ffffff]"
-                      aria-hidden
-                    />
-                  </div>
-                  <span className="font-body font-normal text-base text-white leading-[24px] whitespace-nowrap">
-                    {benefit1Label}
-                  </span>
-                </div>
-                {/* Benefit 2 */}
-                <div className="flex gap-1 items-center justify-center">
-                  <div className="size-6 flex items-center justify-center">
-                    <DynamicIcon
-                      name="verified"
-                      className="size-6 text-[#ffffff]"
-                      aria-hidden
-                    />
-                  </div>
-                  <span className="font-body font-normal text-base text-white leading-[24px] whitespace-pre">
-                    {benefit2Label}
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    </>
   );
 });
 

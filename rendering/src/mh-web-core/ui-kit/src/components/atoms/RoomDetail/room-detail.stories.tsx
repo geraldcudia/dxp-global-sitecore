@@ -72,10 +72,7 @@ const sampleHighlights = [
   { icon: "room-size", label: "195 sqm" },
 ];
 
-type StoryWrapperProps = Omit<
-  RoomDetailProps,
-  "isOpen" | "onClose"
->;
+type StoryWrapperProps = Omit<RoomDetailProps, "isOpen" | "onClose">;
 
 function RoomDetailWithState(props: StoryWrapperProps) {
   const [isOpen, setIsOpen] = useState(false);
@@ -84,11 +81,7 @@ function RoomDetailWithState(props: StoryWrapperProps) {
       <Button type="primary" onClick={() => setIsOpen(true)}>
         Open Room Detail
       </Button>
-      <RoomDetail
-        {...props}
-        isOpen={isOpen}
-        onClose={() => setIsOpen(false)}
-      />
+      <RoomDetail {...props} isOpen={isOpen} onClose={() => setIsOpen(false)} />
     </div>
   );
 }
@@ -99,44 +92,9 @@ export const Default: Story = {
     roomName: "Deluxe Pool Villa",
     description:
       "Wake up to beautiful river views in this spacious room designed for comfort and relaxation.",
-    images: [
-      "https://placehold.co/500x334/e8e8e8/999?text=Room+Photo",
-    ],
+    images: ["https://placehold.co/500x334/e8e8e8/999?text=Room+Photo"],
     highlights: sampleHighlights,
     amenityGroups: sampleAmenityGroups,
-    modalTitle: "Room Details",
-  },
-};
-
-export const WithoutDescription: Story = {
-  render: (args) => <RoomDetailWithState {...args} />,
-  args: {
-    roomName: "Deluxe Pool Villa",
-    images: [
-      "https://placehold.co/500x334/e8e8e8/999?text=Room+Photo",
-    ],
-    highlights: sampleHighlights,
-    amenityGroups: sampleAmenityGroups,
-    modalTitle: "Room Details",
-  },
-};
-
-export const WithoutImages: Story = {
-  render: (args) => <RoomDetailWithState {...args} />,
-  args: {
-    roomName: "Deluxe Pool Villa",
-    description:
-      "Wake up to beautiful river views in this spacious room designed for comfort and relaxation.",
-    highlights: sampleHighlights,
-    amenityGroups: sampleAmenityGroups,
-    modalTitle: "Room Details",
-  },
-};
-
-export const Minimal: Story = {
-  render: (args) => <RoomDetailWithState {...args} />,
-  args: {
-    roomName: "Standard Room",
     modalTitle: "Room Details",
   },
 };

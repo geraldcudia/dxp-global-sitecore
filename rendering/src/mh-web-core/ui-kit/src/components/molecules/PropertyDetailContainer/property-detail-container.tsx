@@ -17,7 +17,7 @@ import { RoomCards } from "../../atoms/RoomCards/room-cards";
 import { RoomDetail } from "../../atoms/RoomDetail/room-detail";
 import type {
   RoomDetailHighlightItem,
-  RoomDetailAmenityGroup,
+  RoomDetailAmenityItem,
 } from "../../atoms/RoomDetail/room-detail";
 import { RoomRate } from "../../atoms/RoomRate/room-rate";
 import type { RateCardData } from "../../atoms/RoomRate/room-rate";
@@ -32,8 +32,9 @@ type RoomDetailData = {
   description?: string;
   images?: string[];
   highlights?: RoomDetailHighlightItem[];
-  amenityGroups?: RoomDetailAmenityGroup[];
-  modalTitle?: string;
+  highlightsItems?: RoomDetailAmenityItem[];
+  amenitiesItems?: RoomDetailAmenityItem[];
+  bathroomAmenitiesItems?: RoomDetailAmenityItem[];
 };
 
 type RoomItem = {
@@ -43,6 +44,7 @@ type RoomItem = {
   highlights?: Array<{ icon: string; label: string }>;
   facilities?: string[];
   badge?: string;
+  remainingRooms?: number;
   price: number;
   currency?: string;
   duration?: string;
@@ -102,6 +104,11 @@ export type PropertyDetailContainerProps = {
   detailModalTitle?: string;
   detailCloseAriaLabel?: string;
 
+  // Detail modal amenity group labels
+  amenityHighlightsGroupLabel?: string;
+  amenityServicesGroupLabel?: string;
+  amenityBathroomGroupLabel?: string;
+
   // Detail modal aria-labels
   noImageLabel?: string;
 
@@ -136,17 +143,17 @@ const defaultSummary: PropertyDetailSummaryProps =
       },
       location: { addressLabel: "" },
       description: "",
-      readMoreLabel: "READ MORE",
-      readLessLabel: "READ LESS",
-      allAmenitiesLabel: "ALL AMENITIES",
-      modalTitle: "All Amenities",
-      amenitiesYoullEnjoyTitleLabel: "AMENITIES YOU'LL ENJOY",
-      moreAmenitiesTitleLabel: "MORE AMENITIES",
-      closeLabel: "Close",
-      featuresTitleLabel: "FEATURES",
-      policiesTitleLabel: "POLICIES",
-      checkInLabel: "Check-in",
-      checkOutLabel: "Check-out",
+      readMoreLabel: "",
+      readLessLabel: "",
+      allAmenitiesLabel: "",
+      modalTitle: "",
+      amenitiesYoullEnjoyTitleLabel: "",
+      moreAmenitiesTitleLabel: "",
+      closeLabel: "",
+      featuresTitleLabel: "",
+      policiesTitleLabel: "",
+      checkInLabel: "",
+      checkOutLabel: "",
     },
     heroImages: [],
     amenities: [],
@@ -170,7 +177,7 @@ export const PropertyDetailContainer: React.FC<
   filterConfig = defaultFilterConfig,
   viewDetailsLabel = "View room details",
   showAllRatesLabel = "Show all rates",
-  fromLabel = "From",
+  fromLabel,
   roomsHeadingLabel = "Rooms",
   filtersLabel,
   modalTitleLabel,
@@ -186,13 +193,16 @@ export const PropertyDetailContainer: React.FC<
   minPriceSliderAriaLabel,
   maxPriceSliderAriaLabel,
   memberTierName = "Silver Tier",
-  memberTierPrefix = "You are enjoying ",
-  memberTierSuffix = " rate",
+  memberTierPrefix,
+  memberTierSuffix,
   benefit1Label,
   benefit2Label,
   closeRateAriaLabel,
   detailModalTitle,
   detailCloseAriaLabel,
+  amenityHighlightsGroupLabel,
+  amenityServicesGroupLabel,
+  amenityBathroomGroupLabel,
   noImageLabel,
   prevImageAriaLabel,
   nextImageAriaLabel,
@@ -292,9 +302,9 @@ export const PropertyDetailContainer: React.FC<
       />
 
       {/* Rooms section */}
-      <div className="bg-[#F5F5F5] flex flex-col gap-[16px] items-center justify-center py-[32px] px-4 md:px-12 w-full">
+      <div className="bg-[#F5F5F5] flex flex-col gap-[16px] items-center justify-center py-5 md:py-[32px] px-4 md:px-12 w-full">
         {/* Rooms heading */}
-        <h2 className="font-header font-bold text-[#13213c] text-[54px] leading-[48px] tracking-normal w-full max-w-[1343px]">
+        <h2 className="font-header font-bold text-[#13213c] text-[28px] leading-[36px] md:text-[54px] md:leading-[48px] tracking-normal w-full max-w-[1343px]">
           {roomsHeadingLabel}
         </h2>
 
@@ -398,10 +408,21 @@ export const PropertyDetailContainer: React.FC<
           description={activeDetailRoom.roomDetail.description}
           images={activeDetailRoom.roomDetail.images}
           highlights={activeDetailRoom.roomDetail.highlights}
-          amenityGroups={activeDetailRoom.roomDetail.amenityGroups}
-          modalTitle={
-            detailModalTitle ?? activeDetailRoom.roomDetail.modalTitle
-          }
+          amenityGroups={[
+            {
+              label: amenityHighlightsGroupLabel ?? "Highlights",
+              items: activeDetailRoom.roomDetail.highlightsItems ?? [],
+            },
+            {
+              label: amenityServicesGroupLabel ?? "Amenities & Services",
+              items: activeDetailRoom.roomDetail.amenitiesItems ?? [],
+            },
+            {
+              label: amenityBathroomGroupLabel ?? "Bath & Bathroom",
+              items: activeDetailRoom.roomDetail.bathroomAmenitiesItems ?? [],
+            },
+          ]}
+          modalTitle={detailModalTitle}
           closeButtonAriaLabel={detailCloseAriaLabel}
           noImageLabel={noImageLabel}
         />

@@ -35,7 +35,7 @@ describe("RoomCards", () => {
 
   it("renders badge when provided", () => {
     render(<RoomCards {...defaultProps} badge="Only 3 left" />);
-    expect(screen.getByText("Only 3 left")).toBeInTheDocument();
+    expect(screen.getAllByText("Only 3 left")[0]).toBeInTheDocument();
   });
 
   it("renders default labels", () => {

@@ -7,7 +7,6 @@ import type {
   BookingConfirmationLoyaltySummaryProps,
   FieldLike,
   TierItem,
-  ImageSource,
 } from "./BookingConfirmationLoyaltySummary.types";
 
 function resolveValue(value: FieldLike<string> | undefined): string {
@@ -44,21 +43,19 @@ function TierProgressItem({
   isCurrent: boolean;
 }) {
   return (
-    <div className="flex w-20 flex-col items-center gap-2">
+    <div className="flex w-16 md:w-20 flex-col items-center gap-2">
       <div
         className={cn(
-          "flex size-8 shrink-0 items-center justify-center rounded-full",
+          "flex size-6 md:size-8 shrink-0 items-center justify-center rounded-full",
           isCurrent ? "bg-white" : "border border-white/50 bg-[#13213c]",
         )}
       >
         {isCurrent && (
-          <DynamicIcon name="check" className="size-6 text-[#13213c]" />
+          <DynamicIcon name="check" className="size-4 md:size-6 text-[#13213c]" />
         )}
       </div>
       <div className="flex flex-col items-center gap-0.5 text-center">
-        <p className="w-full text-sm font-semibold text-white">
-          {tier.name}
-        </p>
+        <p className="w-full text-sm font-semibold text-white">{tier.name}</p>
         <p className="w-full text-xs uppercase tracking-normal text-white/50">
           {tier.thresholdLabel ?? formatThreshold(tier.minPoints)}
         </p>
@@ -82,7 +79,7 @@ function StatColumn({
         {label}
       </p>
       <div className="flex items-baseline justify-center gap-1">
-        <p className="text-[30px] font-bold leading-[42px] text-white">
+        <p className="text-[24px] md:text-[30px] font-bold leading-[32px] md:leading-[42px] text-white">
           {amount}
         </p>
         {currency && (
@@ -93,47 +90,37 @@ function StatColumn({
   );
 }
 
-function LogoImage({ logo }: { logo: ImageSource }) {
-  const alt = resolveAlt(logo.alt);
-  return (
-    <img
-      src={logo.src}
-      alt={alt}
-      className="h-[30px] w-auto object-contain"
-    />
-  );
-}
-
 export function BookingConfirmationLoyaltySummary({
   fields,
   data,
   className,
 }: BookingConfirmationLoyaltySummaryProps) {
-  const savedLabel = resolveValue(fields?.savedLabel) || "You saved";
-  const earnedLabel = resolveValue(fields?.earnedLabel) || "You earned";
+  const savedLabel = resolveValue(fields?.savedLabel);
+  const earnedLabel = resolveValue(fields?.earnedLabel);
   const ctaLabel = resolveValue(fields?.ctaLabel);
 
   if (!data) {
     return null;
   }
 
-  const currentTierIndex = findCurrentTierIndex(
-    data.tiers,
-    data.currentPoints,
-  );
+  const currentTierIndex = findCurrentTierIndex(data.tiers, data.currentPoints);
   const currentTier = data.tiers[currentTierIndex];
   const nextTier = data.tiers[currentTierIndex + 1];
 
   return (
     <div
       className={cn(
-        "flex w-full flex-col items-center gap-6 border border-[rgba(255,220,195,0.3)] bg-[#13213c] px-[17px] py-[49px]",
+        "flex w-full flex-col items-center gap-6 border border-[rgba(255,220,195,0.3)] bg-[#13213c] px-4 py-6 md:px-[17px] md:py-[49px]",
         className,
       )}
     >
-      {data.logo && <LogoImage logo={data.logo} />}
+      <DynamicIcon
+        name="minor-discovery"
+        className="w-[201px] h-[30px] text-white"
+        aria-hidden
+      />
 
-      <div className="flex w-full justify-center gap-8">
+      <div className="flex w-full justify-center gap-4 md:gap-8">
         <StatColumn
           label={savedLabel}
           amount={data.savedAmount}
@@ -148,7 +135,7 @@ export function BookingConfirmationLoyaltySummary({
             currentValue={data.currentPoints}
             minValue={currentTier.minPoints}
             maxValue={nextTier?.minPoints ?? currentTier.minPoints}
-            className="absolute left-10 right-6 top-[15px]"
+            className="absolute left-8 md:left-10 right-4 md:right-6 top-[12px] md:top-[15px]"
           />
           <div className="relative z-10 flex justify-between">
             {data.tiers.map((tier, index) => (
@@ -165,7 +152,7 @@ export function BookingConfirmationLoyaltySummary({
       {(ctaLabel || data.membershipCardsImage) && (
         <div className="flex h-12 items-center justify-center gap-2">
           {ctaLabel && (
-            <p className="text-base font-medium text-white">{ctaLabel}</p>
+            <p className="text-sm md:text-base font-medium text-white">{ctaLabel}</p>
           )}
           {data.membershipCardsImage && (
             <img

@@ -64,7 +64,7 @@ describe("BookingConfirmationPaymentSummary", () => {
         }}
       />
     );
-    expect(screen.getByText("Get Invoice")).toBeInTheDocument();
+    expect(screen.getAllByText("Get Invoice")[0]).toBeInTheDocument();
   });
 
   it("returns null when no labels provided", () => {
@@ -93,7 +93,7 @@ describe("BookingConfirmationPaymentSummary", () => {
         onDownloadInvoice={onDownloadInvoice}
       />
     );
-    await user.click(screen.getByText("Get Invoice"));
+    await user.click(screen.getAllByText("Get Invoice")[0]);
     expect(onDownloadInvoice).toHaveBeenCalledWith("/invoice.pdf");
   });
 });

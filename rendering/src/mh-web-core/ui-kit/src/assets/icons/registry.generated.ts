@@ -54,6 +54,7 @@ import LivingIcon from "./generated/LivingIcon";
 import MapIcon from "./generated/MapIcon";
 import MarkerPin_01Icon from "./generated/MarkerPin_01Icon";
 import MeetingRoomIcon from "./generated/MeetingRoomIcon";
+import MinorDiscoveryIcon from "./generated/MinorDiscoveryIcon";
 import MinorHotelsLogoIcon from "./generated/MinorHotelsLogoIcon";
 import MinusIcon from "./generated/MinusIcon";
 import MountainIcon from "./generated/MountainIcon";
@@ -153,6 +154,7 @@ export type GeneratedIconName =
   "map" |
   "marker-pin-01" |
   "meeting-room" |
+  "minor-discovery" |
   "minor-hotels-logo" |
   "minus" |
   "mountain" |
@@ -256,6 +258,7 @@ export const generatedIconRegistry = {
   "map": MapIcon,
   "marker-pin-01": MarkerPin_01Icon,
   "meeting-room": MeetingRoomIcon,
+  "minor-discovery": MinorDiscoveryIcon,
   "minor-hotels-logo": MinorHotelsLogoIcon,
   "minus": MinusIcon,
   "mountain": MountainIcon,
@@ -662,6 +665,13 @@ export const generatedIconMetadata = [
     componentName: "MeetingRoomIcon",
     sourceName: "meeting-room",
     sourcePath: "raw/generals/meeting-room.svg",
+  },
+  {
+    name: "minor-discovery",
+    category: "generals",
+    componentName: "MinorDiscoveryIcon",
+    sourceName: "minor-discovery",
+    sourcePath: "raw/generals/minor-discovery.svg",
   },
   {
     name: "minor-hotels-logo",

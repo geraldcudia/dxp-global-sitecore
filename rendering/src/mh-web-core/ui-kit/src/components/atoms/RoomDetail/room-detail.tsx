@@ -118,6 +118,7 @@ export function RoomDetail({
                       <DynamicIcon
                         name={item.icon}
                         className="size-10 text-[#13213c]"
+                        fallback={<DynamicIcon name="info" className="size-10 text-[#13213c]" aria-hidden />}
                         aria-hidden
                       />
                       <span
@@ -156,6 +157,7 @@ export function RoomDetail({
                           <DynamicIcon
                             name={item.icon}
                             className="size-6 text-[#13213c]"
+                            fallback={<DynamicIcon name="info" className="size-6 text-[#13213c]" aria-hidden />}
                             aria-hidden
                           />
                           <span className="font-body font-normal text-sm leading-5 text-[#13213c] whitespace-nowrap">

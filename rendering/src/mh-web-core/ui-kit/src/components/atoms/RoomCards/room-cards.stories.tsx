@@ -28,18 +28,41 @@ const meta = {
   argTypes: {
     roomName: { control: "text", description: "Room title/name" },
     images: { control: "object", description: "Gallery image URLs" },
-    highlights: { control: "object", description: "Highlight icon + label pairs" },
-    facilities: { control: "object", description: "Amenity/facility tag labels" },
-    badge: { control: "text", description: "Badge label (e.g. \"Only 3 rooms left\")" },
+    highlights: {
+      control: "object",
+      description: "Highlight icon + label pairs",
+    },
+    facilities: {
+      control: "object",
+      description: "Amenity/facility tag labels",
+    },
+    badge: {
+      control: "text",
+      description: 'Badge label (e.g. "Only 3 rooms left")',
+    },
     price: { control: "number", description: "Room price amount" },
     currency: { control: "text", description: "Currency code" },
     duration: { control: "text", description: "Duration description" },
-    fromLabel: { control: "text", description: "\"From\" label text" },
-    viewDetailsLabel: { control: "text", description: "\"View room details\" link text" },
-    showAllRatesLabel: { control: "text", description: "\"Show all rates\" button text" },
+    fromLabel: { control: "text", description: '"From" label text' },
+    viewDetailsLabel: {
+      control: "text",
+      description: '"View room details" link text',
+    },
+    showAllRatesLabel: {
+      control: "text",
+      description: '"Show all rates" button text',
+    },
     brandId: {
       control: "select",
-      options: ["anantara", "elewana", "tivoli", "nh-collection", "avani", "oaks", "minor-reserve"],
+      options: [
+        "anantara",
+        "elewana",
+        "tivoli",
+        "nh-collection",
+        "avani",
+        "oaks",
+        "minor-reserve",
+      ],
       description: "Brand identifier for logo overlay",
     },
   },
@@ -58,7 +81,11 @@ export const Default: Story = {
       { icon: "guests", label: "Max 2 guests" },
       { icon: "room-size", label: "85 m²" },
     ],
-    facilities: ["Kitchenette", "Walk-in wardrobe", "Indoor and outdoor showers"],
+    facilities: [
+      "Kitchenette",
+      "Walk-in wardrobe",
+      "Indoor and outdoor showers",
+    ],
     badge: "Only 3 rooms left",
     price: 36120,
     currency: "THB",
@@ -67,86 +94,6 @@ export const Default: Story = {
     viewDetailsLabel: "View room details",
     showAllRatesLabel: "Show all rates",
     brandId: "anantara",
-  },
-};
-
-export const NoBadge: Story = {
-  args: {
-    ...Default.args,
-    badge: undefined,
-  },
-};
-
-export const NoFacilities: Story = {
-  args: {
-    ...Default.args,
-    facilities: [],
-  },
-};
-
-export const NoHighlights: Story = {
-  args: {
-    ...Default.args,
-    highlights: [],
-  },
-};
-
-export const SingleImage: Story = {
-  args: {
-    ...Default.args,
-    images: [primaryImages[0]],
-  },
-};
-
-export const MinimalData: Story = {
-  args: {
-    roomName: "Standard Room",
-    images: [primaryImages[0]],
-    highlights: [{ icon: "king-bed", label: "Queen bed" }],
-    price: 5500,
-    currency: "THB",
-    fromLabel: "From",
-    viewDetailsLabel: "View room details",
-    showAllRatesLabel: "Show all rates",
-  },
-};
-
-export const LongName: Story = {
-  args: {
-    ...Default.args,
-    roomName: "Deluxe Pool Villa with Ocean View and Private Garden Terrace",
-  },
-};
-
-export const AvaniRoom: Story = {
-  args: {
-    ...Default.args,
-    roomName: "Avani Skyline Suite",
-    highlights: [
-      { icon: "king-bed", label: "King bed" },
-      { icon: "guests", label: "Max 3 guests" },
-      { icon: "room-size", label: "65 m²" },
-    ],
-    facilities: ["City view", "Rain shower", "Mini bar"],
-    badge: "Best value",
-    price: 8500,
-    brandId: "avani",
-  },
-};
-
-export const TivoliRoom: Story = {
-  args: {
-    ...Default.args,
-    roomName: "Tivoli Grand Suite",
-    highlights: [
-      { icon: "king-bed", label: "King bed" },
-      { icon: "guests", label: "Max 2 guests" },
-      { icon: "room-size", label: "120 m²" },
-    ],
-    facilities: ["Living area", "Balcony", "Butler service"],
-    badge: "Premium",
-    price: 15500,
-    brandId: "tivoli",
   },
 };
 
@@ -176,17 +123,17 @@ export const WithModalDetail: Story = {
     const [isOpen, setIsOpen] = useState(false);
     return (
       <>
-        <RoomCards
-          {...args}
-          onViewDetails={() => setIsOpen(true)}
-        />
+        <RoomCards {...args} onViewDetails={() => setIsOpen(true)} />
         <RoomDetail
           isOpen={isOpen}
           onClose={() => setIsOpen(false)}
           roomName={args.roomName}
           description="Wake up to beautiful river views in this spacious room designed for comfort and relaxation."
           images={args.images}
-          highlights={args.highlights?.map((h) => ({ icon: h.icon, label: h.label }))}
+          highlights={args.highlights?.map((h) => ({
+            icon: h.icon,
+            label: h.label,
+          }))}
           amenityGroups={sampleAmenityGroups}
           modalTitle="Room Details"
         />
@@ -202,7 +149,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name A",
     description: "Description",
-    cancellationLabel: "Non-refundable",
+    badges: ["NON_REFUNDABLE"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -216,7 +163,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name B",
     description: "Description",
-    cancellationLabel: "Free cancellation",
+    badges: ["FREE_CANCELLATION"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -230,7 +177,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name C",
     description: "Description",
-    cancellationLabel: "Free cancellation",
+    badges: ["FREE_CANCELLATION"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -248,10 +195,7 @@ export const WithRoomRate: Story = {
     const [isOpen, setIsOpen] = useState(false);
     return (
       <div className="flex flex-col max-w-[1343px]">
-        <RoomCards
-          {...args}
-          onShowAllRates={() => setIsOpen(true)}
-        />
+        <RoomCards {...args} onShowAllRates={() => setIsOpen(true)} />
         <RoomRate
           isOpen={isOpen}
           onClose={() => setIsOpen(false)}
@@ -269,13 +213,15 @@ export const WithRoomRate: Story = {
 };
 
 export const GridView: Story = {
-  render: () => (
+  name: "Grid View",
+  render: (args) => (
     <div className="flex flex-col gap-6 max-w-6xl mx-auto">
       <h3 className="text-2xl font-display font-semibold uppercase text-[#13213c] tracking-wider border-b border-gray-100 pb-2">
         Room Cards Grid
       </h3>
       <div className="flex flex-col gap-4">
         <RoomCards
+          {...args}
           roomName="Deluxe Pool Villa"
           images={primaryImages}
           highlights={[
@@ -283,7 +229,11 @@ export const GridView: Story = {
             { icon: "guests", label: "Max 2 guests" },
             { icon: "room-size", label: "85 m²" },
           ]}
-          facilities={["Kitchenette", "Walk-in wardrobe", "Indoor and outdoor showers"]}
+          facilities={[
+            "Kitchenette",
+            "Walk-in wardrobe",
+            "Indoor and outdoor showers",
+          ]}
           badge="Only 3 rooms left"
           price={36120}
           currency="THB"
@@ -291,6 +241,7 @@ export const GridView: Story = {
           brandId="anantara"
         />
         <RoomCards
+          {...args}
           roomName="Avani Skyline Suite"
           images={primaryImages}
           highlights={[
@@ -306,6 +257,7 @@ export const GridView: Story = {
           brandId="avani"
         />
         <RoomCards
+          {...args}
           roomName="Garden View Room"
           images={[primaryImages[0]]}
           highlights={[
@@ -320,4 +272,7 @@ export const GridView: Story = {
       </div>
     </div>
   ),
+  args: {
+    ...Default.args,
+  },
 };

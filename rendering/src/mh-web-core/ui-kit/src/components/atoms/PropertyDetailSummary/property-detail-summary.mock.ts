@@ -37,15 +37,15 @@ export const mockPropertyDetailSummaryFields: PropertyDetailSummaryProps = {
   },
   heroImages: [
     {
-      src: "/mock/hero-1.jpg",
+      src: "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=1920&auto=format&fit=crop",
       alt: { value: "Hotel exterior at sunset" },
     },
     {
-      src: "/mock/hero-2.jpg",
+      src: "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=80&w=1920&auto=format&fit=crop",
       alt: { value: "Pool overlooking the ocean" },
     },
     {
-      src: "/mock/hero-3.jpg",
+      src: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1920&auto=format&fit=crop",
       alt: { value: "Deluxe room interior" },
     },
   ],

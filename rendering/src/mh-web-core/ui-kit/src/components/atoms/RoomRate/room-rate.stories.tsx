@@ -7,7 +7,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name A",
     description: "Description",
-    cancellationLabel: "Non-refundable",
+    badges: ["NON_REFUNDABLE"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -21,7 +21,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name B",
     description: "Description",
-    cancellationLabel: "Free cancellation",
+    badges: ["FREE_CANCELLATION"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -35,7 +35,7 @@ const sampleRates: RateCardData[] = [
   {
     rateName: "Rate name C",
     description: "Description",
-    cancellationLabel: "Free cancellation",
+    badges: ["FREE_CANCELLATION"],
     breakfastAddonPrice: 500,
     breakfastAddonCurrency: "THB",
     breakfastAddonLabel: "Add breakfast",
@@ -64,7 +64,10 @@ const meta = {
   argTypes: {
     isOpen: { control: "boolean", description: "Controls overlay visibility" },
     rates: { control: "object", description: "Array of rate card data" },
-    memberTierName: { control: "text", description: "Member tier name (e.g. \"Silver Tier\")" },
+    memberTierName: {
+      control: "text",
+      description: 'Member tier name (e.g. "Silver Tier")',
+    },
     memberTierPrefix: { control: "text", description: "Text before tier name" },
     memberTierSuffix: { control: "text", description: "Text after tier name" },
     benefit1Label: { control: "text", description: "Footer benefit text 1" },
@@ -90,13 +93,6 @@ export const Default: Story = {
   },
 };
 
-export const SingleRate: Story = {
-  args: {
-    ...Default.args,
-    rates: [sampleRates[0]],
-  },
-};
-
 export const TwoRates: Story = {
   args: {
     ...Default.args,
@@ -104,71 +100,14 @@ export const TwoRates: Story = {
   },
 };
 
-export const NoOriginalPrice: Story = {
-  args: {
-    ...Default.args,
-    rates: sampleRates.map((rate) => ({ ...rate, originalPrice: undefined })),
-  },
-};
-
-export const NoBreakfastAddon: Story = {
-  args: {
-    ...Default.args,
-    rates: sampleRates.map((rate) => ({
-      ...rate,
-      breakfastAddonPrice: undefined,
-      breakfastAddonLabel: undefined,
-    })),
-  },
-};
-
-export const NoEarnPoints: Story = {
-  args: {
-    ...Default.args,
-    rates: sampleRates.map((rate) => ({ ...rate, earnPointsLabel: undefined })),
-  },
-};
-
-export const NoCancellation: Story = {
-  args: {
-    ...Default.args,
-    rates: sampleRates.map((rate) => ({ ...rate, cancellationLabel: undefined })),
-  },
-};
-
-export const Closed: Story = {
-  args: {
-    ...Default.args,
-    isOpen: false,
-  },
-};
-
-export const CustomTier: Story = {
-  args: {
-    ...Default.args,
-    memberTierName: "Gold Tier",
-    benefit1Label: "Earn double loyalty points",
-    benefit2Label: "Free cancellation up to 48 hours",
-  },
-};
-
-export const LongLabels: Story = {
-  args: {
-    ...Default.args,
-    rates: sampleRates.map((rate) => ({
-      ...rate,
-      rateName: "Premium Flexible Non-Refundable Saver Rate",
-      description: "Special promotional description with additional benefits and extended stay rewards",
-      earnPointsLabel: "Earn D$1,250 bonus loyalty points with this booking",
-    })),
-    benefit1Label: "Direct booking earn up to 200 bonus reward credits per night",
-    benefit2Label: "Best flexible rate guarantee with price match promise",
-  },
-};
-
 export const IntegrationWithRoomCard: Story = {
-  render: function Render() {
-    const [isOpen, setIsOpen] = React.useState(false);
+  name: "Integration with Room Card",
+  render: function Render(args) {
+    const [isOpen, setIsOpen] = React.useState(args.isOpen ?? false);
+
+    React.useEffect(() => {
+      setIsOpen(args.isOpen ?? false);
+    }, [args.isOpen]);
 
     return (
       <div className="flex flex-col max-w-[1343px] mx-auto">
@@ -184,23 +123,37 @@ export const IntegrationWithRoomCard: Story = {
               </h3>
               <div className="flex flex-wrap gap-4 items-center">
                 <div className="flex gap-1 items-center">
-                  <span className="font-body font-normal text-sm text-[#13213c]">King bed</span>
+                  <span className="font-body font-normal text-sm text-[#13213c]">
+                    King bed
+                  </span>
                 </div>
                 <div className="flex gap-1 items-center">
-                  <span className="font-body font-normal text-sm text-[#13213c]">Max 2 guests</span>
+                  <span className="font-body font-normal text-sm text-[#13213c]">
+                    Max 2 guests
+                  </span>
                 </div>
                 <div className="flex gap-1 items-center">
-                  <span className="font-body font-normal text-sm text-[#13213c]">85 m²</span>
+                  <span className="font-body font-normal text-sm text-[#13213c]">
+                    85 m²
+                  </span>
                 </div>
               </div>
             </div>
             <div className="flex items-end justify-between w-full mt-4 pt-4">
               <div className="flex flex-col gap-0.5">
-                <span className="font-body font-medium text-sm text-[#5c5c5c]">From</span>
+                <span className="font-body font-medium text-sm text-[#5c5c5c]">
+                  From
+                </span>
                 <div className="flex gap-1 items-baseline">
-                  <span className="font-body font-bold text-[24px] md:text-[30px] text-[#998b68]">36,120</span>
-                  <span className="font-body font-medium text-sm text-[#5c5c5c]">THB</span>
-                  <span className="font-body font-medium text-sm text-[#5c5c5c]">for 3 nights</span>
+                  <span className="font-body font-bold text-[24px] md:text-[30px] text-[#998b68]">
+                    36,120
+                  </span>
+                  <span className="font-body font-medium text-sm text-[#5c5c5c]">
+                    THB
+                  </span>
+                  <span className="font-body font-medium text-sm text-[#5c5c5c]">
+                    for 3 nights
+                  </span>
                 </div>
               </div>
               <button
@@ -215,12 +168,15 @@ export const IntegrationWithRoomCard: Story = {
 
         {/* Room Rate overlay anchored below */}
         <RoomRate
+          {...args}
           isOpen={isOpen}
           onClose={() => setIsOpen(false)}
-          rates={sampleRates}
-          memberTierName="Silver Tier"
         />
       </div>
     );
+  },
+  args: {
+    ...Default.args,
+    isOpen: false,
   },
 };
