@@ -13,11 +13,16 @@ describe("Footer Component", () => {
   it("renders correctly with default texts and mock data links", () => {
     render(
       <Footer
+        appDownloadTitle="DOWNLOAD OUR APP"
+        appDownloadText="Discover a whole new world of travel with the Minor Hotels App."
+        exploreTitle="EXPLORE"
         exploreLinks={mockExploreLinks}
+        connectTitle="CONNECT"
         connectLinks={mockConnectLinks}
         appStoreButton={<span data-testid="appstore-btn">App Store</span>}
         googlePlayButton={<span data-testid="googleplay-btn">Google Play</span>}
         legalLinks={<span data-testid="legal-links">Legal Links</span>}
+        copyrightText="© 2026 MINOR HOTELS. ALL RIGHTS RESERVED."
       />
     );
 

@@ -117,14 +117,19 @@ export function PropertyDetailSummary({
             className="absolute top-4 md:top-[29px] left-1/2 h-8 w-16 md:h-[50px] md:w-[100px] -translate-x-1/2 object-contain"
           />
 
-          {/* Centered content: hotel name + stars */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-[48px]">
+          {/* Main content: hotel name + stars (bottom-aligned for vertical variant per Figma) */}
+          <div
+            className={cn(
+              "absolute inset-0 flex flex-col items-center px-4 md:px-[48px]",
+              isVertical ? "justify-end pb-[72px] md:pb-[88px]" : "justify-center"
+            )}
+          >
             <div className="flex flex-col items-center gap-[12px]">
               {/* Hotel name */}
               <Typography
                 as="h1"
                 variant="h3"
-                className="text-center text-white text-[40px] leading-[44px] md:text-display-lg md:leading-display-lg"
+                className="text-center text-white text-[40px] leading-[48px] md:text-display-lg md:leading-[64px]"
               >
                 {resolveValue(fields.hero.hotelName)}
               </Typography>

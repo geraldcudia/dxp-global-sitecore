@@ -15,7 +15,7 @@ export type FooterProps = {
   // ─── Brand & Logo Column ──────────────────────────────────────────────────
   /** Custom logo node for Column 1, e.g. Minor International */
   companyLogo?: React.ReactNode;
-  
+
   // ─── App Promo Block ──────────────────────────────────────────────────────
   /** Bold uppercase download header, e.g. "DOWNLOAD OUR APP" */
   appDownloadTitle?: string;
@@ -50,157 +50,133 @@ export type FooterProps = {
 
 export const Footer = React.memo(function Footer({
   companyLogo,
-  appDownloadTitle = "DOWNLOAD OUR APP",
-  appDownloadText = "Discover a whole new world of travel with the Minor Hotels App.",
+  appDownloadTitle,
+  appDownloadText,
   appStoreButton,
   googlePlayButton,
-  exploreTitle = "EXPLORE",
+  exploreTitle,
   exploreLinks = [],
-  connectTitle = "CONNECT",
+  connectTitle,
   connectLinks = [],
   bottomBrandLogo,
   legalLinks,
-  copyrightText = "© 2026 MINOR HOTELS. ALL RIGHTS RESERVED.",
+  copyrightText,
   className,
 }: FooterProps) {
   const hasExploreLinks = exploreLinks && exploreLinks.length > 0;
   const hasConnectLinks = connectLinks && connectLinks.length > 0;
 
-  // Exact button layout properties from CSS tokens (120px x 40px, padding: 6.5px 6px 6.5px 8px, gap: 8px)
-  const buttonStyleClass = "w-[120px] h-[40px] p-[6.5px_6px_6.5px_8px] flex flex-row justify-center items-start gap-[8px] rounded-[8px] border border-solid border-white/10 hover:opacity-85 transition-opacity shrink-0";
-
   return (
     <footer
       className={cn(
         "w-full bg-[#13213c] text-white p-[32px_16px] md:p-[48px] flex flex-col gap-[32px] md:gap-[48px] font-sans transition-colors duration-200 shrink-0",
-        className
+        className,
       )}
     >
-      {/* Top Section: Three Columns with precise Figma widths: 666px, 327px, 327px (width limit 1440px, gap: 12px) */}
-      <div className="w-full max-w-[1440px] mx-auto flex flex-col md:flex-row items-stretch justify-between gap-[32px] md:gap-[12px]">
-        
-        {/* Column 1: Brand Logo & App Download (width: 666px, flex flex-col justify-between) */}
-        <div className="flex flex-col justify-between h-auto md:min-h-[338px] w-full max-w-[666px] gap-8 md:gap-0 items-start">
+      {/* Top Section: 2 Columns — Brand+App | Link Columns Container (Figma: 666px | flex-1, gap 12px) */}
+      <div className="w-full flex flex-col md:flex-row items-stretch justify-between gap-[32px] md:gap-[12px]">
+        {/* Column 1: Brand Logo & App Download */}
+        <div className="flex flex-col justify-between w-full md:flex-[1_0_0] gap-8 md:gap-0 items-center md:items-start md:self-stretch md:py-[8px]">
           {/* Company Logo */}
-          <div className="h-12 flex items-center justify-start">
+          <div className="h-12 flex items-center justify-center md:justify-start">
             {companyLogo || (
-              <div className="flex flex-col text-white select-none text-left">
-                <span className="font-serif text-[28px] font-extrabold tracking-[0.08em] leading-none uppercase">
-                  MINOR
-                </span>
-                <span className="text-[10px] tracking-[0.34em] font-semibold text-white/80 leading-none mt-1.5 uppercase">
-                  INTERNATIONAL
-                </span>
-              </div>
+              <DynamicIcon name="minor-icon" className="h-12 w-auto" />
             )}
           </div>
 
           {/* App Promo Block */}
-          <div className="flex flex-col items-start w-full gap-[12px] md:gap-[16px]">
-            <div className="flex flex-col items-start gap-[8px] md:gap-[12px] w-full">
+          <div className="flex flex-col items-center md:items-start w-full gap-[12px] md:gap-[16px]">
+            <div className="flex flex-col items-center md:items-start gap-[4px] md:gap-[8px] w-full">
               {appDownloadTitle && (
-                <h4 className="font-sans text-[16px] font-medium tracking-[1.6px] text-white uppercase text-left">
+                <h4 className="font-sans text-[16px] font-medium tracking-[1.6px] text-white uppercase text-center md:text-left">
                   {appDownloadTitle}
                 </h4>
               )}
               {appDownloadText && (
-                <p className="font-sans text-[14px] leading-[20px] font-normal text-white/80 text-left max-w-[280px]">
+                <p className="font-sans text-[14px] leading-[20px] font-normal text-white text-center md:text-left">
                   {appDownloadText}
                 </p>
               )}
             </div>
 
-            {/* Store Download Buttons (horizontal gap: 12px desktop, 8px mobile) */}
-            <div className="flex flex-row items-center gap-[8px] md:gap-[12px]">
-              {appStoreButton || (
-                <a
-                  href="#"
-                  className={buttonStyleClass}
-                  aria-label="Download on the App Store"
-                >
-                  <DynamicIcon name="app-store" className="h-full w-auto object-contain" />
-                </a>
-              )}
-              {googlePlayButton || (
-                <a
-                  href="#"
-                  className={buttonStyleClass}
-                  aria-label="Get it on Google Play"
-                >
-                  <DynamicIcon name="play-store" className="h-full w-auto object-contain" />
-                </a>
-              )}
+            {/* Store Download Buttons */}
+            <div className="flex flex-row items-center gap-[2px] md:gap-[12px]">
+              {appStoreButton}
+              {googlePlayButton}
             </div>
           </div>
         </div>
 
-        {/* Column 2: EXPLORE (width: 327px, padding: top/bottom, left: 0) */}
-        <div className="w-full max-w-[327px] flex flex-col items-start justify-start text-left py-2 md:py-6 gap-[16px] md:gap-[24px]">
-          {exploreTitle && (
-            <h4 className="font-sans text-[16px] font-medium tracking-[1.6px] text-white uppercase">
-              {exploreTitle}
-            </h4>
-          )}
-          {hasExploreLinks && (
-            <ul className="flex flex-col w-full gap-[16px] md:gap-[24px]">
-              {exploreLinks.map((link, idx) => (
-                <li key={idx}>
-                  <a
-                    href={link.href}
-                    className="font-sans text-[16px] leading-[24px] font-medium text-white/80 hover:text-white hover:underline transition-colors focus:outline-none focus:underline"
-                  >
-                    {link.text}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
+        {/* Link Columns Container: EXPLORE + CONNECT side by side */}
+        <div className="w-full md:flex-[1_0_0] flex flex-col md:flex-row items-stretch justify-between gap-[24px] md:gap-[12px]">
+          {/* EXPLORE Column */}
+          <div className="w-full md:flex-[1_0_0] flex flex-col items-center md:items-start justify-start text-center md:text-left gap-[16px]">
+            {exploreTitle && (
+              <h4 className="font-sans text-[16px] font-medium tracking-[1.6px] text-white uppercase opacity-50 text-center md:text-left">
+                {exploreTitle}
+              </h4>
+            )}
+            {hasExploreLinks && (
+              <ul className="flex flex-col md:w-full gap-[16px]">
+                {exploreLinks.map((link, idx) => (
+                  <li key={idx}>
+                    <a
+                      href={link.href}
+                      className="font-sans text-[16px] leading-[24px] font-medium text-white hover:text-white hover:underline transition-colors focus:outline-none focus:underline text-center md:text-left"
+                    >
+                      {link.text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
 
-        {/* Column 3: CONNECT (width: 327px, padding: top/bottom, left: 0) */}
-        <div className="w-full max-w-[327px] flex flex-col items-start justify-start text-left py-2 md:py-6 gap-[16px] md:gap-[24px]">
-          {connectTitle && (
-            <h4 className="font-sans text-[16px] font-medium tracking-[1.6px] text-white uppercase">
-              {connectTitle}
-            </h4>
-          )}
-          {hasConnectLinks && (
-            <ul className="flex flex-col w-full gap-[16px] md:gap-[24px]">
-              {connectLinks.map((link, idx) => (
-                <li key={idx}>
-                  <a
-                    href={link.href}
-                    className="font-sans text-[16px] leading-[24px] font-medium text-white/80 hover:text-white hover:underline transition-colors focus:outline-none focus:underline"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {link.text}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
+          {/* CONNECT Column */}
+          <div className="w-full md:flex-[1_0_0] flex flex-col items-center md:items-start justify-start text-center md:text-left gap-[16px]">
+            {connectTitle && (
+              <h4 className="font-sans text-[16px] font-medium tracking-[1.6px] text-white uppercase opacity-50 text-center md:text-left">
+                {connectTitle}
+              </h4>
+            )}
+            {hasConnectLinks && (
+              <ul className="flex flex-col md:w-full gap-[16px]">
+                {connectLinks.map((link, idx) => (
+                  <li key={idx}>
+                    <a
+                      href={link.href}
+                      className="font-sans text-[16px] leading-[24px] font-medium text-white hover:text-white hover:underline transition-colors focus:outline-none focus:underline text-center md:text-left"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {link.text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
-
       </div>
 
-      {/* Bottom Regulatory & Copyright Row (width limit 1440px, border-t) */}
-      <div className="w-full max-w-[1440px] mx-auto border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-[24px] md:gap-[32px]">
-        {/* Bottom Left: Discovery Logo */}
-        <div className="flex items-center text-white select-none order-1 self-center md:self-auto shrink-0">
-          {bottomBrandLogo || (
-            <DynamicIcon name="gha-discovery" className="w-[150px] h-[24px] aspect-[25/4]" />
-          )}
+      {/* Divider 1440p× 1px */}
+      <div className="w-full h-[1px] bg-white/10" />
+
+      {/* Bottom Regulatory & Copyright Row */}
+      <div className="w-full pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-[24px] md:gap-[12px]">
+        {/* Bottom Left: Discovery Logo — 404px */}
+        <div className="w-full md:w-[404px] flex items-center text-white select-none shrink-0 justify-center md:justify-start">
+          {bottomBrandLogo}
         </div>
 
-        {/* Bottom Middle: Legal Links (horizontal gap: 16px desktop, 12px mobile) */}
-        <div className="flex flex-wrap justify-center items-center gap-[12px] md:gap-[16px] order-2">
+        {/* Bottom Middle: Legal Links — 427px */}
+        <div className="w-full md:flex-[1_0_0] flex flex-wrap md:flex-nowrap justify-center items-center gap-[12px] md:gap-[16px] shrink-0 [&>*]:whitespace-nowrap">
           {legalLinks}
         </div>
 
-        {/* Bottom Right: Copyright */}
+        {/* Bottom Right: Copyright — 404px */}
         {copyrightText && (
-          <div className="font-sans text-[12px] leading-[18px] font-normal text-white/60 text-center md:text-right uppercase order-3">
+          <div className="w-full md:w-[404px] font-sans text-[12px] leading-[18px] font-normal text-white text-center md:text-right uppercase shrink-0">
             {copyrightText}
           </div>
         )}
