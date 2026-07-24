@@ -76,7 +76,7 @@ definitions:
         caches:
           - dotnet
         script:
-          - dotnet restore authoring/XmCloudAuthoring.sln --configfile authoring/nuget.config
+          - dotnet restore authoring/XmCloudAuthoring.sln
           - dotnet build authoring/XmCloudAuthoring.sln --configuration Release --no-restore
           - |
             TEST_PROJECTS=$(find . -maxdepth 4 -name "*.Tests.csproj")
@@ -90,7 +90,7 @@ definitions:
     - step: &validate-xmc-modules
         name: Validate XMCloud Modules
         script:
-          - dotnet tool restore --configfile nuget.config
+          - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud environment connect --environment-id $XMCLOUD_ENVIRONMENT_ID_DEV --allow-write true
           - dotnet sitecore ser push -n dev -w
@@ -123,7 +123,7 @@ definitions:
     - step: &deploy-xmcloud-dev
         name: Deploy to XMCloud Dev
         script:
-          - dotnet tool restore --configfile authoring/nuget.config
+          - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud deployment create --environment-id $XMCLOUD_ENVIRONMENT_ID_DEV --upload --waitForPostActions --verbose
           # Cleanup and Publish logic
@@ -138,7 +138,7 @@ definitions:
     - step: &promote-xmcloud
         name: Promote XMCloud Deployment
         script:
-          - dotnet tool restore --configfile authoring/nuget.config
+          - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - |
             ENV_JSON=$(dotnet sitecore cloud environment list --project-id $XMCLOUD_PROJECT_ID --json)
@@ -197,21 +197,21 @@ definitions:
     - step: &deploy-editing-host-dev
         name: Deploy Next.js to Sitecore Deploy Editing Host (Dev)
         script:
-          - dotnet tool restore --configfile authoring/nuget.config
+          - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $XMCLOUD_EDITING_HOST_ID_DEV --upload
 
     - step: &deploy-editing-host-stg
         name: Deploy Next.js to Sitecore Deploy Editing Host (Staging)
         script:
-          - dotnet tool restore --configfile authoring/nuget.config
+          - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $XMCLOUD_EDITING_HOST_ID_STG --upload
 
     - step: &deploy-editing-host-prod
         name: Deploy Next.js to Sitecore Deploy Editing Host (Production)
         script:
-          - dotnet tool restore --configfile authoring/nuget.config
+          - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $XMCLOUD_EDITING_HOST_ID_PROD --upload
 
