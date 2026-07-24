@@ -69,8 +69,8 @@
         "allowedPushOperations": "CreateOnly"
       },
       {
-        "name": "dataBenefitsHighlightsMHBase",
-        "path": "/sitecore/content/mh/mh-base/Data/Benefits Highlights",
+        "name": "dataCardKeyPointsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Card Key Points",
         "scope": "ItemAndDescendants",
         "allowedPushOperations": "CreateOnly"
       },

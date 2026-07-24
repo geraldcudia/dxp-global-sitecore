@@ -17,7 +17,7 @@ describe("PropertyDetailContainer", () => {
 
   it("renders rooms from default data", () => {
     render(<PropertyDetailContainer />);
-    expect(screen.getByText("Deluxe Pool Villa")).toBeInTheDocument();
+    expect(screen.getByText("One Bedroom Luxury Oceanview Pool Villa")).toBeInTheDocument();
   });
 
   it("accepts custom className", () => {

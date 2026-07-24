@@ -40,7 +40,7 @@ const triggerEmblaEvent = (event: string) => {
 };
 
 const defaultProps: CarouselProps = {
-  variant: "destination-showcase",
+  variant: "primary",
   title: "Discover Destinations",
   items: [
     {
@@ -140,7 +140,7 @@ describe("Carousel", () => {
     render(
       <Carousel
         {...defaultProps}
-        variant="discovery-carousel"
+        variant="secondary"
         sliderMode="autoplay"
         autoplayInterval={1000}
       />
@@ -181,7 +181,7 @@ describe("Carousel", () => {
   });
 
   it("renders alternative variants", () => {
-    render(<Carousel {...defaultProps} variant="activity-guide-carousel" />);
+    render(<Carousel {...defaultProps} variant="tertiary" />);
     expect(screen.getByText("Phuket")).toBeInTheDocument();
   });
 });

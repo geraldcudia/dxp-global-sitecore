@@ -1,0 +1,55 @@
+---
+ID: "5690579f-cc06-4ba7-8047-3c2da7244157"
+Parent: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Template: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Path: /sitecore/templates/Feature/MH/Content/CardKeyPoints/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{FC597765-05F2-4921-9455-DC20115A2B4F}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "5ecc243f-fcf0-407d-9e86-2a784ea7b5ac"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "24fb265d-e840-4e59-a44a-577d1b3fbbab"
+      Hint: Image
+      Value: |
+        <image mediaid="{EF5DF353-17A1-49C9-B703-E3DAA3DB823F}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T022011Z
+    - ID: "27abc1df-8a74-488d-92d3-99edc8dc49a3"
+      Hint: Title
+      Value: More Ways To Be Rewarded
+    - ID: "39513d0f-ac6e-4670-b1c1-f6aadbbd3822"
+      Hint: CTA
+      Value: |
+        <link text="Join now" linktype="external" url="http://#" anchor="" target="" />
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "6decd1af-710d-490d-96bf-535076be5ee4"
+      Hint: Description
+      Value: Join Minor DISCOVERY for exclusive member rates, upgrades and rewarding stays worldwide.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "380cb302-14e8-4646-b693-da18eb94db45"
+    - ID: "ba421a00-7628-4e37-9288-8512783984c8"
+      Hint: Eyebrow
+      Value: MINOR DISCOVERY
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260709T024643Z
