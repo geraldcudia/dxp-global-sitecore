@@ -60,23 +60,30 @@ function asBoolean(input: unknown): boolean | undefined {
   return undefined;
 }
 
+const FALLBACKS = {
+  title: "Where Every Journey Becomes Your Story",
+  subtitle: "560+ properties worldwide",
+};
+
 export const Default = ({ rendering }: HeroBannerProps): JSX.Element => {
   const { page } = useSitecore();
   const { fields } = rendering;
   const mediaType = asString(fields.MediaType?.value);
   const subtitleText = toPlainText(asString(fields.SubTitle?.value));
 
-  const titleNode = fields.Title?.value ? (
+  const titleValue = fields.Title?.value || FALLBACKS.title;
+  const titleNode = (
     <Typography variant="hero" color="white">
-      {fields.Title.value}
+      {titleValue}
     </Typography>
-  ) : undefined;
+  );
 
-  const subtitleNode = subtitleText ? (
+  const finalSubtitleText = subtitleText || FALLBACKS.subtitle;
+  const subtitleNode = (
     <Typography variant="sh2" color="white">
-      {subtitleText}
+      {finalSubtitleText}
     </Typography>
-  ) : undefined;
+  );
 
   const primaryCTAHref =
     asString(fields.PrimaryCTA?.value?.href) ||

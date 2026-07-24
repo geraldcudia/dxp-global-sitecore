@@ -50,16 +50,11 @@ const defaultLanguages = [
   { label: "EN", value: "en" },
   { label: "TH", value: "th" },
 ];
-const defaultCurrencies = [
-  { label: "USD", value: "USD" },
-  { label: "THB", value: "THB" },
-];
 
 function renderHeader(props: React.ComponentProps<typeof Header> = {}) {
   return render(
     <Header
       languages={defaultLanguages}
-      currencies={defaultCurrencies}
       {...props}
     />,
   );
@@ -277,41 +272,6 @@ describe("Header", () => {
     });
   });
 
-  describe("currency selector", () => {
-    it("displays the current currency label", () => {
-      renderHeader({ currentCurrency: "USD" });
-      expect(screen.getAllByText("USD").length).toBeGreaterThan(0);
-    });
-
-    it("opens currency dropdown on click", async () => {
-      const user = userEvent.setup();
-      renderHeader();
-      const buttons = screen.getAllByLabelText("Select currency");
-      await user.click(buttons[0]);
-      expect(screen.getByText("THB")).toBeInTheDocument();
-    });
-
-    it("calls onCurrencyChange when a currency is selected", async () => {
-      const user = userEvent.setup();
-      const onCurrencyChange = jest.fn();
-      renderHeader({ onCurrencyChange });
-      const currButtons = screen.getAllByLabelText("Select currency");
-      await user.click(currButtons[0]);
-      const thbOption = screen.getByText("THB");
-      await user.click(thbOption);
-      expect(onCurrencyChange).toHaveBeenCalledWith("THB");
-    });
-
-    it("shows currency label in mobile utilities section when menu is open", async () => {
-      renderHeader({
-        currencies: defaultCurrencies,
-        currentCurrency: "USD",
-      });
-      await openMobileMenu();
-      expect(screen.getByText("Currency (USD)")).toBeInTheDocument();
-    });
-  });
-
   describe("mobile menu", () => {
     it("opens mobile menu when hamburger is clicked", async () => {
       renderHeader();
@@ -481,27 +441,6 @@ describe("Header", () => {
       await user.click(document.body);
       expect(screen.queryByText("TH")).not.toBeInTheDocument();
     });
-
-    it("closes currency dropdown when clicking outside", async () => {
-      const user = userEvent.setup();
-      renderHeader();
-      const currButton = screen.getAllByLabelText("Select currency")[0];
-      await user.click(currButton);
-      expect(screen.getByText("THB")).toBeInTheDocument();
-      await user.click(document.body);
-      expect(screen.queryByText("THB")).not.toBeInTheDocument();
-    });
-
-    it("closes language dropdown when currency is opened", async () => {
-      const user = userEvent.setup();
-      renderHeader();
-      const langButton = screen.getAllByLabelText("Select language")[0];
-      await user.click(langButton);
-      expect(screen.getByText("TH")).toBeInTheDocument();
-      const currButton = screen.getAllByLabelText("Select currency")[0];
-      await user.click(currButton);
-      expect(screen.queryByText("TH")).not.toBeInTheDocument();
-    });
   });
 
   describe("DynamicIcon usage", () => {
@@ -531,12 +470,6 @@ describe("Header", () => {
       renderHeader();
       await openMobileMenu();
       expect(screen.getByTestId("icon-language")).toBeInTheDocument();
-    });
-
-    it("renders currency icon in mobile utilities", async () => {
-      renderHeader();
-      await openMobileMenu();
-      expect(screen.getByTestId("icon-currency")).toBeInTheDocument();
     });
   });
 });

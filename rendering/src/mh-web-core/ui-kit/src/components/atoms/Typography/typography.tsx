@@ -9,7 +9,7 @@ const typographyVariants = cva(
     variants: {
       variant: {
         // Display styles (Manuka, display font)
-        hero: "font-display text-display-3xl leading-display-3xl font-bold tracking-normal",
+        hero: "font-display text-[72px] leading-[72px] md:text-[128px] md:leading-[116px] font-semibold tracking-normal uppercase",
         h1: "font-display text-display-2xl leading-display-2xl font-bold tracking-normal",
         h2: "font-display text-display-xl leading-display-xl font-bold tracking-normal",
         h3: "font-display text-display-lg leading-display-lg font-bold tracking-normal",
@@ -20,7 +20,7 @@ const typographyVariants = cva(
 
         // Subheading styles (Plus Jakarta Sans, uppercase, tracking-wider 20%)
         sh1: "font-sans text-2xl font-medium tracking-wider uppercase",
-        sh2: "font-sans text-xl font-medium tracking-wider uppercase",
+        sh2: "font-sans text-[16px] leading-[24px] md:text-[22px] md:leading-[30px] font-medium tracking-normal normal-case",
         sh3: "font-sans text-lg font-medium tracking-wider uppercase",
         sh4: "font-sans text-md font-medium tracking-wider uppercase",
         "sh4-responsive":

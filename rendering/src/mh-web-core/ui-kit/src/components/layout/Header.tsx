@@ -25,10 +25,6 @@ export interface HeaderProps {
   languages?: { label: React.ReactNode; value: string }[];
   /** Selected language value */
   currentLanguage?: string;
-  /** Available currencies */
-  currencies?: { label: React.ReactNode; value: string }[];
-  /** Selected currency value */
-  currentCurrency?: string;
   /** Link configuration for support */
   supportLink?: { label: string; href: string } | React.ReactNode;
   /** Optional custom logo element */
@@ -42,8 +38,6 @@ export interface HeaderProps {
   }[];
   /** Callback when language changes */
   onLanguageChange?: (lang: string) => void;
-  /** Callback when currency changes */
-  onCurrencyChange?: (curr: string) => void;
   /** Callback when login is clicked */
   onLogin?: () => void;
   /** Callback when logout is clicked */
@@ -71,13 +65,10 @@ export function Header({
   memberBalance = "",
   languages = [],
   currentLanguage = "en",
-  currencies = [],
-  currentCurrency = "USD",
   supportLink = { label: "Support", href: "#support" },
   logo,
   navItems,
   onLanguageChange,
-  onCurrencyChange,
   onLogin,
   onLogout,
   onBookingsClick,
@@ -89,19 +80,14 @@ export function Header({
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isLanguageOpen, setIsLanguageOpen] = useState(false);
-  const [isCurrencyOpen, setIsCurrencyOpen] = useState(false);
 
   const langRef = useRef<HTMLDivElement>(null);
-  const currRef = useRef<HTMLDivElement>(null);
 
   // Close dropdowns on click outside
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
       if (langRef.current && !langRef.current.contains(event.target as Node)) {
         setIsLanguageOpen(false);
-      }
-      if (currRef.current && !currRef.current.contains(event.target as Node)) {
-        setIsCurrencyOpen(false);
       }
     }
     document.addEventListener("mousedown", handleClickOutside);
@@ -110,17 +96,10 @@ export function Header({
 
   const activeLang =
     languages.find((l) => l.value === currentLanguage) || languages[0];
-  const activeCurr =
-    currencies.find((c) => c.value === currentCurrency) || currencies[0];
 
   const handleLanguageSelect = (lang: string) => {
     if (onLanguageChange) onLanguageChange(lang);
     setIsLanguageOpen(false);
-  };
-
-  const handleCurrencySelect = (curr: string) => {
-    if (onCurrencyChange) onCurrencyChange(curr);
-    setIsCurrencyOpen(false);
   };
 
   // Lock scroll when mobile menu is open
@@ -275,7 +254,6 @@ export function Header({
                   type="button"
                   onClick={() => {
                     setIsLanguageOpen(!isLanguageOpen);
-                    setIsCurrencyOpen(false);
                   }}
                   className={cn(
                     "flex items-center justify-center p-[16px] uppercase transition-colors font-semibold text-[16px] tracking-[1px] cursor-pointer leading-[normal] font-sans",
@@ -303,46 +281,6 @@ export function Header({
                         )}
                       >
                         {lang.label}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
-
-              {/* Currency Selector */}
-              <div className="relative" ref={currRef}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setIsCurrencyOpen(!isCurrencyOpen);
-                    setIsLanguageOpen(false);
-                  }}
-                  className={cn(
-                    "flex items-center justify-center p-[16px] uppercase transition-colors font-semibold text-[16px] tracking-[1px] cursor-pointer leading-[normal] font-sans",
-                    textClass,
-                  )}
-                  aria-label="Select currency"
-                >
-                  <span>{activeCurr?.label}</span>
-                </button>
-                {isCurrencyOpen && (
-                  <div
-                    className={cn(
-                      "absolute left-0 top-full mt-2 min-w-[120px] rounded z-50 overflow-hidden",
-                      dropdownBgClass,
-                    )}
-                  >
-                    {currencies.map((curr) => (
-                      <button
-                        key={curr.value}
-                        type="button"
-                        onClick={() => handleCurrencySelect(curr.value)}
-                        className={cn(
-                          "block w-full px-4 py-2 text-left font-medium transition-colors uppercase tracking-[1px]",
-                          hoverBgClass,
-                        )}
-                      >
-                        {curr.label}
                       </button>
                     ))}
                   </div>
@@ -706,43 +644,6 @@ export function Header({
                       typeof lang.label === "number"
                         ? lang.label
                         : lang.value}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              {/* UtilityItem-Currency */}
-              <div className="relative flex gap-[8px] items-center px-[16px] py-[8px] rounded-[4px] shrink-0 w-full hover:bg-white/5 cursor-pointer">
-                <DynamicIcon
-                  name="currency"
-                  className="relative shrink-0 w-[20px] h-[15px]"
-                />
-                <div
-                  className="flex flex-col items-start relative shrink-0"
-                  data-name="Label-Wrapper"
-                >
-                  <div className="[word-break:break-word] flex flex-col font-normal justify-center leading-[0] relative shrink-0 text-white text-[16px] whitespace-nowrap">
-                    <p className="leading-[24px]">
-                      Currency ({activeCurr?.label})
-                    </p>
-                  </div>
-                </div>
-                {/* Overlay native select */}
-                <select
-                  value={currentCurrency}
-                  onChange={(e) => handleCurrencySelect(e.target.value)}
-                  className="absolute inset-0 opacity-0 cursor-pointer w-full h-full"
-                >
-                  {currencies.map((curr) => (
-                    <option
-                      key={curr.value}
-                      value={curr.value}
-                      className="text-text-on-light-strong bg-white"
-                    >
-                      {typeof curr.label === "string" ||
-                      typeof curr.label === "number"
-                        ? curr.label
-                        : curr.value}
                     </option>
                   ))}
                 </select>
