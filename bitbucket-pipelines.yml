@@ -90,7 +90,7 @@ definitions:
     - step: &validate-xmc-modules
         name: Validate XMCloud Modules
         script:
-          - dotnet tool restore --configfile authoring/nuget.config
+          - dotnet tool restore --configfile nuget.config
           - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud environment connect --environment-id $XMCLOUD_ENVIRONMENT_ID_DEV --allow-write true
           - dotnet sitecore ser push -n dev -w
@@ -152,47 +152,47 @@ definitions:
             echo "Promoting deployment $SOURCE_DEPLOY_ID to environment $XMCLOUD_ENVIRONMENT_ID"
             dotnet sitecore cloud environment promote --environment-id $XMCLOUD_ENVIRONMENT_ID --source-id $SOURCE_DEPLOY_ID
 
-#    - step: &deploy-vercel-dev
-#        name: Deploy Next.js to Vercel (Dev Preview)
-#        image: node:22
-#        caches:
-#          - pnpm
-#        script:
-#          - corepack enable
-#          - corepack pnpm install --dir rendering
-#          - cd rendering
-#          - npm install --global vercel
-#          - vercel pull --yes --environment=preview --token=$VERCEL_TOKEN
-#          - vercel build --token=$VERCEL_TOKEN
-#          - vercel deploy --prebuilt --token=$VERCEL_TOKEN
-#
-#    - step: &deploy-vercel-stg
-#        name: Deploy Next.js to Vercel (Staging Preview)
-#        image: node:22
-#        caches:
-#          - pnpm
-#        script:
-#          - corepack enable
-#          - corepack pnpm install --dir rendering
-#          - cd rendering
-#          - npm install --global vercel
-#          - vercel pull --yes --environment=preview --token=$VERCEL_TOKEN
-#          - vercel build --token=$VERCEL_TOKEN
-#          - vercel deploy --prebuilt --token=$VERCEL_TOKEN
-#
-#    - step: &deploy-vercel-prod
-#        name: Deploy Next.js to Vercel (Production)
-#        image: node:22
-#        caches:
-#          - pnpm
-#        script:
-#          - corepack enable
-#          - corepack pnpm install --dir rendering
-#          - cd rendering
-#          - npm install --global vercel
-#          - vercel pull --yes --environment=production --token=$VERCEL_TOKEN
-#          - vercel build --prod --token=$VERCEL_TOKEN
-#          - vercel deploy --prebuilt --prod --token=$VERCEL_TOKEN
+    #    - step: &deploy-vercel-dev
+    #        name: Deploy Next.js to Vercel (Dev Preview)
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - npm install --global vercel
+    #          - vercel pull --yes --environment=preview --token=$VERCEL_TOKEN
+    #          - vercel build --token=$VERCEL_TOKEN
+    #          - vercel deploy --prebuilt --token=$VERCEL_TOKEN
+    #
+    #    - step: &deploy-vercel-stg
+    #        name: Deploy Next.js to Vercel (Staging Preview)
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - npm install --global vercel
+    #          - vercel pull --yes --environment=preview --token=$VERCEL_TOKEN
+    #          - vercel build --token=$VERCEL_TOKEN
+    #          - vercel deploy --prebuilt --token=$VERCEL_TOKEN
+    #
+    #    - step: &deploy-vercel-prod
+    #        name: Deploy Next.js to Vercel (Production)
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - npm install --global vercel
+    #          - vercel pull --yes --environment=production --token=$VERCEL_TOKEN
+    #          - vercel build --prod --token=$VERCEL_TOKEN
+    #          - vercel deploy --prebuilt --prod --token=$VERCEL_TOKEN
 
     - step: &deploy-editing-host-dev
         name: Deploy Next.js to Sitecore Deploy Editing Host (Dev)
