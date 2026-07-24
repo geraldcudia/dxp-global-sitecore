@@ -139,6 +139,46 @@
   --border-width-sm: var(--outline-sm);
   --border-width-md: var(--outline-md);
   --border-width-lg: var(--outline-lg);
+
+  /* Button & Action Colors */
+  --color-action-on-light-primary-bg-enabled: var(--color-action-on-light-primary-bg-enabled);
+  --color-action-on-light-primary-bg-hover: var(--color-action-on-light-primary-bg-hover);
+  --color-action-on-light-primary-bg-disabled: var(--color-action-on-light-primary-bg-disabled);
+  --color-action-on-light-primary-fg-enabled: var(--color-action-on-light-primary-fg-enabled);
+  --color-action-on-light-primary-fg-disabled: var(--color-action-on-light-primary-fg-disabled);
+
+  --color-action-on-light-secondary-ol-enabled: var(--color-action-on-light-secondary-ol-enabled);
+  --color-action-on-light-secondary-ol-hover: var(--color-action-on-light-secondary-ol-hover);
+  --color-action-on-light-secondary-ol-disabled: var(--color-action-on-light-secondary-ol-disabled);
+  --color-action-on-light-secondary-bg-hover: var(--color-action-on-light-secondary-bg-hover);
+  --color-action-on-light-secondary-fg-enabled: var(--color-action-on-light-secondary-fg-enabled);
+  --color-action-on-light-secondary-fg-hover: var(--color-action-on-light-secondary-fg-hover);
+  --color-action-on-light-secondary-fg-disabled: var(--color-action-on-light-secondary-fg-disabled);
+
+  --color-action-on-light-tertiary-fg-enabled: var(--color-action-on-light-tertiary-fg-enabled);
+  --color-action-on-light-tertiary-fg-hover: var(--color-action-on-light-tertiary-fg-hover);
+  --color-action-on-light-tertiary-fg-disabled: var(--color-action-on-light-tertiary-fg-disabled);
+
+  --color-action-on-dark-primary-bg-enabled: var(--color-action-on-dark-primary-bg-enabled);
+  --color-action-on-dark-primary-bg-hover: var(--color-action-on-dark-primary-bg-hover);
+  --color-action-on-dark-primary-bg-disabled: var(--color-action-on-dark-primary-bg-disabled);
+  --color-action-on-dark-primary-fg-enabled: var(--color-action-on-dark-primary-fg-enabled);
+  --color-action-on-dark-primary-fg-hover: var(--color-action-on-dark-primary-fg-hover);
+  --color-action-on-dark-primary-fg-disabled: var(--color-action-on-dark-primary-fg-disabled);
+
+  --color-action-on-dark-secondary-ol-enabled: var(--color-action-on-dark-secondary-ol-enabled);
+  --color-action-on-dark-secondary-ol-hover: var(--color-action-on-dark-secondary-ol-hover);
+  --color-action-on-dark-secondary-ol-disabled: var(--color-action-on-dark-secondary-ol-disabled);
+  --color-action-on-dark-secondary-bg-hover: var(--color-action-on-dark-secondary-bg-hover);
+  --color-action-on-dark-secondary-fg-enabled: var(--color-action-on-dark-secondary-fg-enabled);
+  --color-action-on-dark-secondary-fg-hover: var(--color-action-on-dark-secondary-fg-hover);
+  --color-action-on-dark-secondary-fg-disabled: var(--color-action-on-dark-secondary-fg-disabled);
+
+  --color-action-on-dark-tertiary-fg-enabled: var(--color-action-on-dark-tertiary-fg-enabled);
+  --color-action-on-dark-tertiary-fg-hover: var(--color-action-on-dark-tertiary-fg-hover);
+  --color-action-on-dark-tertiary-fg-disabled: var(--color-action-on-dark-tertiary-fg-disabled);
+
+  --color-action-ol-focus: var(--color-action-ol-focus);
 }
 
 @layer utilities {

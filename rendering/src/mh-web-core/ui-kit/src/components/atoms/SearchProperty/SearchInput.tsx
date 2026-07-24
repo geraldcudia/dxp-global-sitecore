@@ -163,7 +163,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
                 : "opacity-0 -translate-y-1"
             }`}
           >
-            <Typography variant="sh2" color="muted">
+            <Typography variant="sh4" color="muted">
               {placeholders[placeholderIndex]}
             </Typography>
           </span>
