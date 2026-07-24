@@ -90,9 +90,9 @@ export function Header({
     ? "bg-[#13213c]"
     : "bg-[var(--semantic-text-on-inverse,#FFF)]";
 
-  // Exact Typography specified by Design Tokens, now with dynamic text color
+  // Exact Typography specified by Design Tokens, now with hardcoded values for easy future updates
   const typographyClass = cn(
-    "font-sans font-semibold text-[var(--font-size-16,16px)] text-center leading-[var(--font-line-height-24,24px)] tracking-[var(--font-button-letter-spacing-default,0)] transition-colors duration-200",
+    "font-sans font-semibold text-[16px] text-center leading-[24px] tracking-normal transition-colors duration-200",
     textColorClass
   );
 
