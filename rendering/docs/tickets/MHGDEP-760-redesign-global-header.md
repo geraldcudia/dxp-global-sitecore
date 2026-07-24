@@ -1,10 +1,12 @@
+# MHGDEP-760: Redesign Global Header Component
+
 ## Summary / Scope
 
 - **Ticket Link:** `https://minorgroup.atlassian.net/browse/MHGDEP-760`
 - **Figma Desktop Web Link:** `https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=1260-952&m=dev`
 - **Figma Mobile Web Link:** `https://www.figma.com/design/vERAdOLYJQxvTpoWtF1g5w/Design-Drops?node-id=1511-29719&m=dev`
 - **Desktop Web Layer Name:** `NavGlobal`
-- **Mobil Web Layer Name:** `NavigationBar`
+- **Mobile Web Layer Name:** `NavigationBar`
 
 ### Core Objectives
 
@@ -120,13 +122,21 @@ supportLink?: { label: string; href: string } | React.ReactNode;
 
 - **Component Registry & Client Imports**
   - `rendering/.sitecore/import-map.client.ts`: Registered `DEFAULT_LABELS` mapping for the UI Kit workspace.
-  - `rendering/src/mh-web-core/ui-kit/src/components/atoms/index.ts`: Exported the newly implemented `Header` component as `Header` from `rendering/src/mh-web-core/ui-kit/src/components/atoms/Header/Header.tsx`and its props shape.
+  - `rendering/src/mh-web-core/ui-kit/src/components/atoms/index.ts`: Exported the newly implemented `Header` component as `Header` from `rendering/src/mh-web-core/ui-kit/src/components/atoms/Header/Header.tsx` and its props shape.
 
 - **Header Component Implementation (New Files)**
   - `rendering/src/mh-web-core/ui-kit/src/components/atoms/Header/Header.tsx`: Core presentational and interactive header element layout supporting dark, light, and transparent themes, as well as link wrappers.
   - `rendering/src/mh-web-core/ui-kit/src/components/atoms/Header/Header.stories.tsx`: Storybook stories demonstrating image/video backgrounds, auth states, and theme variants.
   - `rendering/src/mh-web-core/ui-kit/src/components/atoms/Header/Header.test.tsx`: Complete suite of unit tests verifying all rendering pathways, interactive selectors, themes, and custom links.
   - `rendering/src/mh-web-core/ui-kit/src/components/atoms/Header/index.ts`: Simple package entrypoint.
+
+- **Carousel Typographic Improvement**
+  - `rendering/src/mh-web-core/ui-kit/src/components/atoms/Carousel/Carousel.tsx`: Patched hydration issues by replacing invalid nesting of `<p>` elements with `<div>` and `as="span"` wrappers, and added index fallback for keys to avoid list warnings.
+
+- **Layout Header Deprecations**
+  - `rendering/src/mh-web-core/ui-kit/src/components/layout/Header.tsx`: Refactored layout-level header to deprecated currency selections and corresponding unused state bindings per the Design Drops specs.
+  - `rendering/src/mh-web-core/ui-kit/src/components/layout/Header.test.tsx`: Adjusted unit test coverage to match clean prop contracts.
+  - `rendering/src/mh-web-core/ui-kit/src/components/layout/header.stories.tsx`: Stories updated to remove out-of-scope fields.
 
 - **Integration**
   - `rendering/src/components/header/Header.tsx`: Consumes `Header` from the UI Kit as the parent integration point (legacy `headerUIKit` component left untouched, not referenced).
@@ -164,6 +174,18 @@ Tests:       20 passed, 20 total
 Snapshots:   0 total
 Time:        7.761 s
 Ran all test suites matching src/mh-web-core/ui-kit/src/components/atoms/Header/Header.test.tsx.
+```
+
+And global test suite executes 401 tests successfully:
+
+```bash
+$ npm run test
+
+Test Suites: 35 passed, 35 total
+Tests:       401 passed, 401 total
+Snapshots:   0 total
+Time:        15.445 s
+Ran all test suites.
 ```
 
 #### 3. Core Architectural Verification
