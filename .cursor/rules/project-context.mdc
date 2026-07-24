@@ -1,0 +1,14 @@
+---
+description: General project context and rules for dxp-global-sitecore workspace
+globs: "*"
+---
+
+# Project Context - dxp-global-sitecore
+
+This workspace is a Sitecore XM Cloud portal coupled with a Next.js 15 front-end application (Rendering Host).
+
+## Core Principles
+
+- **UI Kit First:** Always leverage the internal component library (`rendering/src/mh-web-core/ui-kit`) before creating new UI primitives.
+- **Helix Modular Architecture:** Follow standard Sitecore Helix principles for backend modifications in `src/` (Feature, Foundation, Project).
+- **Type Safety:** Maintain rigorous TypeScript structures throughout the Next.js app.

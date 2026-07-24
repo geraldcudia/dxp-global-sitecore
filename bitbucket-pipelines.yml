@@ -1,4 +1,4 @@
-# Bitbucket Pipelines configuration for Sitecore XM Cloud + Next.js Rendering Host
+# Bitbucket Pipelines configuration for Sitecore AI + Next.js Rendering Host
 # Integrates with Azure DevOps mirroring, Vercel deployments, and Sitecore Deploy Editing Host configurations.
 #
 # REQUIRED BITBUCKET REPOSITORY VARIABLES:
@@ -8,15 +8,15 @@
 # VERCEL_TOKEN:                Vercel Personal Access Token
 # VERCEL_ORG_ID:               Vercel Organization/Team ID
 # VERCEL_PROJECT_ID:           Vercel Project ID
-# XMCLOUD_CLIENT_ID:           XM Cloud Automation Client ID
-# XMCLOUD_CLIENT_SECRET:       XM Cloud Automation Client Secret (Secured)
-# XMCLOUD_PROJECT_ID:         XM Cloud Project GUID
-# XMCLOUD_ENVIRONMENT_ID_DEV:  XM Cloud Environment ID for Development
-# XMCLOUD_ENVIRONMENT_ID_STG:  XM Cloud Environment ID for Staging
-# XMCLOUD_ENVIRONMENT_ID_PROD: XM Cloud Environment ID for Production
-# XMCLOUD_EDITING_HOST_ID_DEV:  Sitecore Deploy Editing Host ID for Development
-# XMCLOUD_EDITING_HOST_ID_STG:  Sitecore Deploy Editing Host ID for Staging
-# XMCLOUD_EDITING_HOST_ID_PROD: Sitecore Deploy Editing Host ID for Production
+# SITECOREAI_CLIENT_ID:           Sitecore AI Automation Client ID
+# SITECOREAI_CLIENT_SECRET:       Sitecore AI Automation Client Secret (Secured)
+# SITECOREAI_PROJECT_ID:         Sitecore AI Project GUID
+# SITECOREAI_ENVIRONMENT_ID_DEV:  Sitecore AI Environment ID for Development
+# SITECOREAI_ENVIRONMENT_ID_STG:  Sitecore AI Environment ID for Staging
+# SITECOREAI_ENVIRONMENT_ID_PROD: Sitecore AI Environment ID for Production
+# SITECOREAI_EDITING_HOST_ID_DEV:  Sitecore Deploy Editing Host ID for Development
+# SITECOREAI_EDITING_HOST_ID_STG:  Sitecore Deploy Editing Host ID for Staging
+# SITECOREAI_EDITING_HOST_ID_PROD: Sitecore Deploy Editing Host ID for Production
 # ----------------------------------------
 
 image: mcr.microsoft.com/dotnet/sdk:8.0
@@ -91,8 +91,8 @@ definitions:
         name: Validate XMCloud Modules
         script:
           - dotnet tool restore
-          - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
-          - dotnet sitecore cloud environment connect --environment-id $XMCLOUD_ENVIRONMENT_ID_DEV --allow-write true
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud environment connect --environment-id $SITECOREAI_ENVIRONMENT_ID_DEV --allow-write true
           - dotnet sitecore ser push -n dev -w
 
     - step: &validate-rendering
@@ -124,8 +124,8 @@ definitions:
         name: Deploy to XMCloud Dev
         script:
           - dotnet tool restore
-          - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
-          - dotnet sitecore cloud deployment create --environment-id $XMCLOUD_ENVIRONMENT_ID_DEV --upload --waitForPostActions --verbose
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud deployment create --environment-id $SITECOREAI_ENVIRONMENT_ID_DEV --upload --waitForPostActions --verbose
           # Cleanup and Publish logic
           - |
             if [ -f "sitecore_itemres.json" ]; then
@@ -139,9 +139,9 @@ definitions:
         name: Promote XMCloud Deployment
         script:
           - dotnet tool restore
-          - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
           - |
-            ENV_JSON=$(dotnet sitecore cloud environment list --project-id $XMCLOUD_PROJECT_ID --json)
+            ENV_JSON=$(dotnet sitecore cloud environment list --project-id $SITECOREAI_PROJECT_ID --json)
             SOURCE_DEPLOY_ID=$(echo $ENV_JSON | jq -r ".[] | select(.name == \"$PROMOTE_SOURCE_NAME\") | .lastSuccessfulDeploymentId")
 
             if [ -z "$SOURCE_DEPLOY_ID" ] || [ "$SOURCE_DEPLOY_ID" == "null" ]; then
@@ -149,8 +149,8 @@ definitions:
               exit 1
             fi
 
-            echo "Promoting deployment $SOURCE_DEPLOY_ID to environment $XMCLOUD_ENVIRONMENT_ID"
-            dotnet sitecore cloud environment promote --environment-id $XMCLOUD_ENVIRONMENT_ID --source-id $SOURCE_DEPLOY_ID
+            echo "Promoting deployment $SOURCE_DEPLOY_ID to environment $SITECOREAI_ENVIRONMENT_ID"
+            dotnet sitecore cloud environment promote --environment-id $SITECOREAI_ENVIRONMENT_ID --source-id $SOURCE_DEPLOY_ID
 
     #    - step: &deploy-vercel-dev
     #        name: Deploy Next.js to Vercel (Dev Preview)
@@ -198,22 +198,22 @@ definitions:
         name: Deploy Next.js to Sitecore Deploy Editing Host (Dev)
         script:
           - dotnet tool restore
-          - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
-          - dotnet sitecore cloud editinghost deploy --environment-id $XMCLOUD_EDITING_HOST_ID_DEV --upload
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_DEV --upload
 
     - step: &deploy-editing-host-stg
         name: Deploy Next.js to Sitecore Deploy Editing Host (Staging)
         script:
           - dotnet tool restore
-          - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
-          - dotnet sitecore cloud editinghost deploy --environment-id $XMCLOUD_EDITING_HOST_ID_STG --upload
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_STG --upload
 
     - step: &deploy-editing-host-prod
         name: Deploy Next.js to Sitecore Deploy Editing Host (Production)
         script:
           - dotnet tool restore
-          - dotnet sitecore cloud login --client-credentials --client-id $XMCLOUD_CLIENT_ID --client-secret $XMCLOUD_CLIENT_SECRET --allow-write true
-          - dotnet sitecore cloud editinghost deploy --environment-id $XMCLOUD_EDITING_HOST_ID_PROD --upload
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_PROD --upload
 
 pipelines:
   pull-requests:
@@ -244,7 +244,7 @@ pipelines:
           <<: *promote-xmcloud
           deployment: Staging
           variables:
-            XMCLOUD_ENVIRONMENT_ID: $XMCLOUD_ENVIRONMENT_ID_STG
+            SITECOREAI_ENVIRONMENT_ID: $SITECOREAI_ENVIRONMENT_ID_STG
             PROMOTE_SOURCE_NAME: "DEV"
       - parallel:
           # - step: *deploy-vercel-stg
@@ -256,7 +256,7 @@ pipelines:
           <<: *promote-xmcloud
           deployment: Production
           variables:
-            XMCLOUD_ENVIRONMENT_ID: $XMCLOUD_ENVIRONMENT_ID_PROD
+            SITECOREAI_ENVIRONMENT_ID: $SITECOREAI_ENVIRONMENT_ID_PROD
             PROMOTE_SOURCE_NAME: "STG"
       - parallel:
           # - step: *deploy-vercel-prod

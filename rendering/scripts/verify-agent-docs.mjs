@@ -70,6 +70,9 @@ function normalizeMarkdownTarget(rawTarget) {
 }
 
 function checkMarkdownLinks(relativePath) {
+  if (!existsSync(path.join(repoRoot, relativePath))) {
+    return;
+  }
   const content = readRepoFile(relativePath);
   const linkPattern = /!?\[[^\]]*]\(([^)]+)\)/g;
   let match;

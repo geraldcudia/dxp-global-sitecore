@@ -47,6 +47,11 @@
   "exclude": [
     "node_modules",
     "src/mh-web-core/**/*.stories.tsx",
-    "src/mh-web-core/**/*.stories.ts"
+    "src/mh-web-core/**/*.stories.ts",
+    "**/*.test.ts",
+    "**/*.test.tsx",
+    "**/__mocks__/**/*",
+    "jest.config.ts",
+    "jest.setup.ts"
   ]
 }
