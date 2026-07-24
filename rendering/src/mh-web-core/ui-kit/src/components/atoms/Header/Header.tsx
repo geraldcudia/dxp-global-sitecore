@@ -37,6 +37,12 @@ export interface HeaderProps {
   logo?: React.ReactNode;
   /** Additional CSS classes */
   className?: string;
+  /** Theme variant */
+  theme?: "dark" | "light" | "transparent";
+  /** Custom rendered link/node for "My Booking" */
+  myBookingLink?: React.ReactNode;
+  /** Custom rendered link/node for "Login" */
+  loginLink?: React.ReactNode;
 }
 
 export function Header({
@@ -59,13 +65,33 @@ export function Header({
   onLanguageChange,
   logo,
   className,
+  theme = "transparent",
+  myBookingLink,
+  loginLink,
 }: HeaderProps) {
   const [isLangOpen, setIsLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
 
-  // Exact Typography specified by Design Tokens
-  const typographyClass =
-    "font-sans font-semibold text-[var(--font-size-16,16px)] text-center leading-[var(--font-line-height-24,24px)] tracking-[var(--font-button-letter-spacing-default,0)] text-[var(--semantic-text-on-inverse,#FFF)]";
+  const bgClasses = {
+    dark: "bg-[#13213c]",
+    light: "bg-[#f5f5f5]",
+    transparent: "bg-transparent",
+  };
+
+  const isLight = theme === "light";
+  const textColorClass = isLight
+    ? "text-[#13213c]"
+    : "text-[var(--semantic-text-on-inverse,#FFF)]";
+
+  const barBgClass = isLight
+    ? "bg-[#13213c]"
+    : "bg-[var(--semantic-text-on-inverse,#FFF)]";
+
+  // Exact Typography specified by Design Tokens, now with dynamic text color
+  const typographyClass = cn(
+    "font-sans font-semibold text-[var(--font-size-16,16px)] text-center leading-[var(--font-line-height-24,24px)] tracking-[var(--font-button-letter-spacing-default,0)] transition-colors duration-200",
+    textColorClass
+  );
 
   // Close dropdown on click outside
   useEffect(() => {
@@ -91,9 +117,9 @@ export function Header({
   };
 
   return (
-    <div className={cn("w-full flex flex-col justify-end items-center bg-transparent", className)}>
+    <div className={cn("w-full flex flex-col justify-end items-center transition-colors duration-200", bgClasses[theme], className)}>
       <header
-        className="w-full max-w-[1440px] flex items-center justify-between px-4 md:px-[48px] py-[8px] h-auto min-h-[80px]"
+        className="w-full flex items-center justify-between px-4 md:px-[48px] py-[8px] h-auto min-h-[80px]"
       >
         {/* Left side (Global Nav + Lang Dropdown) */}
         <div className="flex-1 flex items-center justify-start gap-[24px]">
@@ -102,9 +128,9 @@ export function Header({
             className="flex flex-col gap-[7px] p-1 focus:outline-none"
             aria-label="Menu"
           >
-            <span className="w-[36px] h-[2px] bg-[var(--semantic-text-on-inverse,#FFF)] block"></span>
-            <span className="w-[22px] h-[2px] bg-[var(--semantic-text-on-inverse,#FFF)] block"></span>
-            <span className="w-[28px] h-[2px] bg-[var(--semantic-text-on-inverse,#FFF)] block"></span>
+            <span className={cn("w-[36px] h-[2px] block transition-colors duration-200", barBgClass)}></span>
+            <span className={cn("w-[22px] h-[2px] block transition-colors duration-200", barBgClass)}></span>
+            <span className={cn("w-[28px] h-[2px] block transition-colors duration-200", barBgClass)}></span>
           </button>
           <span className={cn("hidden md:block", typographyClass)}>
             {globalText}
@@ -140,12 +166,17 @@ export function Header({
 
         {/* Center (Logo) */}
         <div className="flex-1 flex items-center justify-center">
-          {logo || (
-            <DynamicIcon
-              name="minor-hotels-logo"
-              className="h-[48px] w-[112px] md:h-[80px] md:w-[186px] text-[var(--semantic-text-on-inverse,#FFF)]"
-            />
-          )}
+          <div className="h-[48px] w-[112px] aspect-[7/3] md:h-[80px] md:w-[186px] md:aspect-[93/40] relative flex items-center justify-center">
+            {logo || (
+              <DynamicIcon
+                name="minor-hotels-logo"
+                className={cn(
+                  "h-full w-full transition-colors duration-200",
+                  textColorClass
+                )}
+              />
+            )}
+          </div>
         </div>
 
         {/* Right side (Profile / Login) */}
@@ -177,30 +208,48 @@ export function Header({
           ) : (
             <div className="flex items-center gap-[16px]">
               {/* My Bookings (Only visible on Desktop, md Breakpoint and up) */}
-              {myBookingsText && (
-                <button
-                  onClick={onMyBookingsClick}
-                  className={cn("hidden md:block p-[8px] focus:outline-none cursor-pointer", typographyClass)}
-                >
-                  {myBookingsText}
-                </button>
+              {myBookingLink ? (
+                <div className={cn("hidden md:block transition-colors duration-200", textColorClass)}>
+                  {myBookingLink}
+                </div>
+              ) : (
+                myBookingsText && (
+                  <button
+                    onClick={onMyBookingsClick}
+                    className={cn("hidden md:block p-[8px] focus:outline-none cursor-pointer", typographyClass)}
+                  >
+                    {myBookingsText}
+                  </button>
+                )
               )}
 
               {/* Log in Button */}
-              <div
-                className="flex items-center gap-[8px] cursor-pointer p-[8px] text-[var(--semantic-text-on-inverse,#FFF)]"
-                onClick={onLogin}
-                role="button"
-                tabIndex={0}
-              >
-                <DynamicIcon
-                  name="profile"
-                  className="size-[24px] opacity-90 shrink-0 text-[var(--semantic-text-on-inverse,#FFF)]"
-                />
-                <span className={cn("hidden md:block", typographyClass)}>
-                  {loginText}
-                </span>
-              </div>
+              {loginLink ? (
+                <div className="flex items-center gap-[8px] cursor-pointer p-[8px]">
+                  <DynamicIcon
+                    name="profile"
+                    className={cn("size-[24px] opacity-90 shrink-0 transition-colors duration-200", textColorClass)}
+                  />
+                  <div className={cn("transition-colors duration-200", textColorClass)}>
+                    {loginLink}
+                  </div>
+                </div>
+              ) : (
+                <div
+                  className={cn("flex items-center gap-[8px] cursor-pointer p-[8px] transition-colors duration-200", textColorClass)}
+                  onClick={onLogin}
+                  role="button"
+                  tabIndex={0}
+                >
+                  <DynamicIcon
+                    name="profile"
+                    className={cn("size-[24px] opacity-90 shrink-0 transition-colors duration-200", textColorClass)}
+                  />
+                  <span className={cn("hidden md:block", typographyClass)}>
+                    {loginText}
+                  </span>
+                </div>
+              )}
             </div>
           )}
         </div>

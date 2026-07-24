@@ -45,6 +45,11 @@ const meta = {
       control: "text",
       description: "Label for active language selector",
     },
+    theme: {
+      control: { type: "select" },
+      options: ["dark", "light", "transparent"],
+      description: "Header theme variant",
+    },
   },
 } satisfies Meta<typeof Header>;
 

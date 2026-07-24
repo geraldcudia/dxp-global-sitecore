@@ -24,9 +24,9 @@ function OverlayCard({ item }: { item: CarouselItem }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
       {item.eyebrow && (
-        <p className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
+        <div className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
           <Typography variant="sh4-responsive">{item.eyebrow}</Typography>
-        </p>
+        </div>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center px-4 py-6 sm:px-6 sm:py-8">
         <p className="min-w-full text-center text-white">
@@ -56,9 +56,9 @@ function BadgeCard({ item }: { item: CarouselItem }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
       {item.badgeLabel && (
-        <p className="absolute left-1/2 top-[12px] -translate-x-1/2 text-center text-white sm:top-[35px]">
+        <div className="absolute left-1/2 top-[12px] -translate-x-1/2 text-center text-white sm:top-[35px]">
           <Typography variant="sh4-responsive">{item.badgeLabel}</Typography>
-        </p>
+        </div>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-2 px-4 py-6 sm:px-6 sm:py-8">
         <p className="min-w-full py-2 text-center text-white">
@@ -94,9 +94,9 @@ function VariableCard({ item }: { item: CarouselItem }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-1/2 to-black/60 to-[70%]" />
       {item.eyebrow && (
-        <p className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
+        <div className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
           <Typography variant="sh4-responsive">{item.eyebrow}</Typography>
-        </p>
+        </div>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-3 px-4 py-6 text-center sm:px-6 sm:py-8">
         <p className="min-w-full text-center text-white">
@@ -423,7 +423,7 @@ export function Carousel({
         <div className="flex">
           {items.map((item, index) => (
             <div
-              key={item.id}
+              key={item.id || index}
               className="mr-1 sm:mr-3"
               onClick={() => onItemClick?.(item, index)}
               role={onItemClick ? "button" : undefined}
@@ -471,7 +471,7 @@ export function Carousel({
               className="font-sans text-sm font-medium text-brand-1000 dark:text-white"
               aria-live="polite"
             >
-              <Typography variant="body-m">
+              <Typography variant="body-m" as="span">
                 {currentSlide + 1} / {items.length}
               </Typography>
             </span>

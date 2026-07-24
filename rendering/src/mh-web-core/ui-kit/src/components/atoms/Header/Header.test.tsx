@@ -134,4 +134,33 @@ describe("Header Atom", () => {
       expect(screen.queryByRole("button", { name: "TH" })).not.toBeInTheDocument();
     });
   });
+
+  describe("themes and custom links", () => {
+    it("applies correct bg class for dark theme", () => {
+      const { container } = render(<Header theme="dark" />);
+      expect(container.firstElementChild!.className).toContain("bg-[#13213c]");
+    });
+
+    it("applies correct bg class for light theme", () => {
+      const { container } = render(<Header theme="light" />);
+      expect(container.firstElementChild!.className).toContain("bg-[#f5f5f5]");
+    });
+
+    it("applies bg-transparent class for transparent theme", () => {
+      const { container } = render(<Header theme="transparent" />);
+      expect(container.firstElementChild!.className).toContain("bg-transparent");
+    });
+
+    it("renders custom myBookingLink node when provided", () => {
+      render(<Header myBookingLink={<span data-testid="custom-booking">Custom Bookings</span>} />);
+      expect(screen.getByTestId("custom-booking")).toBeInTheDocument();
+      expect(screen.queryByRole("button", { name: "My Bookings" })).not.toBeInTheDocument();
+    });
+
+    it("renders custom loginLink node when provided", () => {
+      render(<Header loginLink={<span data-testid="custom-login">Custom Login</span>} />);
+      expect(screen.getByTestId("custom-login")).toBeInTheDocument();
+      expect(screen.queryByRole("button", { name: "Login" })).not.toBeInTheDocument();
+    });
+  });
 });
