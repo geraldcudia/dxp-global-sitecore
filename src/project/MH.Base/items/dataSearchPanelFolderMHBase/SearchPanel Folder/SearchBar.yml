@@ -103,10 +103,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T013953Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: الوجهة
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: التواريخ
   - Version: 4
     Fields:
@@ -153,10 +153,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T040428Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: الوجهة
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: التواريخ
 - Language: de
   Versions:
@@ -187,7 +187,7 @@ Languages:
       Hint: __Updated
       Value: 20260703T011548Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: 
   - Version: 2
     Fields:
@@ -234,10 +234,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T014010Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: Reiseziel
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: Daten
   - Version: 3
     Fields:
@@ -284,10 +284,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T040531Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: Reiseziel
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: Daten
   - Version: 4
     Fields:
@@ -334,10 +334,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T045450Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: Reiseziel
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: Daten
 - Language: en
   Versions:
@@ -377,7 +377,14 @@ Languages:
       Value: 
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "84bb5575-8478-4ea1-8868-45d579a2f00f"
+      Value: "9466afe3-07e0-4d4f-a594-de54c625304f"
+    - ID: "b44eecda-a728-456d-86df-0bbe5dc5c483"
+      Hint: searchInputPlaceholders
+      Value: |
+        {87086FDC-701F-4588-BDFA-6FE647796432}
+        {6529AD4E-680B-4943-A710-1599B7351189}
+        {EE4FBB05-2291-4CB9-8136-95EE60263B95}
+        {EE2FADFE-43F0-40CE-9479-D0F214D1A7E7}
     - ID: "b8c44f46-c290-440a-9b42-987db2018283"
       Hint: InfantHelpText
       Value: 
@@ -387,7 +394,7 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260702T074537Z
+      Value: 20260724T092756Z
 - Language: es
   Versions:
   - Version: 1
@@ -458,10 +465,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T053334Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: Destino
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: Fechas
 - Language: fr
   Versions:
@@ -533,10 +540,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T095532Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: Destination
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: Dates
 - Language: he
   Versions:
@@ -687,10 +694,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T014024Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: 目的地
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: 日付
   - Version: 4
     Fields:
@@ -737,10 +744,10 @@ Languages:
       Hint: __Updated
       Value: 20260703T043550Z
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: 目的地
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
+      Hint: selectDatesLabel
       Value: 日付
 - Language: nl
   Versions:
