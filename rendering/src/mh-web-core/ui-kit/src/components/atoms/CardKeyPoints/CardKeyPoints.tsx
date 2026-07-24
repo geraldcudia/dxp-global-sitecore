@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Internal UI Kit components utilize standard HTML img elements for maximum portability and standard CMS field bindings */
 "use client";
 
 import * as React from "react";
@@ -109,7 +110,7 @@ export const CardKeyPoints = React.memo(function CardKeyPoints({
               return (
                 <div
                   key={textCol.id}
-                  className="w-full md:w-[440px] flex flex-col items-start justify-center text-left py-4 md:py-6 gap-[24px] md:gap-[32px] shrink-0 self-stretch"
+                  className="w-full md:w-[440px] flex flex-col items-start justify-start text-left p-6 md:p-[24px] gap-[24px] md:gap-[32px] shrink-0 self-stretch"
                 >
                   <div className="flex flex-col items-start justify-center gap-[8px] w-full">
                     {hasEyebrow && (
@@ -162,7 +163,7 @@ export const CardKeyPoints = React.memo(function CardKeyPoints({
               return (
                 <div
                   key={keypointsCol.id}
-                  className="w-full max-w-[440px] flex flex-col items-start justify-center p-6 md:p-[24px] gap-[24px] md:gap-[40px] self-stretch"
+                  className="w-full max-w-[440px] flex flex-col items-start justify-start p-6 md:p-[24px] gap-[24px] md:gap-[40px] self-stretch"
                 >
                   {hasList && (
                     <div className="flex flex-col w-full gap-[24px] md:gap-[32px]">

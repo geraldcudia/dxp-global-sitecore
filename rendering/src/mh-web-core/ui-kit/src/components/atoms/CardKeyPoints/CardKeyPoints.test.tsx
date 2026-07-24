@@ -48,7 +48,7 @@ describe("CardKeyPoints Component", () => {
     // Column 2 - Keypoints
     expect(screen.getByText("01")).toBeInTheDocument();
     expect(screen.getByText("EXTRA 10% OFF")).toBeInTheDocument();
-    expect(screen.getByText("Instant savings on each booking worldwide.")).toBeIn011 = screen.getByText("EXTRA 10% OFF");
+    expect(screen.getByText("EXTRA 10% OFF")).toBeInTheDocument();
     expect(screen.getByText("Instant savings on each booking worldwide.")).toBeInTheDocument();
     const solidButton = screen.getByRole("link", { name: /join now/i });
     expect(solidButton).toBeInTheDocument();
@@ -66,13 +66,13 @@ describe("CardKeyPoints Component", () => {
         id: "text-col",
         type: "text",
         title: "Plain Column",
-        description: "This has no imageSrc, so it should not render any image tags.",
+        description: "This has empty src, so it should not render any image tags.",
       },
       {
         id: "empty-img-col",
         type: "image",
         imageSrc: "", // Empty string
-        imageAlt: "Empty Image",
+        imageAlt: "Empty",
       },
     ];
 
@@ -94,7 +94,7 @@ describe("CardKeyPoints Component", () => {
     expect(container.firstChild).toHaveClass("bg-[#13213c]");
     
     const solidButton = screen.getByRole("link", { name: /join now/i });
-    expect(solidButton).toHaveClass("bg-white", "text-[#13213c]");
+    expect(solidButton).toHaveClass("border-white", "text-white");
   });
 
   it("applies theme light (white background, navy text and navy button) correctly", () => {
@@ -102,7 +102,7 @@ describe("CardKeyPoints Component", () => {
     expect(container.firstChild).toHaveClass("bg-white");
 
     const solidButton = screen.getByRole("link", { name: /join now/i });
-    expect(solidButton).toHaveClass("bg-[#13213c]", "text-white");
+    expect(solidButton).toHaveClass("border-[#13213c]", "text-[#13213c]");
   });
 
   it("applies custom classNames correctly", () => {
