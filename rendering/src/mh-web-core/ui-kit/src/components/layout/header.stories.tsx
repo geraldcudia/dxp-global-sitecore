@@ -65,7 +65,6 @@ const MOCK_NAV_ITEMS = [
 // Interactive controlled component to demonstrate the selector states in Storybook
 const HeaderInteractive = (args: React.ComponentProps<typeof Header>) => {
   const [lang, setLang] = useState("en");
-  const [curr, setCurr] = useState("USD");
   const [loggedIn, setLoggedIn] = useState(args.isLoggedIn);
 
   // Layout wrapper to simulate scroll and dark/light body context properly
@@ -77,15 +76,10 @@ const HeaderInteractive = (args: React.ComponentProps<typeof Header>) => {
       <Header
         {...args}
         currentLanguage={lang}
-        currentCurrency={curr}
         isLoggedIn={loggedIn}
         onLanguageChange={(l) => {
           setLang(l);
           args.onLanguageChange?.(l);
-        }}
-        onCurrencyChange={(c) => {
-          setCurr(c);
-          args.onCurrencyChange?.(c);
         }}
         onLogin={() => {
           setLoggedIn(true);
