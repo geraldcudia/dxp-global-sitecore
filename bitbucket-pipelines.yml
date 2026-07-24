@@ -87,8 +87,8 @@ definitions:
               dotnet test authoring/XmCloudAuthoring.sln --configuration Release --no-build
             fi
 
-    - step: &validate-xmc-modules
-        name: Validate XMCloud Modules
+    - step: &validate-sitecoreai-modules
+        name: Validate Sitecore AI Modules
         script:
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
@@ -120,8 +120,8 @@ definitions:
           - cd rendering
           - pnpm run storybook:build:ci
 
-    - step: &deploy-xmcloud-dev
-        name: Deploy to XMCloud Dev
+    - step: &deploy-sitecoreai-dev
+        name: Deploy to Sitecore AI Dev
         script:
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
@@ -135,8 +135,8 @@ definitions:
               dotnet sitecore publish item -n dev -p "/sitecore" -v
             fi
 
-    - step: &promote-xmcloud
-        name: Promote XMCloud Deployment
+    - step: &promote-sitecoreai
+        name: Promote Sitecore AI Deployment
         script:
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
@@ -193,6 +193,19 @@ definitions:
     #          - vercel pull --yes --environment=production --token=$VERCEL_TOKEN
     #          - vercel build --prod --token=$VERCEL_TOKEN
     #          - vercel deploy --prebuilt --prod --token=$VERCEL_TOKEN
+    #
+    #    - step: &deploy-storybook-vercel
+    #        name: Deploy Storybook to Vercel
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - pnpm run storybook:build:ci
+    #          - npm install --global vercel
+    #          - vercel deploy storybook-static --token=$VERCEL_TOKEN --yes
 
     - step: &deploy-editing-host-dev
         name: Deploy Next.js to Sitecore Deploy Editing Host (Dev)
@@ -222,7 +235,7 @@ pipelines:
       - step: *validate-commit-messages
       - parallel:
           - step: *validate-sitecore-backend
-          - step: *validate-xmc-modules
+          - step: *validate-sitecoreai-modules
           - step: *validate-rendering
           - step: *validate-storybook
 
@@ -233,33 +246,36 @@ pipelines:
           - step: *validate-sitecore-backend
           - step: *validate-rendering
           - step: *validate-storybook
-      - step: *deploy-xmcloud-dev
+      - step: *deploy-sitecoreai-dev
       - parallel:
           # - step: *deploy-vercel-dev
+          # - step: *deploy-storybook-vercel
           - step: *deploy-editing-host-dev
 
     staging:
       - step: *mirror-to-azure
       - step:
-          <<: *promote-xmcloud
+          <<: *promote-sitecoreai
           deployment: Staging
           variables:
             SITECOREAI_ENVIRONMENT_ID: $SITECOREAI_ENVIRONMENT_ID_STG
             PROMOTE_SOURCE_NAME: "DEV"
       - parallel:
           # - step: *deploy-vercel-stg
+          # - step: *deploy-storybook-vercel
           - step: *deploy-editing-host-stg
 
     main:
       - step: *mirror-to-azure
       - step:
-          <<: *promote-xmcloud
+          <<: *promote-sitecoreai
           deployment: Production
           variables:
             SITECOREAI_ENVIRONMENT_ID: $SITECOREAI_ENVIRONMENT_ID_PROD
             PROMOTE_SOURCE_NAME: "STG"
       - parallel:
           # - step: *deploy-vercel-prod
+          # - step: *deploy-storybook-vercel
           - step: *deploy-editing-host-prod
 
     "**":
