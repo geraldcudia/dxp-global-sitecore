@@ -309,18 +309,23 @@ export const RoomRate = React.memo(function RoomRate({
   closeAriaLabel = "Close rate details",
   className,
 }: RoomRateProps) {
+  const [isMobile, setIsMobile] = React.useState(false);
+
+  React.useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)");
+    setIsMobile(mq.matches);
+    const handler = (e: MediaQueryListEvent) => setIsMobile(e.matches);
+    mq.addEventListener("change", handler);
+    return () => mq.removeEventListener("change", handler);
+  }, []);
+
   if (!isOpen) return null;
 
   return (
     <>
       {/* Mobile — full-screen modal (like All Amenities) */}
-      <div className="flex md:hidden">
-        <Modal
-          isOpen={isOpen}
-          onClose={onClose}
-          showCloseButton={false}
-          className="md:hidden"
-        >
+      {isMobile && (
+        <Modal isOpen={isOpen} onClose={onClose} showCloseButton={false}>
           <div className="h-full w-full bg-[#13213c] flex flex-col gap-6 items-start p-4 overflow-y-auto">
             <RoomRateContent
               rates={rates}
@@ -334,7 +339,7 @@ export const RoomRate = React.memo(function RoomRate({
             />
           </div>
         </Modal>
-      </div>
+      )}
 
       {/* Desktop — inline navy overlay (current behavior) */}
       <div className={cn("hidden md:flex flex-col items-center w-full", className)}>

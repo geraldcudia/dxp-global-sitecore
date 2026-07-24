@@ -28,6 +28,7 @@ export * from "./BookingConfirmationSummary";
 export * from "./SearchProperty/SearchProperty";
 export { Header as HeaderAtom } from "./Header";
 export type { HeaderProps as HeaderAtomProps } from "./Header";
+export * from "./CardKeyPoints";
 
 
 

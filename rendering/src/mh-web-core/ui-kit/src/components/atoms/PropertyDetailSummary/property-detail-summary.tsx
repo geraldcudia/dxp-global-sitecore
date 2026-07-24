@@ -42,8 +42,9 @@ export function PropertyDetailSummary({
   const [amenitiesModalOpen, setAmenitiesModalOpen] = useState(false);
   const expandableId = useId();
 
-  const hasHeroImages = heroImages.length > 0;
-  const isMultipleHeroImages = heroImages.length > 1;
+  const validHeroImages = (heroImages || []).filter((img) => typeof img?.src === "string" && img.src.trim().length > 0);
+  const hasHeroImages = validHeroImages.length > 0;
+  const isMultipleHeroImages = validHeroImages.length > 1;
   const isVertical = layout === "vertical";
 
   const [emblaRef, emblaApi] = useEmblaCarousel({
@@ -91,7 +92,7 @@ export function PropertyDetailSummary({
           {/* Carousel viewport */}
           <div className="h-full w-full overflow-hidden" ref={emblaRef}>
             <div className="flex h-full">
-              {heroImages.map((image, index) => (
+              {validHeroImages.map((image, index) => (
                 <div
                   key={index}
                   className="relative h-full min-w-0 flex-[0_0_100%]"
