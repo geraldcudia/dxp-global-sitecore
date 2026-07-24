@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Header } from "./Header";
 
 jest.mock("next/link", () => {
-  const MockLink = React.forwardRef<HTMLAnchorElement, any>(
+  const MockLink = React.forwardRef<HTMLAnchorElement, React.ComponentPropsWithoutRef<"a">>(
     ({ href, children, className, "aria-label": ariaLabel, onClick, ...rest }, ref) => (
       <a ref={ref} href={href} className={className} aria-label={ariaLabel} onClick={onClick} {...rest}>
         {children}
