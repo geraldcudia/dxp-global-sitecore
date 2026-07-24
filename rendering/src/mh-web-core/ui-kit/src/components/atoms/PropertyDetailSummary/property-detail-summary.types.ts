@@ -34,6 +34,7 @@ export type PropertyDetailSummaryFields = {
   };
   location: {
     addressLabel: FieldLike<string>;
+    directionUrl?: string;
   };
   rating?: {
     value: FieldLike<string>;
@@ -65,11 +66,12 @@ export type PropertyDetailSummaryProps = {
   layout?: PropertyDetailSummaryLayout;
   /** Alt text for brand logo image */
   brandLogoAlt?: string;
+  /** Full URL to the brand logo image (e.g. from BFF brandIcon domain+path). Falls back to built-in MH logo when absent. */
+  brandLogoUrl?: string;
   /** Aria-label for carousel previous button */
   prevSlideAriaLabel?: string;
   /** Aria-label for carousel next button */
   nextSlideAriaLabel?: string;
-  onLocationClick?: () => void;
   onPhotoLibraryClick?: () => void;
   onView360Click?: () => void;
   onShareClick?: () => void;

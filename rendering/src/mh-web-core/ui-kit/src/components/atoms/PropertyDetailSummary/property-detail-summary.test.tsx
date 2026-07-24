@@ -43,6 +43,7 @@ function makeProps(
       },
       location: {
         addressLabel: "Phuket, Thailand",
+        directionUrl: "https://maps.google.com/?q=Phuket",
       },
       rating: {
         value: "4.8",
@@ -153,7 +154,7 @@ describe("PropertyDetailSummary", () => {
       { icon: "pool", label: "Pool" },
       { icon: "wifi", label: "Wi-Fi" },
     ];
-    render(<PropertyDetailSummary {...makeProps({ amenities })} />);
+    render(<PropertyDetailSummary {...makeProps({ amenities, moreAmenities: [] })} />);
     expect(screen.queryByText("All amenities")).not.toBeInTheDocument();
   });
 
@@ -221,11 +222,13 @@ describe("PropertyDetailSummary", () => {
     ).toBeInTheDocument();
   });
 
-  it("fires onLocationClick callback", () => {
-    const onLocationClick = jest.fn();
-    render(<PropertyDetailSummary {...makeProps({ onLocationClick })} />);
-    fireEvent.click(screen.getByText("Phuket, Thailand"));
-    expect(onLocationClick).toHaveBeenCalledTimes(1);
+  it("renders location link with directionUrl", () => {
+    render(<PropertyDetailSummary {...makeProps()} />);
+    const link = screen.getByText("Phuket, Thailand");
+    expect(link).toBeInTheDocument();
+    expect(link.tagName).toBe("A");
+    expect(link).toHaveAttribute("href");
+    expect(link).toHaveAttribute("target", "_blank");
   });
 
   it("fires onShareClick callback", () => {

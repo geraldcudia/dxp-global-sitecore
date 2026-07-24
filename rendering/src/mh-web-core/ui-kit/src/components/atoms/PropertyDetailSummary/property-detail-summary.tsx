@@ -31,9 +31,9 @@ export function PropertyDetailSummary({
   policies,
   layout = "horizontal",
   brandLogoAlt = "Minor Hotels",
+  brandLogoUrl,
   prevSlideAriaLabel = "Previous slide",
   nextSlideAriaLabel = "Next slide",
-  onLocationClick,
   onPhotoLibraryClick,
   onView360Click,
   onShareClick,
@@ -64,7 +64,6 @@ export function PropertyDetailSummary({
 
   const hasAmenities = amenities.length > 0;
   const visibleAmenities = amenities.slice(0, MAX_VISIBLE_AMENITIES);
-  const hasMoreAmenities = amenities.length > MAX_VISIBLE_AMENITIES;
   const hasMoreAmenitiesList = moreAmenities && moreAmenities.length > 0;
   const hasRating = Boolean(
     fields.rating?.value && resolveValue(fields.rating.value),
@@ -78,15 +77,15 @@ export function PropertyDetailSummary({
   const showReadMore = hasExpandableContent;
 
   return (
-    <div className={cn(isVertical ? "flex flex-row" : "flex flex-col")}>
+    <div className={cn(isVertical ? "flex flex-col md:flex-row" : "flex flex-col")}>
       {/* Hero image slider section */}
       {hasHeroImages && (
         <div
           className={cn(
             "relative overflow-clip bg-[#13213c]",
             isVertical
-              ? "flex-[1_0_0] min-w-0 aspect-[720/480]"
-              : "h-[400px] w-full",
+              ? "w-full aspect-[375/500] md:flex-[1_0_0] md:min-w-0 md:aspect-[720/480]"
+              : "w-full aspect-[375/500] md:h-[400px] md:aspect-auto",
           )}
         >
           {/* Carousel viewport */}
@@ -112,20 +111,22 @@ export function PropertyDetailSummary({
 
           {/* MH brand logo — positioned at top */}
           <img
-            src={mhLogo.src}
+            src={brandLogoUrl || mhLogo.src}
             alt={brandLogoAlt}
-            className="absolute top-[29px] left-1/2 h-[50px] w-[100px] -translate-x-1/2 object-contain"
+            className="absolute top-4 md:top-[29px] left-1/2 h-8 w-16 md:h-[50px] md:w-[100px] -translate-x-1/2 object-contain"
           />
 
           {/* Centered content: hotel name + stars */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center px-[48px]">
+          <div className="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-[48px]">
             <div className="flex flex-col items-center gap-[12px]">
               {/* Hotel name */}
-              <h1 className="text-center text-[30px] font-bold leading-[64px] text-white">
-                <Typography variant="h3">
-                  {resolveValue(fields.hero.hotelName)}
-                </Typography>
-              </h1>
+              <Typography
+                as="h1"
+                variant="h3"
+                className="text-center text-white text-[40px] leading-[44px] md:text-display-lg md:leading-display-lg"
+              >
+                {resolveValue(fields.hero.hotelName)}
+              </Typography>
 
               {/* Hotel star rating */}
               {hotelStarRating && hotelStarRating > 0 && (
@@ -144,7 +145,7 @@ export function PropertyDetailSummary({
           </div>
 
           {/* Bottom action row */}
-          <div className="absolute bottom-0 left-0 right-0 flex items-center justify-between px-[48px] py-[16px]">
+          <div className="absolute bottom-0 left-0 right-0 flex items-center justify-between px-4 md:px-[48px] py-3 md:py-[16px]">
             {/* Left group: photo-library + 360 view */}
             <div className="flex items-center gap-[8px]">
               <button
@@ -197,10 +198,10 @@ export function PropertyDetailSummary({
                 onClick={scrollPrev}
                 className={cn(
                   "absolute left-4 top-1/2 z-20 -translate-y-1/2",
-                  "inline-flex size-12 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs transition-all hover:bg-white/30 focus-visible:outline-none focus-visible:ring-2 cursor-pointer",
+                  "inline-flex size-10 md:size-12 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs transition-all hover:bg-white/30 focus-visible:outline-none focus-visible:ring-2 cursor-pointer",
                 )}
               >
-                <DynamicIcon name="arrow-left" className="size-6" />
+                <DynamicIcon name="arrow-left" className="size-5 md:size-6" />
               </button>
               <button
                 type="button"
@@ -208,10 +209,10 @@ export function PropertyDetailSummary({
                 onClick={scrollNext}
                 className={cn(
                   "absolute right-4 top-1/2 z-20 -translate-y-1/2",
-                  "inline-flex size-12 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs transition-all hover:bg-white/30 focus-visible:outline-none focus-visible:ring-2 cursor-pointer",
+                  "inline-flex size-10 md:size-12 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs transition-all hover:bg-white/30 focus-visible:outline-none focus-visible:ring-2 cursor-pointer",
                 )}
               >
-                <DynamicIcon name="arrow-right" className="size-6" />
+                <DynamicIcon name="arrow-right" className="size-5 md:size-6" />
               </button>
             </>
           )}
@@ -223,8 +224,8 @@ export function PropertyDetailSummary({
         className={cn(
           "bg-white",
           isVertical
-            ? "flex flex-1 flex-col gap-[24px] p-[48px] min-w-0"
-            : "flex gap-[48px] px-[48px] py-[32px]",
+            ? "flex flex-1 flex-col gap-6 md:gap-[24px] p-4 md:p-[48px] min-w-0"
+            : "flex flex-col gap-6 md:flex-row md:gap-[48px] p-4 md:px-[48px] md:py-[32px]",
         )}
       >
         {isVertical ? (
@@ -237,13 +238,14 @@ export function PropertyDetailSummary({
                 className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
                 aria-hidden
               />
-              <button
-                type="button"
-                onClick={onLocationClick}
+              <a
+                href={fields.location.directionUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
               >
                 {resolveValue(fields.location.addressLabel)}
-              </button>
+              </a>
             </div>
 
             {/* Rating */}
@@ -273,16 +275,17 @@ export function PropertyDetailSummary({
 
             {/* Amenities row */}
             {hasAmenities && (
-              <div className="flex items-start justify-between gap-[12px]">
-                <div className="flex items-start gap-[12px]">
+              <div className="flex items-start gap-[12px] overflow-x-auto md:justify-between md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+                <div className="flex items-start gap-[12px] shrink-0">
                   {visibleAmenities.map((amenity, idx) => (
                     <div
                       key={idx}
-                      className="flex flex-col items-center gap-[4px]"
+                      className="flex flex-col items-center gap-[4px] shrink-0"
                     >
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-[32px] text-[#13213c]"
+                        fallback={<DynamicIcon name="info" className="size-[32px] text-[#13213c]" aria-hidden />}
                         aria-hidden
                       />
                       <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
@@ -292,15 +295,15 @@ export function PropertyDetailSummary({
                   ))}
                 </div>
 
-                {hasMoreAmenities && (
+                {hasMoreAmenitiesList && (
                   <button
                     type="button"
                     onClick={() => setAmenitiesModalOpen(true)}
-                    className="flex items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
+                    className="flex shrink-0 items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
                   >
                     <span>{resolveValue(fields.allAmenitiesLabel)}</span>
                     <DynamicIcon
-                      name="chevron-right"
+                      name="arrow-right"
                       className="size-[16px] text-[#13213c]"
                       aria-hidden
                     />
@@ -387,7 +390,7 @@ export function PropertyDetailSummary({
         ) : (
           <>
             {/* Horizontal: Left column / Divider / Right column */}
-            <div className="flex w-[327px] shrink-0 flex-col gap-[24px]">
+            <div className="flex w-full md:w-[327px] md:shrink-0 flex-col gap-6 md:gap-[24px]">
               {/* Location */}
               <div className="flex items-start gap-[8px]">
                 <DynamicIcon
@@ -395,13 +398,14 @@ export function PropertyDetailSummary({
                   className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
                   aria-hidden
                 />
-                <button
-                  type="button"
-                  onClick={onLocationClick}
+                <a
+                  href={fields.location.directionUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
                 >
                   {resolveValue(fields.location.addressLabel)}
-                </button>
+                </a>
               </div>
 
               {/* Rating */}
@@ -427,25 +431,29 @@ export function PropertyDetailSummary({
               )}
             </div>
 
+            {/* Mobile divider — below rating, full width horizontal line */}
+            <div className="h-px w-full bg-[#d4d4d4] md:hidden" />
+
             {/* Divider */}
-            <div className="flex shrink-0 items-center self-stretch">
+            <div className="hidden md:flex md:shrink-0 md:items-center md:self-stretch">
               <div className="h-3/4 w-px bg-[#d4d4d4]" />
             </div>
 
             {/* Right column */}
             <div className="flex min-w-px flex-1 flex-col gap-[16px]">
-              {/* Amenities row */}
+{/* Amenities row */}
               {hasAmenities && (
-                <div className="flex items-start justify-between gap-[24px]">
-                  <div className="flex items-start gap-[24px]">
+                <div className="flex items-start gap-[24px] overflow-x-auto md:justify-between md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+                  <div className="flex items-start gap-[24px] shrink-0">
                     {visibleAmenities.map((amenity, idx) => (
                       <div
                         key={idx}
-                        className="flex flex-col items-center gap-[4px]"
+                        className="flex flex-col items-center gap-[4px] shrink-0"
                       >
                         <DynamicIcon
                           name={amenity.icon}
                           className="size-[32px] text-[#13213c]"
+                          fallback={<DynamicIcon name="info" className="size-[32px] text-[#13213c]" aria-hidden />}
                           aria-hidden
                         />
                         <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
@@ -455,15 +463,15 @@ export function PropertyDetailSummary({
                     ))}
                   </div>
 
-                  {hasMoreAmenities && (
+                  {hasMoreAmenitiesList && (
                     <button
                       type="button"
                       onClick={() => setAmenitiesModalOpen(true)}
-                      className="flex cursor-pointer items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
+                      className="flex shrink-0 cursor-pointer items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
                     >
                       <span>{resolveValue(fields.allAmenitiesLabel)}</span>
                       <DynamicIcon
-                        name="chevron-right"
+                        name="arrow-right"
                         className="size-[16px] text-[#13213c]"
                         aria-hidden
                       />
@@ -563,7 +571,10 @@ export function PropertyDetailSummary({
           <div className="relative mx-auto flex h-full w-full flex-col overflow-hidden bg-white md:my-8 md:h-[auto] md:max-h-[85vh] md:max-w-[666px] md:border md:border-gray-100 md:shadow-2xl">
             <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] px-8">
               <div className="size-[44px]" />
-              <Typography variant="h4" className="text-text-primary">
+              <Typography
+                  variant="h4"
+                  className="text-text-primary text-[30px] leading-[36px] md:text-display-md md:leading-display-md"
+                >
                 {resolveValue(fields.modalTitle)}
               </Typography>
               <button
@@ -589,6 +600,7 @@ export function PropertyDetailSummary({
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-8 shrink-0 text-text-primary"
+                        fallback={<DynamicIcon name="info" className="size-8 shrink-0 text-text-primary" aria-hidden />}
                         aria-hidden
                       />
                       <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
@@ -606,12 +618,13 @@ export function PropertyDetailSummary({
                     <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
                       {resolveValue(fields.moreAmenitiesTitleLabel)}
                     </h4>
-                    <div className="grid grid-cols-4 gap-x-[24px] gap-y-[16px]">
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 md:gap-x-[24px] gap-y-4 md:gap-y-[16px]">
                       {moreAmenities.map((amenity, idx) => (
-                        <div key={idx} className="flex items-center gap-1">
+                        <div key={idx} className="flex items-center gap-1 min-w-0">
                           <DynamicIcon
                             name={amenity.icon}
                             className="size-6 shrink-0 text-text-primary"
+                            fallback={<DynamicIcon name="info" className="size-6 shrink-0 text-text-primary" aria-hidden />}
                             aria-hidden
                           />
                           <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">
