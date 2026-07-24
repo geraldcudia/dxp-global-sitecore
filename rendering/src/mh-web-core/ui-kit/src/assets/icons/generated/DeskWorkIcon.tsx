@@ -12,16 +12,13 @@ const DeskWorkIcon = (
     width="1em"
     height="1em"
     fill="none"
-    viewBox="0 0 24 24"
+    viewBox="0 0 18 11"
     ref={ref}
     {...props}
   >
     <path
-      stroke="currentColor"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      strokeWidth={1.5}
-      d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h12a2.25 2.25 0 0 0 2.25-2.25V3M3.75 3h16.5M3.75 3v11.25M20.25 3v11.25M12 16.5V21m-6 0h12"
+      fill="currentColor"
+      d="M0 10.423V0h17.846v10.423h-1v-2h-4.712v2h-1V1H1v9.423zm12.135-7h4.711V1h-4.712zm0 4h4.711v-3h-4.712z"
     />
   </svg>
 );

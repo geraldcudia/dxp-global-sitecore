@@ -7,13 +7,17 @@ import AlarmIcon from "./generated/AlarmIcon";
 import AlarmClockIcon from "./generated/AlarmClockIcon";
 import AnantaraLogoIcon from "./generated/AnantaraLogoIcon";
 import ApartmentIcon from "./generated/ApartmentIcon";
+import AppStoreIcon from "./generated/AppStoreIcon";
 import AppleIcon from "./generated/AppleIcon";
 import ApplePayIcon from "./generated/ApplePayIcon";
 import ArrowForwardIcon from "./generated/ArrowForwardIcon";
 import ArrowLeftIcon from "./generated/ArrowLeftIcon";
 import ArrowRightIcon from "./generated/ArrowRightIcon";
+import BathTubIcon from "./generated/BathTubIcon";
+import BathroomsIcon from "./generated/BathroomsIcon";
 import BeachIcon from "./generated/BeachIcon";
 import BeachfrontIcon from "./generated/BeachfrontIcon";
+import BluetoothSpeakerIcon from "./generated/BluetoothSpeakerIcon";
 import BusinessIcon from "./generated/BusinessIcon";
 import CalendarIcon from "./generated/CalendarIcon";
 import CheckIcon from "./generated/CheckIcon";
@@ -35,11 +39,13 @@ import EvChargerIcon from "./generated/EvChargerIcon";
 import FamilyIcon from "./generated/FamilyIcon";
 import FilterIcon from "./generated/FilterIcon";
 import GalleryIcon from "./generated/GalleryIcon";
+import GhaDiscoveryIcon from "./generated/GhaDiscoveryIcon";
 import GiftIcon from "./generated/GiftIcon";
 import GooglePayIcon from "./generated/GooglePayIcon";
 import GooglePlayIcon from "./generated/GooglePlayIcon";
 import GuestsIcon from "./generated/GuestsIcon";
 import GymIcon from "./generated/GymIcon";
+import HairDryerIcon from "./generated/HairDryerIcon";
 import HamburgerIcon from "./generated/HamburgerIcon";
 import HelpIcon from "./generated/HelpIcon";
 import InfoIcon from "./generated/InfoIcon";
@@ -57,11 +63,13 @@ import MeetingRoomIcon from "./generated/MeetingRoomIcon";
 import MinorDiscoveryIcon from "./generated/MinorDiscoveryIcon";
 import MinorHotelsLogoIcon from "./generated/MinorHotelsLogoIcon";
 import MinusIcon from "./generated/MinusIcon";
+import MirrorIcon from "./generated/MirrorIcon";
 import MountainIcon from "./generated/MountainIcon";
 import NotificationIcon from "./generated/NotificationIcon";
 import ParkingIcon from "./generated/ParkingIcon";
 import PetFriendlyIcon from "./generated/PetFriendlyIcon";
 import PetFriendlyPawIcon from "./generated/PetFriendlyPawIcon";
+import PlayStoreIcon from "./generated/PlayStoreIcon";
 import PlusIcon from "./generated/PlusIcon";
 import PoolIcon from "./generated/PoolIcon";
 import PrivateBeachIcon from "./generated/PrivateBeachIcon";
@@ -69,6 +77,8 @@ import PrivatePoolIcon from "./generated/PrivatePoolIcon";
 import ProfileIcon from "./generated/ProfileIcon";
 import RecentIcon from "./generated/RecentIcon";
 import RestaurantIcon from "./generated/RestaurantIcon";
+import RestaurantOnsiteIcon from "./generated/RestaurantOnsiteIcon";
+import RobesIcon from "./generated/RobesIcon";
 import RomanticIcon from "./generated/RomanticIcon";
 import RoomServiceIcon from "./generated/RoomServiceIcon";
 import RoomSizeIcon from "./generated/RoomSizeIcon";
@@ -76,6 +86,7 @@ import SafeBoxIcon from "./generated/SafeBoxIcon";
 import SearchIcon from "./generated/SearchIcon";
 import ShareIcon from "./generated/ShareIcon";
 import ShowerIcon from "./generated/ShowerIcon";
+import SlippersIcon from "./generated/SlippersIcon";
 import SofaIcon from "./generated/SofaIcon";
 import SpaIcon from "./generated/SpaIcon";
 import SpaLotusIcon from "./generated/SpaLotusIcon";
@@ -88,6 +99,7 @@ import SustainabilityIcon from "./generated/SustainabilityIcon";
 import ThingsToDoIcon from "./generated/ThingsToDoIcon";
 import TripAdvisoryIcon from "./generated/TripAdvisoryIcon";
 import ValetServiceIcon from "./generated/ValetServiceIcon";
+import VanitiesIcon from "./generated/VanitiesIcon";
 import VerifiedIcon from "./generated/VerifiedIcon";
 import View_360Icon from "./generated/View_360Icon";
 import VisaIcon from "./generated/VisaIcon";
@@ -107,13 +119,17 @@ export type GeneratedIconName =
   "alarm-clock" |
   "anantara-logo" |
   "apartment" |
+  "app-store" |
   "apple" |
   "apple-pay" |
   "arrow-forward" |
   "arrow-left" |
   "arrow-right" |
+  "bath-tub" |
+  "bathrooms" |
   "beach" |
   "beachfront" |
+  "bluetooth-speaker" |
   "business" |
   "calendar" |
   "check" |
@@ -135,11 +151,13 @@ export type GeneratedIconName =
   "family" |
   "filter" |
   "gallery" |
+  "gha-discovery" |
   "gift" |
   "google-pay" |
   "google-play" |
   "guests" |
   "gym" |
+  "hair-dryer" |
   "hamburger" |
   "help" |
   "info" |
@@ -157,11 +175,13 @@ export type GeneratedIconName =
   "minor-discovery" |
   "minor-hotels-logo" |
   "minus" |
+  "mirror" |
   "mountain" |
   "notification" |
   "parking" |
   "pet-friendly" |
   "pet-friendly-paw" |
+  "play-store" |
   "plus" |
   "pool" |
   "private-beach" |
@@ -169,6 +189,8 @@ export type GeneratedIconName =
   "profile" |
   "recent" |
   "restaurant" |
+  "restaurant-onsite" |
+  "robes" |
   "romantic" |
   "room-service" |
   "room-size" |
@@ -176,6 +198,7 @@ export type GeneratedIconName =
   "search" |
   "share" |
   "shower" |
+  "slippers" |
   "sofa" |
   "spa" |
   "spa-lotus" |
@@ -188,6 +211,7 @@ export type GeneratedIconName =
   "things-to-do" |
   "trip-advisory" |
   "valet-service" |
+  "vanities" |
   "verified" |
   "view-360" |
   "visa" |
@@ -211,13 +235,17 @@ export const generatedIconRegistry = {
   "alarm-clock": AlarmClockIcon,
   "anantara-logo": AnantaraLogoIcon,
   "apartment": ApartmentIcon,
+  "app-store": AppStoreIcon,
   "apple": AppleIcon,
   "apple-pay": ApplePayIcon,
   "arrow-forward": ArrowForwardIcon,
   "arrow-left": ArrowLeftIcon,
   "arrow-right": ArrowRightIcon,
+  "bath-tub": BathTubIcon,
+  "bathrooms": BathroomsIcon,
   "beach": BeachIcon,
   "beachfront": BeachfrontIcon,
+  "bluetooth-speaker": BluetoothSpeakerIcon,
   "business": BusinessIcon,
   "calendar": CalendarIcon,
   "check": CheckIcon,
@@ -239,11 +267,13 @@ export const generatedIconRegistry = {
   "family": FamilyIcon,
   "filter": FilterIcon,
   "gallery": GalleryIcon,
+  "gha-discovery": GhaDiscoveryIcon,
   "gift": GiftIcon,
   "google-pay": GooglePayIcon,
   "google-play": GooglePlayIcon,
   "guests": GuestsIcon,
   "gym": GymIcon,
+  "hair-dryer": HairDryerIcon,
   "hamburger": HamburgerIcon,
   "help": HelpIcon,
   "info": InfoIcon,
@@ -261,11 +291,13 @@ export const generatedIconRegistry = {
   "minor-discovery": MinorDiscoveryIcon,
   "minor-hotels-logo": MinorHotelsLogoIcon,
   "minus": MinusIcon,
+  "mirror": MirrorIcon,
   "mountain": MountainIcon,
   "notification": NotificationIcon,
   "parking": ParkingIcon,
   "pet-friendly": PetFriendlyIcon,
   "pet-friendly-paw": PetFriendlyPawIcon,
+  "play-store": PlayStoreIcon,
   "plus": PlusIcon,
   "pool": PoolIcon,
   "private-beach": PrivateBeachIcon,
@@ -273,6 +305,8 @@ export const generatedIconRegistry = {
   "profile": ProfileIcon,
   "recent": RecentIcon,
   "restaurant": RestaurantIcon,
+  "restaurant-onsite": RestaurantOnsiteIcon,
+  "robes": RobesIcon,
   "romantic": RomanticIcon,
   "room-service": RoomServiceIcon,
   "room-size": RoomSizeIcon,
@@ -280,6 +314,7 @@ export const generatedIconRegistry = {
   "search": SearchIcon,
   "share": ShareIcon,
   "shower": ShowerIcon,
+  "slippers": SlippersIcon,
   "sofa": SofaIcon,
   "spa": SpaIcon,
   "spa-lotus": SpaLotusIcon,
@@ -292,6 +327,7 @@ export const generatedIconRegistry = {
   "things-to-do": ThingsToDoIcon,
   "trip-advisory": TripAdvisoryIcon,
   "valet-service": ValetServiceIcon,
+  "vanities": VanitiesIcon,
   "verified": VerifiedIcon,
   "view-360": View_360Icon,
   "visa": VisaIcon,
@@ -338,6 +374,13 @@ export const generatedIconMetadata = [
     sourcePath: "raw/generals/apartment.svg",
   },
   {
+    name: "app-store",
+    category: "generals",
+    componentName: "AppStoreIcon",
+    sourceName: "app-store",
+    sourcePath: "raw/generals/app-store.svg",
+  },
+  {
     name: "apple",
     category: "generals",
     componentName: "AppleIcon",
@@ -373,6 +416,20 @@ export const generatedIconMetadata = [
     sourcePath: "raw/generals/arrow-right.svg",
   },
   {
+    name: "bath-tub",
+    category: "generals",
+    componentName: "BathTubIcon",
+    sourceName: "bath-tub",
+    sourcePath: "raw/generals/bath-tub.svg",
+  },
+  {
+    name: "bathrooms",
+    category: "generals",
+    componentName: "BathroomsIcon",
+    sourceName: "bathrooms",
+    sourcePath: "raw/generals/bathrooms.svg",
+  },
+  {
     name: "beach",
     category: "generals",
     componentName: "BeachIcon",
@@ -385,6 +442,13 @@ export const generatedIconMetadata = [
     componentName: "BeachfrontIcon",
     sourceName: "beachfront",
     sourcePath: "raw/generals/beachfront.svg",
+  },
+  {
+    name: "bluetooth-speaker",
+    category: "generals",
+    componentName: "BluetoothSpeakerIcon",
+    sourceName: "bluetooth-speaker",
+    sourcePath: "raw/generals/bluetooth-speaker.svg",
   },
   {
     name: "business",
@@ -534,6 +598,13 @@ export const generatedIconMetadata = [
     sourcePath: "raw/generals/gallery.svg",
   },
   {
+    name: "gha-discovery",
+    category: "generals",
+    componentName: "GhaDiscoveryIcon",
+    sourceName: "gha-discovery",
+    sourcePath: "raw/generals/gha-discovery.svg",
+  },
+  {
     name: "gift",
     category: "generals",
     componentName: "GiftIcon",
@@ -567,6 +638,13 @@ export const generatedIconMetadata = [
     componentName: "GymIcon",
     sourceName: "gym",
     sourcePath: "raw/generals/gym.svg",
+  },
+  {
+    name: "hair-dryer",
+    category: "generals",
+    componentName: "HairDryerIcon",
+    sourceName: "hair-dryer",
+    sourcePath: "raw/generals/hair-dryer.svg",
   },
   {
     name: "hamburger",
@@ -688,6 +766,13 @@ export const generatedIconMetadata = [
     sourcePath: "raw/generals/minus.svg",
   },
   {
+    name: "mirror",
+    category: "generals",
+    componentName: "MirrorIcon",
+    sourceName: "mirror",
+    sourcePath: "raw/generals/mirror.svg",
+  },
+  {
     name: "mountain",
     category: "generals",
     componentName: "MountainIcon",
@@ -721,6 +806,13 @@ export const generatedIconMetadata = [
     componentName: "PetFriendlyPawIcon",
     sourceName: "pet-friendly-paw",
     sourcePath: "raw/generals/pet-friendly-paw.svg",
+  },
+  {
+    name: "play-store",
+    category: "generals",
+    componentName: "PlayStoreIcon",
+    sourceName: "play-store",
+    sourcePath: "raw/generals/play-store.svg",
   },
   {
     name: "plus",
@@ -772,6 +864,20 @@ export const generatedIconMetadata = [
     sourcePath: "raw/generals/restaurant.svg",
   },
   {
+    name: "restaurant-onsite",
+    category: "generals",
+    componentName: "RestaurantOnsiteIcon",
+    sourceName: "restaurant-onsite",
+    sourcePath: "raw/generals/restaurant-onsite.svg",
+  },
+  {
+    name: "robes",
+    category: "generals",
+    componentName: "RobesIcon",
+    sourceName: "robes",
+    sourcePath: "raw/generals/robes.svg",
+  },
+  {
     name: "romantic",
     category: "generals",
     componentName: "RomanticIcon",
@@ -819,6 +925,13 @@ export const generatedIconMetadata = [
     componentName: "ShowerIcon",
     sourceName: "shower",
     sourcePath: "raw/generals/shower.svg",
+  },
+  {
+    name: "slippers",
+    category: "generals",
+    componentName: "SlippersIcon",
+    sourceName: "slippers",
+    sourcePath: "raw/generals/slippers.svg",
   },
   {
     name: "sofa",
@@ -903,6 +1016,13 @@ export const generatedIconMetadata = [
     componentName: "ValetServiceIcon",
     sourceName: "valet-service",
     sourcePath: "raw/generals/valet-service.svg",
+  },
+  {
+    name: "vanities",
+    category: "generals",
+    componentName: "VanitiesIcon",
+    sourceName: "vanities",
+    sourcePath: "raw/generals/vanities.svg",
   },
   {
     name: "verified",

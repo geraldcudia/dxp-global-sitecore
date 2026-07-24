@@ -12,16 +12,13 @@ const IronBoardIcon = (
     width="1em"
     height="1em"
     fill="none"
-    viewBox="0 0 24 24"
+    viewBox="0 0 18 11"
     ref={ref}
     {...props}
   >
     <path
-      stroke="currentColor"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      strokeWidth={1.5}
-      d="M13 10V3L4 14h7v7l9-11z"
+      fill="currentColor"
+      d="M0 10.423V0h17.846v10.423h-1v-2h-4.712v2h-1V1H1v9.423zm12.135-7h4.711V1h-4.712zm0 4h4.711v-3h-4.712z"
     />
   </svg>
 );
