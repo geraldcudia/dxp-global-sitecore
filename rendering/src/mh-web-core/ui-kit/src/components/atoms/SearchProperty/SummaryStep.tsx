@@ -75,7 +75,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
         type="button"
         onClick={onChange}
         className={`relative inline-flex h-[32px] w-[56px] shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${
-          checked ? "bg-[#13213c]" : "bg-[#e4e4e4]"
+          checked ? "bg-base-brand" : "bg-[#e4e4e4]"
         }`}
       >
         <span
@@ -106,7 +106,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
         <div className="flex flex-col gap-[16px] max-w-[440px] mx-auto w-full">
           
           {/* Image Card Navigation */}
-          <div className="relative w-full aspect-[343/228.6] md:h-[293px] md:aspect-none bg-[#13213c] overflow-clip rounded-[8px] shrink-0 shadow-sm">
+          <div className="relative w-full aspect-[343/228.6] md:h-[293px] md:aspect-none bg-base-brand overflow-clip rounded-[8px] shrink-0 shadow-sm">
             <img
               alt={destination}
               className="absolute inset-0 max-w-none object-cover pointer-events-none size-full animate-fade-in"
@@ -136,17 +136,17 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
             {/* Destination Selection Row */}
             <div className="flex justify-between items-center py-[8px] w-full border-b border-neutral-100/40">
               <div className="flex flex-col gap-[4px] items-start min-w-0">
-                <span className="text-[14px] font-medium text-[#7a7a7a] tracking-[1.4px] uppercase leading-[20px]">
+                <span className="text-[14px] font-medium text-text-on-light-subtle tracking-[1.4px] uppercase leading-[20px]">
                   {labels.destinationLabel}
                 </span>
-                <span className="text-[16px] font-bold text-[#13213c] leading-[24px] truncate max-w-full">
+                <span className="text-[16px] font-bold text-text-on-light-strong leading-[24px] truncate max-w-full">
                   {destination}
                 </span>
               </div>
               <button
                 type="button"
                 onClick={() => onEdit("destination")}
-                className="text-[14px] font-medium text-[#13213c] tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
+                className="text-[14px] font-medium text-text-on-light-strong tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
               >
                 {labels.editLabel}
               </button>
@@ -155,17 +155,17 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
             {/* Stay Dates Selection Row */}
             <div className="flex justify-between items-center py-[8px] w-full border-b border-neutral-100/40">
               <div className="flex flex-col gap-[4px] items-start min-w-0">
-                <span className="text-[14px] font-medium text-[#7a7a7a] tracking-[1.4px] uppercase leading-[20px]">
+                <span className="text-[14px] font-medium text-text-on-light-subtle tracking-[1.4px] uppercase leading-[20px]">
                   {labels.datesLabel}
                 </span>
-                <span className="text-[16px] font-bold text-[#13213c] leading-[24px] truncate max-w-full">
+                <span className="text-[16px] font-bold text-text-on-light-strong leading-[24px] truncate max-w-full">
                   {formatDateRange(searchData.checkIn, searchData.checkOut, labels.selectDatesLabel)}
                 </span>
               </div>
               <button
                 type="button"
                 onClick={() => onEdit("dates")}
-                className="text-[14px] font-medium text-[#13213c] tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
+                className="text-[14px] font-medium text-text-on-light-strong tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
               >
                 {labels.editLabel}
               </button>
@@ -174,10 +174,10 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
             {/* Rooms and Guests Selection Row */}
             <div className="flex justify-between items-center py-[8px] w-full">
               <div className="flex flex-col gap-[4px] items-start min-w-0">
-                <span className="text-[14px] font-medium text-[#7a7a7a] tracking-[1.4px] uppercase leading-[20px]">
+                <span className="text-[14px] font-medium text-text-on-light-subtle tracking-[1.4px] uppercase leading-[20px]">
                   {labels.roomsLabel}
                 </span>
-                <span className="text-[16px] font-bold text-[#13213c] leading-[24px] truncate max-w-full">
+                <span className="text-[16px] font-bold text-text-on-light-strong leading-[24px] truncate max-w-full">
                   {formatGuests(
                     searchData.rooms,
                     searchData.adults,
@@ -192,7 +192,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
               <button
                 type="button"
                 onClick={() => onEdit("guests")}
-                className="text-[14px] font-medium text-[#13213c] tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
+                className="text-[14px] font-medium text-text-on-light-strong tracking-[1.4px] uppercase hover:opacity-80 transition-opacity underline decoration-1 underline-offset-4 font-sans"
               >
                 {labels.editLabel}
               </button>
@@ -211,11 +211,11 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
                 onClick={() => setIsPromoExpanded(!isPromoExpanded)}
                 className="flex justify-between items-center w-full py-[12px] text-left focus:outline-none"
               >
-                <span className="text-[16px] font-semibold text-[#13213c] leading-[24px]">
+                <span className="text-[16px] font-semibold text-text-on-light-strong leading-[24px]">
                   {labels.addPromoCodeLabel}
                 </span>
                 <ChevronDownIcon
-                  className={`w-5 h-5 text-[#13213c] transition-transform duration-200 ${
+                  className={`w-5 h-5 text-text-on-light-strong transition-transform duration-200 ${
                     isPromoExpanded ? "rotate-180" : ""
                   }`}
                 />
@@ -228,7 +228,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
                     value={promoCode}
                     onChange={(e) => setPromoCode(e.target.value)}
                     placeholder={labels.enterPromoCodePlaceholder}
-                    className="w-full bg-[#fcfcfc] border border-neutral-200 rounded-[8px] px-4 py-3 text-sm font-semibold uppercase tracking-wider text-[#13213c] placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#13213c]/20 focus:border-[#13213c] transition-all font-sans"
+                    className="w-full bg-neutral-50 border border-neutral-200 rounded-[8px] px-4 py-3 text-sm font-semibold uppercase tracking-wider text-text-on-light-strong placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-base-brand/20 focus:border-base-brand transition-all font-sans"
                   />
                 </div>
               )}
@@ -236,7 +236,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
 
             {/* Include taxes and fees Switch Toggle */}
             <div className="flex justify-between items-center py-[12px] w-full">
-              <span className="text-[16px] font-semibold text-[#13213c] leading-[24px]">
+              <span className="text-[16px] font-semibold text-text-on-light-strong leading-[24px]">
                 {labels.includeTaxesLabel}
               </span>
               <Toggle checked={includeTaxes} onChange={() => setIncludeTaxes(!includeTaxes)} />

@@ -176,7 +176,7 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
           )}
 
           {/* Split Pay Card Box */}
-          <div className="bg-[#faf6ef] border border-[#e2daca] rounded p-4 grid grid-cols-2 divide-x divide-[#e2daca]">
+          <div className="bg-base-primary-lower border border-base-highlight-lower rounded p-4 grid grid-cols-2 divide-x divide-base-highlight-lower">
             {/* Pay Today */}
             <div className="flex flex-col gap-1 pr-4">
               <span className="text-xs font-bold text-ink uppercase tracking-wider">

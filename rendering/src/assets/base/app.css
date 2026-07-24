@@ -7,13 +7,13 @@ html {
 }
 
 body {
-  font-family: 'Open Sans', Helvetica, Verdana, Tahoma, sans-serif;
+  font-family: var(--font-body);
   position: relative;
   overflow: auto;
-  color: var(--color-text-basic);
-  font-size: 16px;
+  color: var(--color-text-on-light-strong);
+  font-size: 1.6rem;
   line-height: 1.5;
-  background: var(--color-bg-basic-color);
+  background: var(--color-base-surface);
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
   height: auto !important;
   &.on-page-editor {
@@ -22,11 +22,11 @@ body {
 }
 
 a {
-  color: var(--color-text-basic);
+  color: var(--color-text-on-light-medium);
   cursor: pointer;
   font-size: 0.85em;
   &:hover {
-    color: var(--color-text-basic-active);
+    color: var(--color-text-on-light-strong);
   }
 }
 
@@ -103,10 +103,4 @@ ul li {
   padding: 10px;
   color: #fff;
   max-width: 500px;
-}
-
-.tww-clearfix::after {
-  content: '';
-  display: table;
-  clear: both;
 }

@@ -192,7 +192,7 @@ export const GridView: Story = {
   render: () => (
     <div className="flex flex-col gap-12 max-w-7xl mx-auto">
       <div className="flex flex-col gap-6">
-        <h3 className="text-2xl font-display font-semibold uppercase text-[#13213c] tracking-wider border-b border-gray-100 pb-2">
+        <h3 className="text-2xl font-display font-semibold uppercase text-text-on-light-strong tracking-wider border-b border-gray-100 pb-2">
           Redesigned Horizontal Cards Stack
         </h3>
         <PropertyCard
@@ -226,7 +226,7 @@ export const GridView: Story = {
       </div>
 
       <div className="flex flex-col gap-6">
-        <h3 className="text-2xl font-display font-semibold uppercase text-[#13213c] tracking-wider border-b border-gray-100 pb-2">
+        <h3 className="text-2xl font-display font-semibold uppercase text-text-on-light-strong tracking-wider border-b border-gray-100 pb-2">
           Redesigned Vertical Grid (Mobile Config)
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

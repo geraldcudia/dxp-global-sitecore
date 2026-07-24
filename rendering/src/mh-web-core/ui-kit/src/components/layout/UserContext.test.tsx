@@ -20,7 +20,7 @@ describe("UserContext", () => {
     render(
       <UserContextProvider>
         <TestComponent />
-      </UserContextProvider>
+      </UserContextProvider>,
     );
     expect(screen.getByTestId("user-status")).toHaveTextContent("Anonymous");
   });
@@ -30,7 +30,7 @@ describe("UserContext", () => {
     render(
       <UserContextProvider profile={profile}>
         <TestComponent />
-      </UserContextProvider>
+      </UserContextProvider>,
     );
     expect(screen.getByTestId("user-status")).toHaveTextContent("Logged In");
     expect(screen.getByTestId("user-name")).toHaveTextContent("John Doe");

@@ -95,7 +95,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
             isSticky ? "fixed top-0 left-0 right-0 shadow-md" : "relative"
           }`}
         >
-          <div className="backdrop-blur-[4px] bg-[#202b47] text-white flex justify-between items-center px-4 md:px-12 py-2 relative w-full min-h-[60px] md:h-[64px] border-b border-white/10">
+          <div className="backdrop-blur-[4px] bg-brand-minor-navy-800 text-white flex justify-between items-center px-4 md:px-12 py-2 relative w-full min-h-[60px] md:h-[64px] border-b border-white/10">
             {/* Mobile Layout (stacked vertically) */}
             <div className="flex md:hidden flex-1 flex-col items-start gap-0.5 min-w-0 overflow-hidden">
               <span className="font-bold text-base leading-normal text-white truncate">

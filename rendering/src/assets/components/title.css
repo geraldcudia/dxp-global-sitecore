@@ -3,7 +3,7 @@
 
   h1,
   .field-title {
-    @apply border-b-1 border-solid border-border-basic-color text-[24px] mb-[10px] text-text-basic leading-[normal] pb-[10px] block no-underline cursor-pointer hover:text-text-basic-active;
+    @apply block border-b border-solid border-outline-muted pb-spacing-stack-lg mb-spacing-stack-lg text-text-on-light-strong text-subheading-lg leading-normal no-underline cursor-pointer hover:text-text-on-light-medium;
 
     > a,
     > span {

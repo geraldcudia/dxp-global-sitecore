@@ -95,11 +95,11 @@ function RateCard({
   return (
     <div className="flex flex-col isolate items-start shrink-0 w-full max-w-[440px]">
       {/* Rate header — skyblue bg */}
-      <div className="bg-[#90cef1] flex flex-col gap-2 items-center justify-center px-6 py-4 w-full z-[2]">
-        <span className="font-sans font-semibold text-[18px] md:text-[22px] tracking-[2.2px] uppercase text-[#13213c] w-full leading-[24px] md:leading-[30px] break-words">
+      <div className="bg-base-highlight-medium flex flex-col gap-2 items-center justify-center px-6 py-4 w-full z-[2]">
+        <span className="font-sans font-semibold text-[18px] md:text-[22px] tracking-[2.2px] uppercase text-text-on-light-strong w-full leading-[24px] md:leading-[30px] break-words">
           {rateName}
         </span>
-        <span className="font-body font-normal text-sm text-[#13213c] w-full leading-[20px]">
+        <span className="font-body font-normal text-sm text-text-on-light-strong w-full leading-[20px]">
           {description}
         </span>
       </div>
@@ -110,8 +110,8 @@ function RateCard({
         {badges && badges.length > 0 && (
           <div className="flex flex-wrap gap-2 items-start">
             {badges.map((badge) => (
-              <div key={badge} className="bg-[#e5e8f0] px-2 py-1 rounded-[4px]">
-                <span className="font-sans font-medium text-sm text-[#475377] whitespace-nowrap leading-[20px]">
+              <div key={badge} className="bg-ui-brand-primary-2x-light px-2 py-1 rounded-[4px]">
+                <span className="font-sans font-medium text-sm text-brand-minor-navy-600 whitespace-nowrap leading-[20px]">
                   {badge}
                 </span>
               </div>
@@ -127,19 +127,19 @@ function RateCard({
                 type="checkbox"
                 checked={breakfastChecked}
                 onChange={handleBreakfastChange}
-                className="size-[24px] accent-[#13213c] rounded-none cursor-pointer"
+                className="size-[24px] accent-base-brand rounded-none cursor-pointer"
               />
-              <span className="font-body font-normal text-sm text-[#13213c] leading-[20px] whitespace-normal md:whitespace-nowrap">
+              <span className="font-body font-normal text-sm text-text-on-light-strong leading-[20px] whitespace-normal md:whitespace-nowrap">
                 {breakfastAddonLabel}
               </span>
             </label>
             <div className="flex-1 flex flex-col items-end min-w-px">
               <div className="flex flex-col gap-1 items-end justify-center">
                 <div className="flex gap-1 items-baseline">
-                  <span className="font-sans font-bold text-base text-[#13213c] leading-[24px]">
+                  <span className="font-sans font-bold text-base text-text-on-light-strong leading-[24px]">
                     +{breakfastAddonPrice.toLocaleString()}
                   </span>
-                  <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px]">
+                  <span className="font-body font-medium text-sm text-ui-medium leading-[20px]">
                     {breakfastAddonCurrency}
                   </span>
                 </div>
@@ -150,7 +150,7 @@ function RateCard({
 
         {/* Divider */}
         <div className="w-full">
-          <div className="h-px bg-[#d4d4d4] w-full" />
+          <div className="h-px bg-ui-muted w-full" />
         </div>
 
         {/* Member benefits — earn points */}
@@ -159,11 +159,11 @@ function RateCard({
             <div className="flex gap-1 items-center">
               {/* TODO: Replace with DynamicIcon "earn-ds" once added to icon pipeline */}
               <div className="size-6 flex items-center justify-center">
-                <span className="font-sans font-bold text-sm text-[#323d5e]">
+                <span className="font-sans font-bold text-sm text-text-on-light-medium">
                   $
                 </span>
               </div>
-              <span className="font-body font-normal text-sm text-[#323d5e] leading-[20px] whitespace-normal md:whitespace-nowrap">
+              <span className="font-body font-normal text-sm text-text-on-light-medium leading-[20px] whitespace-normal md:whitespace-nowrap">
                 {earnPointsLabel}
               </span>
             </div>
@@ -177,21 +177,21 @@ function RateCard({
             {/* Original price */}
             {originalPrice !== undefined && (
               <div className="flex gap-1 items-start">
-                <span className="font-sans font-bold text-sm text-[#5c5c5c] leading-[20px] line-through">
+                <span className="font-sans font-bold text-sm text-ui-medium leading-[20px] line-through">
                   {originalPrice.toLocaleString()}
                 </span>
               </div>
             )}
             {/* Current price */}
             <div className="flex gap-1 items-end">
-              <span className="font-sans font-bold text-[22px] md:text-[28px] leading-[22px] md:leading-[28px] text-[#998b68] shrink-0">
+              <span className="font-sans font-bold text-[22px] md:text-[28px] leading-[22px] md:leading-[28px] text-brand-minor-gold-700 shrink-0">
                 {currentPrice.toLocaleString()}
               </span>
-              <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px]">
+              <span className="font-body font-medium text-sm text-ui-medium leading-[20px]">
                 {currency}
               </span>
               {duration && (
-                <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px] whitespace-nowrap">
+                <span className="font-body font-medium text-sm text-ui-medium leading-[20px] whitespace-nowrap">
                   {duration}
                 </span>
               )}
@@ -201,7 +201,7 @@ function RateCard({
           {/* Select CTA */}
           <button
             onClick={onSelect}
-            className="bg-[#13213c] cursor-pointer text-white font-sans font-medium text-sm tracking-[1.4px] uppercase px-6 py-4 cursor-pointer border-0 outline-none transition-colors duration-200 hover:bg-[#202b47] focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#13213c] leading-[20px]"
+            className="bg-base-brand cursor-pointer text-white font-sans font-medium text-sm tracking-[1.4px] uppercase px-6 py-4 cursor-pointer border-0 outline-none transition-colors duration-200 hover:bg-brand-minor-navy-800 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand leading-[20px]"
           >
             {selectLabel}
           </button>
@@ -243,7 +243,7 @@ function RoomRateContent({
         >
           <DynamicIcon
             name="close"
-            className="size-6 text-[#13213c]"
+            className="size-6 text-text-on-light-strong"
             aria-hidden
           />
         </button>
@@ -321,7 +321,7 @@ export const RoomRate = React.memo(function RoomRate({
           showCloseButton={false}
           className="md:hidden"
         >
-          <div className="h-full w-full bg-[#13213c] flex flex-col gap-6 items-start p-4 overflow-y-auto">
+          <div className="h-full w-full bg-base-brand flex flex-col gap-6 items-start p-4 overflow-y-auto">
             <RoomRateContent
               rates={rates}
               memberTierName={memberTierName}
@@ -343,14 +343,14 @@ export const RoomRate = React.memo(function RoomRate({
           <div className="-rotate-90">
             <DynamicIcon
               name="arrow-left"
-              className="size-5 text-[#13213c]"
+              className="size-5 text-text-on-light-strong"
               aria-hidden
             />
           </div>
         </div>
 
         {/* Main overlay — navy background */}
-        <div className="bg-[#13213c] flex flex-col gap-6 items-start px-6 md:px-12 py-8 w-full">
+        <div className="bg-base-brand flex flex-col gap-6 items-start px-6 md:px-12 py-8 w-full">
           <RoomRateContent
             rates={rates}
             memberTierName={memberTierName}

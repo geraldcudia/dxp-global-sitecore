@@ -266,17 +266,17 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
   return (
     <div className={cn("w-full", className)}>
       {/* Header bar triggers matching Node 40000615:50830 */}
-      <div className="w-full flex items-center justify-between border-b border-[#e8e8e8] py-3 md:py-4">
+      <div className="w-full flex items-center justify-between border-b border-ui-ghost py-3 md:py-4">
         <button
           onClick={() => setModalOpen(true)}
-          className="flex gap-2 items-center justify-center py-2 px-2.5 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none border border-transparent focus-visible:ring-2 focus-visible:ring-[#13213c]"
+          className="flex gap-2 items-center justify-center py-2 px-2.5 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none border border-transparent focus-visible:ring-2 focus-visible:ring-base-brand"
         >
           <DynamicIcon
             name="filter"
-            className="size-6 text-[#13213c]"
+            className="size-6 text-text-on-light-strong"
             aria-hidden
           />
-          <span className="font-body font-medium text-[16px] leading-[24px] text-[#13213c] tracking-[1.6px] uppercase select-none">
+          <span className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
             {filtersLabel}
           </span>
         </button>
@@ -285,18 +285,18 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
         <div className="relative inline-block text-left">
           <button
             onClick={() => setIsCurrencyOpen(!isCurrencyOpen)}
-            className="flex gap-2 items-center justify-center py-2 px-2.5 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none border border-transparent focus-visible:ring-2 focus-visible:ring-[#13213c]"
+            className="flex gap-2 items-center justify-center py-2 px-2.5 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none border border-transparent focus-visible:ring-2 focus-visible:ring-base-brand"
             aria-expanded={isCurrencyOpen}
             aria-haspopup="listbox"
             aria-label={selectCurrencyAriaLabel}
           >
-            <span className="font-body font-medium text-[16px] leading-[24px] text-[#13213c] tracking-[1.6px] uppercase select-none">
+            <span className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
               {currentCurrency}
             </span>
             <DynamicIcon
               name="chevron-down"
               className={cn(
-                "size-6 text-[#13213c] transition-transform duration-200",
+                "size-6 text-text-on-light-strong transition-transform duration-200",
                 isCurrencyOpen && "rotate-180",
               )}
               aria-hidden
@@ -311,7 +311,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                 onClick={() => setIsCurrencyOpen(false)}
               />
               <ul
-                className="absolute right-0 mt-1 w-28 bg-white border border-[#e8e8e8] shadow-lg focus:outline-none z-40"
+                className="absolute right-0 mt-1 w-28 bg-white border border-ui-ghost shadow-lg focus:outline-none z-40"
                 role="listbox"
               >
                 {currencies.map((currency) => (
@@ -332,8 +332,8 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                       className={cn(
                         "w-full text-left px-4 py-2.5 text-[14px] font-body tracking-wider uppercase transition-colors hover:bg-gray-50",
                         currency === currentCurrency
-                          ? "bg-gray-100 font-bold text-[#13213c]"
-                          : "text-[#475377]",
+                          ? "bg-gray-100 font-bold text-text-on-light-strong"
+                          : "text-brand-minor-navy-600",
                       )}
                     >
                       {currency}
@@ -350,20 +350,20 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
       <Modal
         isOpen={isModalOpen}
         onClose={() => setModalOpen(false)}
-        backdropBgColor="bg-[#13213c]/60"
+        backdropBgColor="bg-base-brand/60"
         backdropBlur="backdrop-blur-[4px]"
         showCloseButton={false}
       >
         <div className="relative w-full h-full max-w-[666px] mx-auto bg-white flex flex-col md:shadow-2xl md:my-8 md:h-[auto] md:max-h-[85vh] md:border md:border-gray-100 overflow-hidden">
           {/* HEADER */}
-          <div className="w-full h-[80px] bg-white border-b border-[#e8e8e8] flex items-center justify-between px-6 md:px-8 shrink-0">
+          <div className="w-full h-[80px] bg-white border-b border-ui-ghost flex items-center justify-between px-6 md:px-8 shrink-0">
             <div className="w-11" /> {/* Layout spacer */}
-            <h2 className="font-display font-bold text-[#13213c] text-[40px] md:text-[54px] leading-none text-center select-none tracking-normal">
+            <h2 className="font-display font-bold text-text-on-light-strong text-[40px] md:text-[54px] leading-none text-center select-none tracking-normal">
               {modalTitleLabel}
             </h2>
             <button
               onClick={() => setModalOpen(false)}
-              className="size-11 flex items-center justify-center hover:bg-gray-100 text-[#13213c] transition-colors duration-200 cursor-pointer border-0 outline-none focus:ring-2 focus:ring-[#13213c]/30"
+              className="size-11 flex items-center justify-center hover:bg-gray-100 text-text-on-light-strong transition-colors duration-200 cursor-pointer border-0 outline-none focus:ring-2 focus:ring-base-brand/30"
               aria-label={closeFiltersAriaLabel}
             >
               <DynamicIcon name="close" className="size-6" aria-hidden />
@@ -374,7 +374,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
           <div className="flex-1 overflow-y-auto px-6 py-6 md:px-8 md:py-8 flex flex-col gap-6 md:gap-8">
             {/* PRICE RANGE */}
             <div className="flex flex-col gap-4 w-full">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {priceRangeLabel}
               </h3>
 
@@ -384,7 +384,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                   <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {minPriceLabel}
                   </span>
-                  <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
+                  <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
                     <span className="font-body font-bold text-[22px] md:text-[30px] leading-none">
                       {localValues.priceRange[0].toLocaleString()}
                     </span>
@@ -399,7 +399,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                   <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {maxPriceLabel}
                   </span>
-                  <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
+                  <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
                     <span className="font-body font-bold text-[22px] md:text-[30px] leading-none">
                       {localValues.priceRange[1].toLocaleString()}
                     </span>
@@ -412,9 +412,9 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
 
               {/* Dual Slider */}
               <div className="relative w-full h-8 flex items-center select-none">
-                <div className="relative w-full h-[8px] bg-[#e8e8e8] overflow-visible">
+                <div className="relative w-full h-[8px] bg-ui-ghost overflow-visible">
                   <div
-                    className="absolute bg-[#202b47] h-full"
+                    className="absolute bg-brand-minor-navy-800 h-full"
                     style={{
                       left: `${minPercent}%`,
                       width: `${maxPercent - minPercent}%`,
@@ -426,7 +426,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                     className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
                     style={{ left: `${minPercent}%` }}
                   >
-                    <div className="bg-[#13213c] h-6 w-[2px]" />
+                    <div className="bg-base-brand h-6 w-[2px]" />
                   </div>
 
                   {/* Right Handle slider touch area */}
@@ -434,7 +434,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                     className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
                     style={{ left: `${maxPercent}%` }}
                   >
-                    <div className="bg-[#13213c] h-6 w-[2px]" />
+                    <div className="bg-base-brand h-6 w-[2px]" />
                   </div>
                 </div>
 
@@ -478,11 +478,11 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
               </div>
             </div>
 
-            <hr className="border-0 border-b border-[#e8e8e8] w-full" />
+            <hr className="border-0 border-b border-ui-ghost w-full" />
 
             {/* ROOM TYPE SECTION */}
             <div className="flex flex-col gap-4 w-full">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {roomTypeSectionLabel}
               </h3>
 
@@ -500,8 +500,8 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                         className={cn(
                           "size-[24px] border flex items-center justify-center shrink-0 transition-all duration-200 rounded-none",
                           isChecked
-                            ? "bg-[#13213c] border-[#13213c]"
-                            : "bg-white border-[#d4d4d4] group-hover:border-[#13213c]",
+                            ? "bg-base-brand border-base-brand"
+                            : "bg-white border-ui-muted group-hover:border-base-brand",
                         )}
                       >
                         {isChecked && (
@@ -513,7 +513,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                         )}
                       </div>
                       {/* Label */}
-                      <span className="font-body font-normal text-sm text-[#13213c] leading-[20px] select-none">
+                      <span className="font-body font-normal text-sm text-text-on-light-strong leading-[20px] select-none">
                         {roomType.label}
                       </span>
                     </button>
@@ -522,11 +522,11 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
               </div>
             </div>
 
-            <hr className="border-0 border-b border-[#e8e8e8] w-full" />
+            <hr className="border-0 border-b border-ui-ghost w-full" />
 
             {/* ROOM AMENITIES SECTION */}
             <div className="flex flex-col gap-4 w-full">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {roomAmenitiesSectionLabel}
               </h3>
 
@@ -542,15 +542,15 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                       className={cn(
                         "flex gap-1.5 items-center justify-center h-[36px] px-3 py-2 rounded-full cursor-pointer transition-all duration-300 border outline-none",
                         isSelected
-                          ? "bg-[#13213c] border-[#13213c] text-white"
-                          : "bg-white border-[#d4d4d4] text-[#13213c] hover:border-[#13213c]",
+                          ? "bg-base-brand border-base-brand text-white"
+                          : "bg-white border-ui-muted text-text-on-light-strong hover:border-base-brand",
                       )}
                     >
                       {amenity.iconComponent ? (
                         <div
                           className={cn(
                             "size-5 flex items-center justify-center shrink-0",
-                            isSelected ? "text-white" : "text-[#13213c]",
+                            isSelected ? "text-white" : "text-text-on-light-strong",
                           )}
                         >
                           {amenity.iconComponent}
@@ -560,7 +560,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                           name={amenity.iconName}
                           className={cn(
                             "size-5 shrink-0",
-                            isSelected ? "text-white" : "text-[#13213c]",
+                            isSelected ? "text-white" : "text-text-on-light-strong",
                           )}
                           aria-hidden
                         />
@@ -576,16 +576,16 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
           </div>
 
           {/* STICKY FOOTER */}
-          <div className="w-full bg-white border-t border-[#e8e8e8] flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
+          <div className="w-full bg-white border-t border-ui-ghost flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
             <button
               onClick={handleClearAll}
-              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-[#13213c] transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
+              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-text-on-light-strong transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
             >
               {clearAllLabel}
             </button>
             <button
               onClick={handleApply}
-              className="bg-[#13213c] hover:bg-[#202b47] text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] py-3 px-5 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#13213c]"
+              className="bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] py-3 px-5 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand"
             >
               {applyLabel}
             </button>

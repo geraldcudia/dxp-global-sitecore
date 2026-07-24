@@ -140,7 +140,7 @@ const HeaderContent = (props: HeaderProps) => {
 
   const linkBaseClass = `normal-case transition-colors duration-200 ${
     themeVal === "light"
-      ? "text-[#0e1934]/90 hover:text-[#0e1934]"
+      ? "text-text-on-light-strong/90 hover:text-text-on-light-strong"
       : "text-white/90 hover:text-white"
   }`;
 
@@ -187,8 +187,8 @@ export const Default = (props: HeaderProps) => {
   const { Theme = "dark" } = props.params || {};
   const isLight = Theme?.toLowerCase() === "light";
   const bgClass = isLight
-    ? "bg-white border-b border-[#0e1934]/10"
-    : "bg-[#0e1934]";
+    ? "bg-white border-b border-base-brand/10"
+    : "bg-base-brand";
 
   return (
     <Suspense fallback={<div className={`h-[80px] w-full ${bgClass}`} />}>

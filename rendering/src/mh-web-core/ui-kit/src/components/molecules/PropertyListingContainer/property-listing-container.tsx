@@ -239,7 +239,7 @@ export const PropertyListingContainer: React.FC<
     <div className={className}>
       <div
         className={cn(
-          "w-full flex flex-col gap-6 py-10 px-4 md:py-8 md:px-12 bg-[#F5F5F5]",
+          "w-full flex flex-col gap-6 py-10 px-4 md:py-8 md:px-12 bg-base-secondary-lower",
         )}
       >
         <PropertyListingFilter
@@ -310,7 +310,7 @@ export const PropertyListingContainer: React.FC<
               ) : (
                 <div className="w-full bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
                   <span className="text-5xl">🔍</span>
-                  <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+                  <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
                     {noMatchingPropertiesLabel}
                   </h3>
                   <p className="text-sm text-gray-500 mt-2">
@@ -369,7 +369,7 @@ export const PropertyListingContainer: React.FC<
             ) : (
               <div className="w-full bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
                 <span className="text-5xl">🔍</span>
-                <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+                <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
                   {noPropertiesMatchedLabel}
                 </h3>
                 <p className="text-sm text-gray-500 mt-2 max-w-sm mx-auto">
@@ -377,7 +377,7 @@ export const PropertyListingContainer: React.FC<
                 </p>
                 <button
                   onClick={handleClearFilters}
-                  className="mt-6 bg-[#13213c] hover:bg-[#202b47] text-white text-[14px] font-sans font-medium uppercase tracking-[1.2px] py-2.5 px-6 transition-colors duration-200 cursor-pointer outline-none border-0"
+                  className="mt-6 bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[14px] font-sans font-medium uppercase tracking-[1.2px] py-2.5 px-6 transition-colors duration-200 cursor-pointer outline-none border-0"
                 >
                   {resetAllFiltersLabel}
                 </button>

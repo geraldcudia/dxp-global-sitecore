@@ -10,7 +10,7 @@ export interface ModalProps {
   isOpen: boolean;
   /** Callback function to close the modal */
   onClose: () => void;
-  /** Backdrop background color class, default is 'bg-[#13213c]/90' */
+  /** Backdrop background color class, default is 'bg-base-brand/90' */
   backdropBgColor?: string;
   /** Backdrop blur class, default is 'backdrop-blur-[8px]' */
   backdropBlur?: string;
@@ -33,7 +33,7 @@ export interface ModalProps {
 export const Modal: React.FC<ModalProps> = ({
   isOpen,
   onClose,
-  backdropBgColor = "bg-[#13213c]/90",
+  backdropBgColor = "bg-base-brand/90",
   backdropBlur = "backdrop-blur-[8px]",
   zIndex = "z-[100]",
   showCloseButton = true,

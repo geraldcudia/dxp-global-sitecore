@@ -105,7 +105,7 @@ export function PropertyCard({
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className={cn(
-        "bg-white flex flex-col items-stretch overflow-hidden border border-[#e8e8e8] drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] hover:shadow-md transition-all duration-300 w-full rounded-none",
+        "bg-white flex flex-col items-stretch overflow-hidden border border-ui-ghost drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] hover:shadow-md transition-all duration-300 w-full rounded-none",
         variant === "vertical"
           ? "flex-col md:max-w-[440px]"
           : "flex-col md:flex-row h-auto md:min-h-[355px]",
@@ -160,8 +160,8 @@ export function PropertyCard({
 
             {/* Recommended Tag */}
             {isRecommended && (
-              <div className="bg-[#e5f0ff] border border-[#94befb] px-2 py-0.5 rounded-[4px] shrink-0">
-                <span className="font-body font-semibold text-[11px] md:text-[13px] text-[#1a66bf] leading-normal tracking-wide whitespace-nowrap select-none">
+              <div className="bg-base-information/10 border border-ui-brand-primary-light px-2 py-0.5 rounded-[4px] shrink-0">
+                <span className="font-body font-semibold text-[11px] md:text-[13px] text-base-information leading-normal tracking-wide whitespace-nowrap select-none">
                   Recommended for you
                 </span>
               </div>
@@ -223,7 +223,7 @@ export function PropertyCard({
               <Typography
                 as="h3"
                 className={cn(
-                  "font-display font-bold text-[#13213c] tracking-normal",
+                  "font-display font-bold text-text-on-light-strong tracking-normal",
                   variant === "vertical"
                     ? "text-[30px] md:text-[40px] leading-[27px] md:leading-[36px]"
                     : "text-[30px] md:text-[40px] lg:text-[48px] leading-[27px] md:leading-[36px] lg:leading-[44px]"
@@ -241,7 +241,7 @@ export function PropertyCard({
                       <DynamicIcon
                         key={i}
                         name="star-fill"
-                        className="size-[12px] md:size-[14px] text-[#13213c]"
+                        className="size-[12px] md:size-[14px] text-text-on-light-strong"
                         aria-hidden
                       />
                     ))}
@@ -250,17 +250,17 @@ export function PropertyCard({
 
                 {/* Vertical Divider */}
                 {stars > 0 && (
-                  <div className="h-4 w-px bg-[#d4d4d4] shrink-0" />
+                  <div className="h-4 w-px bg-ui-muted shrink-0" />
                 )}
 
                 {/* Location Display */}
                 <div className="flex items-center gap-1 shrink-0">
                   <DynamicIcon
                     name="marker-pin-01"
-                    className="size-5 text-[#13213c] md:size-6"
+                    className="size-5 text-text-on-light-strong md:size-6"
                     aria-hidden
                   />
-                  <span className="font-body font-normal text-sm md:text-base text-[#13213c]">
+                  <span className="font-body font-normal text-sm md:text-base text-text-on-light-strong">
                     {location}
                   </span>
                 </div>
@@ -274,11 +274,11 @@ export function PropertyCard({
                 )}>
                   <DynamicIcon
                     name="trip-advisory"
-                    className="size-6 text-[#13213c]"
+                    className="size-6 text-text-on-light-strong"
                     aria-hidden
                   />
-                  <div className="bg-[#90cef1] px-1 md:px-1.5 py-0.5 rounded-[4px] flex items-center justify-center shrink-0">
-                    <span className="font-body font-bold text-sm md:text-base text-[#13213c] leading-none">
+                  <div className="bg-base-highlight-medium px-1 md:px-1.5 py-0.5 rounded-[4px] flex items-center justify-center shrink-0">
+                    <span className="font-body font-bold text-sm md:text-base text-text-on-light-strong leading-none">
                       {rating.toFixed(1)}/5
                     </span>
                   </div>
@@ -291,11 +291,11 @@ export function PropertyCard({
               <div className="hidden md:flex gap-1.5 md:gap-2 items-center h-8 md:h-11 shrink-0 select-none">
                 <DynamicIcon
                   name="trip-advisory"
-                  className="size-6 text-[#13213c] md:size-7"
+                  className="size-6 text-text-on-light-strong md:size-7"
                   aria-hidden
                 />
-                <div className="bg-[#90cef1] px-1 md:px-1.5 py-0.5 rounded-[4px] flex items-center justify-center shrink-0">
-                  <span className="font-body font-bold text-sm md:text-base text-[#13213c] leading-none">
+                <div className="bg-base-highlight-medium px-1 md:px-1.5 py-0.5 rounded-[4px] flex items-center justify-center shrink-0">
+                  <span className="font-body font-bold text-sm md:text-base text-text-on-light-strong leading-none">
                     {rating.toFixed(1)}/5
                   </span>
                 </div>
@@ -309,9 +309,9 @@ export function PropertyCard({
               {tags.map((tag, idx) => (
                 <div
                   key={idx}
-                  className="bg-[#e5e8f0] px-2 py-1 rounded-[4px] shrink-0"
+                  className="bg-ui-brand-primary-2x-light px-2 py-1 rounded-[4px] shrink-0"
                 >
-                  <span className="font-body font-medium text-[12px] md:text-[14px] text-[#475377] leading-normal whitespace-nowrap">
+                  <span className="font-body font-medium text-[12px] md:text-[14px] text-brand-minor-navy-600 leading-normal whitespace-nowrap">
                     {tag}
                   </span>
                 </div>
@@ -334,14 +334,14 @@ export function PropertyCard({
               ? "items-end text-right"
               : "items-end md:items-start text-right md:text-left"
           )}>
-            <span className="font-body font-medium text-sm text-[#5c5c5c] leading-tight">
+            <span className="font-body font-medium text-sm text-ui-medium leading-tight">
               {ratesFromLabel}
             </span>
-            <div className="flex items-baseline gap-1.5 text-[#13213c]">
-              <span className="font-body font-bold text-[22px] md:text-[30px] leading-none text-[#998b68]">
+            <div className="flex items-baseline gap-1.5 text-text-on-light-strong">
+              <span className="font-body font-bold text-[22px] md:text-[30px] leading-none text-brand-minor-gold-700">
                 {pricePerNight.toLocaleString()}
               </span>
-              <span className="font-body font-medium text-sm text-[#5c5c5c]">
+              <span className="font-body font-medium text-sm text-ui-medium">
                 {currency} {perNightLabel}
               </span>
             </div>
@@ -354,7 +354,7 @@ export function PropertyCard({
               onClick={(e) => e.stopPropagation()}
               className="hidden md:flex shrink-0 border-0 outline-none"
             >
-              <button className="bg-[#13213c] hover:bg-[#202b47] text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] px-5 py-3 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center border-0 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#13213c]">
+              <button className="bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] px-5 py-3 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center border-0 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand">
                 {bookingLabel}
               </button>
             </Link>

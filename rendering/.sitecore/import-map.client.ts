@@ -13,8 +13,8 @@ import React from 'react';
 import { CloudSDK } from '@sitecore-cloudsdk/core/browser';
 import { pageView } from '@sitecore-cloudsdk/events/browser';
 import { useSitecore, RichText, Text, Link, Image, NextImage, AppPlaceholder, CdpHelper, Placeholder } from '@sitecore-content-sdk/nextjs';
-import { useSearchParams, useRouter, usePathname, useParams } from 'next/navigation';
-import { SearchProperty, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
+import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { SearchProperty, DEFAULT_LABELS, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
 import dayjs from 'dayjs';
 import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
 import { usePropertyListing } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
@@ -83,13 +83,13 @@ const importMap = [
       { name: 'useSearchParams', value: useSearchParams },
       { name: 'useRouter', value: useRouter },
       { name: 'usePathname', value: usePathname },
-      { name: 'useParams', value: useParams },
     ]
   },
   {
     module: '@mhadm/ui-kit',
     exports: [
       { name: 'SearchProperty', value: SearchProperty },
+      { name: 'DEFAULT_LABELS', value: DEFAULT_LABELS },
       { name: 'Hero', value: Hero },
       { name: 'Typography', value: Typography },
       { name: 'Button', value: Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4 },

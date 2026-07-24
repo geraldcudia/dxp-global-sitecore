@@ -118,7 +118,7 @@
 
       .menu-mobile-navigate:checked ~ .menu-humburger::before {
         @apply text-text-basic-active text-[48px] fixed top-0 right-0 mt-[27px] mr-[18px] leading-0 border-0;
-        content: '\00d7';
+        content: "\00d7";
       }
 
       .menu-mobile-navigate:checked ~ .component-content {
@@ -128,7 +128,7 @@
       .menu-humburger {
         &::before {
           @apply w-[28px] h-[18px] mr-[18px] mt-[37px] block border-t-[6px] border-b-[6px] border-solid border-t-bg-black border-b-bg-black float-right z-[99] cursor-pointer;
-          content: '';
+          content: "";
         }
       }
     }

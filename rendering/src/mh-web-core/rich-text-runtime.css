@@ -1,8 +1,8 @@
 .rich-text {
-  color: var(--text-primary);
-  font-family: var(--font-family-body);
-  font-size: var(--font-size-text-md);
-  line-height: var(--line-height-text-md);
+  color: var(--color-text-on-light-strong);
+  font-family: var(--font-body);
+  font-size: var(--scale-16);
+  line-height: var(--scale-24);
   overflow-wrap: anywhere;
 }
 
@@ -23,72 +23,72 @@
 }
 
 .rich-text :where(h1, h2, h3, h4, h5, h6) {
-  color: var(--text-primary);
-  font-family: var(--font-family-display);
-  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-on-light-strong);
+  font-family: var(--font-heading);
+  font-weight: 700;
   letter-spacing: 0;
   margin-block: 0 1rem;
   overflow-wrap: anywhere;
 }
 
 .rich-text :where(h1) {
-  font-size: var(--font-size-display-2xl);
-  line-height: var(--line-height-display-2xl);
+  font-size: var(--scale-128);
+  line-height: var(--scale-116);
 }
 
 .rich-text :where(h2) {
-  font-size: var(--font-size-display-xl);
-  line-height: var(--line-height-display-xl);
+  font-size: var(--scale-96);
+  line-height: var(--scale-86);
 }
 
 .rich-text :where(h3) {
-  font-size: var(--font-size-display-lg);
-  line-height: var(--line-height-display-lg);
+  font-size: var(--scale-72);
+  line-height: var(--scale-64);
 }
 
 .rich-text :where(h4) {
-  font-size: var(--font-size-display-md);
-  line-height: var(--line-height-display-md);
+  font-size: var(--scale-56);
+  line-height: var(--scale-48);
 }
 
 .rich-text :where(h5) {
-  font-size: var(--font-size-display-sm);
-  line-height: var(--line-height-display-sm);
+  font-size: var(--scale-40);
+  line-height: var(--scale-36);
 }
 
 .rich-text :where(h6) {
-  font-size: var(--font-size-display-xs);
-  line-height: var(--line-height-display-xs);
+  font-size: var(--scale-30);
+  line-height: var(--scale-28);
 }
 
 .rich-text :where(.text-tiny) {
-  font-size: var(--font-size-text-xs);
-  line-height: var(--line-height-text-xs);
+  font-size: var(--scale-12);
+  line-height: var(--scale-18);
 }
 
 .rich-text :where(.text-small) {
-  font-size: var(--font-size-text-sm);
-  line-height: var(--line-height-text-sm);
+  font-size: var(--scale-14);
+  line-height: var(--scale-20);
 }
 
 .rich-text :where(.text-default) {
-  font-size: var(--font-size-text-md);
-  line-height: var(--line-height-text-md);
+  font-size: var(--scale-16);
+  line-height: var(--scale-24);
 }
 
 .rich-text :where(.text-big) {
-  font-size: var(--font-size-text-lg);
-  line-height: var(--line-height-text-lg);
+  font-size: var(--scale-22);
+  line-height: var(--scale-30);
 }
 
 .rich-text :where(.text-huge) {
-  font-size: var(--font-size-text-xl);
-  line-height: var(--line-height-text-xl);
+  font-size: var(--scale-30);
+  line-height: var(--scale-42);
 }
 
 .rich-text :where(.handwriting, .text-handwriting, .text-cursive) {
-  font-family: var(--font-family-secondary);
-  font-weight: var(--font-weight-regular);
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-weight: 400;
 }
 
 .rich-text

@@ -34,7 +34,7 @@ export const ModalHeader: React.FC<ModalHeaderProps> = ({
   };
 
   return (
-    <div className="bg-[#13213c] text-white flex justify-between items-center px-4 py-3 md:py-4 relative w-full shrink-0 select-none sticky top-0 z-50 shadow-md gap-[12px]">
+    <div className="bg-base-brand text-white flex justify-between items-center px-4 py-3 md:py-4 relative w-full shrink-0 select-none sticky top-0 z-50 shadow-md gap-[12px]">
       <div className="flex items-center justify-center">
         {showBack ? (
           <Button

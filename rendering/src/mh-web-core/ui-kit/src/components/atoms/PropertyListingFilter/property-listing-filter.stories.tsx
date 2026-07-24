@@ -4,8 +4,8 @@ import { PropertyListingFilter, PropertyListingFilterProps, PropertyListingFilte
 
 // Pixel-perfect visual mockups of Minor Hotel Brand Logos matching Figma
 const AnantaraLogo = () => (
-  <div className="flex flex-col items-center justify-center text-[#13213c] font-serif">
-    <svg className="size-6 text-[#13213c]" viewBox="0 0 24 24" fill="currentColor">
+  <div className="flex flex-col items-center justify-center text-text-on-light-strong font-serif">
+    <svg className="size-6 text-text-on-light-strong" viewBox="0 0 24 24" fill="currentColor">
       <path d="M12 2L1 21H23L12 2ZM12 6L19.5 19H4.5L12 6Z" />
     </svg>
     <span className="text-[10px] uppercase tracking-[2px] font-bold mt-1">ANANTARA</span>
@@ -13,28 +13,28 @@ const AnantaraLogo = () => (
 );
 
 const ElewanaLogo = () => (
-  <div className="text-[#13213c] italic font-serif text-lg font-semibold tracking-wider text-center">
+  <div className="text-text-on-light-strong italic font-serif text-lg font-semibold tracking-wider text-center">
     elewana
     <div className="text-[7px] uppercase tracking-[1px] font-sans font-bold -mt-1">collection</div>
   </div>
 );
 
 const WolseleyLogo = () => (
-  <div className="text-[#13213c] font-serif text-sm font-bold tracking-[3px] text-center uppercase">
+  <div className="text-text-on-light-strong font-serif text-sm font-bold tracking-[3px] text-center uppercase">
     THE WOLSELEY
     <div className="text-[8px] tracking-[2px] font-normal -mt-0.5">HOTELS</div>
   </div>
 );
 
 const TivoliLogo = () => (
-  <div className="text-[#13213c] font-serif text-xl font-bold tracking-[2px] text-center uppercase">
+  <div className="text-text-on-light-strong font-serif text-xl font-bold tracking-[2px] text-center uppercase">
     TIVOLI
     <div className="text-[6px] tracking-[1px] font-sans font-normal -mt-1.5">HOTELS & RESORTS</div>
   </div>
 );
 
 const MinorReserveLogo = () => (
-  <div className="text-[#13213c] font-serif text-[8px] font-bold tracking-[3px] text-center uppercase leading-tight">
+  <div className="text-text-on-light-strong font-serif text-[8px] font-bold tracking-[3px] text-center uppercase leading-tight">
     MINOR
     <br />
     RESERVE
@@ -44,44 +44,44 @@ const MinorReserveLogo = () => (
 );
 
 const NhCollectionLogo = () => (
-  <div className="text-[#13213c] font-sans text-[10px] font-bold tracking-[1.5px] text-center uppercase">
+  <div className="text-text-on-light-strong font-sans text-[10px] font-bold tracking-[1.5px] text-center uppercase">
     nH COLLECTION
     <div className="text-[6px] tracking-[1px] font-normal -mt-0.5">HOTELS & RESORTS</div>
   </div>
 );
 
 const NhowLogo = () => (
-  <div className="text-[#13213c] font-sans text-lg font-black tracking-normal text-center lowercase italic">
+  <div className="text-text-on-light-strong font-sans text-lg font-black tracking-normal text-center lowercase italic">
     nhow
   </div>
 );
 
 const AvaniLogo = () => (
-  <div className="text-[#13213c] font-sans text-base font-bold tracking-[4px] text-center uppercase">
+  <div className="text-text-on-light-strong font-sans text-base font-bold tracking-[4px] text-center uppercase">
     AVANI
   </div>
 );
 
 const ColbertLogo = () => (
-  <div className="text-[#13213c] font-serif text-base font-bold tracking-[3px] text-center uppercase">
+  <div className="text-text-on-light-strong font-serif text-base font-bold tracking-[3px] text-center uppercase">
     COLBERT
   </div>
 );
 
 const NhLogo = () => (
-  <div className="text-white bg-[#13213c] px-3 py-1 font-sans text-xs font-black tracking-tight text-center uppercase rounded-sm">
+  <div className="text-white bg-base-brand px-3 py-1 font-sans text-xs font-black tracking-tight text-center uppercase rounded-sm">
     nH
   </div>
 );
 
 const OaksLogo = () => (
-  <div className="text-[#13213c] font-sans text-base font-medium tracking-[4px] text-center uppercase">
+  <div className="text-text-on-light-strong font-sans text-base font-medium tracking-[4px] text-center uppercase">
     OAKS
   </div>
 );
 
 const IstayLogo = () => (
-  <div className="text-[#13213c] font-sans text-base font-normal tracking-tight text-center">
+  <div className="text-text-on-light-strong font-sans text-base font-normal tracking-tight text-center">
     i<span className="font-bold uppercase tracking-wider">Stay</span>
   </div>
 );

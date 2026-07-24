@@ -49,7 +49,7 @@ export function BookingConfirmationPaymentSummary({
 
       <div className="flex flex-col gap-4 md:flex-row md:items-stretch md:gap-3">
         {paidTodayLabel && (
-          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-3 rounded border border-[#e2daca] bg-[#faf6ef] p-4">
+          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-3 rounded border border-base-highlight-lower bg-base-primary-lower p-4">
             <p className="font-body text-[22px] font-medium uppercase leading-[30px] tracking-[2.2px] text-primary">
               {paidTodayLabel}
             </p>
