@@ -32,7 +32,7 @@ const ModalWithState: React.FC<ModalWithStateProps> = (props) => {
       </Button>
       <Modal {...props} isOpen={isOpen} onClose={() => setIsOpen(false)}>
         <div className="w-full max-w-lg mx-auto bg-white p-8 rounded-lg shadow-2xl text-center flex flex-col items-center gap-4">
-          <h3 className="text-2xl font-sans font-bold text-[#0e1934]">
+          <h3 className="text-2xl font-sans font-bold text-text-on-light-strong">
             Modal Content Title
           </h3>
           <p className="font-sans text-gray-600 leading-relaxed">
@@ -98,7 +98,7 @@ const CustomCloseModalWithState: React.FC<ModalWithStateProps> = (props) => {
 export const Default: Story = {
   render: (args) => <ModalWithState {...args} />,
   args: {
-    backdropBgColor: "bg-[#13213c]/90",
+    backdropBgColor: "bg-base-brand/90",
     backdropBlur: "backdrop-blur-[8px]",
     zIndex: "z-[100]",
     showCloseButton: true,

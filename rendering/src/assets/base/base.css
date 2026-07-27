@@ -1,18 +1,3 @@
-.button-default,
-.default {
-  @apply default-link-button bg-bg-submenu-active text-text-basic;
-}
-
-.button-success,
-.success {
-  @apply default-link-button bg-btn-green-light text-text-white hover:text-text-white hover:bg-btn-green;
-}
-
-.button-warning,
-.warning {
-  @apply default-link-button bg-btn-red text-text-white hover:text-text-white hover:bg-btn-red-active;
-}
-
 /* base richtext */
 
 h1,
@@ -21,30 +6,30 @@ h3,
 h4,
 h5,
 h6 {
-  @apply text-text-heading-color;
+  @apply text-text-on-light-strong;
 }
 h1,
 h2 {
-  @apply m-[10px_0];
+  @apply my-spacing-stack-lg;
 }
 h3,
 h4,
 p {
-  @apply m-[5px_0];
+  @apply my-spacing-stack-xs;
 }
 h5,
 h6 {
-  @apply m-[5px_0_0];
+  @apply mt-spacing-stack-xs mb-0;
 }
 strong {
   @apply font-bold;
 }
 ul,
 ol {
-  @apply py-[5px] ml-[10px];
+  @apply py-padding-2xs ml-spacing-inline-lg;
 }
 li {
-  @apply text-font-normal ml-[15px];
+  @apply text-body-md ml-spacing-inline-xl;
 }
 ul {
   li {
@@ -57,23 +42,23 @@ ol {
   }
 }
 a {
-  @apply text-text-red underline text-[1em] hover:text-text-basic-active;
+  @apply text-ui-brand-primary-medium underline text-[1em] hover:text-text-on-light-strong;
 }
 table {
-  @apply h-auto! border-2 border-solid border-border-gray;
+  @apply h-auto! border-2 border-solid border-outline-muted;
   &,
   tr,
   th,
   td {
-    @apply border-2 border-solid border-border-gray bg-bg-basic-color border-collapse align-middle;
+    @apply border-2 border-solid border-outline-muted bg-base-surface border-collapse align-middle;
   }
   tr,
   th,
   td {
-    @apply p-[5px];
+    @apply p-padding-2xs;
   }
   caption {
-    @apply bg-bg-light-gray overflow-hidden text-font-big font-bold text-[1.2em] p-[10px] ml-0;
+    @apply bg-base-secondary-lower overflow-hidden text-[1.2em] font-bold p-padding-md ml-0;
   }
   tr {
     @apply border-none;
@@ -83,7 +68,7 @@ table {
     @apply border-t-2 border-l-2;
   }
   th {
-    @apply bg-bg-lighter-gray text-font-normal font-bold p-[7px];
+    @apply bg-base-secondary-lower text-body-md font-bold p-padding-xs;
     &:first-child {
       @apply border-l-0;
     }

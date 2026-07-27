@@ -56,9 +56,9 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
   editButtonLabel = "Edit",
 }) => {
   return (
-    <div className="bg-[#e2daca] text-[#13213c] p-6 md:p-12 w-full h-full flex flex-col justify-start gap-6 font-body">
+    <div className="bg-base-highlight-lower text-text-on-light-strong p-6 md:p-12 w-full h-full flex flex-col justify-start gap-6 font-body">
       {/* Title */}
-      <h1 className="font-display text-[40px] md:text-[72px] font-bold uppercase leading-[36px] md:leading-[64px] tracking-[0px] text-[#13213c]">
+      <h1 className="font-display text-[40px] md:text-[72px] font-bold uppercase leading-[36px] md:leading-[64px] tracking-[0px] text-text-on-light-strong">
         {hotelName}
       </h1>
 
@@ -77,15 +77,15 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
       <div className="flex flex-col gap-3 w-full">
         {/* Check-In */}
         <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-text-on-light-strong">
             {checkInLabel}
           </span>
           <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+            <span className="font-bold text-base text-text-on-light-strong">
               {checkInDate}
             </span>
             {checkInTime && (
-              <span className="text-sm font-normal text-[#323d5e]">
+              <span className="text-sm font-normal text-text-on-light-medium">
                 {checkInTime}
               </span>
             )}
@@ -94,14 +94,14 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
 
         {/* Check-Out */}
         <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-text-on-light-strong">
             {checkOutLabel}
           </span>
           <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+            <span className="font-bold text-base text-text-on-light-strong">
               {checkOutDate}
             </span>
-            <span className="text-sm font-normal text-[#323d5e]">
+            <span className="text-sm font-normal text-text-on-light-medium">
               {checkOutTime ? `${checkOutTime}, ` : ""}{stayDuration}
             </span>
           </div>
@@ -109,14 +109,14 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
 
         {/* Rooms */}
         <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-text-on-light-strong">
             {roomsLabel}
           </span>
           <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+            <span className="font-bold text-base text-text-on-light-strong">
               {roomType}
             </span>
-            <span className="text-sm font-normal text-[#323d5e]">
+            <span className="text-sm font-normal text-text-on-light-medium">
               {guestsDetails}
             </span>
           </div>
@@ -124,14 +124,14 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
 
         {/* Payment Terms */}
         <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-text-on-light-strong">
             {paymentTermsLabel}
           </span>
           <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+            <span className="font-bold text-base text-text-on-light-strong">
               {paymentTerms}
             </span>
-            <span className="text-sm font-normal text-[#323d5e]">
+            <span className="text-sm font-normal text-text-on-light-medium">
               {cancellationPolicySummary}
             </span>
           </div>
@@ -143,7 +143,7 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
         <div className="self-start">
           <button
             onClick={onEdit}
-            className="uppercase tracking-[1.4px] text-sm font-medium text-[#13213c] underline underline-offset-[6px] decoration-1 hover:opacity-80 transition-opacity cursor-pointer border-0 bg-transparent p-0 outline-none"
+            className="uppercase tracking-[1.4px] text-sm font-medium text-text-on-light-strong underline underline-offset-[6px] decoration-1 hover:opacity-80 transition-opacity cursor-pointer border-0 bg-transparent p-0 outline-none"
           >
             {editButtonLabel}
           </button>

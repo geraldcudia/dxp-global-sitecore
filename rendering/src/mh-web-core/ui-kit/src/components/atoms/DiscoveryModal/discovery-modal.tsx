@@ -69,9 +69,7 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
 
   const handleApply = () => {
     const finalAmount =
-      selectedType === "custom"
-        ? customValue
-        : (selectedType as number);
+      selectedType === "custom" ? customValue : (selectedType as number);
     onApply(finalAmount);
     onClose();
   };
@@ -88,14 +86,14 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
         <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100">
           {/* Empty spacer to align title */}
           <div className="w-10 h-10 opacity-0" aria-hidden="true" />
-          
-          <h2 className="flex-1 text-center font-display text-[32px] md:text-[36px] font-bold text-ink uppercase tracking-wider">
+
+          <h2 className="flex-1 text-center font-display text-[32px] md:text-[36px] font-bold text-base-brand uppercase tracking-wider">
             {titleLabel}
           </h2>
-          
+
           <button
             onClick={onClose}
-            className="w-11 h-11 flex items-center justify-center text-ink/80 hover:text-ink transition-colors cursor-pointer border border-transparent hover:border-gray-200"
+            className="w-11 h-11 flex items-center justify-center text-base-brand/80 hover:text-base-brand transition-colors cursor-pointer border border-transparent hover:border-gray-200"
             aria-label="Close modal"
           >
             <DynamicIcon name="close" className="w-4 h-4" />
@@ -105,7 +103,7 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
         {/* Content Area */}
         <div className="p-6 flex flex-col gap-6 max-h-[500px] overflow-y-auto">
           <div className="flex flex-col gap-4">
-            <h3 className="text-xs font-bold tracking-[1.6px] uppercase text-ink/70">
+            <h3 className="text-xs font-bold tracking-[1.6px] uppercase text-base-brand/70">
               {selectAmountLabel}
             </h3>
 
@@ -116,12 +114,12 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
                 onClick={() => handleOptionSelect(maxAmount)}
                 className={`flex items-center justify-between p-4 border text-left transition-all ${
                   selectedType === maxAmount
-                    ? "border-ink bg-gray-50/50"
+                    ? "border-base-brand bg-gray-50/50"
                     : "border-gray-200 hover:border-gray-300"
                 }`}
               >
                 <div className="flex flex-col">
-                  <span className="font-semibold text-ink text-base">
+                  <span className="font-semibold text-base-brand text-base">
                     D$ {maxAmount}
                   </span>
                   <span className="text-sm text-gray-neutral-600">
@@ -131,7 +129,7 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
                 <div
                   className={`w-6 h-6 rounded-full flex items-center justify-center border transition-all ${
                     selectedType === maxAmount
-                      ? "border-ink bg-ink text-white"
+                      ? "border-base-brand bg-base-brand text-white"
                       : "border-gray-400"
                   }`}
                 >
@@ -146,22 +144,23 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
                 onClick={() => handleOptionSelect(maxAmount / 2)}
                 className={`flex items-center justify-between p-4 border text-left transition-all ${
                   selectedType === maxAmount / 2
-                    ? "border-ink bg-gray-50/50"
+                    ? "border-base-brand bg-gray-50/50"
                     : "border-gray-200 hover:border-gray-300"
                 }`}
               >
                 <div className="flex flex-col">
-                  <span className="font-semibold text-ink text-base">
+                  <span className="font-semibold text-base-brand text-base">
                     D$ {maxAmount / 2}
                   </span>
                   <span className="text-sm text-gray-neutral-600">
-                    = {currency} {((maxAmount / 2) * exchangeRate).toLocaleString()}
+                    = {currency}{" "}
+                    {((maxAmount / 2) * exchangeRate).toLocaleString()}
                   </span>
                 </div>
                 <div
                   className={`w-6 h-6 rounded-full flex items-center justify-center border transition-all ${
                     selectedType === maxAmount / 2
-                      ? "border-ink bg-ink text-white"
+                      ? "border-base-brand bg-base-brand text-white"
                       : "border-gray-400"
                   }`}
                 >
@@ -176,12 +175,14 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
                 onClick={() => handleOptionSelect("custom")}
                 className={`flex items-center justify-between p-4 border text-left transition-all ${
                   selectedType === "custom"
-                    ? "border-ink bg-gray-50/50"
+                    ? "border-base-brand bg-gray-50/50"
                     : "border-gray-200 hover:border-gray-300"
                 }`}
               >
                 <div className="flex flex-col">
-                  <span className="font-semibold text-ink text-base">{customAmountLabel}</span>
+                  <span className="font-semibold text-base-brand text-base">
+                    {customAmountLabel}
+                  </span>
                   <span className="text-sm text-gray-neutral-600">
                     = {currency} {(customValue * exchangeRate).toLocaleString()}
                   </span>
@@ -189,7 +190,7 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
                 <div
                   className={`w-6 h-6 rounded-full flex items-center justify-center border transition-all ${
                     selectedType === "custom"
-                      ? "border-ink bg-ink text-white"
+                      ? "border-base-brand bg-base-brand text-white"
                       : "border-gray-400"
                   }`}
                 >
@@ -206,7 +207,7 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
             <div className="flex flex-col gap-4 mt-2">
               {/* Massive Value Display */}
               <div className="text-center">
-                <span className="text-ink font-bold text-[32px] md:text-[36px]">
+                <span className="text-base-brand font-bold text-[32px] md:text-[36px]">
                   D$ {customValue}
                 </span>
               </div>
@@ -220,9 +221,9 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
                   step={10}
                   value={customValue}
                   onChange={(e) => setCustomValue(parseInt(e.target.value, 10))}
-                  className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-ink"
+                  className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-base-brand"
                 />
-                <div className="flex justify-between text-sm text-ink/75 font-medium">
+                <div className="flex justify-between text-sm text-base-brand/75 font-medium">
                   <span>D$ 10</span>
                   <span>D$ {maxAmount}</span>
                 </div>

@@ -4,7 +4,13 @@ import React, { JSX, Suspense, useState } from "react";
 import { Field, useSitecore, LinkField } from "@sitecore-content-sdk/nextjs";
 import { useSearchParams, useRouter } from "next/navigation";
 import { ComponentProps } from "lib/component-props";
-import { SearchProperty, type SearchPropertyLabels, type SearchData, type RoomSelection, DEFAULT_LABELS } from "@mhadm/ui-kit";
+import {
+  SearchProperty,
+  type SearchPropertyLabels,
+  type SearchData,
+  type RoomSelection,
+  DEFAULT_LABELS,
+} from "@mhadm/ui-kit";
 import dayjs from "dayjs";
 import { useTranslations } from "next-intl";
 
@@ -92,10 +98,8 @@ type SearchPanelProps = ComponentProps & {
 // Inner component to safely read useSearchParams inside a Suspense boundary
 const SearchPanelInner = ({
   props,
-  variant,
 }: {
   props: SearchPanelProps;
-  variant: "light" | "dark";
 }): JSX.Element => {
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -115,7 +119,9 @@ const SearchPanelInner = ({
   const [searchData, setSearchData] = useState<SearchData>(() => {
     const destination = searchParams.get("destination") || "";
     const checkIn = searchParams.get("checkIn") || dayjs().format("YYYY-MM-DD");
-    const checkOut = searchParams.get("checkOut") || dayjs().add(1, "day").format("YYYY-MM-DD");
+    const checkOut =
+      searchParams.get("checkOut") ||
+      dayjs().add(1, "day").format("YYYY-MM-DD");
 
     const roomsStr = searchParams.get("rooms");
     const rooms = roomsStr ? parseInt(roomsStr, 10) : 1;
@@ -145,7 +151,8 @@ const SearchPanelInner = ({
     };
   });
 
-  const propertyListUrl = fields?.PropertyListingUrl?.value?.href || "/properties";
+  const propertyListUrl =
+    fields?.PropertyListingUrl?.value?.href || "/properties";
 
   const constructQueryString = (data: SearchData) => {
     const params = new URLSearchParams();
@@ -154,8 +161,10 @@ const SearchPanelInner = ({
     if (data.checkOut) params.set("checkOut", data.checkOut);
     if (data.rooms) params.set("rooms", data.rooms.toString());
     if (data.adults) params.set("adults", data.adults.toString());
-    if (data.children !== undefined) params.set("child", data.children.toString());
-    if (data.selectedExperience) params.set("selectedExperience", data.selectedExperience);
+    if (data.children !== undefined)
+      params.set("child", data.children.toString());
+    if (data.selectedExperience)
+      params.set("selectedExperience", data.selectedExperience);
     if (data.promoCode) params.set("promoCode", data.promoCode);
     return params.toString();
   };
@@ -268,30 +277,24 @@ const SearchPanelInner = ({
   };
 
   return (
-    <div className={`w-full ${variant === "light" ? "bg-white" : "bg-[#13213c]"}`}>
-      <SearchProperty
-        key={JSON.stringify(searchData)}
-        isEdit={isEdit}
-        initialSearchData={searchData}
-        onSearch={handleSearch}
-        labels={labels}
-      />
-    </div>
+    <SearchProperty
+      key={JSON.stringify(searchData)}
+      isEdit={isEdit}
+      initialSearchData={searchData}
+      onSearch={handleSearch}
+      labels={labels}
+    />
   );
 };
 
 export const Default = (props: SearchPanelProps): JSX.Element => {
-  const variant =
-    props.params?.Theme?.toLowerCase() === "light" ? "light" : "dark";
   const { page: sitecorePage } = useSitecore();
   const isEditing = sitecorePage?.mode?.isEditing ?? false;
   const id = props.params?.RenderingIdentifier;
 
   // Fallback view for SSR/Suspense loading state (acts as skeletal fallback without url search params)
   const SearchBarFallback = (): JSX.Element => (
-    <div className={`w-full ${variant === "light" ? "bg-white" : "bg-[#13213c]"}`}>
-      <SearchProperty isEdit={false} />
-    </div>
+    <SearchProperty isEdit={false} />
   );
 
   return (
@@ -300,7 +303,7 @@ export const Default = (props: SearchPanelProps): JSX.Element => {
         <SearchBarFallback />
       ) : (
         <Suspense fallback={<SearchBarFallback />}>
-          <SearchPanelInner props={props} variant={variant} />
+          <SearchPanelInner props={props} />
         </Suspense>
       )}
     </div>

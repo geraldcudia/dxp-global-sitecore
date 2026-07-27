@@ -286,7 +286,7 @@ const PropertyListingContent = (props: PropertyListingProps) => {
   if (status === "loading") {
     return (
       <div className="flex flex-col items-center justify-center py-40 select-none">
-        <div className="size-10 border-4 border-[#13213c] border-t-transparent rounded-full animate-spin"></div>
+        <div className="size-10 border-4 border-base-brand border-t-transparent rounded-full animate-spin"></div>
         <span className="text-sm text-gray-500 mt-4 font-sans font-medium uppercase tracking-[1.2px]">
           Loading Properties...
         </span>
@@ -298,7 +298,7 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     return (
       <div className="max-w-md mx-auto my-20 p-6 bg-white border border-gray-100 text-center shadow-sm rounded">
         <span className="text-5xl">⚠️</span>
-        <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+        <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
           Error Loading Catalog
         </h3>
         <p className="text-sm text-gray-500 mt-2">{error}</p>

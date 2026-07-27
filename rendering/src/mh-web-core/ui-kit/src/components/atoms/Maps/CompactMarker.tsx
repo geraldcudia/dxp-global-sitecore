@@ -30,7 +30,7 @@ export const CompactMarker = React.memo(function CompactMarker({
         </span>
       )}
 
-      <div className="flex flex-col rounded bg-ink px-3 py-2 whitespace-nowrap">
+      <div className="flex flex-col rounded bg-base-brand px-3 py-2 whitespace-nowrap">
         {hotelName && (
           <span className="mb-1 max-w-[160px] truncate text-[20px] font-normal leading-[26px] text-white/80">
             {hotelName}
@@ -47,7 +47,7 @@ export const CompactMarker = React.memo(function CompactMarker({
       </div>
 
       <div className="h-[10.5px] w-[24px]">
-        <div className="mx-auto h-0 w-0 border-l-[12px] border-r-[12px] border-t-[10.5px] border-l-transparent border-r-transparent border-t-ink" />
+        <div className="mx-auto h-0 w-0 border-l-[12px] border-r-[12px] border-t-[10.5px] border-l-transparent border-r-transparent border-t-base-brand" />
       </div>
     </button>
   );

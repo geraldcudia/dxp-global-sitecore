@@ -36,7 +36,7 @@ export const SingleImage: Story = {
         ),
         subtitle: (
           <Typography
-            variant="sh1"
+            variant="sh4"
             color="white"
             className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
           >
@@ -95,7 +95,7 @@ export const SingleVideo: Story = {
         ),
         subtitle: (
           <Typography
-            variant="sh1"
+            variant="sh4"
             color="white"
             className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
           >
@@ -142,7 +142,7 @@ export const MultipleItemsSlider: Story = {
         ),
         subtitle: (
           <Typography
-            variant="sh1"
+            variant="sh4"
             color="white"
             className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
           >
@@ -179,7 +179,7 @@ export const MultipleItemsSlider: Story = {
         ),
         subtitle: (
           <Typography
-            variant="sh1"
+            variant="sh4"
             color="white"
             className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
           >
@@ -233,7 +233,7 @@ export const MultipleItemsSlider: Story = {
         ),
         subtitle: (
           <Typography
-            variant="sh1"
+            variant="sh4"
             color="white"
             className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
           >

@@ -24,13 +24,13 @@ function SummaryColumn({ item }: { item?: SummaryItem }) {
   return (
     <div className="flex flex-row md:flex-col items-start md:gap-2 gap-6 w-full md:flex-1">
       {label && (
-        <p className="font-body text-md font-medium uppercase tracking-[1.6px] text-primary leading-6 shrink-0 w-28 md:w-auto">
+        <p className="font-body text-md font-medium uppercase tracking-[1.6px] text-base-brand leading-6 shrink-0 w-28 md:w-auto">
           {label}
         </p>
       )}
       <div className="flex flex-col gap-1 items-start text-left">
         {value && (
-          <p className="font-body text-md font-bold text-primary leading-6">
+          <p className="font-body text-md font-bold text-base-brand leading-6">
             {value}
           </p>
         )}
@@ -64,13 +64,13 @@ export function BookingConfirmationSummary({
       <div className="flex gap-3">
         <div className="flex flex-1 flex-col gap-3">
           {sectionLabel && (
-            <p className="font-body text-lg font-medium uppercase tracking-[2.2px] text-primary leading-[30px]">
+            <p className="font-body text-lg font-medium uppercase tracking-[2.2px] text-base-brand leading-[30px]">
               {sectionLabel}
             </p>
           )}
 
           {hotelName && (
-            <h3 className="font-display text-display-md font-bold text-primary leading-[64px]">
+            <h3 className="typography-h3 font-bold text-text-on-light-strong">
               {hotelName}
             </h3>
           )}
@@ -82,7 +82,7 @@ export function BookingConfirmationSummary({
                 className="size-6 shrink-0 text-primary"
                 aria-hidden
               />
-              <p className="font-body text-md underline decoration-solid text-primary leading-6">
+              <p className="font-body text-md underline decoration-solid text-base-brand leading-6">
                 {locationText}
               </p>
             </div>
@@ -100,7 +100,7 @@ export function BookingConfirmationSummary({
         <button
           type="button"
           onClick={onModifyBooking}
-          className="font-body text-sm font-medium uppercase tracking-[1.4px] text-primary text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
+          className="font-body text-sm font-medium uppercase tracking-[1.4px] text-base-brand text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
         >
           {modifyBookingLabel}
         </button>
