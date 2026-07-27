@@ -156,11 +156,20 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
   children,
 }) => {
   const isDark = theme === "dark";
+  const { width } = useContext(ModalContext);
+  const desktopPxClass =
+    width === "large"
+      ? "md:px-padding-3xl"
+      : width === "medium"
+        ? "md:px-padding-3xl"
+        : "md:px-padding-lg";
 
   return (
     <div
       className={cn(
-        "flex-none flex items-center justify-between px-padding-2xl py-padding-xl select-none w-full shrink-0",
+        "flex-none flex items-center justify-between py-padding-md md:py-padding-lg select-none w-full shrink-0",
+        "px-padding-lg",
+        desktopPxClass,
         isDark
           ? "bg-base-brand text-text-on-dark-strong"
           : "bg-base-surface text-text-on-light-strong",
