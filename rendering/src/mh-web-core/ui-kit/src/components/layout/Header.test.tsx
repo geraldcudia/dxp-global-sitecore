@@ -1,11 +1,14 @@
 import React from "react";
-import { render, screen, fireEvent } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import Link from "next/link";
 import { Header } from "./Header";
 
 jest.mock("next/link", () => {
-  const MockLink = React.forwardRef<HTMLAnchorElement, any>(
+  const MockLink = React.forwardRef<
+    HTMLAnchorElement,
+    React.AnchorHTMLAttributes<HTMLAnchorElement>
+  >(
     (
       { href, children, className, "aria-label": ariaLabel, onClick, ...rest },
       ref,
@@ -52,12 +55,7 @@ const defaultLanguages = [
 ];
 
 function renderHeader(props: React.ComponentProps<typeof Header> = {}) {
-  return render(
-    <Header
-      languages={defaultLanguages}
-      {...props}
-    />,
-  );
+  return render(<Header languages={defaultLanguages} {...props} />);
 }
 
 async function openMobileMenu() {

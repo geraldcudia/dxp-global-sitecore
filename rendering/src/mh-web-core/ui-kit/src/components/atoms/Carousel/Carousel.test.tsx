@@ -5,7 +5,7 @@ import { Carousel } from "./Carousel";
 import type { CarouselProps } from "./Carousel.types";
 import "./mockData";
 
-let emblaCallbacks: Record<string, Function[]> = {};
+let emblaCallbacks: Record<string, ((...args: unknown[]) => void)[]> = {};
 let mockContainerElement = document.createElement("div");
 
 const mockEmblaApi = {
@@ -128,14 +128,14 @@ describe("Carousel", () => {
   });
 
   it("handles autoplay logic and visibility observation", () => {
-    let observerCallback: Function = () => {};
+    let observerCallback: (entries: { isIntersecting: boolean }[]) => void = () => {};
     global.IntersectionObserver = jest.fn().mockImplementation((cb) => {
       observerCallback = cb;
       return {
         observe: jest.fn(),
         disconnect: jest.fn(),
       };
-    }) as any;
+    }) as unknown as typeof global.IntersectionObserver;
 
     render(
       <Carousel
