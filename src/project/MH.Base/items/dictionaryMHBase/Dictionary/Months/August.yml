@@ -18,10 +18,10 @@ Languages:
   Fields:
   - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
     Hint: Phrase
-    Value: August
+    Value: Aug
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "9cbd6292-9e69-4935-9875-9ddf0b68d91a"
+    Value: "51de2b2f-328f-4266-8df9-9c609114605a"
   Versions:
   - Version: 1
     Fields:
@@ -38,11 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "b62fae38-ade0-4220-a679-c4ef75f052f4"
+      Value: "5d9d37ee-4742-4d3d-a563-e870048772a9"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260703T072651Z
+      Value: 20260727T022954Z

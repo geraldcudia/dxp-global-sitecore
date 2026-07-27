@@ -3,6 +3,13 @@ ID: "6df58337-78d7-4794-b57c-152eab8ebeb5"
 Parent: "cbf59ab5-396b-4479-a84e-4db73eebdf3f"
 Template: "0a92feee-0e15-4e81-b044-2ad901b88ddd"
 Path: /sitecore/system/Settings/Foundation/Global/Enums/ButtonType
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "006f56ee-fcf1-4f6e-80c5-1e26c73d0a30"
 Languages:
 - Language: en
   Fields:
@@ -28,11 +35,11 @@ Languages:
         sitecore\lumali@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "78bf1615-8874-4e01-9a8a-38075943eabd"
+      Value: "6b176488-0aa8-4690-878c-156590920a5f"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260622T032115Z
+      Value: 20260723T093241Z

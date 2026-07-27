@@ -110,7 +110,10 @@ function RateCard({
         {badges && badges.length > 0 && (
           <div className="flex flex-wrap gap-2 items-start">
             {badges.map((badge) => (
-              <div key={badge} className="bg-ui-brand-primary-2x-light px-2 py-1 rounded-[4px]">
+              <div
+                key={badge}
+                className="bg-ui-brand-primary-2x-light px-2 py-1 rounded-[4px]"
+              >
                 <span className="font-sans font-medium text-sm text-brand-minor-navy-600 whitespace-nowrap leading-[20px]">
                   {badge}
                 </span>
@@ -229,9 +232,7 @@ function RoomRateContent({
           <div className="flex gap-2 items-start">
             <span className="font-body font-normal text-base text-white leading-[24px]">
               {memberTierPrefix}
-              <strong className="font-sans font-bold">
-                {memberTierName}
-              </strong>
+              <strong className="font-sans font-bold">{memberTierName}</strong>
               {memberTierSuffix}
             </span>
           </div>
@@ -309,19 +310,24 @@ export const RoomRate = React.memo(function RoomRate({
   closeAriaLabel = "Close rate details",
   className,
 }: RoomRateProps) {
+  const [isMobile, setIsMobile] = React.useState(false);
+
+  React.useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)");
+    setIsMobile(mq.matches);
+    const handler = (e: MediaQueryListEvent) => setIsMobile(e.matches);
+    mq.addEventListener("change", handler);
+    return () => mq.removeEventListener("change", handler);
+  }, []);
+
   if (!isOpen) return null;
 
   return (
     <>
       {/* Mobile — full-screen modal (like All Amenities) */}
-      <div className="flex md:hidden">
-        <Modal
-          isOpen={isOpen}
-          onClose={onClose}
-          showCloseButton={false}
-          className="md:hidden"
-        >
-          <div className="h-full w-full bg-base-brand flex flex-col gap-6 items-start p-4 overflow-y-auto">
+      {isMobile && (
+        <Modal isOpen={isOpen} onClose={onClose} showCloseButton={false}>
+          <div className="h-full w-full bg-[#13213c] flex flex-col gap-6 items-start p-4 overflow-y-auto">
             <RoomRateContent
               rates={rates}
               memberTierName={memberTierName}
@@ -334,10 +340,12 @@ export const RoomRate = React.memo(function RoomRate({
             />
           </div>
         </Modal>
-      </div>
+      )}
 
       {/* Desktop — inline navy overlay (current behavior) */}
-      <div className={cn("hidden md:flex flex-col items-center w-full", className)}>
+      <div
+        className={cn("hidden md:flex flex-col items-center w-full", className)}
+      >
         {/* Up arrow indicator */}
         <div className="flex items-center justify-center mb-[-4px] size-6 relative z-10">
           <div className="-rotate-90">

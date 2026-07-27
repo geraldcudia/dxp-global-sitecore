@@ -147,19 +147,20 @@ export const RoomCards = React.memo(function RoomCards({
   const [activeImageIndex, setActiveImageIndex] = React.useState(0);
   const [isHovered, setIsHovered] = React.useState(false);
 
-  const hasImages = images.length > 0;
-  const showGalleryControls = images.length > 1;
+  const validImages = (images || []).filter((img) => typeof img === "string" && img.trim().length > 0);
+  const hasImages = validImages.length > 0;
+  const showGalleryControls = validImages.length > 1;
 
   const handlePrevImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    setActiveImageIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
+    setActiveImageIndex((prev) => (prev === 0 ? validImages.length - 1 : prev - 1));
   };
 
   const handleNextImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    setActiveImageIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
+    setActiveImageIndex((prev) => (prev === validImages.length - 1 ? 0 : prev + 1));
   };
 
   return (
@@ -175,7 +176,7 @@ export const RoomCards = React.memo(function RoomCards({
       <div className="relative w-full md:w-[553px] shrink-0 overflow-hidden bg-gray-50 aspect-[343/229] md:aspect-auto md:min-h-[355px]">
         {hasImages ? (
           <img
-            src={images[activeImageIndex]}
+            src={validImages[activeImageIndex]}
             alt={`${roomName} view`}
             className="absolute inset-0 size-full object-cover transition-transform duration-700 hover:scale-[1.02]"
             loading="lazy"

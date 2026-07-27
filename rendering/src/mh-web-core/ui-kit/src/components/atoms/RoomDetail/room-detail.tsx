@@ -46,7 +46,8 @@ export function RoomDetail({
   closeButtonAriaLabel = "Close room details",
   noImageLabel = "No image available",
 }: RoomDetailProps) {
-  const currentImage = images[0] || null;
+  const validImages = (images || []).filter((img) => typeof img === "string" && img.trim().length > 0);
+  const currentImage = validImages[0] || null;
 
   return (
     <Modal

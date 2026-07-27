@@ -42,8 +42,11 @@ export function PropertyDetailSummary({
   const [amenitiesModalOpen, setAmenitiesModalOpen] = useState(false);
   const expandableId = useId();
 
-  const hasHeroImages = heroImages.length > 0;
-  const isMultipleHeroImages = heroImages.length > 1;
+  const validHeroImages = (heroImages || []).filter(
+    (img) => typeof img?.src === "string" && img.src.trim().length > 0,
+  );
+  const hasHeroImages = validHeroImages.length > 0;
+  const isMultipleHeroImages = validHeroImages.length > 1;
   const isVertical = layout === "vertical";
 
   const [emblaRef, emblaApi] = useEmblaCarousel({
@@ -93,7 +96,7 @@ export function PropertyDetailSummary({
           {/* Carousel viewport */}
           <div className="h-full w-full overflow-hidden" ref={emblaRef}>
             <div className="flex h-full">
-              {heroImages.map((image, index) => (
+              {validHeroImages.map((image, index) => (
                 <div
                   key={index}
                   className="relative h-full min-w-0 flex-[0_0_100%]"
@@ -118,15 +121,21 @@ export function PropertyDetailSummary({
             className="absolute top-4 md:top-[29px] left-1/2 h-8 w-16 md:h-[50px] md:w-[100px] -translate-x-1/2 object-contain"
           />
 
-          {/* Centered content: hotel name + stars */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-[48px]">
+          {/* Main content: hotel name + stars (bottom-aligned for vertical variant per Figma) */}
+          <div
+            className={cn(
+              "absolute inset-0 flex flex-col items-center px-4 md:px-[48px]",
+              isVertical
+                ? "justify-end pb-[72px] md:pb-[88px]"
+                : "justify-center",
+            )}
+          >
             <div className="flex flex-col items-center gap-[12px]">
               {/* Hotel name */}
               <Typography
                 as="h1"
                 variant="h3"
-                color="white"
-                className="text-center"
+                className="text-center text-white text-[40px] leading-[48px] md:text-display-lg md:leading-[64px]"
               >
                 {resolveValue(fields.hero.hotelName)}
               </Typography>
@@ -586,10 +595,7 @@ export function PropertyDetailSummary({
           <div className="relative mx-auto flex h-full w-full flex-col overflow-hidden bg-white md:my-8 md:h-[auto] md:max-h-[85vh] md:max-w-[666px] md:border md:border-gray-100 md:shadow-2xl">
             <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-ui-ghost px-8">
               <div className="size-[44px]" />
-              <Typography
-                variant="h4"
-                color="on-light-strong"
-              >
+              <Typography variant="h4" color="on-light-strong">
                 {resolveValue(fields.modalTitle)}
               </Typography>
               <button
