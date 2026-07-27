@@ -130,3 +130,21 @@ export const CustomLabels: Story = {
     },
   },
 };
+
+export const MobileViewport: Story = {
+  args: {
+    fields: defaultFields,
+    data: defaultData,
+  },
+  parameters: {
+    viewport: {
+      defaultViewport: "mobile1",
+    },
+    docs: {
+      description: {
+        story:
+          "Mobile viewport (375px). Title uses smaller font size, content fits without horizontal scroll.",
+      },
+    },
+  },
+};

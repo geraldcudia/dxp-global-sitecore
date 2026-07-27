@@ -14,19 +14,31 @@ export function BookingConfirmationContainer({
   className,
 }: BookingConfirmationContainerProps) {
   return (
-    <div className={cn("flex w-full flex-col bg-white", className)}>
+    <div
+      className={cn(
+        "flex w-full flex-col bg-base-surface overflow-hidden",
+        className,
+      )}
+    >
       {banner && <BookingConfirmationBanner {...banner} />}
-      <div className="mx-auto flex w-full max-w-[666px] flex-col gap-0 px-6 md:px-0">
-        {summary && <BookingConfirmationSummary {...summary} />}
 
-        {paymentSummary && (
-          <BookingConfirmationPaymentSummary {...paymentSummary} />
-        )}
+      {/* Details section: full-width white background, 40px vertical padding, centered 666px frame */}
+      <div className="w-full bg-base-surface py-[40px] flex justify-center">
+        {/* Inner Frame: max 666px, no gap between cards */}
+        <div className="w-full max-w-[666px] flex flex-col">
+          {summary && <BookingConfirmationSummary {...summary} />}
 
-        {loyaltySummary && (
-          <BookingConfirmationLoyaltySummary {...loyaltySummary} />
-        )}
+          {paymentSummary && (
+            <BookingConfirmationPaymentSummary {...paymentSummary} />
+          )}
+
+          {loyaltySummary && (
+            <BookingConfirmationLoyaltySummary {...loyaltySummary} />
+          )}
+        </div>
       </div>
     </div>
   );
 }
+
+export default BookingConfirmationContainer;
