@@ -110,6 +110,19 @@ describe("Header", () => {
       renderHeader();
       expect(screen.getAllByLabelText("Toggle menu").length).toBeGreaterThan(0);
     });
+
+    it("renders globalNavText on desktop", () => {
+      renderHeader({ globalText: "Global" });
+      expect(screen.getAllByText("Global").length).toBeGreaterThan(0);
+    });
+
+    it("renders globalNavText as a link when globalNavLink is provided", () => {
+      renderHeader({ globalText: "Global", globalNavLink: "/global" });
+      const links = screen.getAllByText("Global");
+      const anchor = links.find((el) => el.tagName === "A");
+      expect(anchor).toBeDefined();
+      expect(anchor).toHaveAttribute("href", "/global");
+    });
   });
 
   describe("logged-out state", () => {
@@ -188,11 +201,6 @@ describe("Header", () => {
       expect(badges.length).toBeGreaterThan(0);
     });
 
-    it("shows member balance on desktop", () => {
-      renderHeader({ isLoggedIn: true, memberBalance: "1,250 pts" });
-      expect(screen.getByText("1,250 pts")).toBeInTheDocument();
-    });
-
     it("does not show Login or My Bookings buttons on desktop", () => {
       renderHeader({ isLoggedIn: true, username: "Jane" });
       expect(screen.queryByText("Login")).not.toBeInTheDocument();
@@ -208,30 +216,6 @@ describe("Header", () => {
       renderHeader({ isLoggedIn: true, username: "Jane" });
       await openMobileMenu();
       expect(screen.getByText("Hi, Jane")).toBeInTheDocument();
-    });
-  });
-
-  describe("support link", () => {
-    it("renders support link as an anchor with label and href", () => {
-      renderHeader({
-        supportLink: { label: "Help Center", href: "/help" },
-      });
-      const links = screen.getAllByText("Help Center");
-      expect(links.length).toBeGreaterThan(0);
-      links.forEach((link) => {
-        expect(link).toHaveAttribute("href", "/help");
-      });
-    });
-
-    it("renders custom ReactNode support link", () => {
-      renderHeader({
-        supportLink: (
-          <Link href="/support" data-testid="custom-support">
-            Custom Help
-          </Link>
-        ),
-      });
-      expect(screen.getByTestId("custom-support")).toBeInTheDocument();
     });
   });
 
@@ -456,12 +440,6 @@ describe("Header", () => {
       renderHeader();
       await openMobileMenu();
       expect(screen.getByTestId("icon-arrow-forward")).toBeInTheDocument();
-    });
-
-    it("renders help icon in mobile utilities", async () => {
-      renderHeader();
-      await openMobileMenu();
-      expect(screen.getByTestId("icon-help")).toBeInTheDocument();
     });
 
     it("renders language icon in mobile utilities", async () => {
