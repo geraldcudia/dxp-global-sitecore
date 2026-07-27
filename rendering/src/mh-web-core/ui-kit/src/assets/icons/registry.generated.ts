@@ -102,6 +102,7 @@ import TripAdvisoryIcon from "./generated/TripAdvisoryIcon";
 import ValetServiceIcon from "./generated/ValetServiceIcon";
 import VanitiesIcon from "./generated/VanitiesIcon";
 import VerifiedIcon from "./generated/VerifiedIcon";
+import VerifiedShieldIcon from "./generated/VerifiedShieldIcon";
 import View_360Icon from "./generated/View_360Icon";
 import VisaIcon from "./generated/VisaIcon";
 import WardrobeIcon from "./generated/WardrobeIcon";
@@ -215,6 +216,7 @@ export type GeneratedIconName =
   "valet-service" |
   "vanities" |
   "verified" |
+  "verified-shield" |
   "view-360" |
   "visa" |
   "wardrobe" |
@@ -332,6 +334,7 @@ export const generatedIconRegistry = {
   "valet-service": ValetServiceIcon,
   "vanities": VanitiesIcon,
   "verified": VerifiedIcon,
+  "verified-shield": VerifiedShieldIcon,
   "view-360": View_360Icon,
   "visa": VisaIcon,
   "wardrobe": WardrobeIcon,
@@ -1040,6 +1043,13 @@ export const generatedIconMetadata = [
     componentName: "VerifiedIcon",
     sourceName: "verified",
     sourcePath: "raw/generals/verified.svg",
+  },
+  {
+    name: "verified-shield",
+    category: "generals",
+    componentName: "VerifiedShieldIcon",
+    sourceName: "verified-shield",
+    sourcePath: "raw/generals/verified-shield.svg",
   },
   {
     name: "view-360",

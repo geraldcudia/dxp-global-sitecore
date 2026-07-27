@@ -46,9 +46,9 @@ const meta = {
       description:
         "Member tier code (S=Silver, G=Gold, P=Platinum, T=Titanium)",
     },
-    memberBalance: {
+    globalText: {
       control: "text",
-      description: "Member discovery dollars balance",
+      description: "Text for the global nav link displayed between hamburger and language selector",
     },
   },
 } satisfies Meta<typeof Header>;
@@ -190,8 +190,8 @@ export const LightMemberBig: Story = {
     position: "block",
     isLoggedIn: true,
     username: "James",
-    memberTier: "Silver",
-    memberBalance: "D$ 450.00",
+    memberTier: "S",
+    globalText: "Global",
     navItems: MOCK_NAV_ITEMS,
   },
 };
@@ -204,8 +204,8 @@ export const DarkMemberBig: Story = {
     position: "block",
     isLoggedIn: true,
     username: "James Watson",
-    memberTier: "Titanium",
-    memberBalance: "D$ 1,250.00",
+    memberTier: "T",
+    globalText: "Global",
     navItems: MOCK_NAV_ITEMS,
   },
 };
@@ -228,8 +228,7 @@ export const DarkMemberSmall: Story = {
     position: "block",
     isLoggedIn: true,
     username: "James Watson",
-    memberTier: "Gold",
-    memberBalance: "D$ 680.00",
+    memberTier: "G",
   },
 };
 
@@ -241,8 +240,8 @@ export const DarkOverlayBig: Story = {
     position: "overlay",
     isLoggedIn: true,
     username: "James Watson",
-    memberTier: "Titanium",
-    memberBalance: "D$ 1,250.00",
+    memberTier: "T",
+    globalText: "Global",
     navItems: MOCK_NAV_ITEMS,
   },
 };

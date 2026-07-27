@@ -48,6 +48,17 @@ const sampleRates: RateCardData[] = [
   },
 ];
 
+const manyBenefitsRates: RateCardData[] = sampleRates.map((rate) => ({
+  ...rate,
+  directBookingBenefits: [
+    { label: "Direct booking earn up to 200 credits", icon: "gift" },
+    { label: "Best flexible rate guarantee", icon: "verified" },
+    { label: "Complimentary early check-in", icon: "clock" },
+    { label: "Complimentary high-speed WiFi", icon: "wifi" },
+    { label: "15% off on dining & spa", icon: "tag" },
+  ],
+}));
+
 const meta = {
   title: "Atoms/RoomRate",
   component: RoomRate,
@@ -178,5 +189,13 @@ export const IntegrationWithRoomCard: Story = {
   args: {
     ...Default.args,
     isOpen: false,
+  },
+};
+
+export const ManyDirectBookingBenefits: Story = {
+  name: "Many Direct Booking Benefits (5 items)",
+  args: {
+    ...Default.args,
+    rates: manyBenefitsRates,
   },
 };
