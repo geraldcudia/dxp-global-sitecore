@@ -302,9 +302,9 @@ export const PropertyDetailContainer: React.FC<
       />
 
       {/* Rooms section */}
-      <div className="bg-[#F5F5F5] flex flex-col gap-[16px] items-center justify-center py-5 md:py-[32px] px-4 md:px-12 w-full">
+      <div className="bg-base-secondary-lower flex flex-col gap-[16px] items-center justify-center py-5 md:py-[32px] px-4 md:px-12 w-full">
         {/* Rooms heading */}
-        <h2 className="font-header font-bold text-[#13213c] text-[28px] leading-[36px] md:text-[54px] md:leading-[48px] tracking-normal w-full max-w-[1343px]">
+        <h2 className="font-header font-bold text-text-on-light-strong text-[28px] leading-[36px] md:text-[54px] md:leading-[48px] tracking-normal w-full max-w-[1343px]">
           {roomsHeadingLabel}
         </h2>
 
@@ -392,7 +392,7 @@ export const PropertyDetailContainer: React.FC<
               className="size-12 text-gray-300 mx-auto mb-4"
               aria-hidden
             />
-            <h3 className="text-lg font-bold text-[#13213c] uppercase tracking-wide">
+            <h3 className="text-lg font-bold text-text-on-light-strong uppercase tracking-wide">
               {emptyStateLabel}
             </h3>
           </div>

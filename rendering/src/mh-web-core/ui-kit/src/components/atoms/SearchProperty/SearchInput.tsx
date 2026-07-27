@@ -1,8 +1,6 @@
 import React, { useEffect, useState, useRef } from "react";
 import { formatDateRange, formatGuests } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
-import { Typography } from "../Typography/typography";
-import { Button } from "../Button/button";
 import { SearchPropertyLabels } from "./types";
 
 interface SearchInputProps {
@@ -68,8 +66,6 @@ export const SearchInput: React.FC<SearchInputProps> = ({
   }, [isEdit]);
 
   if (isEdit) {
-    // Show the Main Bar / Search Panel styled according to Figma:
-    // Dark Slate Background, blurred, containing summary of Phuket | 24 Jun - 25 Jun | 1 Room, 2 Guests, and Edit button.
     const displayDestination = destination || labels.phuketFallbackLabel;
     const dateRangeStr = formatDateRange(
       checkIn,
@@ -89,51 +85,48 @@ export const SearchInput: React.FC<SearchInputProps> = ({
     return (
       <div ref={anchorRef} className="w-full">
         {/* Placeholder spacer to prevent layout shift when the bar becomes fixed */}
-        {isSticky && <div className="h-[60px] md:h-[64px] w-full" />}
+        {isSticky && <div className="h-[60px] md:h-[40px] w-full" />}
         <div
           className={`group w-full text-left overflow-hidden transition-all duration-300 z-40 ${
             isSticky ? "fixed top-0 left-0 right-0 shadow-md" : "relative"
           }`}
         >
-          <div className="backdrop-blur-[4px] bg-[#202b47] text-white flex justify-between items-center px-4 md:px-12 py-2 relative w-full min-h-[60px] md:h-[64px] border-b border-white/10">
+          <div className="backdrop-blur-[4px] bg-brand-minor-navy-800 text-white flex justify-between items-center px-4 md:px-12 py-2 relative w-full border-b border-white/10 gap-3">
             {/* Mobile Layout (stacked vertically) */}
             <div className="flex md:hidden flex-1 flex-col items-start gap-0.5 min-w-0 overflow-hidden">
-              <span className="font-bold text-base leading-normal text-white truncate">
+              <span className="font-subheading font-bold text-base leading-6 text-white truncate uppercase">
                 {displayDestination}
               </span>
-              <span className="text-sm font-normal leading-normal text-white/90 truncate">
+              <span className="font-body font-normal text-sm leading-5 text-white/90 truncate">
                 {dateRangeStr} · {guestStr.replace(", ", " · ")}
               </span>
             </div>
 
             {/* Desktop Layout (horizontal row with separators) */}
             <div className="hidden md:flex flex-1 items-center gap-4 min-w-0 overflow-hidden">
-              <span className="font-bold text-base leading-normal text-white tracking-wide truncate">
+              <span className="font-subheading font-bold text-base leading-6 text-white tracking-wide truncate">
                 {displayDestination}
               </span>
-              <div className="h-4 w-[1px] bg-white/20 shrink-0" />
-              <span className="text-sm font-normal leading-normal text-white/90 truncate">
+              <div className="h-4 w-[1px] bg-white/20 shrink-0 self-center" />
+              <span className="font-body font-normal text-sm leading-5 text-white/90 truncate">
                 {dateRangeStr}
               </span>
-              <div className="h-4 w-[1px] bg-white/20 shrink-0" />
-              <span className="text-sm font-normal leading-normal text-white/90 truncate">
+              <div className="h-4 w-[1px] bg-white/20 shrink-0 self-center" />
+              <span className="font-body font-normal text-sm leading-5 text-white/90 truncate">
                 {guestStr}
               </span>
             </div>
 
             {/* Edit CTA on the right */}
-            <Button
-              type="ghost"
-              className="gap-[8px]"
+            <button
               onClick={onClick}
-              suffix={
-                <DynamicIcon name="edit" className="text-white text-[18px]" />
-              }
+              className="flex gap-2 items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 shrink-0"
             >
-              <span className="font-base text-sm tracking-[1.6px] uppercase text-white">
+              <span className="typography-button-wide-md text-white whitespace-nowrap">
                 {labels.editLabel}
               </span>
-            </Button>
+              <DynamicIcon name="edit" className="size-6 text-white shrink-0" />
+            </button>
           </div>
         </div>
       </div>
@@ -144,28 +137,26 @@ export const SearchInput: React.FC<SearchInputProps> = ({
   return (
     <button
       onClick={onClick}
-      className="w-full text-left bg-white border border-neutral-300 hover:border-neutral-400 transition-colors rounded-md flex items-center px-4 py-3 relative shadow-sm focus:outline-none focus:ring-2 focus:ring-amber-500/30"
+      className="w-full text-left bg-white border border-ui-muted hover:border-ui-medium focus:ring-2 focus:ring-action-ol-focus/30 transition-colors rounded-md flex items-center px-[17px] py-[13px] relative outline-none gap-3 cursor-pointer"
     >
       <DynamicIcon
-        className="w-4 h-4 text-neutral-500 mr-3 shrink-0"
+        className="size-6 text-text-on-light-subtle shrink-0"
         name="search"
       />
-      <div className="flex-1 min-w-0 overflow-hidden h-6 flex items-center">
+      <div className="flex-1 min-w-0 h-6 flex items-center relative overflow-hidden">
         {destination ? (
-          <span className="text-neutral-800 text-base font-medium truncate uppercase tracking-wider">
+          <span className="typography-button-wide-md text-text-on-light-strong truncate uppercase whitespace-nowrap">
             {destination}
           </span>
         ) : (
           <span
-            className={`select-none truncate transition-all duration-300 transform ${
+            className={`select-none truncate transition-all duration-300 transform absolute left-0 ${
               fadeState === "in"
                 ? "opacity-100 translate-y-0"
                 : "opacity-0 -translate-y-1"
-            }`}
+            } typography-button-wide-md text-text-on-light-subtle uppercase`}
           >
-            <Typography variant="sh4" color="muted">
-              {placeholders[placeholderIndex]}
-            </Typography>
+            {placeholders[placeholderIndex]}
           </span>
         )}
       </div>

@@ -47,11 +47,11 @@ function TierProgressItem({
       <div
         className={cn(
           "flex size-6 md:size-8 shrink-0 items-center justify-center rounded-full",
-          isCurrent ? "bg-white" : "border border-white/50 bg-[#13213c]",
+          isCurrent ? "bg-white" : "border border-white/50 bg-base-brand",
         )}
       >
         {isCurrent && (
-          <DynamicIcon name="check" className="size-4 md:size-6 text-[#13213c]" />
+          <DynamicIcon name="check" className="size-4 md:size-6 text-base-brand" />
         )}
       </div>
       <div className="flex flex-col items-center gap-0.5 text-center">
@@ -83,7 +83,7 @@ function StatColumn({
           {amount}
         </p>
         {currency && (
-          <p className="text-xs leading-4 text-[#7b889a]">{currency}</p>
+          <p className="text-xs leading-4 text-text-on-dark-subtle">{currency}</p>
         )}
       </div>
     </div>
@@ -110,7 +110,7 @@ export function BookingConfirmationLoyaltySummary({
   return (
     <div
       className={cn(
-        "flex w-full flex-col items-center gap-6 border border-[rgba(255,220,195,0.3)] bg-[#13213c] px-4 py-6 md:px-[17px] md:py-[49px]",
+        "flex w-full flex-col items-center gap-6 border border-[rgba(255,220,195,0.3)] bg-base-brand px-4 py-6 md:px-[17px] md:py-[49px]",
         className,
       )}
     >

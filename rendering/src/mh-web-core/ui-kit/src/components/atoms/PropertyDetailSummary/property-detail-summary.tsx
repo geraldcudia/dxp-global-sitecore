@@ -42,7 +42,9 @@ export function PropertyDetailSummary({
   const [amenitiesModalOpen, setAmenitiesModalOpen] = useState(false);
   const expandableId = useId();
 
-  const validHeroImages = (heroImages || []).filter((img) => typeof img?.src === "string" && img.src.trim().length > 0);
+  const validHeroImages = (heroImages || []).filter(
+    (img) => typeof img?.src === "string" && img.src.trim().length > 0,
+  );
   const hasHeroImages = validHeroImages.length > 0;
   const isMultipleHeroImages = validHeroImages.length > 1;
   const isVertical = layout === "vertical";
@@ -78,12 +80,14 @@ export function PropertyDetailSummary({
   const showReadMore = hasExpandableContent;
 
   return (
-    <div className={cn(isVertical ? "flex flex-col md:flex-row" : "flex flex-col")}>
+    <div
+      className={cn(isVertical ? "flex flex-col md:flex-row" : "flex flex-col")}
+    >
       {/* Hero image slider section */}
       {hasHeroImages && (
         <div
           className={cn(
-            "relative overflow-clip bg-[#13213c]",
+            "relative overflow-clip bg-base-brand",
             isVertical
               ? "w-full aspect-[375/500] md:flex-[1_0_0] md:min-w-0 md:aspect-[720/480]"
               : "w-full aspect-[375/500] md:h-[400px] md:aspect-auto",
@@ -121,7 +125,9 @@ export function PropertyDetailSummary({
           <div
             className={cn(
               "absolute inset-0 flex flex-col items-center px-4 md:px-[48px]",
-              isVertical ? "justify-end pb-[72px] md:pb-[88px]" : "justify-center"
+              isVertical
+                ? "justify-end pb-[72px] md:pb-[88px]"
+                : "justify-center",
             )}
           >
             <div className="flex flex-col items-center gap-[12px]">
@@ -241,14 +247,14 @@ export function PropertyDetailSummary({
             <div className="flex items-start gap-[8px]">
               <DynamicIcon
                 name="marker-pin-01"
-                className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
+                className="mt-[2px] size-[24px] shrink-0 text-text-on-light-strong"
                 aria-hidden
               />
               <a
                 href={fields.location.directionUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
+                className="text-left text-[16px] font-normal leading-[24px] text-text-on-light-strong underline"
               >
                 {resolveValue(fields.location.addressLabel)}
               </a>
@@ -264,11 +270,11 @@ export function PropertyDetailSummary({
                 />
                 <div className="flex items-center gap-[8px]">
                   <div className="rounded-[4px] bg-lagoon px-[4px] py-[4px]">
-                    <span className="text-[16px] font-bold leading-[20px] text-[#13213c]">
+                    <span className="text-[16px] font-bold leading-[20px] text-text-on-light-strong">
                       {resolveValue(fields.rating.value)}
                     </span>
                   </div>
-                  <span className="whitespace-nowrap text-[16px] font-normal leading-[24px] text-[#323d5e]">
+                  <span className="whitespace-nowrap text-[16px] font-normal leading-[24px] text-text-on-light-medium">
                     ({resolveValue(fields.rating.reviewsCount)}{" "}
                     {resolveValue(fields.rating.reviewsLabel)})
                   </span>
@@ -277,7 +283,7 @@ export function PropertyDetailSummary({
             )}
 
             {/* Horizontal divider */}
-            <div className="h-px w-full bg-[#d4d4d4]" />
+            <div className="h-px w-full bg-ui-muted" />
 
             {/* Amenities row */}
             {hasAmenities && (
@@ -290,11 +296,17 @@ export function PropertyDetailSummary({
                     >
                       <DynamicIcon
                         name={amenity.icon}
-                        className="size-[32px] text-[#13213c]"
-                        fallback={<DynamicIcon name="info" className="size-[32px] text-[#13213c]" aria-hidden />}
+                        className="size-[32px] text-text-on-light-strong"
+                        fallback={
+                          <DynamicIcon
+                            name="info"
+                            className="size-[32px] text-text-on-light-strong"
+                            aria-hidden
+                          />
+                        }
                         aria-hidden
                       />
-                      <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
+                      <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-text-on-light-strong break-words">
                         {resolveValue(amenity.label)}
                       </span>
                     </div>
@@ -305,12 +317,12 @@ export function PropertyDetailSummary({
                   <button
                     type="button"
                     onClick={() => setAmenitiesModalOpen(true)}
-                    className="flex shrink-0 items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
+                    className="flex shrink-0 items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-text-on-light-strong"
                   >
                     <span>{resolveValue(fields.allAmenitiesLabel)}</span>
                     <DynamicIcon
                       name="arrow-right"
-                      className="size-[16px] text-[#13213c]"
+                      className="size-[16px] text-text-on-light-strong"
                       aria-hidden
                     />
                   </button>
@@ -320,7 +332,7 @@ export function PropertyDetailSummary({
 
             {/* Description — truncated in vertical */}
             {hasDescription && (
-              <p className="h-[60px] overflow-hidden text-[14px] font-normal leading-[20px] text-[#13213c] text-ellipsis">
+              <p className="h-[60px] overflow-hidden text-[14px] font-normal leading-[20px] text-text-on-light-strong text-ellipsis">
                 {resolveValue(fields.description)}
               </p>
             )}
@@ -330,7 +342,7 @@ export function PropertyDetailSummary({
               <button
                 type="button"
                 onClick={() => setExpanded(true)}
-                className="self-start text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] cursor-pointer pointer-events-auto underline underline-offset-[3px]"
+                className="self-start text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong cursor-pointer pointer-events-auto underline underline-offset-[3px]"
               >
                 {resolveValue(fields.readMoreLabel)}
               </button>
@@ -340,16 +352,16 @@ export function PropertyDetailSummary({
               <div id={expandableId} className="flex flex-col gap-[24px]">
                 {hasFeatures && (
                   <div className="flex flex-col gap-[12px]">
-                    <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                    <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong">
                       {resolveValue(fields.featuresTitleLabel)}
                     </h4>
                     <ul className="flex flex-col gap-[8px]">
                       {features.map((feature, idx) => (
                         <li
                           key={idx}
-                          className="flex items-center gap-[8px] text-[14px] font-normal leading-[20px] text-[#13213c]"
+                          className="flex items-center gap-[8px] text-[14px] font-normal leading-[20px] text-text-on-light-strong"
                         >
-                          <span className="inline-block size-[4px] rounded-full bg-[#13213c]" />
+                          <span className="inline-block size-[4px] rounded-full bg-base-brand" />
                           {resolveValue(feature.label)}
                         </li>
                       ))}
@@ -359,23 +371,23 @@ export function PropertyDetailSummary({
 
                 {hasPolicies && (
                   <div className="flex flex-col gap-[12px]">
-                    <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                    <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong">
                       {resolveValue(fields.policiesTitleLabel)}
                     </h4>
                     <div className="flex gap-[48px]">
                       <div className="flex flex-col gap-[4px]">
-                        <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                        <span className="text-[12px] font-medium leading-[16px] text-ui-medium">
                           {resolveValue(fields.checkInLabel)}
                         </span>
-                        <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                        <span className="text-[14px] font-semibold leading-[20px] text-text-on-light-strong">
                           {resolveValue(policies.checkInTime)}
                         </span>
                       </div>
                       <div className="flex flex-col gap-[4px]">
-                        <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                        <span className="text-[12px] font-medium leading-[16px] text-ui-medium">
                           {resolveValue(fields.checkOutLabel)}
                         </span>
-                        <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                        <span className="text-[14px] font-semibold leading-[20px] text-text-on-light-strong">
                           {resolveValue(policies.checkOutTime)}
                         </span>
                       </div>
@@ -386,7 +398,7 @@ export function PropertyDetailSummary({
                 <button
                   type="button"
                   onClick={() => setExpanded(false)}
-                  className="self-start cursor-pointer text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] underline underline-offset-[3px]"
+                  className="self-start cursor-pointer text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong underline underline-offset-[3px]"
                 >
                   {resolveValue(fields.readLessLabel)}
                 </button>
@@ -401,14 +413,14 @@ export function PropertyDetailSummary({
               <div className="flex items-start gap-[8px]">
                 <DynamicIcon
                   name="marker-pin-01"
-                  className="mt-[2px] size-[24px] shrink-0 text-[#13213c]"
+                  className="mt-[2px] size-[24px] shrink-0 text-text-on-light-strong"
                   aria-hidden
                 />
                 <a
                   href={fields.location.directionUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-left text-[16px] font-normal leading-[24px] text-[#13213c] underline"
+                  className="text-left text-[16px] font-normal leading-[24px] text-text-on-light-strong underline"
                 >
                   {resolveValue(fields.location.addressLabel)}
                 </a>
@@ -424,11 +436,11 @@ export function PropertyDetailSummary({
                   />
                   <div className="flex items-center gap-[8px]">
                     <div className="rounded-[4px] bg-lagoon px-[4px] py-[4px]">
-                      <span className="text-[16px] font-bold leading-[20px] text-[#13213c]">
+                      <span className="text-[16px] font-bold leading-[20px] text-text-on-light-strong">
                         {resolveValue(fields.rating.value)}
                       </span>
                     </div>
-                    <span className="whitespace-nowrap text-[16px] font-normal leading-[24px] text-[#323d5e]">
+                    <span className="whitespace-nowrap text-[16px] font-normal leading-[24px] text-text-on-light-medium">
                       ({resolveValue(fields.rating.reviewsCount)}{" "}
                       {resolveValue(fields.rating.reviewsLabel)})
                     </span>
@@ -438,16 +450,16 @@ export function PropertyDetailSummary({
             </div>
 
             {/* Mobile divider — below rating, full width horizontal line */}
-            <div className="h-px w-full bg-[#d4d4d4] md:hidden" />
+            <div className="h-px w-full bg-ui-muted md:hidden" />
 
             {/* Divider */}
             <div className="hidden md:flex md:shrink-0 md:items-center md:self-stretch">
-              <div className="h-3/4 w-px bg-[#d4d4d4]" />
+              <div className="h-3/4 w-px bg-ui-muted" />
             </div>
 
             {/* Right column */}
             <div className="flex min-w-px flex-1 flex-col gap-[16px]">
-{/* Amenities row */}
+              {/* Amenities row */}
               {hasAmenities && (
                 <div className="flex items-start gap-[24px] overflow-x-auto md:justify-between md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
                   <div className="flex items-start gap-[24px] shrink-0">
@@ -458,11 +470,17 @@ export function PropertyDetailSummary({
                       >
                         <DynamicIcon
                           name={amenity.icon}
-                          className="size-[32px] text-[#13213c]"
-                          fallback={<DynamicIcon name="info" className="size-[32px] text-[#13213c]" aria-hidden />}
+                          className="size-[32px] text-text-on-light-strong"
+                          fallback={
+                            <DynamicIcon
+                              name="info"
+                              className="size-[32px] text-text-on-light-strong"
+                              aria-hidden
+                            />
+                          }
                           aria-hidden
                         />
-                        <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-[#13213c] break-words">
+                        <span className="block max-w-[100px] text-center text-[14px] font-medium leading-[20px] text-text-on-light-strong break-words">
                           {resolveValue(amenity.label)}
                         </span>
                       </div>
@@ -473,12 +491,12 @@ export function PropertyDetailSummary({
                     <button
                       type="button"
                       onClick={() => setAmenitiesModalOpen(true)}
-                      className="flex shrink-0 cursor-pointer items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-[#13213c]"
+                      className="flex shrink-0 cursor-pointer items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-text-on-light-strong"
                     >
                       <span>{resolveValue(fields.allAmenitiesLabel)}</span>
                       <DynamicIcon
                         name="arrow-right"
-                        className="size-[16px] text-[#13213c]"
+                        className="size-[16px] text-text-on-light-strong"
                         aria-hidden
                       />
                     </button>
@@ -488,7 +506,7 @@ export function PropertyDetailSummary({
 
               {/* Description */}
               {hasDescription && (
-                <p className="text-[14px] font-normal leading-[20px] text-[#13213c]">
+                <p className="text-[14px] font-normal leading-[20px] text-text-on-light-strong">
                   {resolveValue(fields.description)}
                 </p>
               )}
@@ -498,7 +516,7 @@ export function PropertyDetailSummary({
                 <button
                   type="button"
                   onClick={() => setExpanded(true)}
-                  className="self-start cursor-pointer text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] underline underline-offset-[3px]"
+                  className="self-start cursor-pointer text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong underline underline-offset-[3px]"
                 >
                   {resolveValue(fields.readMoreLabel)}
                 </button>
@@ -509,16 +527,16 @@ export function PropertyDetailSummary({
                   {/* Features */}
                   {hasFeatures && (
                     <div className="flex flex-col gap-[12px]">
-                      <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                      <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong">
                         {resolveValue(fields.featuresTitleLabel)}
                       </h4>
                       <ul className="flex flex-col gap-[8px]">
                         {features.map((feature, idx) => (
                           <li
                             key={idx}
-                            className="flex items-center gap-[8px] text-[14px] font-normal leading-[20px] text-[#13213c]"
+                            className="flex items-center gap-[8px] text-[14px] font-normal leading-[20px] text-text-on-light-strong"
                           >
-                            <span className="inline-block size-[4px] rounded-full bg-[#13213c]" />
+                            <span className="inline-block size-[4px] rounded-full bg-base-brand" />
                             {resolveValue(feature.label)}
                           </li>
                         ))}
@@ -529,23 +547,23 @@ export function PropertyDetailSummary({
                   {/* Policies */}
                   {hasPolicies && (
                     <div className="flex flex-col gap-[12px]">
-                      <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-[#13213c]">
+                      <h4 className="text-[14px] font-bold leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong">
                         {resolveValue(fields.policiesTitleLabel)}
                       </h4>
                       <div className="flex gap-[48px]">
                         <div className="flex flex-col gap-[4px]">
-                          <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                          <span className="text-[12px] font-medium leading-[16px] text-ui-medium">
                             {resolveValue(fields.checkInLabel)}
                           </span>
-                          <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                          <span className="text-[14px] font-semibold leading-[20px] text-text-on-light-strong">
                             {resolveValue(policies.checkInTime)}
                           </span>
                         </div>
                         <div className="flex flex-col gap-[4px]">
-                          <span className="text-[12px] font-medium leading-[16px] text-[#5c5c5c]">
+                          <span className="text-[12px] font-medium leading-[16px] text-ui-medium">
                             {resolveValue(fields.checkOutLabel)}
                           </span>
-                          <span className="text-[14px] font-semibold leading-[20px] text-[#13213c]">
+                          <span className="text-[14px] font-semibold leading-[20px] text-text-on-light-strong">
                             {resolveValue(policies.checkOutTime)}
                           </span>
                         </div>
@@ -556,7 +574,7 @@ export function PropertyDetailSummary({
                   <button
                     type="button"
                     onClick={() => setExpanded(false)}
-                    className="self-start cursor-pointer pointer-events-auto text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-[#13213c] underline underline-offset-[3px]"
+                    className="self-start cursor-pointer pointer-events-auto text-[14px] font-medium leading-[20px] tracking-[1.4px] uppercase text-text-on-light-strong underline underline-offset-[3px]"
                   >
                     {resolveValue(fields.readLessLabel)}
                   </button>
@@ -570,22 +588,19 @@ export function PropertyDetailSummary({
         <Modal
           isOpen={amenitiesModalOpen}
           onClose={() => setAmenitiesModalOpen(false)}
-          backdropBgColor="bg-[#13213c]/60"
+          backdropBgColor="bg-base-brand/60"
           backdropBlur="backdrop-blur-[4px]"
           showCloseButton={false}
         >
           <div className="relative mx-auto flex h-full w-full flex-col overflow-hidden bg-white md:my-8 md:h-[auto] md:max-h-[85vh] md:max-w-[666px] md:border md:border-gray-100 md:shadow-2xl">
-            <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] px-8">
+            <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-ui-ghost px-8">
               <div className="size-[44px]" />
-              <Typography
-                  variant="h4"
-                  className="text-text-primary text-[30px] leading-[36px] md:text-display-md md:leading-display-md"
-                >
+              <Typography variant="h4" color="on-light-strong">
                 {resolveValue(fields.modalTitle)}
               </Typography>
               <button
                 onClick={() => setAmenitiesModalOpen(false)}
-                className="flex size-[44px] cursor-pointer items-center justify-center border-0 border-none outline-none transition-colors duration-200 hover:bg-gray-100 focus:ring-2 focus:ring-[#13213c]/30"
+                className="flex size-[44px] cursor-pointer items-center justify-center border-0 border-none outline-none transition-colors duration-200 hover:bg-gray-100 focus:ring-2 focus:ring-base-brand/30"
                 aria-label={resolveValue(fields.closeLabel)}
               >
                 <DynamicIcon name="close" className="size-6" aria-hidden />
@@ -606,7 +621,13 @@ export function PropertyDetailSummary({
                       <DynamicIcon
                         name={amenity.icon}
                         className="size-8 shrink-0 text-text-primary"
-                        fallback={<DynamicIcon name="info" className="size-8 shrink-0 text-text-primary" aria-hidden />}
+                        fallback={
+                          <DynamicIcon
+                            name="info"
+                            className="size-8 shrink-0 text-text-primary"
+                            aria-hidden
+                          />
+                        }
                         aria-hidden
                       />
                       <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
@@ -619,18 +640,27 @@ export function PropertyDetailSummary({
 
               {hasMoreAmenitiesList && (
                 <>
-                  <hr className="border-0 border-b border-[#e8e8e8]" />
+                  <hr className="border-0 border-b border-ui-ghost" />
                   <div className="flex flex-col gap-3">
                     <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
                       {resolveValue(fields.moreAmenitiesTitleLabel)}
                     </h4>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 md:gap-x-[24px] gap-y-4 md:gap-y-[16px]">
                       {moreAmenities.map((amenity, idx) => (
-                        <div key={idx} className="flex items-center gap-1 min-w-0">
+                        <div
+                          key={idx}
+                          className="flex items-center gap-1 min-w-0"
+                        >
                           <DynamicIcon
                             name={amenity.icon}
                             className="size-6 shrink-0 text-text-primary"
-                            fallback={<DynamicIcon name="info" className="size-6 shrink-0 text-text-primary" aria-hidden />}
+                            fallback={
+                              <DynamicIcon
+                                name="info"
+                                className="size-6 shrink-0 text-text-primary"
+                                aria-hidden
+                              />
+                            }
                             aria-hidden
                           />
                           <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">

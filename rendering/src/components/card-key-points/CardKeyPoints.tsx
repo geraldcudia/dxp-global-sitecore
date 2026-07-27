@@ -5,10 +5,7 @@ import {
   CardKeyPoints as UICardKeyPoints,
   type CardKeyPointColumn,
 } from "@mhadm/core";
-import {
-  CardKeyPointsProps,
-  KeypointItem,
-} from "./CardKeyPoints.types";
+import { CardKeyPointsProps, KeypointItem } from "./CardKeyPoints.types";
 
 const FALLBACKS = {
   eyebrow: "minor discovery",
@@ -80,9 +77,8 @@ export const Default = (props: CardKeyPointsProps): JSX.Element => {
     datasourceFields?.Eyebrow?.jsonValue?.value || FALLBACKS.eyebrow;
   const title = datasourceFields?.Title?.jsonValue?.value || FALLBACKS.title;
   const description =
-    stripHtml(
-      datasourceFields?.Description?.jsonValue?.value || "",
-    ) || FALLBACKS.description;
+    stripHtml(datasourceFields?.Description?.jsonValue?.value || "") ||
+    FALLBACKS.description;
   const ctaLabel =
     datasourceFields?.CTA?.jsonValue?.value?.text || FALLBACKS.ctaText;
   const ctaHref =
@@ -93,6 +89,7 @@ export const Default = (props: CardKeyPointsProps): JSX.Element => {
     (datasourceFields?.Image?.jsonValue?.value?.alt as string) ||
     "Card Key Points";
 
+  // Resolve keypoints with fallback list
   const rawKeypoints = datasourceFields?.Keypoints?.results || [];
   const keypointsList =
     rawKeypoints.length > 0 ? rawKeypoints : FALLBACKS.keypoints;

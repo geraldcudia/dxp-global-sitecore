@@ -165,7 +165,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       <>
         {parts.map((part, i) =>
           regex.test(part) ? (
-            <span key={i} className="text-[#2e7ede]">
+            <span key={i} className="text-base-information">
               {part}
             </span>
           ) : (
@@ -196,7 +196,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     <div className="flex flex-col h-full bg-white select-none">
       {/* Sub tabs */}
       <div
-        className="bg-[#13213c] flex items-center justify-between px-4 sm:px-12 sm:justify-center relative shrink-0 w-full"
+        className="bg-base-brand flex items-center justify-between px-4 sm:px-12 sm:justify-center relative shrink-0 w-full"
         data-name="Tabs"
       >
         <button
@@ -262,16 +262,16 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       <div className="flex flex-col px-4 sm:px-[48px] py-6 sm:py-[32px] gap-[20px] sm:gap-[24px] w-full bg-white flex-1 overflow-y-auto">
         {/* Search Field Container */}
         <div
-          className="bg-white border border-[#202b47] flex gap-[12px] items-center px-[16px] py-[12px] rounded-[8px] shrink-0 w-full"
+          className="bg-white border border-brand-minor-navy-800 flex gap-[12px] items-center px-[16px] py-[12px] rounded-[8px] shrink-0 w-full"
           data-name="SearchField"
         >
           <DynamicIcon
             name="search"
-            className="size-[24px] text-[#13213c] shrink-0"
+            className="size-[24px] text-text-on-light-strong shrink-0"
           />
 
           <div className="flex-1 min-w-0 flex flex-col gap-[4px] items-start">
-            <span className="font-sans font-medium text-[14px] leading-[20px] text-[#7a7a7a] tracking-[1.4px] uppercase w-full">
+            <span className="font-sans font-medium text-[14px] leading-[20px] text-text-on-light-subtle tracking-[1.4px] uppercase w-full">
               {activeTab === "destination"
                 ? labels.whereCanWeTakeYouLabel
                 : labels.findWhatMovesYouLabel}
@@ -282,7 +282,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               type="text"
               value={inputValue}
               onChange={(e) => handleInputChange(e.target.value)}
-              className="w-full bg-transparent font-sans font-bold text-[16px] leading-[24px] text-[#13213c] tracking-[0px] placeholder:text-[#c4c4c4] focus:outline-none focus:ring-0 focus:border-none p-0 border-none select-text uppercase"
+              className="w-full bg-transparent font-sans font-bold text-[16px] leading-[24px] text-text-on-light-strong tracking-[0px] placeholder:text-neutral-400 focus:outline-none focus:ring-0 focus:border-none p-0 border-none select-text uppercase"
             />
           </div>
 
@@ -290,7 +290,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
             <button
               type="button"
               onClick={handleClear}
-              className="relative shrink-0 size-[24px] flex items-center justify-center text-[#13213c] hover:opacity-70 focus:outline-none"
+              className="relative shrink-0 size-[24px] flex items-center justify-center text-text-on-light-strong hover:opacity-70 focus:outline-none"
             >
               <DynamicIcon name="close" className="size-[24px]" />
             </button>
@@ -311,7 +311,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   {/* 1. DESTINATION */}
                   {filteredResults.some((r) => r.type === "destination") && (
                     <div className="flex flex-col gap-[8px] items-start w-full">
-                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
                         {labels.destinationsSectionTitle}
                       </span>
                       <div className="flex flex-col gap-[4px] w-full">
@@ -325,13 +325,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                             >
                               <DynamicIcon
                                 name={r.icon}
-                                className="size-[24px] text-[#13213c] shrink-0"
+                                className="size-[24px] text-text-on-light-strong shrink-0"
                               />
                               <div className="flex-1 min-w-0 flex flex-col">
-                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#2e7ede]">
+                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-base-information">
                                   {renderHighlightedText(r.name, inputValue)}
                                 </span>
-                                <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                                <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                                   {r.subtitle}
                                 </span>
                               </div>
@@ -344,7 +344,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   {/* 2. PROPERTIES */}
                   {filteredResults.some((r) => r.type === "property") && (
                     <div className="flex flex-col gap-[8px] items-start w-full">
-                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
                         {labels.propertiesSectionTitle}
                       </span>
                       <div className="flex flex-col gap-[4px] w-full">
@@ -358,13 +358,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                             >
                               <DynamicIcon
                                 name={r.icon}
-                                className="size-[24px] text-[#13213c] shrink-0"
+                                className="size-[24px] text-text-on-light-strong shrink-0"
                               />
                               <div className="flex-1 min-w-0 flex flex-col">
-                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
+                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
                                   {renderHighlightedText(r.name, inputValue)}
                                 </span>
-                                <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                                <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                                   {r.subtitle}
                                 </span>
                               </div>
@@ -377,7 +377,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   {/* 3. POINTS OF INTEREST */}
                   {filteredResults.some((r) => r.type === "poi") && (
                     <div className="flex flex-col gap-[8px] items-start w-full">
-                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
                         {labels.pointsOfInterestSectionTitle}
                       </span>
                       <div className="flex flex-col gap-[4px] w-full">
@@ -391,13 +391,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                             >
                               <DynamicIcon
                                 name={r.icon}
-                                className="size-[24px] text-[#13213c] shrink-0"
+                                className="size-[24px] text-text-on-light-strong shrink-0"
                               />
                               <div className="flex-1 min-w-0 flex flex-col">
-                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
+                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
                                   {renderHighlightedText(r.name, inputValue)}
                                 </span>
-                                <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                                <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                                   {r.subtitle}
                                 </span>
                               </div>
@@ -408,7 +408,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   )}
                 </div>
               ) : (
-                <div className="text-center py-12 text-[#7a7a7a] text-[16px]">
+                <div className="text-center py-12 text-text-on-light-subtle text-[16px]">
                   {labels.noMatchingDestinationsLabel}
                 </div>
               )
@@ -424,13 +424,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                   <div className="flex gap-[8px] items-center min-h-[44px] w-full">
                     <DynamicIcon
                       name="current-location"
-                      className="size-[24px] text-[#13213c] shrink-0"
+                      className="size-[24px] text-text-on-light-strong shrink-0"
                     />
                     <div className="flex-1 min-w-0 flex flex-col justify-center">
-                      <span className="font-sans font-medium text-[16px] leading-[24px] text-[#13213c]">
+                      <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
                         {labels.useCurrentLocationLabel}
                       </span>
-                      <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                      <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                         {labels.nearBangkokLabel}
                       </span>
                     </div>
@@ -439,7 +439,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
 
                 {/* RECENT SEARCHES */}
                 <div className="flex flex-col gap-[8px] items-start w-full">
-                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
                     {labels.recentSearchesSectionTitle}
                   </span>
                   <div className="flex flex-col gap-[4px] w-full">
@@ -451,13 +451,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                       >
                         <DynamicIcon
                           name="recent"
-                          className="size-[24px] text-[#13213c] shrink-0"
+                          className="size-[24px] text-text-on-light-strong shrink-0"
                         />
                         <div className="flex-1 min-w-0 flex flex-col">
-                          <span className="font-sans font-semibold text-[16px] leading-[24px] text-[#13213c]">
+                          <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
                             {item.name}
                           </span>
-                          <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                          <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                             {item.subtitle}
                           </span>
                         </div>
@@ -468,7 +468,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
 
                 {/* TRENDING WORLDWIDE */}
                 <div className="flex flex-col gap-[8px] items-start w-full">
-                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
                     {labels.exploreTheWorldSectionTitle}
                   </span>
                   <div className="grid grid-cols-2 gap-[11px] sm:gap-[12px] w-full">
@@ -479,7 +479,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                         onClick={() =>
                           handleOptionSelect(`${item.name}, ${item.country}`)
                         }
-                        className="bg-[#13213c] h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
+                        className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
                       >
                         <img
                           src={TRENDING_IMGS[item.name]}
@@ -517,13 +517,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 <div className="flex gap-[8px] items-center min-h-[44px] w-full">
                   <DynamicIcon
                     name="current-location"
-                    className="size-[24px] text-[#13213c] shrink-0"
+                    className="size-[24px] text-text-on-light-strong shrink-0"
                   />
                   <div className="flex-1 min-w-0 flex flex-col justify-center">
-                    <span className="font-sans font-medium text-[16px] leading-[24px] text-[#13213c]">
+                    <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
                       {labels.useCurrentLocationLabel}
                     </span>
-                    <span className="font-sans font-normal text-[14px] leading-[20px] text-[#5c5c5c]">
+                    <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                       {labels.nearBangkokLabel}
                     </span>
                   </div>
@@ -533,7 +533,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               {/* CURATED EXPERIENCES */}
               {filteredExperiences.length > 0 && (
                 <div className="flex flex-col gap-[8px] items-start w-full">
-                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-[#13213c] w-full">
+                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
                     {labels.curatedExperiencesSectionTitle}
                   </span>
 
@@ -543,7 +543,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                         key={item.name}
                         type="button"
                         onClick={() => handleOptionSelect(item.name, true)}
-                        className="bg-[#13213c] h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
+                        className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
                       >
                         <img
                           src={

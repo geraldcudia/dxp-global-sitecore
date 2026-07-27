@@ -10,7 +10,7 @@ describe("ConditionalLayout", () => {
         footer={<div data-testid="footer">Footer</div>}
       >
         <div data-testid="content">Content</div>
-      </ConditionalLayout>
+      </ConditionalLayout>,
     );
 
     expect(screen.getByTestId("content")).toBeInTheDocument();
@@ -26,7 +26,7 @@ describe("ConditionalLayout", () => {
         shouldHide={true}
       >
         <div data-testid="content">Content</div>
-      </ConditionalLayout>
+      </ConditionalLayout>,
     );
 
     expect(screen.getByTestId("content")).toBeInTheDocument();

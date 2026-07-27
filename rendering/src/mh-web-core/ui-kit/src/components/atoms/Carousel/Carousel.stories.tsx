@@ -122,7 +122,7 @@ The \`sliderMode\` prop controls the navigation UI. Each variant has a default m
 ## Theming
 
 Uses semantic Tailwind design tokens:
-- Light mode: \`text-brand-1000\` for primary text
+- Light mode: \`text-base-brand\` for primary text
 - Dark mode: \`dark:text-white\`, \`dark:bg-gray-neutral-800\`, etc.
 - \`background\` prop accepts CSS colors or image URLs
 - \`titleColor\` prop for custom title/eyebrow colors
@@ -169,12 +169,7 @@ All content is passed via props — component is stateless with respect to busin
   argTypes: {
     variant: {
       control: "select",
-      options: [
-        "primary",
-        "secondary",
-        "tertiary",
-        "quaternary",
-      ],
+      options: ["primary", "secondary", "tertiary", "quaternary"],
       description: "Carousel visual variant.",
     },
     sliderMode: {
@@ -248,7 +243,7 @@ export const PrimaryCarousel: Story = {
     background: "#ffffff",
     titleColor: "#13213C",
     sliderMode: "arrows",
-    showCounter: false
+    showCounter: false,
   },
 };
 

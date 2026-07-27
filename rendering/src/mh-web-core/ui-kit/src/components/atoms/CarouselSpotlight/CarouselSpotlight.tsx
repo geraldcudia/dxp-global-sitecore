@@ -67,7 +67,7 @@ function Navigation({
 }) {
   const textColor = textWhite
     ? "text-white"
-    : "text-brand-1000 dark:text-white";
+    : "text-base-brand dark:text-white";
   return (
     <div
       className="flex items-center gap-3"
@@ -165,7 +165,7 @@ function PrimaryLayout({
 
   const textColor = hasBackground
     ? "text-white"
-    : "text-brand-1000 dark:text-white";
+    : "text-base-brand dark:text-white";
 
   const sectionContent = (
     <div
@@ -367,24 +367,24 @@ function SecondaryCard({
             {item.title}
           </Typography>
           {item.subtitle && (
-            <p className="w-full text-center sm:text-center font-sans text-[16px] font-semibold uppercase tracking-[1.6px] text-brand-1000 dark:text-white sm:text-[22px] sm:tracking-[2.2px]">
+            <p className="w-full text-center sm:text-center font-sans text-[16px] font-semibold uppercase tracking-[1.6px] text-base-brand dark:text-white sm:text-[22px] sm:tracking-[2.2px]">
               {item.subtitle}
             </p>
           )}
         </div>
         {isActive && item.description && (
-          <p className="w-full text-center sm:text-center font-sans text-[14px] font-normal leading-5 text-brand-1000 dark:text-white sm:text-[16px] sm:leading-6">
+          <p className="w-full text-center sm:text-center font-sans text-[14px] font-normal leading-5 text-base-brand dark:text-white sm:text-[16px] sm:leading-6">
             {item.description}
           </p>
         )}
         {isActive && item.href && (
           <div className="flex flex-col items-center gap-2 self-center">
-            <p className="font-sans text-[14px] font-medium uppercase tracking-[1.4px] text-brand-1000 underline underline-offset-2 cursor-pointer dark:text-white">
+            <p className="font-sans text-[14px] font-medium uppercase tracking-[1.4px] text-base-brand underline underline-offset-2 cursor-pointer dark:text-white">
               {exploreMoreLabel}
             </p>
             <DynamicIcon
               name="chevron-right"
-              className="size-4 rotate-90 text-brand-1000 dark:text-white"
+              className="size-4 rotate-90 text-base-brand dark:text-white"
               aria-hidden="true"
             />
           </div>
@@ -463,7 +463,7 @@ function SecondaryLayout({
             <div className="flex w-full flex-col items-center sm:items-start gap-1 sm:gap-2">
               {eyebrow && (
                 <Typography
-                  variant="sh4"
+                  variant="sh2"
                   color="primary"
                   className="w-full text-center sm:text-center text-[14px] font-medium uppercase tracking-[1.4px] sm:text-[22px] sm:tracking-[2.2px] dark:text-white"
                 >
@@ -483,7 +483,7 @@ function SecondaryLayout({
             {sectionLink && (
               <a
                 href={sectionLink.href}
-                className="flex flex-col items-center sm:items-start gap-0.5 text-center sm:text-left font-sans text-[14px] font-medium uppercase tracking-[1.4px] text-brand-1000 dark:text-white underline-offset-2 cursor-pointer"
+                className="flex flex-col items-center sm:items-start gap-0.5 text-center sm:text-left font-sans text-[14px] font-medium uppercase tracking-[1.4px] text-base-brand dark:text-white underline-offset-2 cursor-pointer"
               >
                 {sectionLink.label}
               </a>

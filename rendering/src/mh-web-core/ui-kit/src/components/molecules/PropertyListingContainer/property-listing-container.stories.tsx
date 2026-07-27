@@ -4,8 +4,8 @@ import { PropertyListingContainer } from "./property-listing-container";
 
 // Premium pixel-perfect visual mockups of Minor Hotel Brand Logos for testing custom options
 const AnantaraLogo = () => (
-  <div className="flex flex-col items-center justify-center text-[#13213c] font-serif select-none">
-    <svg className="size-6 text-[#13213c]" viewBox="0 0 24 24" fill="currentColor">
+  <div className="flex flex-col items-center justify-center text-text-on-light-strong font-serif select-none">
+    <svg className="size-6 text-text-on-light-strong" viewBox="0 0 24 24" fill="currentColor">
       <path d="M12 2L1 21H23L12 2ZM12 6L19.5 19H4.5L12 6Z" />
     </svg>
     <span className="text-[10px] uppercase tracking-[2px] font-bold mt-1">ANANTARA</span>
@@ -13,27 +13,27 @@ const AnantaraLogo = () => (
 );
 
 const AvaniLogo = () => (
-  <div className="text-[#13213c] font-sans text-base font-bold tracking-[4px] text-center uppercase select-none">
+  <div className="text-text-on-light-strong font-sans text-base font-bold tracking-[4px] text-center uppercase select-none">
     AVANI
   </div>
 );
 
 const TivoliLogo = () => (
-  <div className="text-[#13213c] font-serif text-xl font-bold tracking-[2px] text-center uppercase select-none">
+  <div className="text-text-on-light-strong font-serif text-xl font-bold tracking-[2px] text-center uppercase select-none">
     TIVOLI
     <div className="text-[6px] tracking-[1px] font-sans font-normal -mt-1.5">HOTELS & RESORTS</div>
   </div>
 );
 
 const NhCollectionLogo = () => (
-  <div className="text-[#13213c] font-sans text-[10px] font-bold tracking-[1.5px] text-center uppercase select-none">
+  <div className="text-text-on-light-strong font-sans text-[10px] font-bold tracking-[1.5px] text-center uppercase select-none">
     nH COLLECTION
     <div className="text-[6px] tracking-[1px] font-normal -mt-0.5">HOTELS & RESORTS</div>
   </div>
 );
 
 const OaksLogo = () => (
-  <div className="text-[#13213c] font-sans text-base font-medium tracking-[4px] text-center uppercase select-none">
+  <div className="text-text-on-light-strong font-sans text-base font-medium tracking-[4px] text-center uppercase select-none">
     OAKS
   </div>
 );

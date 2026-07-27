@@ -98,7 +98,7 @@ CarouselSpotlight is a single-item carousel component supporting two distinct la
 ## Theming
 
 Uses semantic Tailwind design tokens:
-- Light mode: \`text-brand-1000\` for primary text
+- Light mode: \`text-base-brand\` for primary text
 - Dark mode: \`dark:text-white\`, \`dark:bg-gray-neutral-800\`, etc.
 - Title color defaults to navy in light, white in dark
 - \`titleColor\` prop available as override
@@ -237,40 +237,48 @@ export const PrimaryWithBackground: Story = {
   args: {
     layout: "primary",
 
-    items: [{
-      "id": "1",
-      "title": "Sea",
-      "imageUrl": "",
-      "subtitle": "Limited time offer",
-      "descriptionHeading": "Maldives Summer Escape",
-      "descriptionSubtext": "Enjoy up to 30% savings on extended stays, including daily breakfast and seaplane transfers for two. Rediscover paradise.",
-      "href": "#",
-      "ctaLabel": "view offer"
-    }, {
-      "id": "2",
-      "title": "Mountain",
-      "imageUrl": "",
-      "subtitle": "Exclusive deal",
-      "descriptionHeading": "Alpine Winter Retreat",
-      "descriptionSubtext": "Experience world-class skiing and cozy mountain lodge living with our all-inclusive winter package.",
-      "href": "#",
-      "ctaLabel": "view offer"
-    }, {
-      "id": "3",
-      "title": "Desert",
-      "imageUrl": "https://images.unsplash.com/photo-1547234935-80c7145ec969?w=666&h=888&fit=crop",
-      "subtitle": "Last chance",
-      "descriptionHeading": "Desert Overnight Safari",
-      "descriptionSubtext": "Discover the magic of the desert with exclusive access to natural wonders and luxurious glamping accommodations.",
-      "href": "#",
-      "ctaLabel": "reserve now"
-    }],
+    items: [
+      {
+        id: "1",
+        title: "Sea",
+        imageUrl: "",
+        subtitle: "Limited time offer",
+        descriptionHeading: "Maldives Summer Escape",
+        descriptionSubtext:
+          "Enjoy up to 30% savings on extended stays, including daily breakfast and seaplane transfers for two. Rediscover paradise.",
+        href: "#",
+        ctaLabel: "view offer",
+      },
+      {
+        id: "2",
+        title: "Mountain",
+        imageUrl: "",
+        subtitle: "Exclusive deal",
+        descriptionHeading: "Alpine Winter Retreat",
+        descriptionSubtext:
+          "Experience world-class skiing and cozy mountain lodge living with our all-inclusive winter package.",
+        href: "#",
+        ctaLabel: "view offer",
+      },
+      {
+        id: "3",
+        title: "Desert",
+        imageUrl:
+          "https://images.unsplash.com/photo-1547234935-80c7145ec969?w=666&h=888&fit=crop",
+        subtitle: "Last chance",
+        descriptionHeading: "Desert Overnight Safari",
+        descriptionSubtext:
+          "Discover the magic of the desert with exclusive access to natural wonders and luxurious glamping accommodations.",
+        href: "#",
+        ctaLabel: "reserve now",
+      },
+    ],
 
     backgroundImage:
       "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=1920&h=800&fit=crop",
 
     viewAllOffersLabel: "VIEW ALL OFFERS",
-    viewAllOffersHref: "#"
+    viewAllOffersHref: "#",
   },
 };
 
@@ -335,7 +343,7 @@ export const SecondaryDefault: Story = {
     eyebrow: "Dining",
     sectionTitle: "Unforgettable Feasts Await",
     sectionLink: { label: "View all restaurants", href: "#" },
-    exploreMoreLabel: "Explore More"
+    exploreMoreLabel: "Explore More",
   },
 };
 
@@ -346,7 +354,7 @@ export const SecondaryNoHeader: Story = {
     items: spotlightItems,
     exploreMoreLabel: "Explore More",
     viewAllOffersLabel: "VIEW ALL OFFERS",
-    viewAllOffersHref: "#"
+    viewAllOffersHref: "#",
   },
 };
 

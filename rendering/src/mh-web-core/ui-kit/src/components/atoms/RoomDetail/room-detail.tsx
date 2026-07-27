@@ -54,7 +54,7 @@ export function RoomDetail({
       isOpen={isOpen}
       onClose={onClose}
       showCloseButton={false}
-      backdropBgColor="bg-[#13213c]/90"
+      backdropBgColor="bg-base-brand/90"
       backdropBlur="backdrop-blur-[8px]"
       zIndex="z-[100]"
       position="center"
@@ -63,7 +63,7 @@ export function RoomDetail({
         {/* Header */}
         <div className="flex items-center gap-3 px-8 py-4 shrink-0">
           <div className="flex-1 flex items-center justify-center">
-            <h2 className="font-display font-bold text-[#13213c] text-[54px] leading-[48px] tracking-normal text-center">
+            <h2 className="font-display font-bold text-text-on-light-strong text-[54px] leading-[48px] tracking-normal text-center">
               {modalTitle}
             </h2>
           </div>
@@ -72,14 +72,14 @@ export function RoomDetail({
             className="size-11 flex items-center justify-center cursor-pointer border-0 outline-none bg-transparent hover:opacity-80 transition-opacity shrink-0"
             aria-label={closeButtonAriaLabel}
           >
-            <DynamicIcon name="close" className="size-3 text-[#13213c]" aria-hidden />
+            <DynamicIcon name="close" className="size-3 text-text-on-light-strong" aria-hidden />
           </button>
         </div>
 
         {/* Scrollable content */}
         <div className="overflow-y-auto">
           {/* Top section: image + room info */}
-          <div className="flex flex-col md:flex-row bg-[#faf6ef]">
+          <div className="flex flex-col md:flex-row bg-base-primary-lower">
             {/* Image */}
             <div className="w-full md:w-[500px] shrink-0 aspect-[500/334] md:min-h-[334px] relative overflow-hidden bg-gray-100">
               {currentImage ? (
@@ -98,11 +98,11 @@ export function RoomDetail({
             {/* Room info */}
             <div className="flex-1 flex flex-col justify-center gap-6 px-8 py-10 min-w-px">
               <div className="flex flex-col gap-4">
-                <h3 className="font-body font-bold text-[#13213c] text-[30px] leading-[42px] tracking-[3px] uppercase">
+                <h3 className="font-body font-bold text-text-on-light-strong text-[30px] leading-[42px] tracking-[3px] uppercase">
                   {roomName}
                 </h3>
                 {description && (
-                  <p className="font-body font-normal text-[#5c5c5c] text-base leading-6">
+                  <p className="font-body font-normal text-ui-medium text-base leading-6">
                     {description}
                   </p>
                 )}
@@ -118,13 +118,13 @@ export function RoomDetail({
                     >
                       <DynamicIcon
                         name={item.icon}
-                        className="size-10 text-[#13213c]"
-                        fallback={<DynamicIcon name="info" className="size-10 text-[#13213c]" aria-hidden />}
+                        className="size-10 text-text-on-light-strong"
+                        fallback={<DynamicIcon name="info" className="size-10 text-text-on-light-strong" aria-hidden />}
                         aria-hidden
                       />
                       <span
                         className={cn(
-                          "font-body font-semibold text-sm leading-5 text-[#13213c] text-center min-w-full",
+                          "font-body font-semibold text-sm leading-5 text-text-on-light-strong text-center min-w-full",
                           idx === 1 && "whitespace-pre-wrap",
                         )}
                       >
@@ -142,10 +142,10 @@ export function RoomDetail({
             <div className="flex flex-col gap-6 px-8 py-6">
               {amenityGroups.map((group, gIdx) => (
                 <React.Fragment key={gIdx}>
-                  {gIdx > 0 && <div className="h-px bg-[#13213c]/10 w-full" />}
+                  {gIdx > 0 && <div className="h-px bg-base-brand/10 w-full" />}
                   <div className="flex flex-col gap-4 items-start w-full">
                     <div className="flex items-center justify-center w-full">
-                      <span className="flex-1 font-body font-semibold text-base leading-6 text-[#13213c] tracking-[1.6px] uppercase">
+                      <span className="flex-1 font-body font-semibold text-base leading-6 text-text-on-light-strong tracking-[1.6px] uppercase">
                         {group.label}
                       </span>
                     </div>
@@ -157,11 +157,11 @@ export function RoomDetail({
                         >
                           <DynamicIcon
                             name={item.icon}
-                            className="size-6 text-[#13213c]"
-                            fallback={<DynamicIcon name="info" className="size-6 text-[#13213c]" aria-hidden />}
+                            className="size-6 text-text-on-light-strong"
+                            fallback={<DynamicIcon name="info" className="size-6 text-text-on-light-strong" aria-hidden />}
                             aria-hidden
                           />
-                          <span className="font-body font-normal text-sm leading-5 text-[#13213c] whitespace-nowrap">
+                          <span className="font-body font-normal text-sm leading-5 text-text-on-light-strong whitespace-nowrap">
                             {item.label}
                           </span>
                         </div>

@@ -79,10 +79,8 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     fields?.ShowAllRatesLabel ?? FALLBACKS.showAllRatesLabel;
   const roomsHeadingLabel =
     fields?.RoomsHeadingLabel ?? FALLBACKS.roomsHeadingLabel;
-  const noImageLabel =
-    fields?.NoImageLabel ?? FALLBACKS.noImageLabel;
-  const emptyStateLabel =
-    fields?.EmptyStateLabel ?? FALLBACKS.emptyStateLabel;
+  const noImageLabel = fields?.NoImageLabel ?? FALLBACKS.noImageLabel;
+  const emptyStateLabel = fields?.EmptyStateLabel ?? FALLBACKS.emptyStateLabel;
   const prevImageAriaLabel =
     fields?.PrevImageAriaLabel ?? FALLBACKS.prevImageAriaLabel;
   const nextImageAriaLabel =
@@ -91,8 +89,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     fields?.ViewGalleryAriaLabel ?? FALLBACKS.viewGalleryAriaLabel;
   const view360AriaLabel =
     fields?.View360AriaLabel ?? FALLBACKS.view360AriaLabel;
-  const brandLogoAlt =
-    fields?.BrandLogoAlt ?? FALLBACKS.brandLogoAlt;
+  const brandLogoAlt = fields?.BrandLogoAlt ?? FALLBACKS.brandLogoAlt;
   const prevSlideAriaLabel =
     fields?.PrevSlideAriaLabel ?? FALLBACKS.prevSlideAriaLabel;
   const nextSlideAriaLabel =
@@ -108,7 +105,8 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
   const roomDetailsModalTitleLabel =
     fields?.RoomDetailsModalTitleLabel ?? FALLBACKS.roomDetailsModalTitleLabel;
   const amenityHighlightsGroupLabel =
-    fields?.AmenityHighlightsGroupLabel ?? FALLBACKS.amenityHighlightsGroupLabel;
+    fields?.AmenityHighlightsGroupLabel ??
+    FALLBACKS.amenityHighlightsGroupLabel;
   const amenityServicesGroupLabel =
     fields?.AmenityServicesGroupLabel ?? FALLBACKS.amenityServicesGroupLabel;
   const amenityBathroomGroupLabel =
@@ -116,35 +114,30 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
   const readMoreLabel =
     fields?.PropertyInfoCTALabel ?? FALLBACKS.propertyInfoCTALabel;
   const allAmenitiesLabel =
-    fields?.PropertyInfoAllAmenitiesLabel ?? FALLBACKS.propertyInfoAllAmenitiesLabel;
+    fields?.PropertyInfoAllAmenitiesLabel ??
+    FALLBACKS.propertyInfoAllAmenitiesLabel;
   const amenitiesModalTitleLabel =
     fields?.AmenitiesModalTitleLabel ?? FALLBACKS.amenitiesModalTitleLabel;
   const amenitiesYoullEnjoyTitleLabel =
-    fields?.AmenitiesYoullEnjoyTitleLabel ?? FALLBACKS.amenitiesYoullEnjoyTitleLabel;
+    fields?.AmenitiesYoullEnjoyTitleLabel ??
+    FALLBACKS.amenitiesYoullEnjoyTitleLabel;
   const moreAmenitiesTitleLabel =
     fields?.MoreAmenitiesTitleLabel ?? FALLBACKS.moreAmenitiesTitleLabel;
-  const closeLabel =
-    fields?.AmenitiesCloseLabel ?? FALLBACKS.closeLabel;
+  const closeLabel = fields?.AmenitiesCloseLabel ?? FALLBACKS.closeLabel;
   const featuresTitleLabel =
     fields?.FeaturesTitleLabel ?? FALLBACKS.featuresTitleLabel;
-  const readLessLabel =
-    fields?.ReadLessLabel ?? FALLBACKS.readLessLabel;
+  const readLessLabel = fields?.ReadLessLabel ?? FALLBACKS.readLessLabel;
   const policiesTitleLabel =
     fields?.PoliciesTitleLabel ?? FALLBACKS.policiesTitleLabel;
-  const checkInLabel =
-    fields?.CheckInLabel ?? FALLBACKS.checkInLabel;
-  const checkOutLabel =
-    fields?.CheckOutLabel ?? FALLBACKS.checkOutLabel;
-  const fromLabel =
-    fields?.RatesFromLabel ?? FALLBACKS.ratesFromLabel;
+  const checkInLabel = fields?.CheckInLabel ?? FALLBACKS.checkInLabel;
+  const checkOutLabel = fields?.CheckOutLabel ?? FALLBACKS.checkOutLabel;
+  const fromLabel = fields?.RatesFromLabel ?? FALLBACKS.ratesFromLabel;
   const memberTierPrefix =
     fields?.MemberTierPrefix ?? FALLBACKS.memberTierPrefix;
   const memberTierSuffix =
     fields?.MemberTierSuffix ?? FALLBACKS.memberTierSuffix;
-  const benefit1Label =
-    fields?.Benefit1Label ?? FALLBACKS.benefit1Label;
-  const benefit2Label =
-    fields?.Benefit2Label ?? FALLBACKS.benefit2Label;
+  const benefit1Label = fields?.Benefit1Label ?? FALLBACKS.benefit1Label;
+  const benefit2Label = fields?.Benefit2Label ?? FALLBACKS.benefit2Label;
   const detailCloseAriaLabel =
     fields?.DetailCloseAriaLabel ?? FALLBACKS.detailCloseAriaLabel;
   const remainingRoomsBadgeLabel =
@@ -163,9 +156,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
         ...containerProps.summary.fields,
         hero: {
           ...containerProps.summary.fields.hero,
-          photoLibraryLabel: asFieldValue(
-            fields?.PhotoLibraryLabel?.value,
-          ),
+          photoLibraryLabel: asFieldValue(fields?.PhotoLibraryLabel?.value),
           view360Label: asFieldValue(fields?.View360Label?.value),
           shareLabel: asFieldValue(fields?.ShareLabel?.value),
         },
@@ -176,9 +167,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
         amenitiesYoullEnjoyTitleLabel: asFieldValue(
           amenitiesYoullEnjoyTitleLabel.value,
         ),
-        moreAmenitiesTitleLabel: asFieldValue(
-          moreAmenitiesTitleLabel.value,
-        ),
+        moreAmenitiesTitleLabel: asFieldValue(moreAmenitiesTitleLabel.value),
         closeLabel: asFieldValue(closeLabel.value),
         featuresTitleLabel: asFieldValue(featuresTitleLabel.value),
         policiesTitleLabel: asFieldValue(policiesTitleLabel.value),
@@ -264,7 +253,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
   if (status === "loading") {
     return (
       <div className="flex flex-col items-center justify-center py-40 select-none">
-        <div className="size-10 border-4 border-[#13213c] border-t-transparent rounded-full animate-spin"></div>
+        <div className="size-10 border-4 border-base-brand border-t-transparent rounded-full animate-spin"></div>
         <span className="text-sm text-gray-500 mt-4 font-sans font-medium uppercase tracking-[1.2px]">
           Loading Property Details...
         </span>
@@ -276,7 +265,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     return (
       <div className="max-w-md mx-auto my-20 p-6 bg-white border border-gray-100 text-center shadow-sm rounded">
         <span className="text-5xl">⚠️</span>
-        <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+        <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
           Error Loading Property
         </h3>
         <p className="text-sm text-gray-500 mt-2">{error}</p>
@@ -288,7 +277,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     return (
       <div className="max-w-md mx-auto my-20 p-6 bg-white border border-gray-100 text-center shadow-sm rounded">
         <span className="text-5xl">🔍</span>
-        <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+        <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
           No Property Data
         </h3>
         <p className="text-sm text-gray-500 mt-2">

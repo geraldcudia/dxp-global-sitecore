@@ -99,38 +99,38 @@ const manukaHeadings: FontHeadingSample[] = [
   {
     heading: "Hero",
     className: "font-bold",
-    fontClassName: "font-family-display",
-    textClassName: "text-display-3xl leading-display-3xl",
+    fontClassName: "font-heading",
+    textClassName: "typography-hero",
   },
   {
     heading: "Heading 1",
     className: "font-bold",
-    fontClassName: "font-family-display",
-    textClassName: "text-display-2xl leading-display-2xl",
+    fontClassName: "font-heading",
+    textClassName: "typography-h1",
   },
   {
     heading: "Heading 2",
     className: "font-bold",
-    fontClassName: "font-family-display",
-    textClassName: "text-display-xl leading-display-xl",
+    fontClassName: "font-heading",
+    textClassName: "typography-h2",
   },
   {
     heading: "Heading 3",
     className: "font-bold",
-    fontClassName: "font-family-display",
-    textClassName: "text-display-lg leading-display-lg",
+    fontClassName: "font-heading",
+    textClassName: "typography-h3",
   },
   {
     heading: "Heading 4",
     className: "font-bold",
-    fontClassName: "font-family-display",
-    textClassName: "text-display-md leading-display-md",
+    fontClassName: "font-heading",
+    textClassName: "typography-h4",
   },
   {
     heading: "Heading 5",
     className: "font-bold",
-    fontClassName: "font-family-display",
-    textClassName: "text-display-sm leading-display-sm",
+    fontClassName: "font-heading",
+    textClassName: "typography-h5",
   },
 ];
 
@@ -139,19 +139,24 @@ function FontSamples() {
     <div className="mx-auto flex max-w-4xl flex-col gap-8 px-6 py-12">
       <div className="rounded-lg border border-[#d7d0cb] bg-white shadow-sm">
         <div className="flex flex-col space-y-1.5 p-6">
-          <h3 className="text-2xl font-semibold leading-none tracking-tight">Font POC</h3>
+          <h3 className="text-2xl font-semibold leading-none tracking-tight">
+            Font POC
+          </h3>
           <p className="text-sm text-[#5f5a56]">
-            Proof of loaded fonts for Plus Jakarta Sans (weights, subheadings & body/captions) and Manuka (heading sizes).
+            Proof of loaded fonts for Plus Jakarta Sans (weights, subheadings &
+            body/captions) and Manuka (heading sizes).
           </p>
         </div>
         <div className="p-6 pt-0 flex flex-col gap-10">
           <section className="flex flex-col gap-4">
-            <h2 className="text-primary text-lg font-semibold">Plus Jakarta Sans - Weights</h2>
+            <h2 className="text-base-brand text-lg font-semibold">
+              Plus Jakarta Sans - Weights
+            </h2>
             <div className="flex flex-col gap-4">
               {plusJakartaSansWeights.map((item) => (
                 <div
                   key={item.weight}
-                  className="bg-secondary border-primary flex flex-col gap-3 rounded-lg border p-4"
+                  className="bg-secondary border-base-brand flex flex-col gap-3 rounded-lg border p-4"
                 >
                   <div className="flex flex-col gap-1">
                     <p className="text-secondary text-sm">
@@ -162,7 +167,7 @@ function FontSamples() {
                     </p>
                   </div>
                   <p
-                    className={`text-primary ${item.textClassName} ${item.fontClassName} ${item.className}`}
+                    className={`text-base-brand ${item.textClassName} ${item.fontClassName} ${item.className}`}
                   >
                     This text is font weight {item.weight}.
                   </p>
@@ -172,12 +177,14 @@ function FontSamples() {
           </section>
 
           <section className="flex flex-col gap-4">
-            <h2 className="text-primary text-lg font-semibold">Plus Jakarta Sans - Subheadings</h2>
+            <h2 className="text-base-brand text-lg font-semibold">
+              Plus Jakarta Sans - Subheadings
+            </h2>
             <div className="flex flex-col gap-4">
               {plusJakartaSansSubheadings.map((item) => (
                 <div
                   key={item.heading}
-                  className="bg-secondary border-primary flex flex-col gap-3 rounded-lg border p-4"
+                  className="bg-secondary border-base-brand flex flex-col gap-3 rounded-lg border p-4"
                 >
                   <div className="flex flex-col gap-1">
                     <p className="text-secondary text-sm">
@@ -188,7 +195,7 @@ function FontSamples() {
                     </p>
                   </div>
                   <p
-                    className={`text-primary ${item.textClassName} ${item.fontClassName} ${item.className}`}
+                    className={`text-base-brand ${item.textClassName} ${item.fontClassName} ${item.className}`}
                   >
                     This is {item.heading} in Plus Jakarta Sans.
                   </p>
@@ -198,12 +205,14 @@ function FontSamples() {
           </section>
 
           <section className="flex flex-col gap-4">
-            <h2 className="text-primary text-lg font-semibold">Plus Jakarta Sans - Body & Caption</h2>
+            <h2 className="text-base-brand text-lg font-semibold">
+              Plus Jakarta Sans - Body & Caption
+            </h2>
             <div className="flex flex-col gap-4">
               {plusJakartaSansBodySamples.map((item) => (
                 <div
                   key={item.heading}
-                  className="bg-secondary border-primary flex flex-col gap-3 rounded-lg border p-4"
+                  className="bg-secondary border-base-brand flex flex-col gap-3 rounded-lg border p-4"
                 >
                   <div className="flex flex-col gap-1">
                     <p className="text-secondary text-sm">
@@ -214,7 +223,7 @@ function FontSamples() {
                     </p>
                   </div>
                   <p
-                    className={`text-primary ${item.textClassName} ${item.fontClassName} ${item.className}`}
+                    className={`text-base-brand ${item.textClassName} ${item.fontClassName} ${item.className}`}
                   >
                     This is {item.heading} in Plus Jakarta Sans.
                   </p>
@@ -224,12 +233,12 @@ function FontSamples() {
           </section>
 
           <section className="flex flex-col gap-4">
-            <h2 className="text-primary text-lg font-semibold">Manuka</h2>
+            <h2 className="text-base-brand text-lg font-semibold">Manuka</h2>
             <div className="flex flex-col gap-4">
               {manukaHeadings.map((item) => (
                 <div
                   key={item.heading}
-                  className="bg-secondary border-primary flex flex-col gap-3 rounded-lg border p-4"
+                  className="bg-secondary border-base-brand flex flex-col gap-3 rounded-lg border p-4"
                 >
                   <div className="flex flex-col gap-1">
                     <p className="text-secondary text-sm">
@@ -240,7 +249,7 @@ function FontSamples() {
                     </p>
                   </div>
                   <p
-                    className={`text-primary ${item.textClassName} ${item.fontClassName} ${item.className}`}
+                    className={`text-base-brand ${item.textClassName} ${item.fontClassName} ${item.className}`}
                   >
                     This is {item.heading} in Manuka.
                   </p>

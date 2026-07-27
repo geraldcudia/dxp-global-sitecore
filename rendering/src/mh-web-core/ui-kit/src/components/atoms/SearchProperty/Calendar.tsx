@@ -71,28 +71,17 @@ export const Calendar: React.FC<CalendarProps> = ({
     return false;
   };
 
-  const isStayNight = (dateStr: string) => {
-    if (!checkIn) return false;
-    const d = dayjs(dateStr);
-    const start = dayjs(checkIn);
-
-    if (checkOut) {
-      const end = dayjs(checkOut);
-      return d.isSame(start, "day") || (d.isAfter(start) && d.isBefore(end));
-    }
-
-    if (hoverDate) {
-      const hover = dayjs(hoverDate);
-      if (hover.isBefore(start)) return d.isSame(start, "day");
-      return d.isSame(start, "day") || (d.isAfter(start) && d.isBefore(hover));
-    }
-
-    return d.isSame(start, "day");
-  };
-
   const shouldShowPrice = (dateStr: string) => {
-    if (!checkIn) return true; // Show prices for all dates if no check-in is selected yet
-    return isStayNight(dateStr); // Only show on selected stay nights (excluding checkout) once check-in has been clicked
+    const d = dayjs(dateStr);
+    const today = dayjs().startOf("day");
+
+    // Past date (before today)
+    if (d.isBefore(today)) return false;
+
+    // Checkout date
+    if (checkOut && dateStr === checkOut) return false;
+
+    return true;
   };
 
   // Procedural mock fare pricing like Figma (e.g. 12.5K, with occasional lower fare gold highlight)
@@ -106,13 +95,21 @@ export const Calendar: React.FC<CalendarProps> = ({
 
   const days = getDaysInMonth(activeYear, activeMonthIndex);
 
-  const weekdayLabels = labels.weekdayLabels || ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
+  const weekdayLabels = labels.weekdayLabels || [
+    "Mo",
+    "Tu",
+    "We",
+    "Th",
+    "Fr",
+    "Sa",
+    "Su",
+  ];
 
   return (
     <div className="w-full select-none flex flex-col gap-[8px]">
       <div className="relative flex items-center justify-center">
         {/* Year - fixed on the left */}
-        <span className="absolute left-2 font-bold text-sm text-[#13213c] uppercase">
+        <span className="absolute left-2 font-bold text-sm text-text-on-light-strong uppercase">
           {activeYear}
         </span>
 
@@ -149,7 +146,7 @@ export const Calendar: React.FC<CalendarProps> = ({
                   isDisabledMonth
                     ? "text-white pointer-events-none"
                     : isCurrent
-                      ? "scale-105 text-[30px] font-semibold text-ink"
+                      ? "scale-105 text-[30px] font-semibold text-base-brand"
                       : "text-base text-gray-neutral-400 opacity-60 hover:opacity-90"
                 }`}
               >
@@ -201,13 +198,13 @@ export const Calendar: React.FC<CalendarProps> = ({
             "flex h-full flex-col justify-center relative cursor-pointer select-none transition-all py-[8px] px-[4px]";
 
           if (selected) {
-            cellClass += " bg-[#13213c] text-white font-bold";
+            cellClass += " bg-base-brand text-white font-bold";
             if (isStart) cellClass += " rounded-tl-md";
             if (isEnd) cellClass += " rounded-br-md";
           } else if (range) {
-            cellClass += " bg-[#e5f0ff] text-[#13213c]";
+            cellClass += " bg-base-information text-text-on-light-strong";
           } else {
-            cellClass += " text-[#13213c] hover:bg-neutral-50";
+            cellClass += " text-text-on-light-strong hover:bg-neutral-50";
           }
 
           if (disabled) {
@@ -218,6 +215,7 @@ export const Calendar: React.FC<CalendarProps> = ({
           return (
             <div
               key={dateStr}
+              data-testid={`day-cell-${dateStr}`}
               className={cellClass}
               onClick={() => !disabled && handleDateClick(dateStr)}
               onMouseEnter={() => !disabled && setHoverDate(dateStr)}

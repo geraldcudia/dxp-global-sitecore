@@ -168,7 +168,7 @@ export const RoomCards = React.memo(function RoomCards({
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className={cn(
-        "bg-white flex flex-col md:flex-row items-stretch w-full border border-[#e8e8e8] drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)]",
+        "bg-white flex flex-col md:flex-row items-stretch w-full border border-ui-ghost drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)]",
         className,
       )}
     >
@@ -275,7 +275,7 @@ export const RoomCards = React.memo(function RoomCards({
           <div className="flex gap-4 md:gap-6 w-full">
             <div className="flex-1 flex flex-col gap-2 md:gap-3 justify-center min-w-px">
               {/* Room name — own row on mobile (no badge beside it on mobile) */}
-              <h3 className="font-display font-bold text-[#13213c] text-[28px] md:text-[54px] leading-[32px] md:leading-[48px] tracking-normal">
+              <h3 className="font-display font-bold text-text-on-light-strong text-[28px] md:text-[54px] leading-[32px] md:leading-[48px] tracking-normal">
                 {roomName}
               </h3>
 
@@ -286,11 +286,11 @@ export const RoomCards = React.memo(function RoomCards({
                     <div key={idx} className="flex gap-1 items-center">
                       <DynamicIcon
                         name={item.icon}
-                        className="size-4 md:size-6 text-[#13213c]"
-                        fallback={<DynamicIcon name="info" className="size-4 md:size-6 text-[#13213c]" aria-hidden />}
+                        className="size-4 md:size-6 text-text-on-light-strong"
+                        fallback={<DynamicIcon name="info" className="size-4 md:size-6 text-text-on-light-strong" aria-hidden />}
                         aria-hidden
                       />
-                      <span className="font-body font-normal text-xs md:text-base text-[#13213c] whitespace-nowrap">
+                      <span className="font-body font-normal text-xs md:text-base text-text-on-light-strong whitespace-nowrap">
                         {item.label}
                       </span>
                     </div>
@@ -301,7 +301,7 @@ export const RoomCards = React.memo(function RoomCards({
               {/* Badge tag — below highlights on mobile, beside room name on desktop */}
               {badge && (
                 <div className="flex md:hidden">
-                  <div className="bg-[#d8c89b] px-2 py-0.5 rounded-[4px] h-fit flex items-center justify-center">
+                  <div className="bg-base-highlight-lower px-2 py-0.5 rounded-[4px] h-fit flex items-center justify-center">
                     <span className="font-body font-semibold text-[12px] text-black text-center whitespace-nowrap leading-[20px]">
                       {badge}
                     </span>
@@ -312,7 +312,7 @@ export const RoomCards = React.memo(function RoomCards({
 
             {/* Badge tag — desktop only (beside room name) */}
             {badge && (
-              <div className="hidden md:flex bg-[#d8c89b] px-2 py-0.5 mr-2 rounded-[4px] shrink-0 h-fit items-center justify-center">
+              <div className="hidden md:flex bg-base-highlight-lower px-2 py-0.5 mr-2 rounded-[4px] shrink-0 h-fit items-center justify-center">
                 <span className="font-body font-semibold text-sm text-black text-center whitespace-nowrap leading-[20px]">
                   {badge}
                 </span>
@@ -326,9 +326,9 @@ export const RoomCards = React.memo(function RoomCards({
               {facilities.map((facility, idx) => (
                 <div
                   key={idx}
-                  className="bg-[#e5e8f0] px-2 py-1 rounded-[4px] shrink-0"
+                  className="bg-ui-brand-primary-2x-light px-2 py-1 rounded-[4px] shrink-0"
                 >
-                  <span className="font-body font-medium text-[12px] md:text-sm text-[#475377] whitespace-nowrap leading-[20px]">
+                  <span className="font-body font-medium text-[12px] md:text-sm text-brand-minor-navy-600 whitespace-nowrap leading-[20px]">
                     {facility}
                   </span>
                 </div>
@@ -342,17 +342,17 @@ export const RoomCards = React.memo(function RoomCards({
               onClick={onViewDetails}
               className="w-fit group text-left bg-transparent border-0 outline-none p-0 cursor-pointer"
             >
-              <span className="font-body font-medium text-[13px] md:text-sm text-[#13213c] tracking-[1.4px] uppercase leading-[20px]">
+              <span className="font-body font-medium text-[13px] md:text-sm text-text-on-light-strong tracking-[1.4px] uppercase leading-[20px]">
                 {viewDetailsLabel}
               </span>
-              <div className="h-px bg-[#13213c] w-full scale-x-100 group-hover:scale-x-0 transition-transform duration-300 origin-left" />
+              <div className="h-px bg-base-brand w-full scale-x-100 group-hover:scale-x-0 transition-transform duration-300 origin-left" />
             </button>
           ) : (
             <Link href={viewDetailsUrl} className="w-fit group">
-              <span className="font-body font-medium text-[13px] md:text-sm text-[#13213c] tracking-[1.4px] uppercase cursor-pointer leading-[20px]">
+              <span className="font-body font-medium text-[13px] md:text-sm text-text-on-light-strong tracking-[1.4px] uppercase cursor-pointer leading-[20px]">
                 {viewDetailsLabel}
               </span>
-              <div className="h-px bg-[#13213c] w-full scale-x-100 group-hover:scale-x-0 transition-transform duration-300 origin-left" />
+              <div className="h-px bg-base-brand w-full scale-x-100 group-hover:scale-x-0 transition-transform duration-300 origin-left" />
             </Link>
           )}
         </div>
@@ -360,18 +360,18 @@ export const RoomCards = React.memo(function RoomCards({
         {/* Pricing row */}
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between w-full mt-4 md:mt-0 pt-4 md:pt-0">
           <div className="flex flex-col gap-0.5 justify-center items-end md:items-start">
-            <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px]">
+            <span className="font-body font-medium text-sm text-ui-medium leading-[20px]">
               {fromLabel}
             </span>
             <div className="flex flex-wrap gap-1 items-baseline md:justify-start justify-end">
-              <span className="font-body font-bold text-[24px] md:text-[30px] leading-[32px] md:leading-[42px] text-[#998b68]">
+              <span className="font-body font-bold text-[24px] md:text-[30px] leading-[32px] md:leading-[42px] text-brand-minor-gold-700">
                 {price.toLocaleString()}
               </span>
-              <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px]">
+              <span className="font-body font-medium text-sm text-ui-medium leading-[20px]">
                 {currency}
               </span>
               {duration && (
-                <span className="font-body font-medium text-sm text-[#5c5c5c] leading-[20px]">
+                <span className="font-body font-medium text-sm text-ui-medium leading-[20px]">
                   {duration}
                 </span>
               )}
@@ -382,13 +382,13 @@ export const RoomCards = React.memo(function RoomCards({
           {onShowAllRates ? (
             <button
               onClick={onShowAllRates}
-              className="w-full md:w-auto md:shrink-0 cursor-pointer h-12 px-5 md:mr-2 border border-[#13213c] bg-transparent text-[#13213c] font-body font-medium text-[14px] md:text-base tracking-[1.6px] uppercase cursor-pointer transition-colors duration-200 hover:bg-[#13213c] hover:text-white flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#13213c]"
+              className="w-full md:w-auto md:shrink-0 cursor-pointer h-12 px-5 md:mr-2 border border-base-brand bg-transparent text-text-on-light-strong font-body font-medium text-[14px] md:text-base tracking-[1.6px] uppercase cursor-pointer transition-colors duration-200 hover:bg-base-brand hover:text-white flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand"
             >
               {showAllRatesLabel}
             </button>
           ) : (
             <Link href={showAllRatesUrl} className="w-full md:w-auto md:shrink-0">
-              <button className="h-12 cursor-pointer px-5 w-full md:w-auto border border-[#13213c] bg-transparent text-[#13213c] font-body font-medium text-[14px] md:text-base tracking-[1.6px] uppercase cursor-pointer transition-colors duration-200 hover:bg-[#13213c] hover:text-white flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#13213c]">
+              <button className="h-12 cursor-pointer px-5 w-full md:w-auto border border-base-brand bg-transparent text-text-on-light-strong font-body font-medium text-[14px] md:text-base tracking-[1.6px] uppercase cursor-pointer transition-colors duration-200 hover:bg-base-brand hover:text-white flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand">
                 {showAllRatesLabel}
               </button>
             </Link>

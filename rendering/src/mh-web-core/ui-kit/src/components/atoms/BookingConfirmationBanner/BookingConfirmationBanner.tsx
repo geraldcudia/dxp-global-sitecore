@@ -66,7 +66,7 @@ export function BookingConfirmationBanner({
       <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-4 md:px-[48px]">
         <div className="flex flex-col items-center gap-[12px]">
           {title && (
-            <h2 className="font-display text-[54px] md:text-display-xl font-bold text-white text-center leading-[60px] md:leading-[86px]">
+            <h2 className="typography-h2 font-bold text-white text-center">
               {title}
             </h2>
           )}
