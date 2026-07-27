@@ -60,7 +60,10 @@ const BrandLogoOverlay: React.FC<{ brandId?: string }> = ({ brandId }) => {
     case "anantara":
       return (
         <div className="flex flex-col items-center justify-center text-text-on-dark-strong select-none pointer-events-none drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]">
-          <DynamicIcon name="anantara-logo" className="size-7 text-text-on-dark-strong" />
+          <DynamicIcon
+            name="anantara-logo"
+            className="size-7 text-text-on-dark-strong"
+          />
           <span className="text-[9px] uppercase tracking-[1.5px] font-bold mt-spacing-stack-xxs text-text-on-dark-strong">
             ANANTARA
           </span>
@@ -147,20 +150,26 @@ export const RoomCards = React.memo(function RoomCards({
   const [activeImageIndex, setActiveImageIndex] = React.useState(0);
   const [isHovered, setIsHovered] = React.useState(false);
 
-  const validImages = (images || []).filter((img) => typeof img === "string" && img.trim().length > 0);
+  const validImages = (images || []).filter(
+    (img) => typeof img === "string" && img.trim().length > 0,
+  );
   const hasImages = validImages.length > 0;
   const showGalleryControls = validImages.length > 1;
 
   const handlePrevImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    setActiveImageIndex((prev) => (prev === 0 ? validImages.length - 1 : prev - 1));
+    setActiveImageIndex((prev) =>
+      prev === 0 ? validImages.length - 1 : prev - 1,
+    );
   };
 
   const handleNextImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    setActiveImageIndex((prev) => (prev === validImages.length - 1 ? 0 : prev + 1));
+    setActiveImageIndex((prev) =>
+      prev === validImages.length - 1 ? 0 : prev + 1,
+    );
   };
 
   return (
@@ -270,10 +279,10 @@ export const RoomCards = React.memo(function RoomCards({
       {/* Content section */}
       <div className="flex flex-1 flex-col justify-between p-padding-lg md:p-padding-2xl min-w-px">
         {/* Info column */}
-        <div className="flex flex-col gap-stack-lg md:gap-stack-xl w-full">
+        <div className="flex flex-col gap-stack-2xl w-full">
           {/* Header block: title + badge */}
           <div className="flex gap-inline-xl md:gap-inline-3xl w-full justify-between items-start">
-            <div className="flex-1 flex flex-col gap-stack-md justify-center min-w-px">
+            <div className="flex-1 flex flex-col gap-stack-lg justify-center min-w-px">
               {/* Room name — own row on mobile (no badge beside it on mobile) */}
               <h3 className="typography-h4 text-text-on-light-strong font-heading font-bold">
                 {roomName}
@@ -283,11 +292,20 @@ export const RoomCards = React.memo(function RoomCards({
               {highlights.length > 0 && (
                 <div className="flex flex-wrap gap-inline-md md:gap-inline-xl items-center">
                   {highlights.map((item, idx) => (
-                    <div key={idx} className="flex gap-inline-xs items-center select-none">
+                    <div
+                      key={idx}
+                      className="flex gap-inline-xs items-center select-none"
+                    >
                       <DynamicIcon
                         name={item.icon}
                         className="size-4 md:size-6 text-text-on-light-strong"
-                        fallback={<DynamicIcon name="info" className="size-4 md:size-6 text-text-on-light-strong" aria-hidden />}
+                        fallback={
+                          <DynamicIcon
+                            name="info"
+                            className="size-4 md:size-6 text-text-on-light-strong"
+                            aria-hidden
+                          />
+                        }
                         aria-hidden
                       />
                       <span className="typography-body-xs md:typography-body-sm text-text-on-light-strong whitespace-nowrap">
@@ -340,19 +358,19 @@ export const RoomCards = React.memo(function RoomCards({
           {onViewDetails ? (
             <button
               onClick={onViewDetails}
-              className="w-fit group text-left bg-transparent border-0 outline-none p-0 cursor-pointer"
+              className="w-fit group text-left bg-transparent border-0 outline-none p-0 cursor-pointer flex flex-col items-start gap-y-0.5"
             >
               <span className="typography-subheading-sm text-text-on-light-strong uppercase leading-none font-semibold tracking-wide">
                 {viewDetailsLabel}
               </span>
-              <div className="h-border-width-sm bg-base-brand w-full scale-x-100 group-hover:scale-x-0 transition-transform duration-300 origin-left" />
+              <div className="h-px bg-base-brand w-full" />
             </button>
           ) : (
-            <Link href={viewDetailsUrl} className="w-fit group">
+            <Link href={viewDetailsUrl} className="w-fit group flex flex-col items-start gap-y-0.5">
               <span className="typography-subheading-sm text-text-on-light-strong uppercase cursor-pointer leading-none font-semibold tracking-wide">
                 {viewDetailsLabel}
               </span>
-              <div className="h-border-width-sm bg-base-brand w-full scale-x-100 group-hover:scale-x-0 transition-transform duration-300 origin-left" />
+              <div className="h-px bg-base-brand w-full" />
             </Link>
           )}
         </div>
@@ -387,7 +405,10 @@ export const RoomCards = React.memo(function RoomCards({
               {showAllRatesLabel}
             </button>
           ) : (
-            <Link href={showAllRatesUrl} className="w-full md:w-auto md:shrink-0 border-0 outline-none">
+            <Link
+              href={showAllRatesUrl}
+              className="w-full md:w-auto md:shrink-0 border-0 outline-none"
+            >
               <button className="w-full md:w-auto md:shrink-0 border border-action-on-light-secondary-ol-enabled bg-transparent text-action-on-light-secondary-fg-enabled hover:bg-action-on-light-secondary-bg-hover hover:text-action-on-light-secondary-fg-hover transition-colors duration-200 cursor-pointer rounded-md h-12 px-padding-xl flex items-center justify-center font-subheading font-medium typography-button-wide-md focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-action-ol-focus outline-none uppercase">
                 {showAllRatesLabel}
               </button>
