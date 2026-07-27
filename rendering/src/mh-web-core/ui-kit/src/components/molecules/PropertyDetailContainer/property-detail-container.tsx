@@ -302,14 +302,14 @@ export const PropertyDetailContainer: React.FC<
       />
 
       {/* Rooms section */}
-      <div className="bg-base-secondary-lower flex flex-col gap-[16px] items-center justify-center py-5 md:py-[32px] px-4 md:px-12 w-full">
+      <div className="bg-base-secondary-lower flex flex-col gap-stack-lg items-center justify-center py-padding-4xl px-padding-lg sm:px-padding-5xl w-full">
         {/* Rooms heading */}
-        <h2 className="font-header font-bold text-text-on-light-strong text-[28px] leading-[36px] md:text-[54px] md:leading-[48px] tracking-normal w-full max-w-[1343px]">
+        <h2 className="typography-h4 text-text-on-light-strong font-heading font-bold text-left self-stretch w-full max-w-[1344px] mx-auto">
           {roomsHeadingLabel}
         </h2>
 
         {/* Filter row */}
-        <div className="flex flex-col gap-[12px] items-start w-full max-w-[1343px]">
+        <div className="flex flex-col gap-stack-lg items-start w-full max-w-[1344px] mx-auto">
           <RoomListingFilter
             selectedValues={filters}
             onSelectedValuesChange={setFilters}
@@ -342,7 +342,7 @@ export const PropertyDetailContainer: React.FC<
 
         {/* Room cards */}
         {filteredRooms.length > 0 ? (
-          <div className="flex flex-col gap-[12px] items-center w-full max-w-[1343px]">
+          <div className="flex flex-col gap-stack-lg items-center w-full max-w-[1344px] mx-auto">
             {filteredRooms.map((room) => (
               <div key={room.roomId} className="flex flex-col w-full">
                 <RoomCards
@@ -386,13 +386,13 @@ export const PropertyDetailContainer: React.FC<
           </div>
         ) : (
           /* Empty state */
-          <div className="w-full max-w-[1343px] bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
+          <div className="w-full max-w-[1344px] bg-base-surface border border-outline-ghost py-padding-7xl px-padding-lg text-center shadow-sm select-none rounded-md flex flex-col items-center justify-center gap-stack-md mx-auto">
             <DynamicIcon
               name="search"
-              className="size-12 text-gray-300 mx-auto mb-4"
+              className="size-12 text-text-on-light-muted mx-auto mb-spacing-stack-md"
               aria-hidden
             />
-            <h3 className="text-lg font-bold text-text-on-light-strong uppercase tracking-wide">
+            <h3 className="typography-subheading-lg font-bold text-text-on-light-strong uppercase tracking-wide">
               {emptyStateLabel}
             </h3>
           </div>

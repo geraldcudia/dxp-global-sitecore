@@ -22,7 +22,7 @@ function asFieldValue(value: string | undefined): { value: string } {
 const FALLBACKS = {
   viewRoomDetailsLabel: { value: "VIEW ROOM DETAILS" },
   showAllRatesLabel: { value: "SHOW ALL RATES" },
-  ratesFromLabel: { value: "Rates from" },
+  ratesFromLabel: { value: "From" },
   roomsHeadingLabel: { value: "Rooms" },
   noImageLabel: { value: "No image available" },
   emptyStateLabel: { value: "No rooms available" },
@@ -66,6 +66,10 @@ const FALLBACKS = {
   benefit2Label: { value: "Best flexible rate guarantee" },
   detailCloseAriaLabel: { value: "Close" },
   remainingRoomsBadgeLabel: { value: "Only {count} rooms left" },
+  breakfastAddonCurrency: { value: "THB" },
+  breakfastAddonLabel: { value: "Add breakfast" },
+  selectLabel: { value: "Select" },
+  closeRateAriaLabel: { value: "Close rate details" },
 };
 
 const PropertyDetailContent = (props: PropertyDetailProps) => {
@@ -142,6 +146,10 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
     fields?.DetailCloseAriaLabel ?? FALLBACKS.detailCloseAriaLabel;
   const remainingRoomsBadgeLabel =
     fields?.RemainingRoomsBadgeLabel ?? FALLBACKS.remainingRoomsBadgeLabel;
+  const breakfastAddonCurrency = FALLBACKS.breakfastAddonCurrency;
+  const breakfastAddonLabel = FALLBACKS.breakfastAddonLabel;
+  const selectLabel = FALLBACKS.selectLabel;
+  const closeRateAriaLabel = FALLBACKS.closeRateAriaLabel;
 
   const { containerProps, status, error } = usePropertyDetails();
   const { checkIn, checkOut, adults, children } = usePropertySearchParams();
@@ -245,10 +253,13 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
           : undefined,
       rates: room.rates?.map((rate: RateCardData) => ({
         ...rate,
+        breakfastAddonLabel: rate.breakfastAddonLabel || breakfastAddonLabel?.value,
+        breakfastAddonCurrency: rate.breakfastAddonCurrency || breakfastAddonCurrency?.value,
+        selectLabel: rate.selectLabel || selectLabel?.value,
         onSelect: () => handleRateSelect(rate.codeForReservation),
       })),
     }));
-  }, [containerProps?.rooms, handleRateSelect, remainingRoomsBadgeLabel]);
+  }, [containerProps?.rooms, handleRateSelect, remainingRoomsBadgeLabel, breakfastAddonLabel, breakfastAddonCurrency, selectLabel]);
 
   if (status === "loading") {
     return (
@@ -317,6 +328,7 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
       memberTierSuffix={memberTierSuffix?.value}
       benefit1Label={benefit1Label?.value}
       benefit2Label={benefit2Label?.value}
+      closeRateAriaLabel={closeRateAriaLabel?.value}
       detailCloseAriaLabel={detailCloseAriaLabel?.value}
     />
   );

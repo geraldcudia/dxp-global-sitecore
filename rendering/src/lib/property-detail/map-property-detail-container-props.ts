@@ -138,6 +138,10 @@ export function mapPropertyDetailToContainerProps(
               ? `for ${rate.pricing.numberOfNights} nights`
               : undefined,
           selectLabel: "Select",
+          directBookingBenefits: (rate.directBookingBenefits ?? []).map((b) => ({
+            label: b.label ?? "",
+            icon: b.icon,
+          })),
           codeForReservation: rate.codeForReservation
             ? {
                 propertyCode: rate.codeForReservation.propertyCode,

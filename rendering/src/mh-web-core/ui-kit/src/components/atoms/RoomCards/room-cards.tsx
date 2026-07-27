@@ -177,7 +177,7 @@ export const RoomCards = React.memo(function RoomCards({
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className={cn(
-        "bg-base-surface flex flex-col md:flex-row items-stretch w-full border border-outline-ghost shadow-md hover:shadow-lg transition-all duration-300 rounded-md overflow-hidden",
+        "bg-base-secondary-lower flex flex-col md:flex-row items-stretch w-full rounded-md overflow-hidden",
         className,
       )}
     >
@@ -319,8 +319,8 @@ export const RoomCards = React.memo(function RoomCards({
               {/* Badge tag — below highlights on mobile, beside room name on desktop */}
               {badge && (
                 <div className="flex md:hidden select-none">
-                  <div className="bg-base-highlight-lower px-padding-xs py-padding-3xs rounded-xs h-fit flex items-center justify-center">
-                    <span className="typography-body-xs font-semibold text-text-on-light-strong text-center whitespace-nowrap leading-none">
+                  <div className="bg-badge-gold-bg px-padding-xs py-padding-3xs rounded-xs h-fit flex items-center justify-center">
+                    <span className="font-subheading font-semibold text-[14px] leading-[20px] text-black text-center whitespace-nowrap">
                       {badge}
                     </span>
                   </div>
@@ -330,8 +330,8 @@ export const RoomCards = React.memo(function RoomCards({
 
             {/* Badge tag — desktop only (beside room name) */}
             {badge && (
-              <div className="hidden md:flex bg-base-highlight-lower px-padding-xs py-padding-3xs rounded-xs shrink-0 h-fit items-center justify-center select-none">
-                <span className="typography-body-sm font-semibold text-text-on-light-strong text-center whitespace-nowrap leading-none">
+              <div className="hidden md:flex bg-badge-gold-bg px-padding-xs py-padding-3xs rounded-xs shrink-0 h-fit items-center justify-center select-none">
+                <span className="font-subheading font-semibold text-[14px] leading-[20px] text-black text-center whitespace-nowrap">
                   {badge}
                 </span>
               </div>
@@ -377,15 +377,15 @@ export const RoomCards = React.memo(function RoomCards({
 
         {/* Pricing row */}
         <div className="flex flex-col gap-stack-lg md:flex-row md:items-end md:justify-between w-full mt-spacing-stack-md pt-padding-lg">
-          <div className="flex flex-col gap-stack-xxs justify-center items-end md:items-start select-none">
+          <div className="flex flex-col gap-stack-xxs justify-center items-end md:items-start select-none text-right md:text-left">
             <span className="typography-body-sm text-text-on-light-subtle leading-none">
               {fromLabel}
             </span>
-            <div className="flex flex-wrap gap-inline-xs items-baseline md:justify-start justify-end text-text-on-light-strong">
-              <span className="typography-subheading-xl font-bold text-text-on-light-accent leading-none">
+            <div className="flex flex-wrap gap-inline-xs items-baseline justify-end md:justify-start text-text-on-light-strong text-right md:text-left">
+              <span className="font-subheading font-bold text-[22px] leading-[36px] text-text-on-light-accent">
                 {price.toLocaleString()}
               </span>
-              <span className="typography-body-xs font-medium text-text-on-light-subtle leading-none ml-inline-xs">
+              <span className="typography-body-xs font-medium text-text-on-light-subtle leading-none ml-inline-xs whitespace-nowrap">
                 {currency}
               </span>
               {duration && (

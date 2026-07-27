@@ -75,6 +75,7 @@
   --color-text-on-light-information: var(--color-text-on-light-information);
   --color-text-on-light-tag-fg: var(--color-text-on-light-tag-fg);
   --color-text-on-light-accent: var(--color-text-on-light-accent);
+  --color-badge-gold-bg: var(--color-badge-gold-bg);
 
   --color-text-on-dark-strong: var(--color-text-on-dark-strong);
   --color-text-on-dark-medium: var(--color-text-on-dark-medium);

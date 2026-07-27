@@ -100,6 +100,7 @@ export { default as TripAdvisoryIcon } from "./TripAdvisoryIcon";
 export { default as ValetServiceIcon } from "./ValetServiceIcon";
 export { default as VanitiesIcon } from "./VanitiesIcon";
 export { default as VerifiedIcon } from "./VerifiedIcon";
+export { default as VerifiedShieldIcon } from "./VerifiedShieldIcon";
 export { default as View_360Icon } from "./View_360Icon";
 export { default as VisaIcon } from "./VisaIcon";
 export { default as WardrobeIcon } from "./WardrobeIcon";
