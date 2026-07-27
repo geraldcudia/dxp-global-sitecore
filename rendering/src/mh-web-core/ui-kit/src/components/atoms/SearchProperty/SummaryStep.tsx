@@ -35,7 +35,11 @@ const getCountryFromDestination = (destination: string) => {
     return parts[parts.length - 1].trim();
   }
   const destLower = destination.toLowerCase();
-  if (destLower.includes("phuket") || destLower.includes("bangkok") || destLower.includes("samui")) {
+  if (
+    destLower.includes("phuket") ||
+    destLower.includes("bangkok") ||
+    destLower.includes("samui")
+  ) {
     return "Thailand";
   }
   if (destLower.includes("bali") || destLower.includes("jakarta")) {
@@ -44,7 +48,10 @@ const getCountryFromDestination = (destination: string) => {
   return "Thailand";
 };
 
-const getCityFromDestination = (destination: string, phuketFallback: string) => {
+const getCityFromDestination = (
+  destination: string,
+  phuketFallback: string,
+) => {
   if (!destination) return phuketFallback;
   const parts = destination.split(",");
   return parts[0].trim();
@@ -59,7 +66,9 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
   labels,
 }) => {
   const [promoCode, setPromoCode] = useState(searchData.promoCode || "");
-  const [isPromoExpanded, setIsPromoExpanded] = useState(!!searchData.promoCode);
+  const [isPromoExpanded, setIsPromoExpanded] = useState(
+    !!searchData.promoCode,
+  );
   const [includeTaxes, setIncludeTaxes] = useState(false);
 
   const handleSearchClick = () => {
@@ -69,7 +78,13 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
     });
   };
 
-  const Toggle = ({ checked, onChange }: { checked: boolean; onChange: () => void }) => {
+  const Toggle = ({
+    checked,
+    onChange,
+  }: {
+    checked: boolean;
+    onChange: () => void;
+  }) => {
     return (
       <button
         type="button"
@@ -104,7 +119,6 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
       {/* Main scrollable body matching exact spacing, colors, and margins from Figma */}
       <div className="flex-1 overflow-y-auto px-[16px] md:px-[24px] py-[16px] md:py-[24px]">
         <div className="flex flex-col gap-[16px] max-w-[440px] mx-auto w-full">
-          
           {/* Image Card Navigation */}
           <div className="relative w-full aspect-[343/228.6] md:h-[293px] md:aspect-none bg-base-brand overflow-clip rounded-[8px] shrink-0 shadow-sm">
             <img
@@ -114,7 +128,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
             />
             {/* Dark overlay with gradience exactly matching Figma */}
             <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0.1)] via-[rgba(0,0,0,0.2)] to-[rgba(0,0,0,0.4)] inset-0" />
-            
+
             {/* Top Region Title: Country Name */}
             <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center">
               <span className="font-sans font-semibold text-[16px] leading-[24px] text-white tracking-[1.6px] uppercase text-center drop-shadow-sm">
@@ -159,7 +173,11 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
                   {labels.datesLabel}
                 </span>
                 <span className="text-[16px] font-bold text-text-on-light-strong leading-[24px] truncate max-w-full">
-                  {formatDateRange(searchData.checkIn, searchData.checkOut, labels.selectDatesLabel)}
+                  {formatDateRange(
+                    searchData.checkIn,
+                    searchData.checkOut,
+                    labels.selectDatesLabel,
+                  )}
                 </span>
               </div>
               <button
@@ -185,7 +203,7 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
                     labels.roomSingleLabel,
                     labels.roomPluralLabel,
                     labels.guestSingleLabel,
-                    labels.guestPluralLabel
+                    labels.guestPluralLabel,
                   )}
                 </span>
               </div>
@@ -239,18 +257,21 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
               <span className="text-[16px] font-semibold text-text-on-light-strong leading-[24px]">
                 {labels.includeTaxesLabel}
               </span>
-              <Toggle checked={includeTaxes} onChange={() => setIncludeTaxes(!includeTaxes)} />
+              <Toggle
+                checked={includeTaxes}
+                onChange={() => setIncludeTaxes(!includeTaxes)}
+              />
             </div>
           </div>
-
         </div>
       </div>
-
-      <ModalFooter
-        onContinue={handleSearchClick}
-        continueLabel={labels.searchPropertiesLabel}
-        labels={labels}
-      />
+      <Modal.Footer>
+        <ModalFooter
+          onContinue={handleSearchClick}
+          continueLabel={labels.searchPropertiesLabel}
+          labels={labels}
+        />
+      </Modal.Footer>
     </div>
   );
 };

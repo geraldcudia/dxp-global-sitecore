@@ -169,7 +169,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 
           {/* Reusable Compound Footer configured with step-specific controls */}
           {currentStep === "dates" && (
-            <Modal.Footer className="p-0 border-none shadow-none bg-transparent">
+            <Modal.Footer>
               <ModalFooter
                 onContinue={() => setCurrentStep("guests")}
                 continueLabel={dateStepContinueLabel}
@@ -180,7 +180,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
           )}
 
           {currentStep === "guests" && (
-            <Modal.Footer className="p-0 border-none shadow-none bg-transparent">
+            <Modal.Footer>
               <ModalFooter
                 onContinue={() => setCurrentStep("summary")}
                 labels={labels}

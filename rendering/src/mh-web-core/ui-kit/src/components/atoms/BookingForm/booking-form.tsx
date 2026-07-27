@@ -230,7 +230,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           {cancellationPolicyLink || (
             <button
               type="button"
-              className="text-text-on-light-information typography-body-sm font-bold underline cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
+              className="text-text-on-light-information typography-body-sm font-bold cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
             >
               Cancellation Policy
             </button>
@@ -521,7 +521,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             <Button
               type="tertiary"
               onClick={onAddMoreGuests}
-              className="typography-subheading-sm font-semibold text-text-on-light-strong uppercase underline px-0"
+              className="typography-subheading-sm font-semibold text-text-on-light-strong uppercase px-0"
             >
               {addGuestsLabel}
             </Button>
@@ -630,7 +630,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             type="tertiary"
             size="S"
             onClick={onOpenDiscoveryModal}
-            className="typography-subheading-sm font-medium text-text-on-light-strong uppercase underline px-0"
+            className="typography-subheading-sm font-medium text-text-on-light-strong uppercase px-0"
           >
             {selectAmountLabel}
           </Button>

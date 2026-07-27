@@ -82,7 +82,7 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
   disclaimerLabel = "The price shown is an estimate. You’ll be charged in the hotel’s local currency, based on today’s exchange rate.",
 }) => {
   return (
-    <Modal isOpen={isOpen} onClose={onClose} width="medium" position="center">
+    <Modal isOpen={isOpen} onClose={onClose} width="small" position="center">
       <Modal.Header title={titleLabel} onClose={onClose} theme="light" />
 
       <Modal.Content>

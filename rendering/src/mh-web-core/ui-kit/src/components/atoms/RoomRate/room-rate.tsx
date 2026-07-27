@@ -228,17 +228,18 @@ export const RoomRate = React.memo(function RoomRate({
   return (
     <Modal isOpen={isOpen} onClose={onClose} width="medium" position="center">
       <Modal.Header
-        title={
+        onClose={onClose}
+        closeButtonAriaLabel={closeAriaLabel}
+        theme="light"
+      >
+        {
           <span>
             {memberTierPrefix}
             <strong className="font-sans font-bold">{memberTierName}</strong>
             {memberTierSuffix}
           </span>
         }
-        onClose={onClose}
-        closeButtonAriaLabel={closeAriaLabel}
-        theme="light"
-      />
+      </Modal.Header>
 
       <Modal.Content>
         {/* Rate cards grid */}

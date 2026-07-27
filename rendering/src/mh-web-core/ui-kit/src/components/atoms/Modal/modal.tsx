@@ -1,11 +1,14 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, createContext, useContext } from "react";
 import { createPortal } from "react-dom";
 import { cn } from "../../../lib/utils";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 
 export type ModalWidth = "small" | "medium" | "large" | string;
+
+// 1. Create a Context to share the width with compound components (Header, Content, Footer)
+const ModalContext = createContext<{ width: ModalWidth }>({ width: "medium" });
 
 export interface ModalProps {
   /** If true, the modal is rendered */
@@ -39,6 +42,7 @@ export interface ModalHeaderProps {
   className?: string;
   theme?: "light" | "dark";
   closeButtonAriaLabel?: string;
+  children?: React.ReactNode;
 }
 
 export interface ModalContentProps {
@@ -68,7 +72,7 @@ export const Modal: React.FC<ModalProps> & {
   position = "center",
   width = "medium",
   isFullScreen = false,
-  backdropBgColor = "bg-base-brand/90",
+  backdropBgColor = "bg-black/80",
   backdropBlur = "backdrop-blur",
   zIndex = "z-[100]",
   className,
@@ -100,42 +104,42 @@ export const Modal: React.FC<ModalProps> & {
   const resolvedWidthClass = widthClasses[width] || width;
 
   return createPortal(
-    <div
-      onClick={onClose}
-      // Inside the return statement, update the outer wrapper's className:
-      className={cn(
-        "fixed inset-0 flex flex-col",
-        backdropBgColor,
-        backdropBlur,
-        zIndex,
-        position === "center" && "md:items-center",
-        position === "left" && "md:items-start",
-        position === "right" && "md:items-end",
-        "justify-center",
-        // CHANGED: Only apply padding if neither full screen nor full height is active
-        !isFullScreen && !isFullHeight && "md:py-[68px] md:px-4",
-      )}
-    >
-      {/* Modal Window Container */}
+    <ModalContext.Provider value={{ width }}>
       <div
-        onClick={(e) => e.stopPropagation()}
+        onClick={onClose}
         className={cn(
-          "relative flex flex-col overflow-hidden bg-base-surface",
-          "w-full h-full rounded-none",
-          isFullScreen
-            ? "md:w-full md:h-full"
-            : cn(
-                isFullHeight
-                  ? "md:h-full md:max-h-full"
-                  : "md:h-auto md:max-h-full",
-                resolvedWidthClass,
-              ),
-          className,
+          "fixed inset-0 flex flex-col",
+          backdropBgColor,
+          backdropBlur,
+          zIndex,
+          position === "center" && "md:items-center",
+          position === "left" && "md:items-start",
+          position === "right" && "md:items-end",
+          "justify-center",
+          !isFullScreen && !isFullHeight && "md:py-[68px] md:px-4",
         )}
       >
-        {children}
+        {/* Modal Window Container */}
+        <div
+          onClick={(e) => e.stopPropagation()}
+          className={cn(
+            "relative flex flex-col overflow-hidden bg-base-surface",
+            "w-full h-full rounded-none",
+            isFullScreen
+              ? "md:w-full md:h-full"
+              : cn(
+                  isFullHeight
+                    ? "md:h-full md:max-h-full"
+                    : "md:h-auto md:max-h-full",
+                  resolvedWidthClass,
+                ),
+            className,
+          )}
+        >
+          {children}
+        </div>
       </div>
-    </div>,
+    </ModalContext.Provider>,
     document.body,
   );
 };
@@ -149,13 +153,14 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
   className,
   theme = "light",
   closeButtonAriaLabel = "Close modal",
+  children,
 }) => {
   const isDark = theme === "dark";
 
   return (
     <div
       className={cn(
-        "flex-none flex items-center justify-between px-padding-2xl py-padding-xl select-none w-full",
+        "flex-none flex items-center justify-between px-padding-2xl py-padding-xl select-none w-full shrink-0",
         isDark
           ? "bg-base-brand text-text-on-dark-strong"
           : "bg-base-surface text-text-on-light-strong",
@@ -185,7 +190,7 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
 
       {/* Center box: title */}
       <div className="flex-1 text-center min-w-px truncate px-padding-md">
-        {typeof title === "string" ? (
+        {title && (
           <h2
             className={cn(
               "typography-h5 font-heading truncate m-0",
@@ -194,9 +199,9 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
           >
             {title}
           </h2>
-        ) : (
-          title
         )}
+
+        {children}
       </div>
 
       {/* Right box: close button */}
@@ -219,7 +224,7 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
   );
 };
 
-// 2. Modal Content Component (Handles standard scrolling)
+// 2. Modal Content Component
 const ModalContent: React.FC<ModalContentProps> = ({ children, className }) => {
   const hasPadding = className && /(^|\s)p[xytrlb]?-/.test(className);
   const hasGap = className && /(^|\s)gap-/.test(className);
@@ -240,10 +245,26 @@ const ModalContent: React.FC<ModalContentProps> = ({ children, className }) => {
 
 // 3. Modal Footer Component
 const ModalFooter: React.FC<ModalFooterProps> = ({ children, className }) => {
+  // Read the width provided by the parent <Modal> component
+  const { width } = useContext(ModalContext);
+
+  // Determine the desktop px based on the width variant
+  const desktopPxClass =
+    width === "large"
+      ? "md:px-padding-4xl"
+      : width === "medium"
+        ? "md:px-padding-3xl"
+        : "md:px-padding-2xl"; // small and fallback
+
   return (
     <div
       className={cn(
-        "p-padding-3xl pt-padding-lg bg-base-surface w-full",
+        "bg-base-surface w-full shrink-0",
+        // Vertical padding: 16px top, 32px bottom
+        "pt-padding-lg pb-padding-3xl",
+        // Horizontal padding: 24px on mobile always, overrides on desktop based on width variant
+        "px-padding-2xl",
+        desktopPxClass,
         className,
       )}
     >
