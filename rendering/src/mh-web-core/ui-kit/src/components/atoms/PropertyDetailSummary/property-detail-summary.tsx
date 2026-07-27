@@ -611,13 +611,6 @@ export function PropertyDetailSummary({
                     <DynamicIcon
                       name={amenity.icon}
                       className="size-8 shrink-0 text-text-primary"
-                      fallback={
-                        <DynamicIcon
-                          name="info"
-                          className="size-8 shrink-0 text-text-primary"
-                          aria-hidden
-                        />
-                      }
                       aria-hidden
                     />
                     <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">

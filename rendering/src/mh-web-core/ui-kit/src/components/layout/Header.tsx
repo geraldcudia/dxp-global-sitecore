@@ -18,15 +18,14 @@ export interface HeaderProps {
   username?: string;
   /** Member tier letter (e.g., 'S' for Silver, 'G' for Gold, 'P' for Platinum, 'T' for Titanium) */
   memberTier?: string;
-  /** Current discovery dollar or member balance */
-  /** Current discovery dollar or member balance */
-  memberBalance?: string;
   /** Available languages */
   languages?: { label: React.ReactNode; value: string }[];
   /** Selected language value */
   currentLanguage?: string;
-  /** Link configuration for support */
-  supportLink?: { label: string; href: string } | React.ReactNode;
+  /** Text for the global nav link */
+  globalText?: string;
+  /** URL for the global nav link */
+  globalNavLink?: string;
   /** Optional custom logo element */
   logo?: React.ReactNode;
   /** Navigation links for the secondary (sub-navigation) bar. Only shown if passed. */
@@ -62,10 +61,10 @@ export function Header({
   isLoggedIn = false,
   username = "",
   memberTier = "",
-  memberBalance = "",
   languages = [],
   currentLanguage = "en",
-  supportLink = { label: "Support", href: "#support" },
+  globalText = "Global",
+  globalNavLink,
   logo,
   navItems,
   onLanguageChange,
@@ -118,13 +117,12 @@ export function Header({
   const isLight = theme === "light";
   const bgClass = isLight ? "bg-white" : "bg-transparent";
   const textClass = isLight
-    ? "text-text-on-light-strong hover:text-text-on-light-strong"
+    ? "text-[#0e1934] hover:text-[#0e1934]"
     : "text-white hover:text-white";
-  const separatorClass = isLight ? "bg-base-brand/15" : "bg-white/15";
   const dropdownBgClass = isLight
-    ? "bg-white text-text-on-light-strong border border-[#0e1934]/10 shadow-lg"
-    : "bg-base-brand text-white border border-white/10 shadow-lg";
-  const hoverBgClass = isLight ? "hover:bg-base-brand/5" : "hover:bg-white/5";
+    ? "bg-white text-[#0e1934] border border-[#0e1934]/10 shadow-lg"
+    : "bg-[#0e1934] text-white border border-white/10 shadow-lg";
+  const hoverBgClass = isLight ? "hover:bg-[#0e1934]/5" : "hover:bg-white/5";
 
   const hasNav = navItems && navItems.length > 0;
 
@@ -140,7 +138,7 @@ export function Header({
               : "relative",
           "w-full font-sans transition-all duration-200 z-50 h-auto",
           mobileMenuOpen
-            ? "fixed top-0 left-0 right-0 bg-base-brand border-b border-white/10"
+            ? "fixed top-0 left-0 right-0 bg-[#13213c] border-b border-white/10"
             : bgClass,
           mobileMenuOpen ? "text-white" : "", // keep existing text rules or dynamic styling
           className,
@@ -149,64 +147,115 @@ export function Header({
         {/* Mobile Top Row (Only visible on mobile/tablet below md breakpoint) */}
         <div
           className={cn(
-            "flex md:hidden items-center w-full py-2 px-4 relative",
-            mobileMenuOpen ? "justify-end" : "justify-between",
+            "md:hidden flex flex-col items-center justify-end px-4 w-full",
           )}
         >
-          {/* Mobile Logo */}
-          <Link
-            href="/"
-            className={cn("block select-none", mobileMenuOpen && "hidden")}
-            aria-label="Minor Hotels logo"
-            onClick={() => setMobileMenuOpen(false)}
-          >
-            {logo ? (
-              <div
+          {/* NavGlobal wrapper */}
+          <div className="flex flex-col items-center justify-center py-2 w-full">
+            {/* Content row */}
+            <div
+              className={cn(
+                "flex items-center justify-between w-full",
+              )}
+            >
+              {/* Hamburger / Close button — left */}
+              <button
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 className={cn(
-                  "h-12 w-28 transition-all duration-200",
-                  mobileMenuOpen
-                    ? "text-white"
-                    : isLight
-                      ? "text-text-on-light-strong"
-                      : "text-white",
+                  "flex-1 flex items-start px-1 py-[11px] justify-start focus:outline-none relative group shrink-0 min-w-0",
+                  mobileMenuOpen && "bg-white p-[14px]",
                 )}
+                aria-label="Toggle menu"
               >
-                {logo}
-              </div>
-            ) : (
-              <DynamicIcon
-                name="minor-hotels-logo"
-                className={cn(
-                  "h-12 w-28 transition-all duration-200",
-                  mobileMenuOpen
-                    ? "text-white"
-                    : isLight
-                      ? "text-text-on-light-strong"
-                      : "text-white",
+                {mobileMenuOpen ? (
+                  <DynamicIcon
+                    name="close"
+                    className="size-3 text-[#13213C] transition-all duration-200"
+                    aria-hidden
+                  />
+                ) : (
+                  <div className="flex flex-col gap-[7px] items-start h-[22px] w-[36px]">
+                    <div
+                      className={cn(
+                        "h-[2px] w-[36px] transition-all duration-300",
+                        isLight ? "bg-[#0e1934]" : "bg-white",
+                      )}
+                    />
+                    <div
+                      className={cn(
+                        "h-[2px] w-[22px] transition-all duration-300",
+                        isLight ? "bg-[#0e1934]" : "bg-white",
+                      )}
+                    />
+                    <div
+                      className={cn(
+                        "h-[2px] w-[28px] transition-all duration-300",
+                        isLight ? "bg-[#0e1934]" : "bg-white",
+                      )}
+                    />
+                  </div>
                 )}
-              />
-            )}
-          </Link>
+              </button>
 
-          {/* Hamburger Menu button */}
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className={cn(
-              "content-stretch flex flex-col gap-[7px] items-end p-1 focus:outline-none relative group",
-              mobileMenuOpen && "bg-white p-[14px]",
-            )}
-            aria-label="Toggle menu"
-          >
-            {mobileMenuOpen ? (
-              <DynamicIcon
-                name="close"
-                className="size-3 text-text-on-light-strong transition-all duration-200"
-                aria-hidden
-              />
-            ) : (
-              <DynamicIcon name="hamburger" className="size-[36px]" />
-            )}
-          </button>
+              {/* Mobile Logo — center */}
+              <Link
+                href="/"
+                className={cn(
+                  "flex-1 flex flex-col items-start justify-center min-w-0",
+                  mobileMenuOpen && "hidden",
+                )}
+                aria-label="Minor Hotels logo"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {logo ? (
+                  <div
+                    className={cn(
+                      "h-12 w-28 transition-all duration-200",
+                      isLight ? "text-[#0e1934]" : "text-white",
+                    )}
+                  >
+                    {logo}
+                  </div>
+                ) : (
+                  <DynamicIcon
+                    name="minor-hotels-logo"
+                    className={cn(
+                      "h-12 w-28 transition-all duration-200",
+                      isLight ? "text-[#0e1934]" : "text-white",
+                    )}
+                  />
+                )}
+              </Link>
+
+              {/* Right side — profile icon or member card (hidden when menu open) */}
+              {!mobileMenuOpen && (
+                <div className="flex gap-6 items-center justify-end w-[114px] shrink-0">
+                  {isLoggedIn ? (
+                    <div
+                      className="border border-white/60 border-solid flex items-center justify-center h-[24px] w-[37px] rounded-[4px] select-none shrink-0"
+                      style={{
+                        background:
+                          "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
+                        boxShadow: "inset 0 1px 1px rgba(255,255,255,0.4)",
+                      }}
+                    >
+                      <span className="text-[10px] font-bold text-white leading-none">
+                        {memberTier.charAt(0).toUpperCase()}
+                      </span>
+                    </div>
+                  ) : (
+                    <button
+                      onClick={onLogin}
+                      className="flex items-center justify-center"
+                      aria-label="Log in"
+                    >
+                      <DynamicIcon name="profile" className="h-[24px] w-[24px]" />
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+          </div>
         </div>
 
         {/* Desktop Top Row (Only visible on md breakpoint and up) */}
@@ -226,25 +275,47 @@ export function Header({
               <div
                 className={cn(
                   "h-[2px] w-[36px] transition-all duration-300",
-                  isLight ? "bg-base-brand" : "bg-white",
+                  isLight ? "bg-[#0e1934]" : "bg-white",
                   mobileMenuOpen && "rotate-45 translate-y-[9px] w-[36px]",
                 )}
               />
               <div
                 className={cn(
                   "h-[2px] w-[22px] transition-all duration-300",
-                  isLight ? "bg-base-brand" : "bg-white",
+                  isLight ? "bg-[#0e1934]" : "bg-white",
                   mobileMenuOpen && "opacity-0",
                 )}
               />
               <div
                 className={cn(
                   "h-[2px] w-[28px] transition-all duration-300",
-                  isLight ? "bg-base-brand" : "bg-white",
+                  isLight ? "bg-[#0e1934]" : "bg-white",
                   mobileMenuOpen && "-rotate-45 -translate-y-[9px] w-[36px]",
                 )}
               />
             </button>
+
+            {/* Global Nav Text */}
+            {globalNavLink ? (
+              <a
+                href={globalNavLink}
+                className={cn(
+                  "hidden md:block font-semibold text-[16px] tracking-[1px] uppercase transition-colors",
+                  textClass,
+                )}
+              >
+                {globalText}
+              </a>
+            ) : (
+              <span
+                className={cn(
+                  "hidden md:block font-semibold text-[16px] tracking-[1px] uppercase",
+                  textClass,
+                )}
+              >
+                {globalText}
+              </span>
+            )}
 
             {/* Context selectors (Desktop only) */}
             <div className="hidden md:flex items-center gap-[24px] font-semibold tracking-[1px] text-[16px]">
@@ -303,7 +374,7 @@ export function Header({
                     size === "big"
                       ? "md:h-[80px] md:w-[186px]"
                       : "md:h-[62px] md:w-[144px]",
-                    isLight ? "text-text-on-light-strong" : "text-white",
+                    isLight ? "text-[#0e1934]" : "text-white",
                   )}
                 >
                   {logo}
@@ -316,47 +387,33 @@ export function Header({
                     size === "big"
                       ? "md:h-[80px] md:w-[186px]"
                       : "md:h-[62px] md:w-[144px]",
-                    isLight ? "text-text-on-light-strong" : "text-white",
+                    isLight ? "text-[#0e1934]" : "text-white",
                   )}
                 />
               )}
             </Link>
           </div>
 
-          {/* Right Actions Column: Account Meta, My Bookings, Support */}
+          {/* Right Actions Column: Account Meta, My Bookings */}
           <div className="flex-1 flex items-center justify-end gap-[16px] font-semibold tracking-[1.5px] font-sans">
             {isLoggedIn ? (
-              <div className="hidden lg:flex items-center gap-[16px]">
-                {/* Profile Icon + Username */}
-                <div className="flex items-center gap-[8px] p-[8px]">
-                  <DynamicIcon
-                    name="profile"
-                    className={cn("size-[24px] opacity-90 shrink-0", textClass)}
-                  />
-                  <span className="font-semibold text-[16px] normal-case">
-                    {username}
+              <div className="hidden lg:flex items-center gap-[8px] p-[8px]">
+                {/* Member card icon */}
+                <div
+                  className="border border-white/60 border-solid flex items-center justify-center h-[24px] w-[37px] rounded-[4px] select-none shrink-0"
+                  style={{
+                    background:
+                      "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
+                    boxShadow: "inset 0 1px 1px rgba(255,255,255,0.4)",
+                  }}
+                >
+                  <span className="text-[12px] font-bold text-white leading-none">
+                    {memberTier.charAt(0).toUpperCase()}
                   </span>
                 </div>
-
-                {/* Member tier badge + Balance */}
-                <div className="flex items-center gap-[8px] p-[8px]">
-                  {/* Metallic style radial gradient mini tier badge */}
-                  <div
-                    className="border border-white/60 border-solid flex items-center justify-center h-5 w-5 select-none shrink-0"
-                    style={{
-                      background:
-                        "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
-                      boxShadow: "inset 0 1px 1px rgba(255,255,255,0.4)",
-                    }}
-                  >
-                    <span className="text-[10px] font-bold text-white leading-none tracking-normal">
-                      {memberTier.charAt(0).toUpperCase()}
-                    </span>
-                  </div>
-                  <span className="font-bold whitespace-nowrap text-amber-500 md:text-inherit text-[16px]">
-                    {memberBalance}
-                  </span>
-                </div>
+                <span className={cn("font-semibold text-[16px] normal-case", textClass)}>
+                  Hi, {username}
+                </span>
               </div>
             ) : (
               <div className="hidden lg:flex items-center gap-[8px]">
@@ -396,55 +453,6 @@ export function Header({
               </div>
             )}
 
-            {/* Separator Line */}
-            <div
-              className={cn("hidden lg:block h-[24px] w-[1px]", separatorClass)}
-            />
-
-            {/* Support */}
-            <div className="hidden lg:block p-[8px]">
-              {React.isValidElement(supportLink)
-                ? supportLink
-                : supportLink && (
-                    <a
-                      href={(supportLink as { href: string }).href}
-                      className={cn(
-                        "transition-colors font-semibold text-[16px] tracking-[1.5px] normal-case",
-                        textClass,
-                      )}
-                    >
-                      {(supportLink as { label: string }).label}
-                    </a>
-                  )}
-            </div>
-
-            {/* Mobile Right Login trigger (Only visible when logged out and on smaller screens) */}
-            {!isLoggedIn && (
-              <button
-                onClick={onLogin}
-                className="lg:hidden flex items-center justify-center p-1"
-                aria-label="Log in"
-              >
-                <DynamicIcon name="profile" className="h-[24px] w-[24px]" />
-              </button>
-            )}
-
-            {/* Mobile Right Logged in avatar (Only visible when logged in and on smaller screens) */}
-            {isLoggedIn && (
-              <div className="lg:hidden flex items-center space-x-2">
-                <div
-                  className="border border-white/60 border-solid flex items-center justify-center h-5 w-5 select-none rounded-sm shrink-0"
-                  style={{
-                    background:
-                      "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
-                  }}
-                >
-                  <span className="text-[10px] font-bold text-white leading-none">
-                    {memberTier.charAt(0).toUpperCase()}
-                  </span>
-                </div>
-              </div>
-            )}
           </div>
         </div>
 
@@ -476,7 +484,7 @@ export function Header({
                   className={cn(
                     "relative py-[10px] px-[24px] group m-0 text-[16px] transition-colors font-sans",
                     isLight
-                      ? "text-text-on-light-strong/90 hover:text-text-on-light-strong"
+                      ? "text-[#0e1934]/90 hover:text-[#0e1934]"
                       : "text-white/90 hover:text-white",
                   )}
                 >
@@ -489,7 +497,7 @@ export function Header({
 
         {/* Full-screen Mobile Menu Modal Overlay (Figma-accurate) */}
         {mobileMenuOpen && (
-          <div className="fixed inset-0 top-[64px] bg-base-brand z-50 overflow-y-auto flex flex-col pb-[32px] pt-[16px] px-[16px] gap-[16px] text-white md:hidden">
+          <div className="fixed inset-0 top-[64px] bg-[#13213c] z-50 overflow-y-auto flex flex-col pb-[32px] pt-[16px] px-[16px] gap-[16px] text-white md:hidden">
             {/* UserProfile-Bar */}
             <div
               className="flex items-center justify-between relative shrink-0 w-full py-2 cursor-pointer border-b border-white pb-4"
@@ -535,16 +543,6 @@ export function Header({
                       <span className="text-[10px] font-bold text-white leading-none">
                         {memberTier.charAt(0).toUpperCase()}
                       </span>
-                    </div>
-                    <div
-                      className="relative shrink-0"
-                      data-name="Balance-Display"
-                    >
-                      <div className="flex flex-col items-start relative size-full">
-                        <div className="[word-break:break-word] flex flex-col font-bold justify-center leading-[0] relative shrink-0 text-[14px] text-white whitespace-nowrap">
-                          <p className="leading-[20px]">{memberBalance}</p>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 )}
@@ -638,7 +636,7 @@ export function Header({
                     <option
                       key={lang.value}
                       value={lang.value}
-                      className="text-text-on-light-strong bg-white"
+                      className="text-[#0e1934] bg-white"
                     >
                       {typeof lang.label === "string" ||
                       typeof lang.label === "number"
@@ -648,36 +646,6 @@ export function Header({
                   ))}
                 </select>
               </div>
-
-              {/* UtilityItem-Help */}
-              {supportLink && (
-                <div className="flex gap-[8px] items-center px-[16px] py-[8px] rounded-[4px] shrink-0 w-full hover:bg-white/5 cursor-pointer">
-                  <DynamicIcon
-                    name="help"
-                    className="relative shrink-0 size-[19px]"
-                  />
-                  <div
-                    className="flex flex-col items-start relative shrink-0"
-                    data-name="Label-Wrapper"
-                  >
-                    <div className="[word-break:break-word] flex flex-col font-normal justify-center leading-[0] relative shrink-0 text-white text-[16px] whitespace-nowrap">
-                      {React.isValidElement(supportLink) ? (
-                        <div onClick={() => setMobileMenuOpen(false)}>
-                          {supportLink}
-                        </div>
-                      ) : (
-                        <a
-                          href={(supportLink as { href: string }).href || "#"}
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="leading-[24px] text-white block w-full"
-                        >
-                          {(supportLink as { label: string }).label}
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              )}
             </div>
 
             {/* Auth-Actions (Buttons) */}
@@ -691,7 +659,7 @@ export function Header({
                     if (onLogout) onLogout();
                     setMobileMenuOpen(false);
                   }}
-                  className="bg-white text-text-on-light-strong flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
+                  className="bg-white text-[#0e1934] flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
                 >
                   sign out
                 </button>
@@ -699,7 +667,7 @@ export function Header({
                 <>
                   {loginLink ? (
                     <div
-                      className="w-full flex items-center justify-center relative shrink-0 bg-white text-text-on-light-strong px-[20px] py-[12px] font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors rounded-[4px]"
+                      className="w-full flex items-center justify-center relative shrink-0 bg-white text-[#0e1934] px-[20px] py-[12px] font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors rounded-[4px]"
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {loginLink}
@@ -710,7 +678,7 @@ export function Header({
                         if (onLogin) onLogin();
                         setMobileMenuOpen(false);
                       }}
-                      className="bg-white text-text-on-light-strong flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
+                      className="bg-white text-[#0e1934] flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
                     >
                       {loginText}
                     </button>

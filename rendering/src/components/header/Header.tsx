@@ -8,7 +8,7 @@ import {
   Link as SitecoreLink,
   useSitecore,
 } from "@sitecore-content-sdk/nextjs";
-import { HeaderAtom } from "@mhadm/core";
+import { Header as HeaderUIKit } from "@mhadm/core";
 import { HeaderProps, LanguageItem } from "./Header.types";
 
 // Fallback constants for ideal Content Authoring Experience (Pages/EE)
@@ -41,7 +41,8 @@ const HeaderContent = (props: HeaderProps) => {
     Size = "big",
     FullWidth = "1",
     CSSStyles = "",
-    Theme = "transparent",
+    Theme = "dark",
+    Position = "block",
   } = props.params || {};
   const isFullWidth = FullWidth === "1" || FullWidth?.toLowerCase() === "true";
 
@@ -65,14 +66,20 @@ const HeaderContent = (props: HeaderProps) => {
     ? headerFields.languageSelector.targetItems
     : FALLBACKS.languages;
 
-  const themeLower = Theme?.toLowerCase();
-  const themeVal = (
-    themeLower === "light"
-      ? "light"
-      : themeLower === "transparent"
-        ? "transparent"
-        : "dark"
-  ) as "light" | "dark" | "transparent";
+  const themeVal = (Theme?.toLowerCase() === "light" ? "light" : "dark") as
+    | "light"
+    | "dark";
+  const sizeVal = (Size?.toLowerCase() === "small" ? "small" : "big") as
+    | "big"
+    | "small";
+  const positionLower = Position?.toLowerCase();
+  const positionVal = (
+    positionLower === "sticky"
+      ? "sticky"
+      : positionLower === "overlay"
+        ? "overlay"
+        : "block"
+  ) as "block" | "overlay" | "sticky";
 
   // Memoize formatted arrays to prevent re-creation and unstable references
   const formattedLanguages = useMemo(() => {
@@ -125,21 +132,17 @@ const HeaderContent = (props: HeaderProps) => {
       <Image
         field={companyLogoField}
         className="h-full w-full object-contain"
-        alt={FALLBACKS.logoAlt}
+        fallbackTarget={{ alt: FALLBACKS.logoAlt }}
       />
     ) : (
-      <span
-        className={`text-xl font-bold tracking-widest transition-colors duration-200 ${
-          themeVal === "light" ? "text-[#13213c]" : "text-white"
-        }`}
-      >
+      <span className="text-xl font-bold tracking-widest text-white">
         MINOR HOTELS
       </span>
     );
 
   const linkBaseClass = `normal-case transition-colors duration-200 ${
     themeVal === "light"
-      ? "text-text-on-light-strong/90 hover:text-text-on-light-strong"
+      ? "text-[#0e1934]/90 hover:text-[#0e1934]"
       : "text-white/90 hover:text-white"
   }`;
 
@@ -165,13 +168,15 @@ const HeaderContent = (props: HeaderProps) => {
       data-rendering-size={Size}
       data-full-width={isFullWidth}
     >
-      <HeaderAtom
+      <HeaderUIKit
         theme={themeVal}
+        position={positionVal}
+        size={sizeVal}
         logo={logoNode}
         languages={formattedLanguages}
         currentLanguage={currentLanguage}
         onLanguageChange={handleLanguageChange}
-        myBookingsText={myBookingText}
+        myBookingText={myBookingText}
         loginText={loginText}
         myBookingLink={myBookingLinkNode}
         loginLink={loginLinkNode}
@@ -183,14 +188,11 @@ const HeaderContent = (props: HeaderProps) => {
 };
 
 export const Default = (props: HeaderProps) => {
-  const { Theme = "transparent" } = props.params || {};
-  const themeLower = Theme?.toLowerCase();
-  const bgClass =
-    themeLower === "light"
-      ? "bg-white border-b border-[#0e1934]/10"
-      : themeLower === "transparent"
-        ? "bg-transparent"
-        : "bg-[#0e1934]";
+  const { Theme = "dark" } = props.params || {};
+  const isLight = Theme?.toLowerCase() === "light";
+  const bgClass = isLight
+    ? "bg-white border-b border-[#0e1934]/10"
+    : "bg-[#0e1934]";
 
   return (
     <Suspense fallback={<div className={`h-[80px] w-full ${bgClass}`} />}>

@@ -266,7 +266,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
   return (
     <div className={cn("w-full", className)}>
       {/* Header bar triggers matching Node 40000615:50830 */}
-      <div className="w-full flex items-center justify-between border-b border-ui-ghost py-3 md:py-4">
+      <div className="w-full flex items-center justify-between py-3 md:py-4">
         <button
           onClick={() => setModalOpen(true)}
           className="flex gap-2 items-center justify-center py-2 px-2.5 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none border border-transparent focus-visible:ring-2 focus-visible:ring-base-brand"

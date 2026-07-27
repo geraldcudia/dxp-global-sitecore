@@ -163,20 +163,20 @@ export const Footer = React.memo(function Footer({
       <div className="w-full h-[1px] bg-white/10" />
 
       {/* Bottom Regulatory & Copyright Row */}
-      <div className="w-full pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-[24px] md:gap-[12px]">
+      <div className="w-full pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-[24px] md:gap-[32px]">
         {/* Bottom Left: Discovery Logo — 404px */}
-        <div className="w-full md:w-[404px] flex items-center text-white select-none shrink-0 justify-center md:justify-start">
+        <div className="w-full md:flex-1 flex items-center text-white select-none justify-center md:justify-start">
           {bottomBrandLogo}
         </div>
 
         {/* Bottom Middle: Legal Links — 427px */}
-        <div className="w-full md:flex-[1_0_0] flex flex-wrap md:flex-nowrap justify-center items-center gap-[12px] md:gap-[16px] shrink-0 [&>*]:whitespace-nowrap">
+        <div className="w-full md:w-auto flex flex-wrap justify-center items-center gap-[12px] md:gap-[16px] [&>*]:whitespace-nowrap">
           {legalLinks}
         </div>
 
         {/* Bottom Right: Copyright — 404px */}
         {copyrightText && (
-          <div className="w-full md:w-[404px] font-sans text-[12px] leading-[18px] font-normal text-white text-center md:text-right uppercase shrink-0">
+          <div className="w-full md:flex-1 font-sans text-[12px] leading-[18px] font-normal text-white text-center md:text-right uppercase">
             {copyrightText}
           </div>
         )}
