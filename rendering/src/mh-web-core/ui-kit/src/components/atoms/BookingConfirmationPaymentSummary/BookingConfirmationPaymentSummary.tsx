@@ -15,9 +15,9 @@ function resolveValue(value: FieldLike<string> | undefined): string {
 
 function PaymentPill({ icon, label }: { icon: string; label: string }) {
   return (
-    <div className="flex w-full items-center gap-3 bg-white p-3">
+    <div className="flex w-full items-center gap-[12px] bg-white p-3">
       <DynamicIcon name={icon} className="size-6 shrink-0" aria-hidden />
-      <p className="font-body text-sm text-base-brand leading-5">{label}</p>
+      <p className="font-body text-sm text-text-on-light-strong leading-5">{label}</p>
     </div>
   );
 }
@@ -40,7 +40,7 @@ export function BookingConfirmationPaymentSummary({
   }
 
   return (
-    <div className={cn("bg-base-surface rounded-md p-padding-2xl flex w-full flex-col gap-stack-lg", className)}>
+    <div className={cn("bg-base-surface rounded-md py-[40px] flex w-full flex-col gap-[16px]", className)}>
       {title && (
         <h2 className="typography-h3 font-bold text-text-on-light-strong select-none">
           {title}
@@ -49,37 +49,39 @@ export function BookingConfirmationPaymentSummary({
 
       <div className="flex flex-col gap-stack-md md:flex-row md:items-stretch md:gap-inline-md w-full">
         {paidTodayLabel && (
-          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-stack-md rounded-md border border-outline-ghost bg-base-primary-lower p-padding-lg">
-            <p className="typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong select-none leading-none">
-              {paidTodayLabel}
-            </p>
+          <div className="flex min-w-0 w-full md:flex-1 flex-col rounded-md border border-outline-ghost bg-base-primary-lower overflow-clip">
+            <div className="flex flex-col gap-[12px] p-padding-lg">
+              <p className="typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong select-none leading-none">
+                {paidTodayLabel}
+              </p>
 
-            {data?.paidTodayAmount && (
-              <div className="flex items-baseline gap-inline-xs text-text-on-light-strong select-none leading-none">
-                <p className="font-subheading font-bold text-[30px] leading-[42px] text-text-on-light-strong">
-                  {data.paidTodayAmount}
-                </p>
-                {data.paidTodayCurrency && (
-                  <p className="typography-body-sm font-semibold text-text-on-light-subtle ml-inline-xs leading-none">
-                    {data.paidTodayCurrency}
+              {data?.paidTodayAmount && (
+                <div className="flex items-baseline gap-inline-xs text-text-on-light-strong select-none leading-none">
+                  <p className="font-subheading font-bold text-[30px] leading-[42px] text-text-on-light-strong">
+                    {data.paidTodayAmount}
                   </p>
-                )}
-              </div>
-            )}
+                  {data.paidTodayCurrency && (
+                    <p className="typography-body-sm font-semibold text-text-on-light-subtle ml-inline-xs leading-none">
+                      {data.paidTodayCurrency}
+                    </p>
+                  )}
+                </div>
+              )}
 
-            {infoLabel && (
-              <div className="flex items-start gap-inline-md">
-                <DynamicIcon
-                  name="info"
-                  className="size-4 shrink-0 pt-0.5 text-text-on-light-strong"
-                  aria-hidden
-                />
-                <p
-                  className="min-w-0 flex-1 typography-body-sm leading-normal text-text-on-light-strong"
-                  dangerouslySetInnerHTML={{ __html: infoLabel }}
-                />
-              </div>
-            )}
+              {infoLabel && (
+                <div className="flex items-start gap-inline-md">
+                  <DynamicIcon
+                    name="info"
+                    className="size-4 shrink-0 pt-0.5 text-text-on-light-strong"
+                    aria-hidden
+                  />
+                  <p
+                    className="min-w-0 flex-1 typography-body-sm leading-normal text-text-on-light-strong"
+                    dangerouslySetInnerHTML={{ __html: infoLabel }}
+                  />
+                </div>
+              )}
+            </div>
 
             {data?.paymentMethod && (
               <PaymentPill
@@ -91,7 +93,7 @@ export function BookingConfirmationPaymentSummary({
         )}
 
         {payAtHotelLabel && (
-          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-stack-md self-stretch rounded-md border border-outline-ghost bg-base-secondary-lower p-padding-lg">
+          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-[12px] self-stretch rounded-md border border-outline-ghost bg-base-secondary-lower p-padding-lg">
             <p className="typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong select-none leading-none">
               {payAtHotelLabel}
             </p>

@@ -22,8 +22,8 @@ export function BookingConfirmationContainer({
     >
       {banner && <BookingConfirmationBanner {...banner} />}
 
-      {/* Details section: full-width white background, 40px vertical padding, centered 666px frame */}
-      <div className="w-full bg-base-surface py-[40px] flex justify-center">
+      {/* Details section: full-width white background, centered 666px frame */}
+      <div className="w-full bg-base-surface flex justify-center">
         {/* Inner Frame: max 666px, no gap between cards */}
         <div className="w-full max-w-[666px] flex flex-col">
           {summary && <BookingConfirmationSummary {...summary} />}
