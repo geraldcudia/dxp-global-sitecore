@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { auth } from "@mhadm/sdk-next";
-import { resolveBffBaseUrl } from "src/lib/env/bff";
+import { resolveContentBaseUrl } from "src/lib/env/bff";
 
 export const dynamic = "force-dynamic";
 
@@ -30,7 +30,7 @@ async function proxyContentRequest(
   { params }: { params: Promise<{ path: string[] }> },
   method: "GET" | "POST",
 ): Promise<NextResponse> {
-  const bffBase = resolveBffBaseUrl();
+  const bffBase = resolveContentBaseUrl();
   const { path } = await params;
 
   if (!bffBase) {
@@ -42,7 +42,7 @@ async function proxyContentRequest(
 
   // Next.js API routes catch all [...path] params as an array.
   // We reconstruct the path to build the upstream URL: /content/[...path]
-  const upstream = `${bffBase}/content/${path.join("/")}${request.nextUrl.search}`;
+  const upstream = `${bffBase}/${path.join("/")}${request.nextUrl.search}`;
 
   const session = await auth();
   const authorization =

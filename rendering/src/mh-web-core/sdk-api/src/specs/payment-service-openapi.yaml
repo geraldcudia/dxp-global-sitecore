@@ -1,0 +1,618 @@
+openapi: 3.0.3
+info:
+  title: CCH payment-service API
+  version: 0.2.0
+  description: >
+    Health checks, a local-only fixture-backed payment mock, and a sandbox-only Juspay call-through contract. The four outbound operations return the
+    bounded Juspay JSON body and HTTP status without storing or normalizing it.
+    Card fields are write-only and must never be logged or persisted.
+servers:
+  - url: http://localhost:8080
+    description: Local development
+  - url: https://cdm-dev.minorhotelgroup.com/cch/payment
+    description: Development CCH gateway
+tags:
+  - name: Payment Mock
+  - name: Juspay Demo
+paths:
+  /health/live:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+      - $ref: '#/components/parameters/LegacyRequestId'
+    get:
+      summary: Liveness probe
+      operationId: getHealthLive
+      responses:
+        '200':
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Service process is alive.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+  /health/ready:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+      - $ref: '#/components/parameters/LegacyRequestId'
+    get:
+      summary: Readiness probe
+      operationId: getHealthReady
+      responses:
+        '200':
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Service is ready to serve traffic.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+        '503':
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Service is not ready.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthErrorResponse'
+  /v1/payment/available-methods:
+    post:
+      tags: [Payment Mock]
+      summary: Return available payment methods
+      operationId: getMockPaymentMethods
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - $ref: '#/components/parameters/LegacyRequestId'
+        - $ref: '#/components/parameters/Language'
+        - $ref: '#/components/parameters/Channel'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/AvailableMethodsRequest' }
+      responses:
+        '200': { $ref: '#/components/responses/PaymentMethodsResponse' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '413': { $ref: '#/components/responses/PayloadTooLarge' }
+        '415': { $ref: '#/components/responses/UnsupportedMediaType' }
+  /v1/payment/session:
+    post:
+      tags: [Payment Mock]
+      summary: Create or replay a payment session
+      operationId: createMockPaymentSession
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - $ref: '#/components/parameters/LegacyRequestId'
+        - $ref: '#/components/parameters/IdempotencyKey'
+        - $ref: '#/components/parameters/Language'
+        - $ref: '#/components/parameters/Channel'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/CreatePaymentSessionRequest' }
+      responses:
+        '200': { $ref: '#/components/responses/PaymentSessionResponse' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '409': { $ref: '#/components/responses/IdempotencyConflict' }
+        '413': { $ref: '#/components/responses/PayloadTooLarge' }
+        '415': { $ref: '#/components/responses/UnsupportedMediaType' }
+  /v1/payment/session-status:
+    post:
+      tags: [Payment Mock]
+      summary: Return a payment-session status
+      operationId: getMockPaymentSessionStatus
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - $ref: '#/components/parameters/LegacyRequestId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/PaymentSessionStatusRequest' }
+      responses:
+        '200': { $ref: '#/components/responses/PaymentSessionStatusResponse' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '413': { $ref: '#/components/responses/PayloadTooLarge' }
+        '415': { $ref: '#/components/responses/UnsupportedMediaType' }
+  /v1/juspay-demo/session:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+    post:
+      tags: [Juspay Demo]
+      summary: Call the Juspay sandbox Session API
+      operationId: createJuspayDemoSession
+      parameters:
+        - $ref: '#/components/parameters/LegacyRequestId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SessionRequest'
+      responses:
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '413':
+          $ref: '#/components/responses/PayloadTooLarge'
+        '503':
+          $ref: '#/components/responses/Unavailable'
+        default:
+          $ref: '#/components/responses/JuspayResponse'
+  /v1/juspay-demo/orders/{orderId}:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+    get:
+      tags: [Juspay Demo]
+      summary: Call the Juspay sandbox Order Status API
+      operationId: getJuspayDemoOrder
+      parameters:
+        - $ref: '#/components/parameters/OrderId'
+        - $ref: '#/components/parameters/LegacyRequestId'
+      responses:
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '503':
+          $ref: '#/components/responses/Unavailable'
+        default:
+          $ref: '#/components/responses/JuspayResponse'
+  /v1/juspay-demo/webhook:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+    post:
+      tags: [Juspay Demo]
+      summary: Acknowledge an authenticated Juspay sandbox webhook
+      operationId: receiveJuspayDemoWebhook
+      security:
+        - JuspayWebhookBasic: []
+      parameters:
+        - $ref: '#/components/parameters/LegacyRequestId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WebhookPayload'
+      responses:
+        '200':
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Valid webhook acknowledged without storing or processing payment state.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/WebhookAck'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '413':
+          $ref: '#/components/responses/PayloadTooLarge'
+        '415':
+          $ref: '#/components/responses/UnsupportedMediaType'
+  /v1/juspay-demo/paymentmethods:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+    post:
+      tags: [Juspay Demo]
+      summary: Call the Juspay sandbox Payment Methods API
+      operationId: getJuspayDemoPaymentMethods
+      parameters:
+        - $ref: '#/components/parameters/LegacyRequestId'
+      responses:
+        '503':
+          $ref: '#/components/responses/Unavailable'
+        default:
+          $ref: '#/components/responses/JuspayResponse'
+  /v1/juspay-demo/txns:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+    post:
+      tags: [Juspay Demo]
+      summary: Call the Juspay sandbox Create Order with Payments API
+      operationId: createJuspayDemoTransaction
+      parameters:
+        - $ref: '#/components/parameters/LegacyRequestId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TransactionRequest'
+      responses:
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '413':
+          $ref: '#/components/responses/PayloadTooLarge'
+        '503':
+          $ref: '#/components/responses/Unavailable'
+        default:
+          $ref: '#/components/responses/JuspayResponse'
+components:
+  headers:
+    CorrelationId:
+      description: >-
+        Canonical operational correlation identifier selected or generated
+        for this request. It is distinct from the W3C trace identifier.
+      required: true
+      schema:
+        type: string
+        minLength: 8
+        maxLength: 128
+        pattern: '^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$'
+    LegacyRequestId:
+      description: Deprecated response alias with the same value as X-Correlation-ID.
+      required: true
+      deprecated: true
+      schema:
+        type: string
+        minLength: 8
+        maxLength: 128
+        pattern: '^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$'
+  securitySchemes:
+    JuspayWebhookBasic:
+      type: http
+      scheme: basic
+      description: Dashboard-configured Juspay sandbox webhook credential.
+  parameters:
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema: { type: string, minLength: 16, maxLength: 128, pattern: '^[A-Za-z0-9._:-]+$' }
+    Language:
+      name: X-Language
+      in: header
+      required: false
+      schema: { type: string, minLength: 2, maxLength: 35 }
+    Channel:
+      name: X-CCH-channel
+      in: header
+      required: false
+      schema: { type: string, enum: [WEB, MOBILE] }
+    LegacyRequestId:
+      name: X-Request-ID
+      in: header
+      required: false
+      deprecated: true
+      description: >-
+        Migration-only alias accepted when X-Correlation-ID is absent. If both
+        headers are present, they must contain one equal valid value.
+      schema:
+        type: string
+        minLength: 8
+        maxLength: 128
+        pattern: '^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$'
+    OrderId:
+      name: orderId
+      in: path
+      required: true
+      schema:
+        $ref: '#/components/schemas/OrderId'
+    CorrelationId:
+      name: X-Correlation-ID
+      in: header
+      required: false
+      description: >-
+        Canonical operational correlation identifier. Exactly one valid
+        value is accepted. A present invalid canonical value never falls
+        back to the legacy header.
+      schema:
+        type: string
+        minLength: 8
+        maxLength: 128
+        pattern: '^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$'
+  responses:
+    PaymentMethodsResponse:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Fixture-backed available payment methods.
+      content: { application/json: { schema: { $ref: '#/components/schemas/PaymentMethodsResponse' } } }
+    PaymentSessionResponse:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Fixture-backed payment session.
+      content: { application/json: { schema: { $ref: '#/components/schemas/PaymentSessionResponse' } } }
+    PaymentSessionStatusResponse:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Fixture-backed payment-session status.
+      content: { application/json: { schema: { $ref: '#/components/schemas/PaymentSessionStatusResponse' } } }
+    IdempotencyConflict:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Idempotency key was previously used with different request content.
+      content: { application/json: { schema: { $ref: '#/components/schemas/ErrorEnvelope' } } }
+    JuspayResponse:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Bounded Juspay JSON returned with the provider HTTP status.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/JuspayPayload'
+    BadRequest:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Invalid local request.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    Unauthorized:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Missing or invalid webhook authorization.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    PayloadTooLarge:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Request exceeds the safe body limit.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    UnsupportedMediaType:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Content-Type is not application/json.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    Unavailable:
+      headers:
+        X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+        X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+      description: Demo disabled, invalid sandbox configuration, timeout, or invalid provider response.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+  schemas:
+    MockIdentifier:
+      type: string
+      minLength: 20
+      maxLength: 20
+      pattern: '^[A-Za-z0-9]+$'
+    AvailableMethodsRequest:
+      type: object
+      additionalProperties: false
+      required: [reservationId]
+      properties: { reservationId: { $ref: '#/components/schemas/MockIdentifier' } }
+    CreatePaymentSessionRequest:
+      type: object
+      additionalProperties: false
+      required: [reservationId, paymentPlatform, paymentMethod, returnUrl]
+      properties:
+        reservationId: { $ref: '#/components/schemas/MockIdentifier' }
+        paymentPlatform: { type: string, enum: [adyen] }
+        paymentMethod: { type: string, enum: [creditcard, paypal] }
+        returnUrl: { type: string, format: uri, maxLength: 2048, pattern: '^https://www.minior.com/payment/redirect' }
+    PaymentSessionStatusRequest:
+      type: object
+      additionalProperties: false
+      required: [orderId]
+      properties: { orderId: { $ref: '#/components/schemas/MockIdentifier' } }
+    PaymentMethodsResponse:
+      type: object
+      required: [paymentPlatform, paymentMethods]
+      properties:
+        paymentPlatform: { type: string, example: adyen }
+        paymentMethods:
+          type: array
+          items:
+            type: object
+            required: [name, external, metaData]
+            properties:
+              name: { type: string, example: visa }
+              external: { type: boolean }
+              metaData:
+                type: object
+                required: [displayName, iconUrl]
+                properties: { displayName: { type: string }, iconUrl: { type: string, format: uri } }
+    PaymentSessionResponse:
+      type: object
+      required: [orderId, status, paymentLink, sdkPayload, expiresAt]
+      properties:
+        orderId: { $ref: '#/components/schemas/MockIdentifier' }
+        status: { type: string, enum: [pending, cancelled, succeeded, failed] }
+        paymentLink: { type: string, format: uri }
+        sdkPayload: { type: object, additionalProperties: true }
+        expiresAt: { type: string, format: date-time }
+    PaymentSessionStatusResponse:
+      type: object
+      required: [orderId, status, paymentPlatform, paymentMethod, updatedAt]
+      properties:
+        orderId: { $ref: '#/components/schemas/MockIdentifier' }
+        status: { type: string, enum: [pending, cancelled, succeeded, failed] }
+        paymentPlatform: { type: string, example: adyen }
+        paymentMethod: { type: string, example: paypal }
+        updatedAt: { type: string, format: date-time }
+    HealthResponse:
+      type: object
+      properties:
+        data:
+          $ref: '#/components/schemas/Health'
+    Health:
+      type: object
+      required: [service, state]
+      properties:
+        service:
+          type: string
+          example: payment-service
+        state:
+          type: string
+          example: ok
+        checkedAt:
+          type: string
+          format: date-time
+    HealthErrorResponse:
+      type: object
+      properties:
+        error:
+          $ref: '#/components/schemas/ErrorEnvelope'
+    OrderId:
+      type: string
+      minLength: 1
+      maxLength: 20
+      pattern: '^[A-Za-z0-9_-]+$'
+    Amount:
+      type: string
+      maxLength: 16
+      pattern: '^(?:[1-9][0-9]*(?:\.[0-9]{1,2})?|0\.(?:0[1-9]|[1-9][0-9]?))$'
+    Currency:
+      type: string
+      default: THB
+      minLength: 3
+      maxLength: 3
+      pattern: '^[A-Z]{3}$'
+    SessionRequest:
+      type: object
+      additionalProperties: false
+      required: [orderId, amount]
+      properties:
+        orderId:
+          $ref: '#/components/schemas/OrderId'
+        amount:
+          $ref: '#/components/schemas/Amount'
+        currency:
+          $ref: '#/components/schemas/Currency'
+        action:
+          type: string
+          enum: [paymentPage]
+          default: paymentPage
+        description:
+          type: string
+          minLength: 1
+          maxLength: 255
+          default: Complete your payment
+        customerId:
+          type: string
+          minLength: 1
+          maxLength: 128
+        customerEmail:
+          type: string
+          format: email
+          maxLength: 254
+        customerPhone:
+          type: string
+          minLength: 6
+          maxLength: 20
+        expiryMinutes:
+          type: integer
+          minimum: 1
+          maximum: 1440
+          default: 60
+    TransactionRequest:
+      type: object
+      additionalProperties: false
+      required: [orderId, amount, paymentMethod, card]
+      properties:
+        orderId:
+          $ref: '#/components/schemas/OrderId'
+        amount:
+          $ref: '#/components/schemas/Amount'
+        currency:
+          $ref: '#/components/schemas/Currency'
+        customerId:
+          type: string
+          minLength: 1
+          maxLength: 128
+        customerEmail:
+          type: string
+          format: email
+          maxLength: 254
+        customerPhone:
+          type: string
+          minLength: 6
+          maxLength: 20
+        description:
+          type: string
+          minLength: 1
+          maxLength: 255
+        paymentMethod:
+          type: string
+          minLength: 1
+          maxLength: 64
+          pattern: '^[A-Z0-9_]+$'
+        card:
+          $ref: '#/components/schemas/CardInput'
+    CardInput:
+      type: object
+      additionalProperties: false
+      writeOnly: true
+      required: [number, expiryMonth, expiryYear, securityCode]
+      properties:
+        number:
+          type: string
+          writeOnly: true
+          minLength: 12
+          maxLength: 19
+          pattern: '^[0-9]+$'
+        expiryMonth:
+          type: string
+          writeOnly: true
+          pattern: '^(0[1-9]|1[0-2])$'
+        expiryYear:
+          type: string
+          writeOnly: true
+          pattern: '^([0-9]{2}|[0-9]{4})$'
+        securityCode:
+          type: string
+          writeOnly: true
+          minLength: 3
+          maxLength: 4
+          pattern: '^[0-9]+$'
+        nameOnCard:
+          type: string
+          writeOnly: true
+          minLength: 1
+          maxLength: 128
+    WebhookPayload:
+      type: object
+      description: Bounded authenticated JSON discarded after acknowledgement.
+      additionalProperties: true
+    WebhookAck:
+      type: object
+      additionalProperties: false
+      required: [ok]
+      properties:
+        ok:
+          type: boolean
+          enum: [true]
+    JuspayPayload:
+      type: object
+      description: Vendor-shaped JSON; transport-only, bounded, and never stored.
+      additionalProperties: true
+    ErrorEnvelope:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code:
+              type: string
+            message:
+              type: string
+            traceId:
+              description: Legacy field containing the operational correlation ID; not a W3C trace ID.
+              type: string

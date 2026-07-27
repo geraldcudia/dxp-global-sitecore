@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: CCH GHA Authentication API
+  title: CCH member-service API
   version: 0.4.0
   license:
     name: Proprietary
@@ -12,10 +12,10 @@ info:
     credentials, GHA tokens, or raw vendor payloads. Canonical profile responses may
     contain lastName.
 servers:
-  - url: https://{host}/api/v1
-    variables:
-      host:
-        default: cch.example.internal
+  - url: http://localhost:8080
+    description: Local development
+  - url: https://cdm-dev.minorhotelgroup.com/cch/member
+    description: Development CCH gateway
 
 tags:
   - name: GHA Authentication
@@ -24,7 +24,7 @@ tags:
     description: Cacheable canonical language, country, and state values used by enrollment forms.
 
 paths:
-  /gha/auth/login:
+  /v1/gha/auth/login:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     post:
@@ -53,12 +53,15 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/AuthResponse'
+              examples:
+                authenticatedMember:
+                  $ref: '#/components/examples/AuthenticatedMember'
         '400': { $ref: '#/components/responses/InvalidRequest' }
         '401': { $ref: '#/components/responses/InvalidCredentials' }
         '429': { $ref: '#/components/responses/RateLimited' }
         '503': { $ref: '#/components/responses/GhaUnavailable' }
 
-  /gha/auth/profile:
+  /v1/gha/auth/profile:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     get:
@@ -83,11 +86,14 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/MemberResponse'
+              examples:
+                currentMember:
+                  $ref: '#/components/examples/CurrentMember'
         '401': { $ref: '#/components/responses/InvalidToken' }
         '429': { $ref: '#/components/responses/RateLimited' }
         '503': { $ref: '#/components/responses/GhaUnavailable' }
 
-  /gha/auth/refresh:
+  /v1/gha/auth/refresh:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     post:
@@ -119,12 +125,15 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/TokenResponse'
+              examples:
+                refreshedTokenPair:
+                  $ref: '#/components/examples/TokenPair'
         '400': { $ref: '#/components/responses/InvalidRequest' }
         '401': { $ref: '#/components/responses/InvalidToken' }
         '429': { $ref: '#/components/responses/RateLimited' }
         '503': { $ref: '#/components/responses/ServiceUnavailable' }
 
-  /gha/languages:
+  /v1/gha/languages:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     get:
@@ -144,10 +153,13 @@ paths:
           content:
             application/json:
               schema: { $ref: '#/components/schemas/ReferenceDataResponse' }
+              examples:
+                languages:
+                  $ref: '#/components/examples/Languages'
         '429': { $ref: '#/components/responses/RateLimited' }
         '503': { $ref: '#/components/responses/GhaUnavailable' }
 
-  /gha/countries:
+  /v1/gha/countries:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     get:
@@ -167,10 +179,13 @@ paths:
           content:
             application/json:
               schema: { $ref: '#/components/schemas/ReferenceDataResponse' }
+              examples:
+                countries:
+                  $ref: '#/components/examples/Countries'
         '429': { $ref: '#/components/responses/RateLimited' }
         '503': { $ref: '#/components/responses/GhaUnavailable' }
 
-  /gha/states:
+  /v1/gha/states:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     get:
@@ -191,11 +206,14 @@ paths:
           content:
             application/json:
               schema: { $ref: '#/components/schemas/ReferenceDataResponse' }
+              examples:
+                states:
+                  $ref: '#/components/examples/States'
         '400': { $ref: '#/components/responses/InvalidRequest' }
         '429': { $ref: '#/components/responses/RateLimited' }
         '503': { $ref: '#/components/responses/GhaUnavailable' }
 
-  /gha/auth/register:
+  /v1/gha/auth/register:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     post:
@@ -225,6 +243,9 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/TokenResponse'
+              examples:
+                registeredMemberTokens:
+                  $ref: '#/components/examples/TokenPair'
         '400': { $ref: '#/components/responses/InvalidRequest' }
         '409':
           description: Existing GHA account or idempotency conflict
@@ -251,6 +272,55 @@ paths:
         '503': { $ref: '#/components/responses/GhaUnavailable' }
 
 components:
+  examples:
+    AuthenticatedMember:
+      value:
+        accessToken: "synthetic-access-token"
+        refreshToken: "synthetic-refresh-token"
+        tokenType: "Bearer"
+        accessExpiresIn: 3600
+        refreshExpiresIn: 86400
+        member:
+          firstName: "Synthetic"
+          lastName: "Member"
+          membershipCardNo: "123456789"
+          membershipLevel: "PLATINUM"
+          discoveryBalance: 100.0
+          effectiveDate: 1770000000
+          expirationDate: 1800000000
+    CurrentMember:
+      value:
+        member:
+          firstName: "Synthetic"
+          lastName: "Member"
+          membershipCardNo: "123456789"
+          membershipLevel: "PLATINUM"
+          discoveryBalance: 100.0
+          effectiveDate: 1770000000
+          expirationDate: 1800000000
+    TokenPair:
+      value:
+        accessToken: "synthetic-access-token"
+        refreshToken: "synthetic-refresh-token"
+        tokenType: "Bearer"
+        accessExpiresIn: 3600
+        refreshExpiresIn: 86400
+    Languages:
+      value:
+        items:
+          - code: "EN"
+            name: "English"
+    Countries:
+      value:
+        items:
+          - code: "TH"
+            name: "Thailand"
+    States:
+      value:
+        items:
+          - code: "TH-10"
+            name: "Bangkok"
+
   securitySchemes:
     bearerAuth:
       type: http
