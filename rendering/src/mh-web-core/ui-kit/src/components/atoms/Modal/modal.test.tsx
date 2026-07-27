@@ -158,7 +158,20 @@ describe("Modal", () => {
       expect(backdrop).not.toHaveClass("md:py-[68px]");
       expect(modalWindow).toHaveClass("md:w-full");
       expect(modalWindow).toHaveClass("md:h-full");
-      expect(modalWindow).toHaveClass("md:rounded-none");
+      expect(modalWindow).toHaveClass("rounded-none");
+    });
+
+    it("applies full height classes when isFullHeight is true", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} isFullHeight={true}>
+          <div>Content</div>
+        </Modal>
+      );
+      const backdrop = document.querySelector(".fixed.inset-0");
+      const modalWindow = document.querySelector(".relative.flex.flex-col.overflow-hidden");
+      expect(backdrop).not.toHaveClass("md:py-[68px]");
+      expect(modalWindow).toHaveClass("md:h-full");
+      expect(modalWindow).toHaveClass("md:max-h-full");
     });
   });
 
