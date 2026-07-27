@@ -436,504 +436,499 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
       <Modal
         isOpen={isModalOpen}
         onClose={() => setModalOpen(false)}
-        backdropBgColor="bg-base-brand/60"
-        backdropBlur="backdrop-blur-[4px]"
-        scrollBehavior="content"
+        width="medium"
+        position="center"
       >
-        <div className="relative w-full h-full max-w-[666px] mx-auto bg-base-surface flex flex-col md:shadow-2xl md:my-8 md:h-[auto] md:max-h-[85vh] md:border md:border-ui-ghost overflow-hidden">
-          <Modal.Header
-            title={modalTitleLabel}
-            onClose={() => setModalOpen(false)}
-            className="h-20"
-          />
+        <Modal.Header
+          title={modalTitleLabel}
+          onClose={() => setModalOpen(false)}
+          theme="light"
+        />
 
-          <Modal.Content className="px-padding-2xl py-padding-2xl md:px-padding-3xl md:py-padding-3xl gap-stack-4xl">
-            {/* SECTION 0: SORT BY */}
-            <div className="flex flex-col gap-stack-xl">
-              <Typography
-                variant="sh4"
-                color="on-light-strong"
-                className="uppercase select-none"
+        <Modal.Content className="px-padding-2xl py-padding-2xl md:px-padding-3xl md:py-padding-3xl gap-stack-4xl">
+          {/* SECTION 0: SORT BY */}
+          <div className="flex flex-col gap-stack-xl">
+            <Typography
+              variant="sh4"
+              color="on-light-strong"
+              className="uppercase select-none"
+            >
+              {sortByLabel}
+            </Typography>
+
+            {/* Custom Sort Dropdown Select */}
+            <div className="relative w-full">
+              <button
+                onClick={() => setIsSortDropdownOpen(!isSortDropdownOpen)}
+                className="w-full flex items-center justify-between border border-ui-muted bg-base-surface px-4 py-3 cursor-pointer outline-none transition-all duration-300 hover:border-base-brand focus-visible:ring-2 focus-visible:ring-base-brand"
+                aria-haspopup="listbox"
+                aria-expanded={isSortDropdownOpen}
               >
-                {sortByLabel}
-              </Typography>
-
-              {/* Custom Sort Dropdown Select */}
-              <div className="relative w-full">
-                <button
-                  onClick={() => setIsSortDropdownOpen(!isSortDropdownOpen)}
-                  className="w-full flex items-center justify-between border border-ui-muted bg-base-surface px-4 py-3 cursor-pointer outline-none transition-all duration-300 hover:border-base-brand focus-visible:ring-2 focus-visible:ring-base-brand"
-                  aria-haspopup="listbox"
-                  aria-expanded={isSortDropdownOpen}
+                <Typography
+                  variant="body-s"
+                  color="on-light-strong"
+                  className="font-medium select-none"
                 >
-                  <Typography
-                    variant="body-s"
-                    color="on-light-strong"
-                    className="font-medium select-none"
-                  >
-                    {sortOptions.find((opt) => opt.id === localValues.sort)
-                      ?.label || "Select sort option"}
-                  </Typography>
-                  <DynamicIcon
-                    name="chevron-down"
-                    className={cn(
-                      "size-5 text-text-on-light-strong transition-transform duration-300",
-                      isSortDropdownOpen && "rotate-180",
-                    )}
-                    aria-hidden
-                  />
-                </button>
-
-                {isSortDropdownOpen && (
-                  <>
-                    {/* Click-away backdrop */}
-                    <div
-                      className="fixed inset-0 z-30"
-                      onClick={() => setIsSortDropdownOpen(false)}
-                    />
-                    {/* Dropdown Options List */}
-                    <ul
-                      className="absolute left-0 right-0 mt-1 bg-base-surface border border-ui-ghost shadow-lg focus:outline-none z-40 py-2 flex flex-col"
-                      role="listbox"
-                    >
-                      {sortOptions.map((option) => {
-                        const isSelected = localValues.sort === option.id;
-                        return (
-                          <li
-                            key={option.id}
-                            onClick={() => {
-                              handleSortChange(option.id);
-                              setIsSortDropdownOpen(false);
-                            }}
-                            className={cn(
-                              "px-4 py-2.5 cursor-pointer transition-colors duration-200 hover:bg-base-secondary-lower flex justify-between items-center",
-                              isSelected ? "bg-base-secondary-lower" : "",
-                            )}
-                            role="option"
-                            aria-selected={isSelected}
-                          >
-                            <Typography
-                              variant="body-s"
-                              color={
-                                isSelected
-                                  ? "on-light-strong"
-                                  : "on-light-medium"
-                              }
-                              className={cn(
-                                "font-medium",
-                                isSelected ? "font-bold" : "",
-                              )}
-                            >
-                              {option.label}
-                            </Typography>
-                            {isSelected && (
-                              <DynamicIcon
-                                name="check"
-                                className="size-4 text-text-on-light-strong"
-                              />
-                            )}
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  </>
-                )}
-              </div>
-            </div>
-
-            <hr className="border-0 border-b border-ui-ghost w-full" />
-
-            {/* SECTION 1: PRICE RANGE */}
-            <div className="flex flex-col gap-stack-xl">
-              <Typography
-                variant="sh4"
-                color="on-light-strong"
-                className="uppercase select-none"
-              >
-                {priceRangeLabel}
-              </Typography>
-
-              <div className="flex justify-between items-center w-full">
-                {/* Min Price Display */}
-                <div className="flex flex-col">
-                  <Typography
-                    variant="body-s"
-                    color="on-light-medium"
-                    className="select-none"
-                  >
-                    {minPriceLabel}
-                  </Typography>
-                  <div className="flex items-baseline gap-inline-xs mt-1 text-text-on-light-strong">
-                    <Typography
-                      variant="body-l"
-                      color="on-light-strong"
-                      className="font-bold leading-none"
-                    >
-                      {localValues.priceRange[0].toLocaleString()}
-                    </Typography>
-                    <Typography
-                      variant="caption"
-                      color="on-light-medium"
-                      className="uppercase tracking-normal"
-                    >
-                      {priceRangeLimit.currency}
-                    </Typography>
-                  </div>
-                </div>
-
-                {/* Max Price Display */}
-                <div className="flex flex-col items-end">
-                  <Typography
-                    variant="body-s"
-                    color="on-light-medium"
-                    className="select-none"
-                  >
-                    {maxPriceLabel}
-                  </Typography>
-                  <div className="flex items-baseline gap-inline-xs mt-1 text-text-on-light-strong">
-                    <Typography
-                      variant="body-l"
-                      color="on-light-strong"
-                      className="font-bold leading-none"
-                    >
-                      {localValues.priceRange[1].toLocaleString()}
-                    </Typography>
-                    <Typography
-                      variant="caption"
-                      color="on-light-medium"
-                      className="uppercase tracking-normal"
-                    >
-                      {priceRangeLimit.currency}
-                    </Typography>
-                  </div>
-                </div>
-              </div>
-
-              {/* Pure CSS Dual Handle Range Slider */}
-              <div className="relative w-full h-8 flex items-center select-none">
-                {/* Visual Slider Tracks */}
-                <div className="relative w-full h-2 bg-ui-ghost overflow-visible">
-                  {/* Active Highlight Track */}
-                  <div
-                    className="absolute bg-base-brand h-full"
-                    style={{
-                      left: `${minPercent}%`,
-                      width: `${maxPercent - minPercent}%`,
-                    }}
-                  />
-
-                  {/* Left Handle Visual Indicator */}
-                  <div
-                    className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-11"
-                    style={{ left: `${minPercent}%` }}
-                  >
-                    <div className="bg-base-brand h-6 w-0.5" />
-                  </div>
-
-                  {/* Right Handle Visual Indicator */}
-                  <div
-                    className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-11"
-                    style={{ left: `${maxPercent}%` }}
-                  >
-                    <div className="bg-base-brand h-6 w-0.5" />
-                  </div>
-                </div>
-
-                {/* Overlaid Webkit Transparent Range inputs */}
-                <input
-                  type="range"
-                  min={priceRangeLimit.min}
-                  max={priceRangeLimit.max}
-                  value={localValues.priceRange[0]}
-                  onChange={handleMinSliderChange}
-                  className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
-                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
-                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
-                  style={{
-                    zIndex:
-                      localValues.priceRange[0] >
-                      (priceRangeLimit.max - priceRangeLimit.min) / 2
-                        ? 20
-                        : 10,
-                  }}
-                  aria-label="Minimum Price"
+                  {sortOptions.find((opt) => opt.id === localValues.sort)
+                    ?.label || "Select sort option"}
+                </Typography>
+                <DynamicIcon
+                  name="chevron-down"
+                  className={cn(
+                    "size-5 text-text-on-light-strong transition-transform duration-300",
+                    isSortDropdownOpen && "rotate-180",
+                  )}
+                  aria-hidden
                 />
-                <input
-                  type="range"
-                  min={priceRangeLimit.min}
-                  max={priceRangeLimit.max}
-                  value={localValues.priceRange[1]}
-                  onChange={handleMaxSliderChange}
-                  className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
-                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
-                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
-                  style={{
-                    zIndex:
-                      localValues.priceRange[0] >
-                      (priceRangeLimit.max - priceRangeLimit.min) / 2
-                        ? 10
-                        : 20,
-                  }}
-                  aria-label="Maximum Price"
-                />
-              </div>
-            </div>
+              </button>
 
-            <hr className="border-0 border-b border-ui-ghost w-full" />
-
-            {/* SECTION 2: STAR RATING */}
-            <div className="flex flex-col gap-stack-xl">
-              <Typography
-                variant="sh4"
-                color="on-light-strong"
-                className="uppercase select-none"
-              >
-                {starRatingSectionLabel}
-              </Typography>
-
-              <div className="border border-ui-muted flex items-center w-full select-none">
-                {starRatingOptions.map((rating, idx) => {
-                  const isSelected = localValues.starRatings.includes(
-                    rating.value,
-                  );
-                  return (
-                    <React.Fragment key={rating.value}>
-                      <button
-                        onClick={() => toggleStarRating(rating.value)}
-                        className={cn(
-                          "flex-1 flex gap-inline-md items-center justify-center p-3 cursor-pointer transition-all duration-300 outline-none border-0",
-                          isSelected
-                            ? "bg-base-brand text-text-on-dark-strong"
-                            : "bg-transparent text-text-on-light-strong hover:bg-base-secondary-lower",
-                        )}
-                      >
-                        <Typography
-                          variant="body-s"
-                          className="select-none font-medium"
-                        >
-                          {rating.label}
-                        </Typography>
-                        <DynamicIcon
-                          name="star-fill"
-                          className={cn(
-                            "size-6",
-                            isSelected
-                              ? "text-text-on-dark-strong"
-                              : "text-text-on-light-strong",
-                          )}
-                          aria-hidden
-                        />
-                      </button>
-                      {idx < starRatingOptions.length - 1 && (
-                        <div className="h-8 w-px bg-ui-muted shrink-0" />
-                      )}
-                    </React.Fragment>
-                  );
-                })}
-              </div>
-            </div>
-
-            <hr className="border-0 border-b border-ui-ghost w-full" />
-
-            {showBrand && (
-              <>
-                {/* SECTION 3: BRAND */}
-                <div className="flex flex-col gap-stack-xl">
-                  <Typography
-                    variant="sh4"
-                    color="on-light-strong"
-                    className="uppercase select-none"
+              {isSortDropdownOpen && (
+                <>
+                  {/* Click-away backdrop */}
+                  <div
+                    className="fixed inset-0 z-30"
+                    onClick={() => setIsSortDropdownOpen(false)}
+                  />
+                  {/* Dropdown Options List */}
+                  <ul
+                    className="absolute left-0 right-0 mt-1 bg-base-surface border border-ui-ghost shadow-lg focus:outline-none z-40 py-2 flex flex-col"
+                    role="listbox"
                   >
-                    {brandSectionLabel}
-                  </Typography>
-
-                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-stack-lg gap-inline-lg w-full">
-                    {visibleBrands.map((brand) => {
-                      const isSelected = localValues.brands.includes(brand.id);
+                    {sortOptions.map((option) => {
+                      const isSelected = localValues.sort === option.id;
                       return (
-                        <button
-                          key={brand.id}
-                          onClick={() => toggleBrand(brand.id)}
+                        <li
+                          key={option.id}
+                          onClick={() => {
+                            handleSortChange(option.id);
+                            setIsSortDropdownOpen(false);
+                          }}
                           className={cn(
-                            "relative bg-base-surface flex items-center justify-center aspect-[193/70.6] px-4 border transition-all duration-300 cursor-pointer outline-none",
-                            isSelected
-                              ? "border-base-brand border-md ring-1 ring-base-brand"
-                              : "border-ui-muted hover:border-base-brand",
+                            "px-4 py-2.5 cursor-pointer transition-colors duration-200 hover:bg-base-secondary-lower flex justify-between items-center",
+                            isSelected ? "bg-base-secondary-lower" : "",
                           )}
+                          role="option"
+                          aria-selected={isSelected}
                         >
-                          {/* White Brand Logo overlay */}
-                          {brand.logoComponent ? (
-                            <div
-                              className={cn(
-                                "transition-transform duration-300 max-h-[70%] select-none pointer-events-none",
-                                isSelected ? "scale-[1.03]" : "",
-                              )}
-                            >
-                              {brand.logoComponent}
-                            </div>
-                          ) : brand.logoUrl ? (
-                            <img
-                              src={brand.logoUrl}
-                              alt={brand.name}
-                              className="max-h-[70%] max-w-[90%] object-contain select-none pointer-events-none"
-                              loading="lazy"
+                          <Typography
+                            variant="body-s"
+                            color={
+                              isSelected ? "on-light-strong" : "on-light-medium"
+                            }
+                            className={cn(
+                              "font-medium",
+                              isSelected ? "font-bold" : "",
+                            )}
+                          >
+                            {option.label}
+                          </Typography>
+                          {isSelected && (
+                            <DynamicIcon
+                              name="check"
+                              className="size-4 text-text-on-light-strong"
                             />
-                          ) : (
-                            <Typography
-                              variant="body-s"
-                              color="on-light-strong"
-                              className="font-bold tracking-widest uppercase select-none"
-                            >
-                              {brand.name}
-                            </Typography>
                           )}
-                        </button>
+                        </li>
                       );
                     })}
-                  </div>
+                  </ul>
+                </>
+              )}
+            </div>
+          </div>
 
-                  {brandOptions.length > 6 && (
-                    <button
-                      onClick={() => setShowAllBrands(!showAllBrands)}
-                      className="flex gap-inline-md items-center text-left hover:opacity-80 cursor-pointer select-none outline-none group shrink-0 mt-1 self-start"
-                    >
-                      <Typography
-                        variant="button-s"
-                        color="on-light-strong"
-                        className="font-medium tracking-[1.4px] uppercase"
-                      >
-                        {showAllBrands
-                          ? showLessBrandsLabel
-                          : showMoreBrandsLabel}
-                      </Typography>
-                      <DynamicIcon
-                        name="chevron-down"
-                        className={cn(
-                          "size-5 text-text-on-light-strong transition-transform duration-300",
-                          showAllBrands ? "rotate-180" : "",
-                        )}
-                        aria-hidden
-                      />
-                    </button>
-                  )}
+          <hr className="border-0 border-b border-ui-ghost w-full" />
+
+          {/* SECTION 1: PRICE RANGE */}
+          <div className="flex flex-col gap-stack-xl">
+            <Typography
+              variant="sh4"
+              color="on-light-strong"
+              className="uppercase select-none"
+            >
+              {priceRangeLabel}
+            </Typography>
+
+            <div className="flex justify-between items-center w-full">
+              {/* Min Price Display */}
+              <div className="flex flex-col">
+                <Typography
+                  variant="body-s"
+                  color="on-light-medium"
+                  className="select-none"
+                >
+                  {minPriceLabel}
+                </Typography>
+                <div className="flex items-baseline gap-inline-xs mt-1 text-text-on-light-strong">
+                  <Typography
+                    variant="body-l"
+                    color="on-light-strong"
+                    className="font-bold leading-none"
+                  >
+                    {localValues.priceRange[0].toLocaleString()}
+                  </Typography>
+                  <Typography
+                    variant="caption"
+                    color="on-light-medium"
+                    className="uppercase tracking-normal"
+                  >
+                    {priceRangeLimit.currency}
+                  </Typography>
+                </div>
+              </div>
+
+              {/* Max Price Display */}
+              <div className="flex flex-col items-end">
+                <Typography
+                  variant="body-s"
+                  color="on-light-medium"
+                  className="select-none"
+                >
+                  {maxPriceLabel}
+                </Typography>
+                <div className="flex items-baseline gap-inline-xs mt-1 text-text-on-light-strong">
+                  <Typography
+                    variant="body-l"
+                    color="on-light-strong"
+                    className="font-bold leading-none"
+                  >
+                    {localValues.priceRange[1].toLocaleString()}
+                  </Typography>
+                  <Typography
+                    variant="caption"
+                    color="on-light-medium"
+                    className="uppercase tracking-normal"
+                  >
+                    {priceRangeLimit.currency}
+                  </Typography>
+                </div>
+              </div>
+            </div>
+
+            {/* Pure CSS Dual Handle Range Slider */}
+            <div className="relative w-full h-8 flex items-center select-none">
+              {/* Visual Slider Tracks */}
+              <div className="relative w-full h-2 bg-ui-ghost overflow-visible">
+                {/* Active Highlight Track */}
+                <div
+                  className="absolute bg-base-brand h-full"
+                  style={{
+                    left: `${minPercent}%`,
+                    width: `${maxPercent - minPercent}%`,
+                  }}
+                />
+
+                {/* Left Handle Visual Indicator */}
+                <div
+                  className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-11"
+                  style={{ left: `${minPercent}%` }}
+                >
+                  <div className="bg-base-brand h-6 w-0.5" />
                 </div>
 
-                <hr className="border-0 border-b border-ui-ghost w-full" />
-              </>
-            )}
+                {/* Right Handle Visual Indicator */}
+                <div
+                  className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-11"
+                  style={{ left: `${maxPercent}%` }}
+                >
+                  <div className="bg-base-brand h-6 w-0.5" />
+                </div>
+              </div>
 
-            {/* SECTION 4: AMENITIES */}
-            <div className="flex flex-col gap-stack-xl">
-              <Typography
-                variant="sh4"
-                color="on-light-strong"
-                className="uppercase select-none"
-              >
-                {amenitiesSectionLabel}
-              </Typography>
+              {/* Overlaid Webkit Transparent Range inputs */}
+              <input
+                type="range"
+                min={priceRangeLimit.min}
+                max={priceRangeLimit.max}
+                value={localValues.priceRange[0]}
+                onChange={handleMinSliderChange}
+                className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
+                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
+                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
+                style={{
+                  zIndex:
+                    localValues.priceRange[0] >
+                    (priceRangeLimit.max - priceRangeLimit.min) / 2
+                      ? 20
+                      : 10,
+                }}
+                aria-label="Minimum Price"
+              />
+              <input
+                type="range"
+                min={priceRangeLimit.min}
+                max={priceRangeLimit.max}
+                value={localValues.priceRange[1]}
+                onChange={handleMaxSliderChange}
+                className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
+                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
+                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
+                style={{
+                  zIndex:
+                    localValues.priceRange[0] >
+                    (priceRangeLimit.max - priceRangeLimit.min) / 2
+                      ? 10
+                      : 20,
+                }}
+                aria-label="Maximum Price"
+              />
+            </div>
+          </div>
 
-              <div className="flex flex-wrap gap-stack-md gap-inline-md w-full">
-                {amenityOptions.map((amenity) => {
-                  const isSelected = localValues.amenities.includes(amenity.id);
-                  return (
+          <hr className="border-0 border-b border-ui-ghost w-full" />
+
+          {/* SECTION 2: STAR RATING */}
+          <div className="flex flex-col gap-stack-xl">
+            <Typography
+              variant="sh4"
+              color="on-light-strong"
+              className="uppercase select-none"
+            >
+              {starRatingSectionLabel}
+            </Typography>
+
+            <div className="border border-ui-muted flex items-center w-full select-none">
+              {starRatingOptions.map((rating, idx) => {
+                const isSelected = localValues.starRatings.includes(
+                  rating.value,
+                );
+                return (
+                  <React.Fragment key={rating.value}>
                     <button
-                      key={amenity.id}
-                      onClick={() => toggleAmenity(amenity.id)}
+                      onClick={() => toggleStarRating(rating.value)}
                       className={cn(
-                        "flex gap-inline-md items-center justify-center h-9 px-padding-md py-padding-xs rounded-full cursor-pointer transition-all duration-300 border outline-none",
+                        "flex-1 flex gap-inline-md items-center justify-center p-3 cursor-pointer transition-all duration-300 outline-none border-0",
                         isSelected
-                          ? "bg-base-brand border-base-brand text-text-on-dark-strong"
-                          : "bg-base-surface border-ui-muted text-text-on-light-strong hover:border-base-brand",
+                          ? "bg-base-brand text-text-on-dark-strong"
+                          : "bg-transparent text-text-on-light-strong hover:bg-base-secondary-lower",
                       )}
                     >
-                      <DynamicIcon
-                        name={amenity.iconName}
-                        className="size-6 shrink-0"
-                        aria-hidden
-                      />
                       <Typography
                         variant="body-s"
-                        className="whitespace-nowrap select-none font-medium"
-                      >
-                        {amenity.label}
-                      </Typography>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <hr className="border-0 border-b border-ui-ghost w-full" />
-
-            {/* SECTION 5: PROPERTY TYPE */}
-            <div className="flex flex-col gap-stack-xl pb-4">
-              <Typography
-                variant="sh4"
-                color="on-light-strong"
-                className="uppercase select-none"
-              >
-                {propertyTypeSectionLabel}
-              </Typography>
-
-              <div className="flex flex-col gap-stack-lg w-full">
-                {propertyTypeOptions.map((propType) => {
-                  const isChecked = localValues.propertyTypes.includes(
-                    propType.id,
-                  );
-                  return (
-                    <button
-                      key={propType.id}
-                      onClick={() => togglePropertyType(propType.id)}
-                      className="flex gap-inline-lg items-center text-left hover:opacity-85 cursor-pointer outline-none w-full group shrink-0"
-                      role="checkbox"
-                      aria-checked={isChecked}
-                    >
-                      {/* Checkbox Box Visual */}
-                      <div
-                        className={cn(
-                          "size-6 flex items-center justify-center shrink-0 border border-base-brand rounded-none transition-all duration-200",
-                          isChecked
-                            ? "bg-base-brand"
-                            : "bg-base-surface group-hover:border-base-brand",
-                        )}
-                      >
-                        {isChecked && (
-                          <DynamicIcon
-                            name="check"
-                            className="size-4 text-text-on-dark-strong"
-                            strokeWidth={3}
-                          />
-                        )}
-                      </div>
-                      <Typography
-                        variant="body-s"
-                        color="on-light-strong"
                         className="select-none font-medium"
                       >
-                        {propType.label}
+                        {rating.label}
                       </Typography>
+                      <DynamicIcon
+                        name="star-fill"
+                        className={cn(
+                          "size-6",
+                          isSelected
+                            ? "text-text-on-dark-strong"
+                            : "text-text-on-light-strong",
+                        )}
+                        aria-hidden
+                      />
                     </button>
-                  );
-                })}
-              </div>
+                    {idx < starRatingOptions.length - 1 && (
+                      <div className="h-8 w-px bg-ui-muted shrink-0" />
+                    )}
+                  </React.Fragment>
+                );
+              })}
             </div>
-          </Modal.Content>
+          </div>
 
-          {/* STICKY FOOTER */}
-          <Modal.Footer className="px-padding-2xl py-padding-lg md:px-padding-3xl md:py-padding-2xl shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)] w-full bg-base-surface border-t border-ui-ghost border-solid">
-            <Button
-              type="tertiary"
-              surface="on-light"
-              onClick={handleClearAll}
-              className="text-text-on-light-subtle hover:text-text-on-light-strong transition-colors duration-200"
+          <hr className="border-0 border-b border-ui-ghost w-full" />
+
+          {showBrand && (
+            <>
+              {/* SECTION 3: BRAND */}
+              <div className="flex flex-col gap-stack-xl">
+                <Typography
+                  variant="sh4"
+                  color="on-light-strong"
+                  className="uppercase select-none"
+                >
+                  {brandSectionLabel}
+                </Typography>
+
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-stack-lg gap-inline-lg w-full">
+                  {visibleBrands.map((brand) => {
+                    const isSelected = localValues.brands.includes(brand.id);
+                    return (
+                      <button
+                        key={brand.id}
+                        onClick={() => toggleBrand(brand.id)}
+                        className={cn(
+                          "relative bg-base-surface flex items-center justify-center aspect-[193/70.6] px-4 border transition-all duration-300 cursor-pointer outline-none",
+                          isSelected
+                            ? "border-base-brand border-md ring-1 ring-base-brand"
+                            : "border-ui-muted hover:border-base-brand",
+                        )}
+                      >
+                        {/* White Brand Logo overlay */}
+                        {brand.logoComponent ? (
+                          <div
+                            className={cn(
+                              "transition-transform duration-300 max-h-[70%] select-none pointer-events-none",
+                              isSelected ? "scale-[1.03]" : "",
+                            )}
+                          >
+                            {brand.logoComponent}
+                          </div>
+                        ) : brand.logoUrl ? (
+                          <img
+                            src={brand.logoUrl}
+                            alt={brand.name}
+                            className="max-h-[70%] max-w-[90%] object-contain select-none pointer-events-none"
+                            loading="lazy"
+                          />
+                        ) : (
+                          <Typography
+                            variant="body-s"
+                            color="on-light-strong"
+                            className="font-bold tracking-widest uppercase select-none"
+                          >
+                            {brand.name}
+                          </Typography>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {brandOptions.length > 6 && (
+                  <button
+                    onClick={() => setShowAllBrands(!showAllBrands)}
+                    className="flex gap-inline-md items-center text-left hover:opacity-80 cursor-pointer select-none outline-none group shrink-0 mt-1 self-start"
+                  >
+                    <Typography
+                      variant="button-s"
+                      color="on-light-strong"
+                      className="font-medium tracking-[1.4px] uppercase"
+                    >
+                      {showAllBrands
+                        ? showLessBrandsLabel
+                        : showMoreBrandsLabel}
+                    </Typography>
+                    <DynamicIcon
+                      name="chevron-down"
+                      className={cn(
+                        "size-5 text-text-on-light-strong transition-transform duration-300",
+                        showAllBrands ? "rotate-180" : "",
+                      )}
+                      aria-hidden
+                    />
+                  </button>
+                )}
+              </div>
+
+              <hr className="border-0 border-b border-ui-ghost w-full" />
+            </>
+          )}
+
+          {/* SECTION 4: AMENITIES */}
+          <div className="flex flex-col gap-stack-xl">
+            <Typography
+              variant="sh4"
+              color="on-light-strong"
+              className="uppercase select-none"
             >
-              {clearAllLabel}
-            </Button>
-            <Button type="primary" surface="on-light" onClick={handleApply}>
-              {applyLabel}
-            </Button>
-          </Modal.Footer>
-        </div>
+              {amenitiesSectionLabel}
+            </Typography>
+
+            <div className="flex flex-wrap gap-stack-md gap-inline-md w-full">
+              {amenityOptions.map((amenity) => {
+                const isSelected = localValues.amenities.includes(amenity.id);
+                return (
+                  <button
+                    key={amenity.id}
+                    onClick={() => toggleAmenity(amenity.id)}
+                    className={cn(
+                      "flex gap-inline-md items-center justify-center h-9 px-padding-md py-padding-xs rounded-full cursor-pointer transition-all duration-300 border outline-none",
+                      isSelected
+                        ? "bg-base-brand border-base-brand text-text-on-dark-strong"
+                        : "bg-base-surface border-ui-muted text-text-on-light-strong hover:border-base-brand",
+                    )}
+                  >
+                    <DynamicIcon
+                      name={amenity.iconName}
+                      className="size-6 shrink-0"
+                      aria-hidden
+                    />
+                    <Typography
+                      variant="body-s"
+                      className="whitespace-nowrap select-none font-medium"
+                    >
+                      {amenity.label}
+                    </Typography>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <hr className="border-0 border-b border-ui-ghost w-full" />
+
+          {/* SECTION 5: PROPERTY TYPE */}
+          <div className="flex flex-col gap-stack-xl pb-4">
+            <Typography
+              variant="sh4"
+              color="on-light-strong"
+              className="uppercase select-none"
+            >
+              {propertyTypeSectionLabel}
+            </Typography>
+
+            <div className="flex flex-col gap-stack-lg w-full">
+              {propertyTypeOptions.map((propType) => {
+                const isChecked = localValues.propertyTypes.includes(
+                  propType.id,
+                );
+                return (
+                  <button
+                    key={propType.id}
+                    onClick={() => togglePropertyType(propType.id)}
+                    className="flex gap-inline-lg items-center text-left hover:opacity-85 cursor-pointer outline-none w-full group shrink-0"
+                    role="checkbox"
+                    aria-checked={isChecked}
+                  >
+                    {/* Checkbox Box Visual */}
+                    <div
+                      className={cn(
+                        "size-6 flex items-center justify-center shrink-0 border border-base-brand rounded-none transition-all duration-200",
+                        isChecked
+                          ? "bg-base-brand"
+                          : "bg-base-surface group-hover:border-base-brand",
+                      )}
+                    >
+                      {isChecked && (
+                        <DynamicIcon
+                          name="check"
+                          className="size-4 text-text-on-dark-strong"
+                          strokeWidth={3}
+                        />
+                      )}
+                    </div>
+                    <Typography
+                      variant="body-s"
+                      color="on-light-strong"
+                      className="select-none font-medium"
+                    >
+                      {propType.label}
+                    </Typography>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </Modal.Content>
+
+        {/* STICKY FOOTER */}
+        <Modal.Footer className="flex justify-between">
+          <Button
+            type="tertiary"
+            surface="on-light"
+            onClick={handleClearAll}
+            className="text-text-on-light-subtle hover:text-text-on-light-strong transition-colors duration-200"
+          >
+            {clearAllLabel}
+          </Button>
+          <Button type="primary" surface="on-light" onClick={handleApply}>
+            {applyLabel}
+          </Button>
+        </Modal.Footer>
       </Modal>
     </div>
   );

@@ -3,7 +3,6 @@
 import * as React from "react";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 import { Modal } from "../Modal/modal";
-import { cn } from "../../../lib/utils";
 
 export type RateCardCodeForReservation = {
   propertyCode: string;
@@ -105,7 +104,7 @@ function RateCard({
       </div>
 
       {/* Card body — white bg */}
-      <div className="bg-white drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] flex flex-col gap-4 items-start justify-center p-6 w-full z-[1]">
+      <div className="bg-white drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] flex flex-col gap-4 items-start justify-center p-6 w-full z-[1] border border-t-0 border-ui-muted">
         {/* Badge chips */}
         {badges && badges.length > 0 && (
           <div className="flex flex-wrap gap-2 items-start">
@@ -160,7 +159,6 @@ function RateCard({
         {earnPointsLabel && (
           <div className="flex flex-col gap-2 items-start w-full">
             <div className="flex gap-1 items-center">
-              {/* TODO: Replace with DynamicIcon "earn-ds" once added to icon pipeline */}
               <div className="size-6 flex items-center justify-center">
                 <span className="font-sans font-bold text-sm text-text-on-light-medium">
                   $
@@ -214,90 +212,6 @@ function RateCard({
   );
 }
 
-function RoomRateContent({
-  rates,
-  memberTierName,
-  memberTierPrefix,
-  memberTierSuffix,
-  benefit1Label,
-  benefit2Label,
-  closeAriaLabel,
-  onClose,
-}: Omit<RoomRateProps, "isOpen" | "className">) {
-  return (
-    <>
-      {/* Header: member tier + close */}
-      <div className="flex items-center justify-between w-full">
-        <div className="flex flex-col items-start">
-          <div className="flex gap-2 items-start">
-            <span className="font-body font-normal text-base text-white leading-[24px]">
-              {memberTierPrefix}
-              <strong className="font-sans font-bold">{memberTierName}</strong>
-              {memberTierSuffix}
-            </span>
-          </div>
-        </div>
-        <button
-          onClick={onClose}
-          className="bg-white flex items-center justify-center size-10 p-2 cursor-pointer border-0 outline-none shrink-0"
-          aria-label={closeAriaLabel}
-        >
-          <DynamicIcon
-            name="close"
-            className="size-6 text-text-on-light-strong"
-            aria-hidden
-          />
-        </button>
-      </div>
-
-      {/* Rate cards grid */}
-      {rates.length > 0 && (
-        <div className="flex gap-3 items-start w-full overflow-x-auto pb-2">
-          {rates.map((rate, idx) => (
-            <RateCard key={idx} {...rate} />
-          ))}
-        </div>
-      )}
-
-      {/* Footer benefits bar */}
-      <div className="flex gap-6 items-center w-full">
-        <div className="flex-1 flex flex-col gap-6 items-start justify-center min-w-px">
-          <div className="flex flex-col items-start w-full">
-            <div className="flex gap-4 items-start w-full">
-              {/* Benefit 1 */}
-              <div className="flex gap-1 items-center justify-center">
-                <div className="size-6 flex items-center justify-center">
-                  <DynamicIcon
-                    name="gift"
-                    className="size-6 text-[#ffffff]"
-                    aria-hidden
-                  />
-                </div>
-                <span className="font-body font-normal text-sm md:text-base text-white leading-[20px] md:leading-[24px] whitespace-normal md:whitespace-nowrap min-w-0 break-words">
-                  {benefit1Label}
-                </span>
-              </div>
-              {/* Benefit 2 */}
-              <div className="flex gap-1 items-center justify-center">
-                <div className="size-6 flex items-center justify-center">
-                  <DynamicIcon
-                    name="verified"
-                    className="size-6 text-[#ffffff]"
-                    aria-hidden
-                  />
-                </div>
-                <span className="font-body font-normal text-sm md:text-base text-white leading-[20px] md:leading-[24px] whitespace-normal md:whitespace-pre min-w-0 break-words">
-                  {benefit2Label}
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </>
-  );
-}
-
 export const RoomRate = React.memo(function RoomRate({
   isOpen,
   onClose,
@@ -308,70 +222,65 @@ export const RoomRate = React.memo(function RoomRate({
   benefit1Label = "Direct booking earn up to 200 credits",
   benefit2Label = "Best flexible rate guarantee",
   closeAriaLabel = "Close rate details",
-  className,
 }: RoomRateProps) {
-  const [isMobile, setIsMobile] = React.useState(false);
-
-  React.useEffect(() => {
-    const mq = window.matchMedia("(max-width: 767px)");
-    setIsMobile(mq.matches);
-    const handler = (e: MediaQueryListEvent) => setIsMobile(e.matches);
-    mq.addEventListener("change", handler);
-    return () => mq.removeEventListener("change", handler);
-  }, []);
-
   if (!isOpen) return null;
 
   return (
-    <>
-      {/* Mobile — full-screen modal (like All Amenities) */}
-      {isMobile && (
-        <Modal isOpen={isOpen} onClose={onClose}>
-          <div className="h-full w-full bg-[#13213c] flex flex-col gap-6 items-start p-4 overflow-y-auto">
-            <RoomRateContent
-              rates={rates}
-              memberTierName={memberTierName}
-              memberTierPrefix={memberTierPrefix}
-              memberTierSuffix={memberTierSuffix}
-              benefit1Label={benefit1Label}
-              benefit2Label={benefit2Label}
-              closeAriaLabel={closeAriaLabel}
-              onClose={onClose}
-            />
-          </div>
-        </Modal>
-      )}
+    <Modal isOpen={isOpen} onClose={onClose} width="medium" position="center">
+      <Modal.Header
+        title={
+          <span>
+            {memberTierPrefix}
+            <strong className="font-sans font-bold">{memberTierName}</strong>
+            {memberTierSuffix}
+          </span>
+        }
+        onClose={onClose}
+        closeButtonAriaLabel={closeAriaLabel}
+        theme="light"
+      />
 
-      {/* Desktop — inline navy overlay (current behavior) */}
-      <div
-        className={cn("hidden md:flex flex-col items-center w-full", className)}
-      >
-        {/* Up arrow indicator */}
-        <div className="flex items-center justify-center mb-[-4px] size-6 relative z-10">
-          <div className="-rotate-90">
+      <Modal.Content>
+        {/* Rate cards grid */}
+        {rates.length > 0 && (
+          <div className="flex gap-3 items-start w-full overflow-x-auto pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+            {rates.map((rate, idx) => (
+              <RateCard key={idx} {...rate} />
+            ))}
+          </div>
+        )}
+      </Modal.Content>
+
+      <Modal.Footer className="px-6 py-4 md:px-8 md:py-6 bg-base-secondary-lower border-t border-ui-ghost flex flex-col md:flex-row gap-4 md:gap-6 justify-between items-start md:items-center w-full shrink-0">
+        {/* Benefit 1 */}
+        <div className="flex gap-2 items-center justify-center">
+          <div className="size-6 flex items-center justify-center">
             <DynamicIcon
-              name="arrow-left"
-              className="size-5 text-text-on-light-strong"
+              name="gift"
+              className="size-6 text-text-on-light-strong"
               aria-hidden
             />
           </div>
+          <span className="font-body font-normal text-sm md:text-base text-text-on-light-strong leading-[20px] md:leading-[24px]">
+            {benefit1Label}
+          </span>
         </div>
 
-        {/* Main overlay — navy background */}
-        <div className="bg-base-brand flex flex-col gap-6 items-start px-6 md:px-12 py-8 w-full">
-          <RoomRateContent
-            rates={rates}
-            memberTierName={memberTierName}
-            memberTierPrefix={memberTierPrefix}
-            memberTierSuffix={memberTierSuffix}
-            benefit1Label={benefit1Label}
-            benefit2Label={benefit2Label}
-            closeAriaLabel={closeAriaLabel}
-            onClose={onClose}
-          />
+        {/* Benefit 2 */}
+        <div className="flex gap-2 items-center justify-center">
+          <div className="size-6 flex items-center justify-center">
+            <DynamicIcon
+              name="verified"
+              className="size-6 text-text-on-light-strong"
+              aria-hidden
+            />
+          </div>
+          <span className="font-body font-normal text-sm md:text-base text-text-on-light-strong leading-[20px] md:leading-[24px]">
+            {benefit2Label}
+          </span>
         </div>
-      </div>
-    </>
+      </Modal.Footer>
+    </Modal>
   );
 });
 

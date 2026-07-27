@@ -5,59 +5,57 @@ import { createPortal } from "react-dom";
 import { cn } from "../../../lib/utils";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 
+export type ModalWidth = "small" | "medium" | "large" | string;
+
 export interface ModalProps {
   /** If true, the modal is rendered */
   isOpen: boolean;
   /** Callback function to close the modal */
   onClose: () => void;
-  /** Backdrop background color class, default is 'bg-base-brand/90' */
-  backdropBgColor?: string;
-  /** Backdrop blur class, default is 'backdrop-blur' */
-  backdropBlur?: string;
-  /** Custom z-index class, default is 'z-[100]' */
-  zIndex?: string;
-  /** Additional backdrop/overlay CSS classes */
-  className?: string;
   /** Content of the modal */
   children: React.ReactNode;
-  /** Position of the modal content, default is 'center' */
-  position?: "center" | "top" | "left" | "right";
-  /** Tailwind class for defining top padding or position offset when position is 'top', e.g. 'pt-24' or 'pt-28' */
-  topPositionClassName?: string;
-  /** Where the scrollbar should appear. 'content' delegates scroll to children and keeps headers/footers fixed, 'backdrop' scrolls the entire viewport. Default is 'backdrop' */
-  scrollBehavior?: "content" | "backdrop";
+  /** Position of the modal content horizontally */
+  position?: "center" | "left" | "right";
+  /** Pre-defined column widths (4, 6, or 8 cols) or a custom tailwind class (e.g. 'max-w-2xl') */
+  width?: ModalWidth;
+  /** If true, forces the modal to take up 100vh/100vw on desktop too */
+  isFullScreen?: boolean;
+  /** Backdrop background color class */
+  backdropBgColor?: string;
+  /** Backdrop blur class */
+  backdropBlur?: string;
+  /** Custom z-index class */
+  zIndex?: string;
+  /** Additional custom classes for the modal dialog window */
+  className?: string;
+  isFullHeight?: boolean;
 }
 
 export interface ModalHeaderProps {
-  /** Title of the modal */
   title?: React.ReactNode;
-  /** Callback function to close the modal */
   onClose: () => void;
-  /** Callback function when clicking the back button */
   onBack?: () => void;
-  /** If true, renders a back button on the left */
   showBack?: boolean;
-  /** Additional header styles */
   className?: string;
-  /** Theme for the header layout. Default is "light" to match standard design system modals, supports "dark" for search/brand modals */
   theme?: "light" | "dark";
-  /** ARIA label for the close button */
   closeButtonAriaLabel?: string;
 }
 
 export interface ModalContentProps {
-  /** Content children */
   children: React.ReactNode;
-  /** Additional content styles */
   className?: string;
 }
 
 export interface ModalFooterProps {
-  /** Footer children */
   children: React.ReactNode;
-  /** Additional footer styles */
   className?: string;
 }
+
+const widthClasses: Record<string, string> = {
+  small: "md:w-4/12", // 4 columns
+  medium: "md:w-6/12", // 6 columns
+  large: "md:w-8/12", // 8 columns
+};
 
 export const Modal: React.FC<ModalProps> & {
   Header: React.FC<ModalHeaderProps>;
@@ -66,14 +64,15 @@ export const Modal: React.FC<ModalProps> & {
 } = ({
   isOpen,
   onClose,
+  children,
+  position = "center",
+  width = "medium",
+  isFullScreen = false,
   backdropBgColor = "bg-base-brand/90",
   backdropBlur = "backdrop-blur",
   zIndex = "z-[100]",
   className,
-  children,
-  position = "center",
-  topPositionClassName,
-  scrollBehavior = "backdrop",
+  isFullHeight = false,
 }) => {
   const [mounted, setMounted] = useState(false);
 
@@ -97,47 +96,41 @@ export const Modal: React.FC<ModalProps> & {
     return null;
   }
 
+  // Resolve width class. If it matches a key in widthClasses, use it. Otherwise, assume it's a custom tailwind class.
+  const resolvedWidthClass = widthClasses[width] || width;
+
   return createPortal(
     <div
       onClick={onClose}
+      // Inside the return statement, update the outer wrapper's className:
       className={cn(
-        "fixed inset-0 flex",
-        scrollBehavior === "content" ? "overflow-hidden" : "overflow-y-auto",
-        // Mobile layouts: stretch full-width and full-height
-        "items-stretch justify-stretch",
-        // Desktop layouts based on position parameter
-        position === "center" && "md:justify-center md:items-center",
-        position === "top" && "md:justify-center md:items-start",
-        position === "left" && "md:justify-start md:items-stretch",
-        position === "right" && "md:justify-end md:items-stretch",
+        "fixed inset-0 flex flex-col",
         backdropBgColor,
         backdropBlur,
         zIndex,
-        className,
+        position === "center" && "md:items-center",
+        position === "left" && "md:items-start",
+        position === "right" && "md:items-end",
+        "justify-center",
+        // CHANGED: Only apply padding if neither full screen nor full height is active
+        !isFullScreen && !isFullHeight && "md:py-[68px] md:px-4",
       )}
     >
-      {/* Customizable Modal Container */}
+      {/* Modal Window Container */}
       <div
         onClick={(e) => e.stopPropagation()}
         className={cn(
-          "relative w-full h-full max-h-full flex",
-          // Mobile layout: fill full-width and full-height
-          "items-stretch justify-stretch",
-          // Desktop horizontal alignment based on position
-          position === "center" && "md:justify-center",
-          position === "top" && "md:justify-center",
-          position === "left" && "md:justify-start",
-          position === "right" && "md:justify-end",
-          // Desktop scroll and height configurations
-          scrollBehavior === "content"
-            ? "md:h-full md:max-h-full md:overflow-hidden"
-            : "md:h-auto md:min-h-full",
-          // Desktop vertical alignment based on position
-          position === "center" && "md:items-center",
-          position === "top" && "md:items-start",
-          position === "top" && (topPositionClassName || "md:pt-24 md:pt-28"),
-          (position === "left" || position === "right") &&
-            "md:h-full md:max-h-full md:items-stretch",
+          "relative flex flex-col overflow-hidden bg-base-surface",
+          "w-full h-full rounded-none",
+          isFullScreen
+            ? "md:w-full md:h-full"
+            : cn(
+                isFullHeight
+                  ? "md:h-full md:max-h-full"
+                  : "md:h-auto md:max-h-full",
+                resolvedWidthClass,
+              ),
+          className,
         )}
       >
         {children}
@@ -162,10 +155,10 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
   return (
     <div
       className={cn(
-        "flex items-center justify-between px-padding-2xl py-padding-xl select-none w-full shrink-0 sticky top-0 z-10",
+        "flex-none flex items-center justify-between px-padding-2xl py-padding-xl select-none w-full",
         isDark
           ? "bg-base-brand text-text-on-dark-strong"
-          : "bg-base-surface text-text-on-light-strong border-b border-solid border-outline-ghost",
+          : "bg-base-surface text-text-on-light-strong",
         className,
       )}
     >
@@ -173,10 +166,7 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
       <div className="flex items-center justify-start size-10 shrink-0">
         {showBack && onBack ? (
           <button
-            onClick={(e) => {
-              e.stopPropagation();
-              onBack();
-            }}
+            onClick={onBack}
             className="flex items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 size-10"
             aria-label="Go back"
           >
@@ -190,9 +180,7 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
               )}
             />
           </button>
-        ) : (
-          <div className="size-10" />
-        )}
+        ) : null}
       </div>
 
       {/* Center box: title */}
@@ -214,10 +202,7 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
       {/* Right box: close button */}
       <div className="flex items-center justify-end size-11 shrink-0">
         <button
-          onClick={(e) => {
-            e.stopPropagation();
-            onClose();
-          }}
+          onClick={onClose}
           className="flex items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 size-11"
           aria-label={closeButtonAriaLabel}
         >
@@ -234,7 +219,7 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
   );
 };
 
-// 2. Modal Content Component
+// 2. Modal Content Component (Handles standard scrolling)
 const ModalContent: React.FC<ModalContentProps> = ({ children, className }) => {
   const hasPadding = className && /(^|\s)p[xytrlb]?-/.test(className);
   const hasGap = className && /(^|\s)gap-/.test(className);
@@ -242,7 +227,7 @@ const ModalContent: React.FC<ModalContentProps> = ({ children, className }) => {
   return (
     <div
       className={cn(
-        "flex-1 overflow-y-auto flex flex-col",
+        "flex-1 overflow-y-auto flex flex-col overscroll-contain",
         !hasPadding && "px-padding-2xl py-padding-xl pb-padding-3xl",
         !hasGap && "gap-stack-xl",
         className,
@@ -258,7 +243,7 @@ const ModalFooter: React.FC<ModalFooterProps> = ({ children, className }) => {
   return (
     <div
       className={cn(
-        "px-padding-2xl py-padding-lg bg-base-surface border-t border-solid border-outline-ghost sticky bottom-0 z-10 w-full shrink-0",
+        "p-padding-3xl pt-padding-lg bg-base-surface w-full",
         className,
       )}
     >

@@ -588,82 +588,81 @@ export function PropertyDetailSummary({
         <Modal
           isOpen={amenitiesModalOpen}
           onClose={() => setAmenitiesModalOpen(false)}
-          backdropBgColor="bg-base-brand/60"
-          backdropBlur="backdrop-blur-[4px]"
+          width="medium"
+          position="center"
         >
-          <div className="relative mx-auto flex h-full w-full flex-col overflow-hidden bg-white md:my-8 md:h-[auto] md:max-h-[85vh] md:max-w-[666px] md:border md:border-gray-100 md:shadow-2xl">
-            <Modal.Header
-              title={resolveValue(fields.modalTitle)}
-              onClose={() => setAmenitiesModalOpen(false)}
-            />
+          <Modal.Header
+            title={resolveValue(fields.modalTitle)}
+            onClose={() => setAmenitiesModalOpen(false)}
+            theme="light"
+          />
 
-            <Modal.Content className="px-8 pb-50 pt-6 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden gap-6">
-              <div className="flex flex-col gap-3">
-                <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
-                  {resolveValue(fields.amenitiesYoullEnjoyTitleLabel)}
-                </h4>
-                <div className="flex flex-wrap gap-3">
-                  {visibleAmenities.map((amenity, idx) => (
-                    <div
-                      key={idx}
-                      className="flex min-w-px flex-[1_0_0] flex-col items-center gap-1"
-                    >
-                      <DynamicIcon
-                        name={amenity.icon}
-                        className="size-8 shrink-0 text-text-primary"
-                        fallback={
-                          <DynamicIcon
-                            name="info"
-                            className="size-8 shrink-0 text-text-primary"
-                            aria-hidden
-                          />
-                        }
-                        aria-hidden
-                      />
-                      <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
-                        {resolveValue(amenity.label)}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {hasMoreAmenitiesList && (
-                <>
-                  <hr className="border-0 border-b border-ui-ghost" />
-                  <div className="flex flex-col gap-3">
-                    <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
-                      {resolveValue(fields.moreAmenitiesTitleLabel)}
-                    </h4>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 md:gap-x-[24px] gap-y-4 md:gap-y-[16px]">
-                      {moreAmenities.map((amenity, idx) => (
-                        <div
-                          key={idx}
-                          className="flex items-center gap-1 min-w-0"
-                        >
-                          <DynamicIcon
-                            name={amenity.icon}
-                            className="size-6 shrink-0 text-text-primary"
-                            fallback={
-                              <DynamicIcon
-                                name="info"
-                                className="size-6 shrink-0 text-text-primary"
-                                aria-hidden
-                              />
-                            }
-                            aria-hidden
-                          />
-                          <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">
-                            {resolveValue(amenity.label)}
-                          </span>
-                        </div>
-                      ))}
-                    </div>
+          <Modal.Content>
+            <div className="flex flex-col gap-3">
+              <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
+                {resolveValue(fields.amenitiesYoullEnjoyTitleLabel)}
+              </h4>
+              <div className="flex flex-wrap gap-3">
+                {visibleAmenities.map((amenity, idx) => (
+                  <div
+                    key={idx}
+                    className="flex min-w-px flex-[1_0_0] flex-col items-center gap-1"
+                  >
+                    <DynamicIcon
+                      name={amenity.icon}
+                      className="size-8 shrink-0 text-text-primary"
+                      fallback={
+                        <DynamicIcon
+                          name="info"
+                          className="size-8 shrink-0 text-text-primary"
+                          aria-hidden
+                        />
+                      }
+                      aria-hidden
+                    />
+                    <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">
+                      {resolveValue(amenity.label)}
+                    </span>
                   </div>
-                </>
-              )}
-            </Modal.Content>
-          </div>
+                ))}
+              </div>
+            </div>
+
+            {hasMoreAmenitiesList && (
+              <>
+                <hr className="border-0 border-b border-ui-ghost" />
+                <div className="flex flex-col gap-3">
+                  <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
+                    {resolveValue(fields.moreAmenitiesTitleLabel)}
+                  </h4>
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 md:gap-x-[24px] gap-y-4 md:gap-y-[16px]">
+                    {moreAmenities.map((amenity, idx) => (
+                      <div
+                        key={idx}
+                        className="flex items-center gap-1 min-w-0"
+                      >
+                        <DynamicIcon
+                          name={amenity.icon}
+                          className="size-6 shrink-0 text-text-primary"
+                          fallback={
+                            <DynamicIcon
+                              name="info"
+                              className="size-6 shrink-0 text-text-primary"
+                              aria-hidden
+                            />
+                          }
+                          aria-hidden
+                        />
+                        <span className="whitespace-nowrap text-sm font-normal leading-5 text-text-primary">
+                          {resolveValue(amenity.label)}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </>
+            )}
+          </Modal.Content>
         </Modal>
       </div>
     </div>

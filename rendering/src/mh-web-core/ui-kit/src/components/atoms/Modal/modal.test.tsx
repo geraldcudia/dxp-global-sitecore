@@ -86,6 +86,82 @@ describe("Modal", () => {
     expect(document.body.style.overflow).toBe("");
   });
 
+  describe("Props and Styling", () => {
+    it("applies correct class for position center", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} position="center">
+          <div>Content</div>
+        </Modal>
+      );
+      const backdrop = document.querySelector(".fixed.inset-0");
+      expect(backdrop).toHaveClass("md:items-center");
+    });
+
+    it("applies correct class for position left", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} position="left">
+          <div>Content</div>
+        </Modal>
+      );
+      const backdrop = document.querySelector(".fixed.inset-0");
+      expect(backdrop).toHaveClass("md:items-start");
+    });
+
+    it("applies correct class for position right", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} position="right">
+          <div>Content</div>
+        </Modal>
+      );
+      const backdrop = document.querySelector(".fixed.inset-0");
+      expect(backdrop).toHaveClass("md:items-end");
+    });
+
+    it("applies correct class for width small", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} width="small">
+          <div>Content</div>
+        </Modal>
+      );
+      const modalWindow = document.querySelector(".relative.flex.flex-col.overflow-hidden");
+      expect(modalWindow).toHaveClass("md:w-4/12");
+    });
+
+    it("applies correct class for width medium", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} width="medium">
+          <div>Content</div>
+        </Modal>
+      );
+      const modalWindow = document.querySelector(".relative.flex.flex-col.overflow-hidden");
+      expect(modalWindow).toHaveClass("md:w-6/12");
+    });
+
+    it("applies correct class for width large", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} width="large">
+          <div>Content</div>
+        </Modal>
+      );
+      const modalWindow = document.querySelector(".relative.flex.flex-col.overflow-hidden");
+      expect(modalWindow).toHaveClass("md:w-8/12");
+    });
+
+    it("applies full screen classes when isFullScreen is true", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()} isFullScreen={true}>
+          <div>Content</div>
+        </Modal>
+      );
+      const backdrop = document.querySelector(".fixed.inset-0");
+      const modalWindow = document.querySelector(".relative.flex.flex-col.overflow-hidden");
+      expect(backdrop).not.toHaveClass("md:py-[68px]");
+      expect(modalWindow).toHaveClass("md:w-full");
+      expect(modalWindow).toHaveClass("md:h-full");
+      expect(modalWindow).toHaveClass("md:rounded-none");
+    });
+  });
+
   describe("Compound Components", () => {
     it("renders Modal.Header with a title and close button", async () => {
       const onClose = jest.fn();
@@ -101,8 +177,6 @@ describe("Modal", () => {
         expect(screen.getByText("Test Title")).toBeInTheDocument();
       });
 
-      // Find the header close button (usually the generic one is hidden or we rendered custom)
-      // Since Modal.Header renders an close button with aria-label="Close modal" (or default label)
       const closeBtns = screen.getAllByRole("button");
       const headerCloseBtn = closeBtns.find(btn => btn.getAttribute("aria-label") === "Close modal");
       expect(headerCloseBtn).toBeDefined();
@@ -111,6 +185,19 @@ describe("Modal", () => {
         await user.click(headerCloseBtn);
         expect(onClose).toHaveBeenCalled();
       }
+    });
+
+    it("renders Modal.Header with dark theme", () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()}>
+          <div>
+            <Modal.Header title="Dark Header" onClose={jest.fn()} theme="dark" />
+          </div>
+        </Modal>
+      );
+      const headerDiv = screen.getByText("Dark Header").closest("div");
+      expect(headerDiv?.parentElement).toHaveClass("bg-base-brand");
+      expect(headerDiv?.parentElement).toHaveClass("text-text-on-dark-strong");
     });
 
     it("renders Modal.Header back button and triggers onBack", async () => {

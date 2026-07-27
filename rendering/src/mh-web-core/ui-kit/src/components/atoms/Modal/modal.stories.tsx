@@ -42,50 +42,47 @@ const CompoundModalWithState: React.FC<
         Open Modal ({args.position || "center"})
       </Button>
       <Modal {...args} isOpen={isOpen} onClose={() => setIsOpen(false)}>
-        <div className="relative w-full max-w-lg mx-auto bg-base-surface flex flex-col overflow-hidden shadow-2xl rounded-lg font-sans">
-          <Modal.Header
-            title={headerTitle}
-            onClose={() => setIsOpen(false)}
-            showBack={showBack}
-            onBack={showBack ? () => alert("Back clicked!") : undefined}
-            theme={headerTheme}
-          />
-          <Modal.Content>
-            <div className="flex flex-col gap-4">
-              <h4 className="text-lg font-bold text-text-on-light-strong">
-                Step Content Area
-              </h4>
-              <p className="text-text-on-light-subtle leading-relaxed">
-                This area uses <code>&lt;Modal.Content /&gt;</code> which
-                provides standardized design system vertical gaps and padding.
-              </p>
-              <div className="bg-base-primary-lower p-4 rounded-md">
-                <span className="font-semibold text-text-on-light-strong">
-                  Did you know?
-                </span>
-                <p className="text-sm mt-1 text-text-on-light-medium">
-                  Using <code>scrollBehavior="content"</code> will delegate
-                  scrolls to this content block, leaving headers and footers
-                  beautifully stuck.
-                </p>
-              </div>
-              {/* Dummy text to trigger scroll in scroll tests */}
-              <p className="text-sm text-text-on-light-subtle leading-relaxed">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
-                id eleifend ligula. Cras consequat ante non convallis sodales.
-                Phasellus eget tristique arcu, ac dignissim arcu.
+        <Modal.Header
+          title={headerTitle}
+          onClose={() => setIsOpen(false)}
+          showBack={showBack}
+          onBack={showBack ? () => alert("Back clicked!") : undefined}
+          theme={headerTheme}
+        />
+        <Modal.Content>
+          <div className="flex flex-col gap-4">
+            <h4 className="text-lg font-bold text-text-on-light-strong">
+              Step Content Area
+            </h4>
+            <p className="text-text-on-light-subtle leading-relaxed">
+              This area uses <code>&lt;Modal.Content /&gt;</code> which
+              provides standardized design system vertical gaps and padding.
+            </p>
+            <div className="bg-base-primary-lower p-4 rounded-md">
+              <span className="font-semibold text-text-on-light-strong">
+                Did you know?
+              </span>
+              <p className="text-sm mt-1 text-text-on-light-medium">
+                The content automatically handles overflow and scrolls if needed,
+                leaving headers and footers beautifully stuck.
               </p>
             </div>
-          </Modal.Content>
-          <Modal.Footer className="flex justify-end gap-3">
-            <Button type="default" onClick={() => setIsOpen(false)}>
-              Cancel
-            </Button>
-            <Button type="primary" onClick={() => setIsOpen(false)}>
-              Confirm action
-            </Button>
-          </Modal.Footer>
-        </div>
+            {/* Dummy text to trigger scroll in scroll tests */}
+            <p className="text-sm text-text-on-light-subtle leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+              id eleifend ligula. Cras consequat ante non convallis sodales.
+              Phasellus eget tristique arcu, ac dignissim arcu.
+            </p>
+          </div>
+        </Modal.Content>
+        <Modal.Footer className="flex justify-end gap-3">
+          <Button type="default" onClick={() => setIsOpen(false)}>
+            Cancel
+          </Button>
+          <Button type="primary" onClick={() => setIsOpen(false)}>
+            Confirm action
+          </Button>
+        </Modal.Footer>
       </Modal>
     </div>
   );
@@ -109,44 +106,42 @@ const DrawerModalWithState: React.FC<
         isOpen={isOpen}
         onClose={() => setIsOpen(false)}
         position={position}
-        scrollBehavior="content"
+        width="small"
       >
-        <div className="relative w-full max-w-sm h-full bg-base-surface flex flex-col shadow-2xl font-sans">
-          <Modal.Header
-            title={`${position === "left" ? "Left" : "Right"} Drawer`}
-            onClose={() => setIsOpen(false)}
-            theme="dark"
-          />
-          <Modal.Content>
-            <div className="flex flex-col gap-4">
-              <h4 className="text-lg font-bold text-text-on-light-strong">
-                Full Height Content
-              </h4>
-              <p className="text-sm text-text-on-light-subtle leading-relaxed">
-                This side panel spans 100% height and acts as an app drawer.
-              </p>
-              <div className="h-[400px] bg-base-secondary-lower flex items-center justify-center border border-dashed rounded text-text-on-light-subtle font-semibold">
-                Scrollable Segment Placeholder
-              </div>
-              <p className="text-sm text-text-on-light-subtle leading-relaxed">
-                Scroll down here. Additional long drawer configurations sit
-                beautifully aligned in the DOM.
-              </p>
-              <div className="h-[200px] bg-base-primary-lower rounded p-4 text-xs">
-                More bottom-aligned controls.
-              </div>
+        <Modal.Header
+          title={`${position === "left" ? "Left" : "Right"} Drawer`}
+          onClose={() => setIsOpen(false)}
+          theme="dark"
+        />
+        <Modal.Content>
+          <div className="flex flex-col gap-4">
+            <h4 className="text-lg font-bold text-text-on-light-strong">
+              Full Height Content
+            </h4>
+            <p className="text-sm text-text-on-light-subtle leading-relaxed">
+              This side panel spans height and acts as an app drawer when positioned.
+            </p>
+            <div className="h-[400px] bg-base-secondary-lower flex items-center justify-center border border-dashed rounded text-text-on-light-subtle font-semibold">
+              Scrollable Segment Placeholder
             </div>
-          </Modal.Content>
-          <Modal.Footer>
-            <Button
-              type="primary"
-              onClick={() => setIsOpen(false)}
-              className="w-full uppercase font-medium tracking-wider"
-            >
-              Submit Selection
-            </Button>
-          </Modal.Footer>
-        </div>
+            <p className="text-sm text-text-on-light-subtle leading-relaxed">
+              Scroll down here. Additional long drawer configurations sit
+              beautifully aligned in the DOM.
+            </p>
+            <div className="h-[200px] bg-base-primary-lower rounded p-4 text-xs">
+              More bottom-aligned controls.
+            </div>
+          </div>
+        </Modal.Content>
+        <Modal.Footer>
+          <Button
+            type="primary"
+            onClick={() => setIsOpen(false)}
+            className="w-full uppercase font-medium tracking-wider"
+          >
+            Submit Selection
+          </Button>
+        </Modal.Footer>
       </Modal>
     </div>
   );
@@ -159,7 +154,6 @@ export const DefaultCompound: Story = {
     backdropBlur: "backdrop-blur",
     zIndex: "z-[100]",
     position: "center",
-    scrollBehavior: "backdrop",
   },
 };
 
