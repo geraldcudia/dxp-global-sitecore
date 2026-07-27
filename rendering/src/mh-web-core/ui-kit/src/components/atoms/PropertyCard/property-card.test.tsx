@@ -65,6 +65,19 @@ describe("PropertyCard", () => {
     expect(screen.getByText("Recommended for you")).toBeInTheDocument();
   });
 
+  it("renders custom recommended label and no image label", () => {
+    render(
+      <PropertyCard
+        {...defaultProps}
+        recommendedLabel="Top Pick"
+        images={[]}
+        noImageLabel="No Photos"
+      />
+    );
+    expect(screen.getByText("Top Pick")).toBeInTheDocument();
+    expect(screen.getByText("No Photos")).toBeInTheDocument();
+  });
+
   it("hides recommended tag when isRecommended is false", () => {
     render(<PropertyCard {...defaultProps} isRecommended={false} />);
     expect(screen.queryByText("Recommended for you")).not.toBeInTheDocument();

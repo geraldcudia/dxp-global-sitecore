@@ -39,6 +39,7 @@
 
   /* Functional Colors */
   --color-base-information: var(--color-base-information);
+  --color-ui-information-medium: var(--color-ui-information-medium);
   --color-base-success: var(--color-base-success);
   --color-base-warning: var(--color-base-warning);
   --color-base-error: var(--color-base-error);
@@ -69,6 +70,8 @@
   --color-text-on-light-medium: var(--color-text-on-light-medium);
   --color-text-on-light-subtle: var(--color-text-on-light-subtle);
   --color-text-on-light-muted: var(--color-text-on-light-muted);
+  --color-text-on-light-information: var(--color-text-on-light-information);
+  --color-text-on-light-tag-fg: var(--color-text-on-light-tag-fg);
 
   --color-text-on-dark-strong: var(--color-text-on-dark-strong);
   --color-text-on-dark-medium: var(--color-text-on-dark-medium);

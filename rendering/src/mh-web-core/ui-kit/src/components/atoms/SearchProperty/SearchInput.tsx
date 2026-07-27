@@ -120,7 +120,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
             {/* Edit CTA on the right */}
             <button
               onClick={onClick}
-              className="flex gap-2 items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 shrink-0"
+              className="flex gap-2 items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 shrink-0 py-padding-lg"
             >
               <span className="typography-button-wide-md text-white whitespace-nowrap">
                 {labels.editLabel}

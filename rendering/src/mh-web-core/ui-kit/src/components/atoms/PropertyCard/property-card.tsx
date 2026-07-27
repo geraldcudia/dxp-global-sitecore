@@ -34,6 +34,16 @@ export type PropertyCardProps = {
   perNightLabel?: string;
   /** Label for View Room Rate button */
   bookingLabel?: string;
+  /** Label for Recommended tag */
+  recommendedLabel?: string;
+  /** Label when no image is available */
+  noImageLabel?: string;
+  /** Accessibility label for previous image button */
+  prevImageLabel?: string;
+  /** Accessibility label for next image button */
+  nextImageLabel?: string;
+  /** Alt text for brand logo */
+  brandLogoAlt?: string;
   /** Layout variant: horizontal (landscape layout, default) or vertical (portrait/stacked layout) */
   variant?: "horizontal" | "vertical";
   /** Custom class names to inject */
@@ -75,6 +85,11 @@ export function PropertyCard({
   ratesFromLabel = "From",
   perNightLabel = "/ night",
   bookingLabel = "View Room Rate",
+  recommendedLabel = "Recommended for you",
+  noImageLabel = "No image available",
+  prevImageLabel = "Previous image",
+  nextImageLabel = "Next image",
+  brandLogoAlt = "Brand logo",
   variant = "horizontal",
   className,
   brandIcon,
@@ -105,10 +120,12 @@ export function PropertyCard({
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className={cn(
-        "bg-white flex flex-col items-stretch overflow-hidden border border-ui-ghost drop-shadow-[0_2px_2px_rgba(0,0,0,0.04)] hover:shadow-md transition-all duration-300 w-full rounded-none",
-        variant === "vertical"
-          ? "flex-col md:max-w-[440px]"
-          : "flex-col md:flex-row h-auto md:min-h-[427.856px]",
+        "w-full flex flex-col overflow-hidden transition-all duration-300",
+        variant === "horizontal"
+          ? "md:flex-row md:bg-transparent md:rounded-none md:shadow-none md:gap-inline-lg md:hover:shadow-none"
+          : "md:max-w-[440px] md:w-[440px]",
+        // Base stacked/mobile card styles
+        "bg-base-sunken rounded-md shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:shadow-[0_8px_16px_rgba(0,0,0,0.15)]",
         onClick ? "cursor-pointer" : "",
         className,
       )}
@@ -116,10 +133,10 @@ export function PropertyCard({
       {/* LEFT PORTION: Image container */}
       <div
         className={cn(
-          "relative shrink-0 overflow-hidden bg-gray-50",
-          variant === "vertical"
-            ? "w-full h-[193px] md:h-[248px] aspect-[343/193] md:aspect-[440/248]"
-            : "w-full md:w-[666px] h-auto md:h-[427.856px] aspect-[343/193] md:aspect-auto",
+          "relative shrink-0 overflow-hidden bg-base-secondary-lower",
+          variant === "horizontal"
+            ? "w-full h-[193px] md:w-[553px] md:h-[355px] aspect-[343/193] md:aspect-auto"
+            : "w-full h-[193px] md:h-[248px] aspect-[343/193]",
         )}
       >
         {hasImages ? (
@@ -130,16 +147,16 @@ export function PropertyCard({
             loading="lazy"
           />
         ) : (
-          <div className="absolute inset-0 size-full flex items-center justify-center text-gray-400 font-body text-sm select-none">
-            No image available
+          <div className="absolute inset-0 size-full flex items-center justify-center text-ui-medium font-body typography-body-sm select-none">
+            {noImageLabel}
           </div>
         )}
 
         {/* Bottom dark overlay gradient */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-base-scrim-medium)] via-transparent to-transparent pointer-events-none" />
 
         {/* Carousel controls bar */}
-        <div className="absolute inset-x-0 top-0 bottom-0 flex flex-col justify-start z-10 pointer-events-none p-6">
+        <div className="absolute inset-x-0 top-0 bottom-0 flex flex-col justify-start z-10 pointer-events-none p-padding-lg md:p-padding-2xl">
           {/* Top Brand Logo & Recommendation tags */}
           <div className="w-full flex items-start justify-between">
             {/* White Brand Logo overlay */}
@@ -147,14 +164,14 @@ export function PropertyCard({
               className={cn(
                 "flex items-center justify-center shrink-0",
                 variant === "vertical"
-                  ? "h-[50px] md:h-[40px]"
+                  ? "h-[40px] w-[77.5px]"
                   : "h-[50px] md:h-[60px]",
               )}
             >
               {getBrandIconUrl(brandIcon) ? (
                 <img
                   src={getBrandIconUrl(brandIcon)!}
-                  alt="Brand logo"
+                  alt={brandLogoAlt}
                   className="h-10 w-auto object-contain brightness-0 invert filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]"
                   loading="lazy"
                 />
@@ -163,9 +180,9 @@ export function PropertyCard({
 
             {/* Recommended Tag */}
             {isRecommended && (
-              <div className="bg-base-information border border-ui-brand-primary-light px-2 py-0.5 rounded-xs shrink-0">
-                <span className="font-body font-semibold text-xs md:text-sm text-text-on-light-strong leading-normal tracking-wide whitespace-nowrap select-none">
-                  Recommended for you
+              <div className="bg-base-information border border-ui-information-medium px-padding-xs py-padding-3xs rounded-xs shrink-0 select-none">
+                <span className="typography-subheading-sm font-semibold text-text-on-light-information leading-normal tracking-wide whitespace-nowrap">
+                  {recommendedLabel}
                 </span>
               </div>
             )}
@@ -176,14 +193,14 @@ export function PropertyCard({
         {showGalleryControls && (
           <div
             className={cn(
-              "absolute inset-x-0 top-1/2 -translate-y-1/2 flex items-center justify-between z-20 pointer-events-none px-6 transition-opacity duration-300",
+              "absolute inset-x-0 top-1/2 -translate-y-1/2 flex items-center justify-between z-20 pointer-events-none px-padding-lg transition-opacity duration-300",
               isHovered ? "opacity-100" : "opacity-0",
             )}
           >
             <button
               onClick={handlePrevImage}
               className="size-9 bg-black/40 hover:bg-black/60 text-white flex items-center justify-center cursor-pointer pointer-events-auto border-0 outline-none rounded-none"
-              aria-label="Previous image"
+              aria-label={prevImageLabel}
             >
               <DynamicIcon
                 name="arrow-left"
@@ -194,7 +211,7 @@ export function PropertyCard({
             <button
               onClick={handleNextImage}
               className="size-9 bg-black/40 hover:bg-black/60 text-white flex items-center justify-center cursor-pointer pointer-events-auto border-0 outline-none rounded-none"
-              aria-label="Next image"
+              aria-label={nextImageLabel}
             >
               <DynamicIcon
                 name="arrow-right"
@@ -209,46 +226,46 @@ export function PropertyCard({
       {/* RIGHT PORTION: Content and CTA panels */}
       <div
         className={cn(
-          "flex-1 flex flex-col justify-between bg-white self-stretch",
-          variant === "vertical" ? "p-4 md:p-6" : "p-6",
+          "flex-1 flex flex-col justify-between bg-base-sunken self-stretch",
+          variant === "horizontal"
+            ? "md:bg-base-secondary-lower p-padding-lg md:p-padding-2xl"
+            : "p-padding-lg md:p-padding-2xl",
         )}
       >
         {/* UPPER PORTION: Title, stars, rating score, and highlight tags */}
-        <div
-          className={cn(
-            "w-full flex flex-col",
-            variant === "vertical" ? "gap-4" : "gap-5",
-          )}
-        >
+        <div className="w-full flex flex-col gap-stack-2xl">
           <div
             className={cn(
-              "w-full flex items-start justify-between",
-              variant === "vertical"
-                ? "flex-col gap-3"
-                : "flex-col md:flex-row gap-4 md:gap-2",
+              "w-full flex",
+              variant === "horizontal"
+                ? "flex-col md:flex-row md:items-start md:justify-between md:gap-inline-md"
+                : "flex-col gap-stack-md items-start",
             )}
           >
             {/* Text details stack */}
-            <div className="flex-1 flex flex-col gap-3 items-start w-full">
+            <div className="flex-1 flex flex-col gap-stack-lg items-start w-full">
               {/* Main Title Heading */}
               <Typography
                 as="h2"
                 variant="h4"
-                className="text-text-on-light-strong font-heading font-bold"
+                className={cn(
+                  "text-text-on-light-strong font-heading font-bold",
+                  variant === "vertical" ? "md:typography-h5" : "",
+                )}
               >
                 {title}
               </Typography>
 
               {/* Star and Location Row */}
-              <div className="flex flex-wrap gap-3 items-center select-none w-full">
+              <div className="flex flex-wrap gap-inline-lg items-center select-none w-full">
                 {/* Visual Stars */}
                 {stars > 0 && (
-                  <div className="flex items-center gap-0.5 h-4 shrink-0">
+                  <div className="flex items-center gap-inline-xs shrink-0">
                     {[...Array(Math.min(5, Math.max(0, stars)))].map((_, i) => (
                       <DynamicIcon
                         key={i}
                         name="star-fill"
-                        className="size-[12px] md:size-[14px] text-text-on-light-strong shrink-0"
+                        className="w-3 h-3 md:w-3.5 md:h-3.5 text-text-on-light-strong shrink-0"
                         aria-hidden
                       />
                     ))}
@@ -259,50 +276,34 @@ export function PropertyCard({
                 {stars > 0 && <div className="h-4 w-px bg-ui-muted shrink-0" />}
 
                 {/* Location Display */}
-                <div className="flex items-center gap-1 shrink-0">
+                <div className="flex items-center gap-inline-xs shrink-0">
                   <DynamicIcon
                     name="marker-pin-01"
-                    className="size-5 text-text-on-light-strong md:size-6 shrink-0"
+                    className="size-5 md:size-6 text-text-on-light-strong shrink-0"
                     aria-hidden
                   />
-                  <span className="font-body font-normal text-sm md:text-base text-text-on-light-strong">
+                  <span className="typography-body-md text-text-on-light-strong">
                     {location}
                   </span>
                 </div>
               </div>
-
-              {/* Stack TripAdvisor rating here on Mobile OR if vertical variant */}
-              {(variant === "vertical" || true) && reviewCount > 0 && (
-                <div
-                  className={cn(
-                    "flex gap-2 items-center select-none",
-                    variant === "vertical" ? "flex" : "flex md:hidden",
-                  )}
-                >
-                  <DynamicIcon
-                    name="trip-advisory"
-                    className="size-6 text-text-on-light-strong shrink-0"
-                    aria-hidden
-                  />
-                  <div className="bg-base-highlight-medium p-1 rounded-[4px] flex items-center justify-center shrink-0">
-                    <span className="font-body font-bold text-sm md:text-base text-text-on-light-strong leading-none">
-                      {rating.toFixed(1)}/5
-                    </span>
-                  </div>
-                </div>
-              )}
             </div>
 
-            {/* TripAdvisor Rating Module (Top-Right on desktop horizontal ONLY) */}
-            {variant === "horizontal" && reviewCount > 0 && (
-              <div className="hidden md:flex gap-2 items-center h-11 shrink-0 select-none">
+            {/* TripAdvisor Rating Module */}
+            {reviewCount > 0 && (
+              <div
+                className={cn(
+                  "flex gap-inline-md items-center select-none shrink-0",
+                  variant === "horizontal" ? "mt-4 md:mt-0" : "mt-0",
+                )}
+              >
                 <DynamicIcon
                   name="trip-advisory"
                   className="size-6 text-text-on-light-strong md:size-7 shrink-0"
                   aria-hidden
                 />
-                <div className="bg-base-highlight-medium p-1 rounded-[4px] flex items-center justify-center shrink-0">
-                  <span className="font-body font-bold text-sm md:text-base text-text-on-light-strong leading-none">
+                <div className="bg-base-information px-padding-2xs py-padding-2xs rounded-xs flex items-center justify-center shrink-0">
+                  <span className="typography-body-md font-bold text-text-on-light-strong leading-none">
                     {rating.toFixed(1)}/5
                   </span>
                 </div>
@@ -312,13 +313,13 @@ export function PropertyCard({
 
           {/* Highlights tag labels row */}
           {tags.length > 0 && (
-            <div className="hidden md:flex flex-wrap gap-2 select-none">
+            <div className="hidden md:flex flex-wrap gap-inline-md select-none">
               {tags.map((tag, idx) => (
                 <div
                   key={idx}
-                  className="bg-ui-brand-primary-2x-light px-2 py-1 rounded-xs shrink-0"
+                  className="bg-ui-brand-primary-2x-light px-padding-xs py-padding-2xs rounded-xs shrink-0"
                 >
-                  <span className="font-body font-medium text-xs md:text-sm text-text-on-light-strong leading-normal whitespace-nowrap">
+                  <span className="typography-subheading-sm font-semibold text-text-on-light-tag-fg leading-normal whitespace-nowrap">
                     {tag}
                   </span>
                 </div>
@@ -330,29 +331,29 @@ export function PropertyCard({
         {/* LOWER PORTION: Pricing, currency metadata, and button CTAs */}
         <div
           className={cn(
-            "w-full flex items-end gap-6 select-none",
-            variant === "vertical"
-              ? "justify-end pt-4 mt-4"
-              : "justify-end md:justify-between pt-4 md:pt-6 mt-4 md:mt-0",
+            "w-full flex items-end select-none mt-4 md:mt-0",
+            variant === "horizontal"
+              ? "justify-between gap-inline-3xl"
+              : "justify-end",
           )}
         >
           {/* Price stack */}
           <div
             className={cn(
-              "flex flex-col gap-0.5",
-              variant === "vertical"
-                ? "items-end text-right"
-                : "items-end md:items-start text-right md:text-left",
+              "flex flex-col gap-stack-xxs",
+              variant === "horizontal"
+                ? "items-start text-left"
+                : "items-end text-right",
             )}
           >
-            <span className="font-body font-medium text-sm text-text-on-dark-muted leading-tight">
+            <span className="typography-body-sm font-medium text-ui-medium leading-tight">
               {ratesFromLabel}
             </span>
-            <div className="flex items-baseline gap-1 relative text-text-on-light-strong">
-              <span className="typography-subheading-xl font-bold text-brand-minor-gold-700 leading-none">
+            <div className="flex items-baseline gap-inline-xs text-text-on-light-strong">
+              <span className="typography-body-xl font-bold text-brand-minor-gold-700 leading-none">
                 {pricePerNight.toLocaleString()}
               </span>
-              <span className="font-body font-medium text-sm text-text-on-dark-muted whitespace-nowrap ml-1">
+              <span className="typography-body-sm font-medium text-ui-medium whitespace-nowrap ml-1">
                 {currency} {perNightLabel}
               </span>
             </div>
@@ -365,8 +366,8 @@ export function PropertyCard({
               onClick={(e) => e.stopPropagation()}
               className="hidden md:flex shrink-0 border-0 outline-none"
             >
-              <button className="bg-base-brand hover:bg-brand-minor-navy-800 text-white px-5 py-3 transition-colors duration-200 cursor-pointer rounded-md h-12 flex items-center justify-center border-0 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand">
-                <span className="typography-button-wide-md text-white whitespace-nowrap">
+              <button className="bg-action-on-light-primary-bg-enabled hover:bg-action-on-light-primary-bg-hover text-action-on-light-primary-fg-enabled px-padding-xl py-padding-md transition-colors duration-200 cursor-pointer rounded-md h-12 flex items-center justify-center border-0 outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand">
+                <span className="typography-button-wide-md text-action-on-light-primary-fg-enabled whitespace-nowrap uppercase">
                   {bookingLabel}
                 </span>
               </button>

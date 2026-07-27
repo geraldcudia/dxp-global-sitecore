@@ -213,6 +213,7 @@
 
   /* Functional Surfaces */
   --color-base-information: var(--color-functional-info-100);
+  --color-ui-information-medium: var(--color-functional-info-400);
   --color-base-success: var(--color-functional-success-100);
   --color-base-warning: var(--color-functional-warning-100);
   --color-base-error: var(--color-functional-error-100);
@@ -243,6 +244,8 @@
   --color-text-on-light-medium: var(--color-brand-minor-navy-700);
   --color-text-on-light-subtle: var(--color-neutral-600);
   --color-text-on-light-muted: var(--color-neutral-400);
+  --color-text-on-light-information: var(--color-functional-info-600);
+  --color-text-on-light-tag-fg: var(--color-brand-minor-navy-600);
 
   --color-text-on-dark-strong: var(--color-neutral-white);
   --color-text-on-dark-medium: var(--color-brand-minor-gold-200);
