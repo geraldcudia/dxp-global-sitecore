@@ -78,30 +78,13 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
     <Modal
       isOpen={isOpen}
       onClose={onClose}
-      showCloseButton={false} // We render our own close button inside the modal's header structure matching Figma
+      showCloseButton={false}
       className="flex items-center justify-center p-4 md:p-6"
     >
       <div className="relative w-full max-w-[440px] bg-white shadow-2xl flex flex-col font-body">
-        {/* Header matching Screen Top V1 */}
-        <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100">
-          {/* Empty spacer to align title */}
-          <div className="w-10 h-10 opacity-0" aria-hidden="true" />
+        <Modal.Header title={titleLabel} onClose={onClose} />
 
-          <h2 className="flex-1 text-center font-display text-[32px] md:text-[36px] font-bold text-base-brand uppercase tracking-wider">
-            {titleLabel}
-          </h2>
-
-          <button
-            onClick={onClose}
-            className="w-11 h-11 flex items-center justify-center text-base-brand/80 hover:text-base-brand transition-colors cursor-pointer border border-transparent hover:border-gray-200"
-            aria-label="Close modal"
-          >
-            <DynamicIcon name="close" className="w-4 h-4" />
-          </button>
-        </div>
-
-        {/* Content Area */}
-        <div className="p-6 flex flex-col gap-6 max-h-[500px] overflow-y-auto">
+        <Modal.Content className="p-6 gap-6 max-h-[500px]">
           <div className="flex flex-col gap-4">
             <h3 className="text-xs font-bold tracking-[1.6px] uppercase text-base-brand/70">
               {selectAmountLabel}
@@ -230,19 +213,19 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
               </div>
             </div>
           )}
-        </div>
+        </Modal.Content>
 
         {/* Footer with Apply Button */}
-        <div className="p-6 border-t border-gray-100">
+        <Modal.Footer className="p-6">
           <Button
             type="primary"
             block
             onClick={handleApply}
-            className="uppercase tracking-widest font-bold h-12"
+            className="uppercase tracking-widest font-bold h-12 w-full"
           >
             {applyButtonLabel}
           </Button>
-        </div>
+        </Modal.Footer>
       </div>
     </Modal>
   );

@@ -123,7 +123,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['HeroSlider', { ...HeroSlider, componentType: 'client' }],
   ['HeroBanner', { ...HeroBanner, componentType: 'client' }],
   ['Header', { ...Headertypes, ...Header, componentType: 'client' }],
-  ['Footer', { ...Footertypes, ...Footer }],
+  ['Footer', { ...Footertypes, ...Footer, componentType: 'client' }],
   ['ContentBlock', { ...ContentBlock }],
   ['ContainerFullBleed', { ...ContainerFullBleed, componentType: 'client' }],
   ['MHContainer', { ...MHContainer, componentType: 'client' }],

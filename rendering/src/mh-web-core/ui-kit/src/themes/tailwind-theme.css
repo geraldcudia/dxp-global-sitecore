@@ -51,6 +51,7 @@
   --color-outline-subtle: var(--color-outline-subtle);
   --color-outline-muted: var(--color-outline-muted);
   --color-outline-ghost: var(--color-outline-ghost);
+  --color-outline-error: var(--color-outline-error);
 
   /* UI Collection Colors */
   --color-ui-brand-primary-dark: var(--color-ui-brand-primary-dark);
@@ -72,6 +73,8 @@
   --color-text-on-light-muted: var(--color-text-on-light-muted);
   --color-text-on-light-information: var(--color-text-on-light-information);
   --color-text-on-light-tag-fg: var(--color-text-on-light-tag-fg);
+  --color-text-on-light-error: var(--color-text-on-light-error);
+  --color-text-on-light-success: var(--color-text-on-light-success);
 
   --color-text-on-dark-strong: var(--color-text-on-dark-strong);
   --color-text-on-dark-medium: var(--color-text-on-dark-medium);
@@ -146,42 +149,104 @@
   --border-width-lg: var(--outline-lg);
 
   /* Button & Action Colors */
-  --color-action-on-light-primary-bg-enabled: var(--color-action-on-light-primary-bg-enabled);
-  --color-action-on-light-primary-bg-hover: var(--color-action-on-light-primary-bg-hover);
-  --color-action-on-light-primary-bg-disabled: var(--color-action-on-light-primary-bg-disabled);
-  --color-action-on-light-primary-fg-enabled: var(--color-action-on-light-primary-fg-enabled);
-  --color-action-on-light-primary-fg-disabled: var(--color-action-on-light-primary-fg-disabled);
+  --color-action-on-light-primary-bg-enabled: var(
+    --color-action-on-light-primary-bg-enabled
+  );
+  --color-action-on-light-primary-bg-hover: var(
+    --color-action-on-light-primary-bg-hover
+  );
+  --color-action-on-light-primary-bg-disabled: var(
+    --color-action-on-light-primary-bg-disabled
+  );
+  --color-action-on-light-primary-fg-enabled: var(
+    --color-action-on-light-primary-fg-enabled
+  );
+  --color-action-on-light-primary-fg-disabled: var(
+    --color-action-on-light-primary-fg-disabled
+  );
 
-  --color-action-on-light-secondary-ol-enabled: var(--color-action-on-light-secondary-ol-enabled);
-  --color-action-on-light-secondary-ol-hover: var(--color-action-on-light-secondary-ol-hover);
-  --color-action-on-light-secondary-ol-disabled: var(--color-action-on-light-secondary-ol-disabled);
-  --color-action-on-light-secondary-bg-hover: var(--color-action-on-light-secondary-bg-hover);
-  --color-action-on-light-secondary-fg-enabled: var(--color-action-on-light-secondary-fg-enabled);
-  --color-action-on-light-secondary-fg-hover: var(--color-action-on-light-secondary-fg-hover);
-  --color-action-on-light-secondary-fg-disabled: var(--color-action-on-light-secondary-fg-disabled);
+  --color-action-on-light-secondary-ol-enabled: var(
+    --color-action-on-light-secondary-ol-enabled
+  );
+  --color-action-on-light-secondary-ol-hover: var(
+    --color-action-on-light-secondary-ol-hover
+  );
+  --color-action-on-light-secondary-ol-disabled: var(
+    --color-action-on-light-secondary-ol-disabled
+  );
+  --color-action-on-light-secondary-bg-hover: var(
+    --color-action-on-light-secondary-bg-hover
+  );
+  --color-action-on-light-secondary-fg-enabled: var(
+    --color-action-on-light-secondary-fg-enabled
+  );
+  --color-action-on-light-secondary-fg-hover: var(
+    --color-action-on-light-secondary-fg-hover
+  );
+  --color-action-on-light-secondary-fg-disabled: var(
+    --color-action-on-light-secondary-fg-disabled
+  );
 
-  --color-action-on-light-tertiary-fg-enabled: var(--color-action-on-light-tertiary-fg-enabled);
-  --color-action-on-light-tertiary-fg-hover: var(--color-action-on-light-tertiary-fg-hover);
-  --color-action-on-light-tertiary-fg-disabled: var(--color-action-on-light-tertiary-fg-disabled);
+  --color-action-on-light-tertiary-fg-enabled: var(
+    --color-action-on-light-tertiary-fg-enabled
+  );
+  --color-action-on-light-tertiary-fg-hover: var(
+    --color-action-on-light-tertiary-fg-hover
+  );
+  --color-action-on-light-tertiary-fg-disabled: var(
+    --color-action-on-light-tertiary-fg-disabled
+  );
 
-  --color-action-on-dark-primary-bg-enabled: var(--color-action-on-dark-primary-bg-enabled);
-  --color-action-on-dark-primary-bg-hover: var(--color-action-on-dark-primary-bg-hover);
-  --color-action-on-dark-primary-bg-disabled: var(--color-action-on-dark-primary-bg-disabled);
-  --color-action-on-dark-primary-fg-enabled: var(--color-action-on-dark-primary-fg-enabled);
-  --color-action-on-dark-primary-fg-hover: var(--color-action-on-dark-primary-fg-hover);
-  --color-action-on-dark-primary-fg-disabled: var(--color-action-on-dark-primary-fg-disabled);
+  --color-action-on-dark-primary-bg-enabled: var(
+    --color-action-on-dark-primary-bg-enabled
+  );
+  --color-action-on-dark-primary-bg-hover: var(
+    --color-action-on-dark-primary-bg-hover
+  );
+  --color-action-on-dark-primary-bg-disabled: var(
+    --color-action-on-dark-primary-bg-disabled
+  );
+  --color-action-on-dark-primary-fg-enabled: var(
+    --color-action-on-dark-primary-fg-enabled
+  );
+  --color-action-on-dark-primary-fg-hover: var(
+    --color-action-on-dark-primary-fg-hover
+  );
+  --color-action-on-dark-primary-fg-disabled: var(
+    --color-action-on-dark-primary-fg-disabled
+  );
 
-  --color-action-on-dark-secondary-ol-enabled: var(--color-action-on-dark-secondary-ol-enabled);
-  --color-action-on-dark-secondary-ol-hover: var(--color-action-on-dark-secondary-ol-hover);
-  --color-action-on-dark-secondary-ol-disabled: var(--color-action-on-dark-secondary-ol-disabled);
-  --color-action-on-dark-secondary-bg-hover: var(--color-action-on-dark-secondary-bg-hover);
-  --color-action-on-dark-secondary-fg-enabled: var(--color-action-on-dark-secondary-fg-enabled);
-  --color-action-on-dark-secondary-fg-hover: var(--color-action-on-dark-secondary-fg-hover);
-  --color-action-on-dark-secondary-fg-disabled: var(--color-action-on-dark-secondary-fg-disabled);
+  --color-action-on-dark-secondary-ol-enabled: var(
+    --color-action-on-dark-secondary-ol-enabled
+  );
+  --color-action-on-dark-secondary-ol-hover: var(
+    --color-action-on-dark-secondary-ol-hover
+  );
+  --color-action-on-dark-secondary-ol-disabled: var(
+    --color-action-on-dark-secondary-ol-disabled
+  );
+  --color-action-on-dark-secondary-bg-hover: var(
+    --color-action-on-dark-secondary-bg-hover
+  );
+  --color-action-on-dark-secondary-fg-enabled: var(
+    --color-action-on-dark-secondary-fg-enabled
+  );
+  --color-action-on-dark-secondary-fg-hover: var(
+    --color-action-on-dark-secondary-fg-hover
+  );
+  --color-action-on-dark-secondary-fg-disabled: var(
+    --color-action-on-dark-secondary-fg-disabled
+  );
 
-  --color-action-on-dark-tertiary-fg-enabled: var(--color-action-on-dark-tertiary-fg-enabled);
-  --color-action-on-dark-tertiary-fg-hover: var(--color-action-on-dark-tertiary-fg-hover);
-  --color-action-on-dark-tertiary-fg-disabled: var(--color-action-on-dark-tertiary-fg-disabled);
+  --color-action-on-dark-tertiary-fg-enabled: var(
+    --color-action-on-dark-tertiary-fg-enabled
+  );
+  --color-action-on-dark-tertiary-fg-hover: var(
+    --color-action-on-dark-tertiary-fg-hover
+  );
+  --color-action-on-dark-tertiary-fg-disabled: var(
+    --color-action-on-dark-tertiary-fg-disabled
+  );
 
   --color-action-ol-focus: var(--color-action-ol-focus);
 }
@@ -323,7 +388,6 @@
   /* Body Collection (Plus Jakarta Sans Regular/Medium) */
   .typography-body-xs {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 0.75rem; /* 12px */
     line-height: 1.125rem; /* 18px */
     letter-spacing: 0;
@@ -331,7 +395,6 @@
 
   .typography-body-sm {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 0.875rem; /* 14px */
     line-height: 1.25rem; /* 20px */
     letter-spacing: 0;
@@ -339,7 +402,6 @@
 
   .typography-body-md {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 1rem; /* 16px */
     line-height: 1.5rem; /* 24px */
     letter-spacing: 0;
@@ -347,7 +409,6 @@
 
   .typography-body-lg {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 1.375rem; /* 22px */
     line-height: 1.875rem; /* 30px */
     letter-spacing: 0;
@@ -359,7 +420,6 @@
 
   .typography-body-xl {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 1.875rem; /* 30px */
     line-height: 2.625rem; /* 42px */
     letter-spacing: 0;
@@ -371,7 +431,6 @@
 
   .typography-body-2xl {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 2.5rem; /* 40px */
     line-height: 3.5rem; /* 56px */
     letter-spacing: 0;

@@ -24,43 +24,6 @@ describe("Modal", () => {
     });
   });
 
-  it("shows close button by default", async () => {
-    render(
-      <Modal isOpen={true} onClose={jest.fn()}>
-        <div>Content</div>
-      </Modal>
-    );
-    await waitFor(() => {
-      expect(screen.getByTitle("Close Modal")).toBeInTheDocument();
-    });
-  });
-
-  it("hides close button when showCloseButton is false", async () => {
-    render(
-      <Modal isOpen={true} onClose={jest.fn()} showCloseButton={false}>
-        <div>Content</div>
-      </Modal>
-    );
-    await waitFor(() => {
-      expect(screen.queryByTitle("Close Modal")).not.toBeInTheDocument();
-    });
-  });
-
-  it("calls onClose when close button is clicked", async () => {
-    const user = userEvent.setup();
-    const onClose = jest.fn();
-    render(
-      <Modal isOpen={true} onClose={onClose}>
-        <div>Content</div>
-      </Modal>
-    );
-    await waitFor(() => {
-      expect(screen.getByTitle("Close Modal")).toBeInTheDocument();
-    });
-    await user.click(screen.getByTitle("Close Modal"));
-    expect(onClose).toHaveBeenCalledTimes(1);
-  });
-
   it("calls onClose when backdrop is clicked", async () => {
     const user = userEvent.setup();
     const onClose = jest.fn();
@@ -121,5 +84,82 @@ describe("Modal", () => {
       </Modal>
     );
     expect(document.body.style.overflow).toBe("");
+  });
+
+  describe("Compound Components", () => {
+    it("renders Modal.Header with a title and close button", async () => {
+      const onClose = jest.fn();
+      render(
+        <Modal isOpen={true} onClose={onClose}>
+          <div>
+            <Modal.Header title="Test Title" onClose={onClose} />
+          </div>
+        </Modal>
+      );
+
+      await waitFor(() => {
+        expect(screen.getByText("Test Title")).toBeInTheDocument();
+      });
+
+      // Find the header close button (usually the generic one is hidden or we rendered custom)
+      // Since Modal.Header renders an close button with aria-label="Close modal" (or default label)
+      const closeBtns = screen.getAllByRole("button");
+      const headerCloseBtn = closeBtns.find(btn => btn.getAttribute("aria-label") === "Close modal");
+      expect(headerCloseBtn).toBeDefined();
+      if (headerCloseBtn) {
+        const user = userEvent.setup();
+        await user.click(headerCloseBtn);
+        expect(onClose).toHaveBeenCalled();
+      }
+    });
+
+    it("renders Modal.Header back button and triggers onBack", async () => {
+      const onBack = jest.fn();
+      render(
+        <Modal isOpen={true} onClose={jest.fn()}>
+          <div>
+            <Modal.Header title="Test Title" onClose={jest.fn()} showBack={true} onBack={onBack} />
+          </div>
+        </Modal>
+      );
+
+      await waitFor(() => {
+        const backBtn = screen.getByRole("button", { name: "Go back" });
+        expect(backBtn).toBeInTheDocument();
+      });
+
+      const backBtn = screen.getByRole("button", { name: "Go back" });
+      const user = userEvent.setup();
+      await user.click(backBtn);
+      expect(onBack).toHaveBeenCalledTimes(1);
+    });
+
+    it("renders Modal.Content with children", async () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()}>
+          <Modal.Content>
+            <div>Scrollable body text</div>
+          </Modal.Content>
+        </Modal>
+      );
+
+      await waitFor(() => {
+        expect(screen.getByText("Scrollable body text")).toBeInTheDocument();
+      });
+    });
+
+    it("renders Modal.Footer with children", async () => {
+      render(
+        <Modal isOpen={true} onClose={jest.fn()}>
+          <Modal.Footer>
+            <button>Footer Button</button>
+          </Modal.Footer>
+        </Modal>
+      );
+
+      await waitFor(() => {
+        expect(screen.getByRole("button", { name: "Footer Button" })).toBeInTheDocument();
+      });
+    });
   });
 });

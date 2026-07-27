@@ -101,33 +101,32 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
       */}
       <div
         className={cn(
-          "fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-gray-200 px-6 py-4 md:py-5 shadow-[0_-4px_12px_rgba(0,0,0,0.04)] font-body transition-all duration-300",
+          "fixed bottom-0 left-0 right-0 z-40 bg-base-surface border-t border-solid border-outline-ghost px-padding-lg py-padding-lg md:px-padding-5xl md:py-padding-lg shadow-[0_-4px_12px_rgba(0,0,0,0.04)] font-body transition-all duration-300",
           className,
         )}
       >
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-stack-lg md:gap-inline-3xl">
           {/* DESKTOP VIEWPORT LAYOUT */}
-          <div className="hidden md:flex md:items-center md:justify-between w-full">
+          <div className="hidden md:flex md:items-center md:justify-between w-full h-[62px]">
             {/* Price breakdown modal trigger */}
-
             <button
               onClick={onOpenPriceSummary}
-              className="text-base-brand font-bold tracking-[1.4px] text-sm uppercase underline hover:opacity-85 cursor-pointer bg-transparent border-0 p-0"
+              className="text-text-on-light-strong typography-body-md font-medium underline hover:opacity-85 cursor-pointer bg-transparent border-0 p-0 text-left"
             >
               {priceBreakdownLinkLabel}
             </button>
 
             {/* Price + Button Panel */}
-            <div className="flex items-center gap-8">
-              <div className="flex flex-col items-end">
-                <span className="text-xs font-medium text-gray-neutral-500 uppercase tracking-wider">
+            <div className="flex items-center gap-inline-3xl">
+              <div className="flex flex-col items-end justify-center gap-stack-xxs">
+                <span className="text-text-on-light-subtle typography-body-sm font-medium">
                   {payTodayLabel}
                 </span>
-                <div className="flex items-baseline gap-1">
-                  <span className="text-brand-minor-gold-700 font-bold text-3xl leading-none">
+                <div className="flex items-baseline gap-inline-xs">
+                  <span className="text-brand-minor-gold-700 font-bold typography-body-xl">
                     {payToday.toLocaleString()}
                   </span>
-                  <span className="text-xs font-semibold text-gray-neutral-600 uppercase">
+                  <span className="text-text-on-light-subtle typography-body-sm font-medium uppercase">
                     {currency}
                   </span>
                 </div>
@@ -135,10 +134,11 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
 
               <Button
                 type="primary"
+                size="L"
                 onClick={onPayNow}
                 loading={isPayNowLoading}
                 disabled={isPayNowLoading || disabled}
-                className="uppercase tracking-widest font-bold h-12 px-8"
+                className="typography-button-sm font-semibold tracking-[1.4px] uppercase h-[52px] px-padding-2xl py-padding-lg rounded-sm"
               >
                 {payNowLabel}
               </Button>
@@ -146,18 +146,18 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
           </div>
 
           {/* MOBILE VIEWPORT LAYOUT */}
-          <div className="flex md:hidden flex-col gap-3 w-full">
+          <div className="flex md:hidden flex-col gap-stack-lg w-full">
             {/* Top row: price and CTA */}
-            <div className="flex items-center justify-between gap-4">
-              <div className="flex flex-col">
-                <span className="text-xs font-medium text-gray-neutral-500 uppercase tracking-wider">
+            <div className="flex items-center justify-between gap-inline-xl">
+              <div className="flex flex-col justify-center gap-stack-xxs">
+                <span className="text-text-on-light-subtle typography-body-sm font-medium">
                   {payTodayLabel}
                 </span>
-                <div className="flex items-baseline gap-1">
-                  <span className="text-brand-minor-gold-700 font-bold text-2xl leading-none">
+                <div className="flex items-baseline gap-inline-xs">
+                  <span className="text-brand-minor-gold-700 font-bold typography-body-xl">
                     {payToday.toLocaleString()}
                   </span>
-                  <span className="text-xs font-semibold text-gray-neutral-600 uppercase">
+                  <span className="text-text-on-light-subtle typography-body-sm font-medium uppercase">
                     {currency}
                   </span>
                 </div>
@@ -165,20 +165,21 @@ export const BookingTotal: React.FC<BookingTotalProps> = ({
 
               <Button
                 type="primary"
+                size="M"
                 onClick={onPayNow}
                 loading={isPayNowLoading}
-                disabled={isPayNowLoading}
-                className="uppercase tracking-wider font-bold px-6 h-11 text-sm shrink-0"
+                disabled={isPayNowLoading || disabled}
+                className="typography-button-sm font-semibold tracking-[1.4px] uppercase h-[44px] px-padding-xl shrink-0"
               >
                 {payNowLabel}
               </Button>
             </div>
 
             {/* Price summary trigger */}
-            {priceBreakdownLinkLabel || (
+            {priceBreakdownLinkLabel && (
               <button
                 onClick={onOpenPriceSummary}
-                className="text-center w-full uppercase tracking-[1.4px] text-xs font-bold text-base-brand underline pt-2 hover:opacity-85 cursor-pointer bg-transparent border-0"
+                className="text-text-on-light-strong typography-body-md font-medium underline hover:opacity-85 cursor-pointer bg-transparent border-0 p-0 text-center w-full pt-padding-2xs"
               >
                 {priceBreakdownLinkLabel}
               </button>

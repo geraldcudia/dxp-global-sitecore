@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { SearchData, SearchStep, SearchPropertyLabels } from "./types";
 import { formatDateRange, formatGuests } from "./utils";
-import { ModalHeader } from "./ModalHeader";
+import { Modal } from "../Modal";
 import { ModalFooter } from "./ModalFooter";
 import { ChevronDownIcon } from "../../../assets/icons/generated";
 
@@ -93,12 +93,12 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
 
   return (
     <div className="flex flex-col h-full bg-white select-none">
-      <ModalHeader
-        step="summary"
+      <Modal.Header
+        title={labels.headerReviewDetailsTitle}
         onBack={onBack}
         onClose={onClose}
         showBack={true}
-        labels={labels}
+        theme="dark"
       />
 
       {/* Main scrollable body matching exact spacing, colors, and margins from Figma */}

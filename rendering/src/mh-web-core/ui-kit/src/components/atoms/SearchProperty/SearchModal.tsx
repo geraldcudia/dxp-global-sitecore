@@ -1,7 +1,10 @@
 import React, { useEffect, useState } from "react";
-import { createPortal } from "react-dom";
-import { SearchData, SearchStep, RoomSelection, SearchPropertyLabels } from "./types";
-import { ModalHeader } from "./ModalHeader";
+import {
+  SearchData,
+  SearchStep,
+  RoomSelection,
+  SearchPropertyLabels,
+} from "./types";
 import { ModalFooter } from "./ModalFooter";
 import { DestinationStep } from "./DestinationStep";
 import { DateStep } from "./DateStep";
@@ -10,6 +13,7 @@ import { SummaryStep } from "./SummaryStep";
 import { useClickOutside } from "./hooks";
 import { getNightsCount } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
+import { Modal } from "../Modal";
 
 interface SearchModalProps {
   isOpen: boolean;
@@ -49,18 +53,6 @@ export const SearchModal: React.FC<SearchModalProps> = ({
     }
   }, [isOpen]);
 
-  // Prevent background scroll when modal is open
-  useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "unset";
-    }
-    return () => {
-      document.body.style.overflow = "unset";
-    };
-  }, [isOpen]);
-
   if (!isOpen || !mounted) return null;
 
   const handleBack = () => {
@@ -80,36 +72,53 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   const showBack = currentStep !== "destination";
 
   const nightsCount = getNightsCount(searchData.checkIn, searchData.checkOut);
-  const dateStepContinueLabel = nightsCount > 0
-    ? `Select ${nightsCount} ${nightsCount === 1 ? labels.nightSingleLabel : labels.nightPluralLabel}`
-    : labels.chooseDatesLabel;
+  const dateStepContinueLabel =
+    nightsCount > 0
+      ? `Select ${nightsCount} ${nightsCount === 1 ? labels.nightSingleLabel : labels.nightPluralLabel}`
+      : labels.chooseDatesLabel;
 
-  return createPortal(
-    <div className="fixed inset-0 z-[100] flex justify-end">
-      {/* Backdrop */}
-      <div
-        className="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity duration-300"
-        onClick={onClose}
-      />
+  const getStepTitle = (stepName: SearchStep): string => {
+    switch (stepName) {
+      case "destination":
+        return labels.headerSearchTitle;
+      case "dates":
+        return labels.headerDatesTitle;
+      case "guests":
+        return labels.headerRoomGuestTitle;
+      case "summary":
+        return labels.headerReviewDetailsTitle;
+      default:
+        return "";
+    }
+  };
 
+  return (
+    <Modal
+      isOpen={isOpen}
+      onClose={onClose}
+      scrollBehavior="content"
+      backdropBgColor="bg-black/60"
+      backdropBlur="backdrop-blur-sm"
+      position="right"
+    >
       {/* Modal Container */}
       <div
         ref={modalRef}
-        className="relative w-full md:w-[714px] h-full bg-white shadow-2xl flex flex-col z-10 transition-transform duration-300 transform translate-x-0"
+        className="relative w-full md:w-[714px] h-full bg-base-surface flex flex-col z-10 shadow-2xl transition-transform duration-300 transform translate-x-0 overflow-hidden"
       >
         {currentStep !== "summary" ? (
           <>
-            {/* Dynamic header - Hide for Summary Step */}
-            <ModalHeader
-              step={currentStep}
+            {/* Reusable Compound Header configured for Search Steps */}
+            <Modal.Header
+              title={getStepTitle(currentStep)}
               onBack={handleBack}
               onClose={onClose}
               showBack={showBack}
-              labels={labels}
+              theme="dark"
             />
 
-            {/* Step Content */}
-            <div className="flex-1 overflow-y-auto">
+            {/* Reusable Compound Content inside scrollable area */}
+            <Modal.Content className="p-0 gap-0 px-0 py-0">
               {currentStep === "destination" && (
                 <DestinationStep
                   searchData={searchData}
@@ -164,32 +173,41 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                   labels={labels}
                 />
               )}
-            </div>
+            </Modal.Content>
 
-            {/* Dynamic Step Footer */}
+            {/* Reusable Compound Footer configured with step-specific controls */}
             {currentStep === "dates" && (
-              <ModalFooter
-                onContinue={() => setCurrentStep("guests")}
-                continueLabel={dateStepContinueLabel}
-                isContinueDisabled={!searchData.checkIn || !searchData.checkOut}
-                labels={labels}
-              />
+              <Modal.Footer className="p-0 border-none shadow-none bg-transparent">
+                <ModalFooter
+                  onContinue={() => setCurrentStep("guests")}
+                  continueLabel={dateStepContinueLabel}
+                  isContinueDisabled={
+                    !searchData.checkIn || !searchData.checkOut
+                  }
+                  labels={labels}
+                />
+              </Modal.Footer>
             )}
 
             {currentStep === "guests" && (
-              <ModalFooter onContinue={() => setCurrentStep("summary")} labels={labels}>
-                {isCustomGuestActive && (
-                  <div className="flex items-center gap-2 py-1">
-                    <DynamicIcon
-                      name="info"
-                      className="w-6 h-6 text-text-on-light-strong shrink-0"
-                    />
-                    <span className="font-sans font-normal text-text-on-light-strong text-[14px] leading-[20px] tracking-normal">
-                      {labels.ageBasedRatesLabel}
-                    </span>
-                  </div>
-                )}
-              </ModalFooter>
+              <Modal.Footer className="p-0 border-none shadow-none bg-transparent">
+                <ModalFooter
+                  onContinue={() => setCurrentStep("summary")}
+                  labels={labels}
+                >
+                  {isCustomGuestActive && (
+                    <div className="flex items-center gap-2 py-1">
+                      <DynamicIcon
+                        name="info"
+                        className="w-6 h-6 text-text-on-light-strong shrink-0"
+                      />
+                      <span className="font-sans font-normal text-text-on-light-strong text-[14px] leading-[20px] tracking-normal">
+                        {labels.ageBasedRatesLabel}
+                      </span>
+                    </div>
+                  )}
+                </ModalFooter>
+              </Modal.Footer>
             )}
           </>
         ) : (
@@ -206,7 +224,6 @@ export const SearchModal: React.FC<SearchModalProps> = ({
           />
         )}
       </div>
-    </div>,
-    document.body,
+    </Modal>
   );
 };

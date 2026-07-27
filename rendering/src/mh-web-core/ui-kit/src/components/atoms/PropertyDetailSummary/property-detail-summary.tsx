@@ -590,24 +590,14 @@ export function PropertyDetailSummary({
           onClose={() => setAmenitiesModalOpen(false)}
           backdropBgColor="bg-base-brand/60"
           backdropBlur="backdrop-blur-[4px]"
-          showCloseButton={false}
         >
           <div className="relative mx-auto flex h-full w-full flex-col overflow-hidden bg-white md:my-8 md:h-[auto] md:max-h-[85vh] md:max-w-[666px] md:border md:border-gray-100 md:shadow-2xl">
-            <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-ui-ghost px-8">
-              <div className="size-[44px]" />
-              <Typography variant="h4" color="on-light-strong">
-                {resolveValue(fields.modalTitle)}
-              </Typography>
-              <button
-                onClick={() => setAmenitiesModalOpen(false)}
-                className="flex size-[44px] cursor-pointer items-center justify-center border-0 border-none outline-none transition-colors duration-200 hover:bg-gray-100 focus:ring-2 focus:ring-base-brand/30"
-                aria-label={resolveValue(fields.closeLabel)}
-              >
-                <DynamicIcon name="close" className="size-6" aria-hidden />
-              </button>
-            </div>
+            <Modal.Header
+              title={resolveValue(fields.modalTitle)}
+              onClose={() => setAmenitiesModalOpen(false)}
+            />
 
-            <div className="flex flex-1 flex-col gap-6 overflow-y-auto px-8 pb-50 pt-6 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+            <Modal.Content className="px-8 pb-50 pt-6 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden gap-6">
               <div className="flex flex-col gap-3">
                 <h4 className="text-md font-medium uppercase tracking-[1.6px] text-text-primary">
                   {resolveValue(fields.amenitiesYoullEnjoyTitleLabel)}
@@ -672,7 +662,7 @@ export function PropertyDetailSummary({
                   </div>
                 </>
               )}
-            </div>
+            </Modal.Content>
           </div>
         </Modal>
       </div>

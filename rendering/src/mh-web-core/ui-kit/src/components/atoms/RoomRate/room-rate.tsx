@@ -326,7 +326,7 @@ export const RoomRate = React.memo(function RoomRate({
     <>
       {/* Mobile — full-screen modal (like All Amenities) */}
       {isMobile && (
-        <Modal isOpen={isOpen} onClose={onClose} showCloseButton={false}>
+        <Modal isOpen={isOpen} onClose={onClose}>
           <div className="h-full w-full bg-[#13213c] flex flex-col gap-6 items-start p-4 overflow-y-auto">
             <RoomRateContent
               rates={rates}

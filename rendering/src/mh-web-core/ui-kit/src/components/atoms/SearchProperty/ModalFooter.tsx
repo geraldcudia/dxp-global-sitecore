@@ -17,11 +17,16 @@ export const ModalFooter: React.FC<ModalFooterProps> = ({
   children,
   labels,
 }) => {
-  const displayContinueLabel = continueLabel || labels?.continueLabel || "Continue";
+  const displayContinueLabel =
+    continueLabel || labels?.continueLabel || "Continue";
 
   return (
-    <div className={`flex flex-col items-center justify-center pb-[32px] pt-[16px] px-[16px] sticky bottom-0 z-10 select-none w-full bg-white ${children ? "border-t border-neutral-100 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]" : ""}`}>
-      <div className={`w-full max-w-[343px] md:max-w-[618px] mx-auto flex flex-col md:flex-row md:items-center ${children ? "justify-between" : "justify-center"} gap-4 md:gap-6`}>
+    <div
+      className={`flex flex-col items-center justify-center pb-[32px] pt-[16px] px-[16px] sticky bottom-0 z-10 select-none w-full bg-white ${children ? "border-t border-neutral-100 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]" : ""}`}
+    >
+      <div
+        className={`w-full max-w-[343px] md:max-w-[618px] mx-auto flex flex-row md:items-center ${children ? "justify-between" : "justify-center"} gap-4 md:gap-6`}
+      >
         {children}
         <Button
           type="primary"

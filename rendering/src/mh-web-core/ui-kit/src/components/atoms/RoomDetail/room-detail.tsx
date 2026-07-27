@@ -46,38 +46,28 @@ export function RoomDetail({
   closeButtonAriaLabel = "Close room details",
   noImageLabel = "No image available",
 }: RoomDetailProps) {
-  const validImages = (images || []).filter((img) => typeof img === "string" && img.trim().length > 0);
+  const validImages = (images || []).filter(
+    (img) => typeof img === "string" && img.trim().length > 0,
+  );
   const currentImage = validImages[0] || null;
 
   return (
     <Modal
       isOpen={isOpen}
       onClose={onClose}
-      showCloseButton={false}
       backdropBgColor="bg-base-brand/90"
       backdropBlur="backdrop-blur-[8px]"
       zIndex="z-[100]"
       position="center"
     >
       <div className="bg-white w-full max-w-[892px] mx-auto relative flex flex-col max-h-[90vh]">
-        {/* Header */}
-        <div className="flex items-center gap-3 px-8 py-4 shrink-0">
-          <div className="flex-1 flex items-center justify-center">
-            <h2 className="font-display font-bold text-text-on-light-strong text-[54px] leading-[48px] tracking-normal text-center">
-              {modalTitle}
-            </h2>
-          </div>
-          <button
-            onClick={onClose}
-            className="size-11 flex items-center justify-center cursor-pointer border-0 outline-none bg-transparent hover:opacity-80 transition-opacity shrink-0"
-            aria-label={closeButtonAriaLabel}
-          >
-            <DynamicIcon name="close" className="size-3 text-text-on-light-strong" aria-hidden />
-          </button>
-        </div>
+        <Modal.Header
+          title={modalTitle}
+          onClose={onClose}
+          closeButtonAriaLabel={closeButtonAriaLabel}
+        />
 
-        {/* Scrollable content */}
-        <div className="overflow-y-auto">
+        <Modal.Content className="p-0 gap-0">
           {/* Top section: image + room info */}
           <div className="flex flex-col md:flex-row bg-base-primary-lower">
             {/* Image */}
@@ -119,7 +109,13 @@ export function RoomDetail({
                       <DynamicIcon
                         name={item.icon}
                         className="size-10 text-text-on-light-strong"
-                        fallback={<DynamicIcon name="info" className="size-10 text-text-on-light-strong" aria-hidden />}
+                        fallback={
+                          <DynamicIcon
+                            name="info"
+                            className="size-10 text-text-on-light-strong"
+                            aria-hidden
+                          />
+                        }
                         aria-hidden
                       />
                       <span
@@ -158,7 +154,13 @@ export function RoomDetail({
                           <DynamicIcon
                             name={item.icon}
                             className="size-6 text-text-on-light-strong"
-                            fallback={<DynamicIcon name="info" className="size-6 text-text-on-light-strong" aria-hidden />}
+                            fallback={
+                              <DynamicIcon
+                                name="info"
+                                className="size-6 text-text-on-light-strong"
+                                aria-hidden
+                              />
+                            }
                             aria-hidden
                           />
                           <span className="font-body font-normal text-sm leading-5 text-text-on-light-strong whitespace-nowrap">
@@ -172,7 +174,7 @@ export function RoomDetail({
               ))}
             </div>
           )}
-        </div>
+        </Modal.Content>
       </div>
     </Modal>
   );

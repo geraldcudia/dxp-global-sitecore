@@ -352,26 +352,18 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
         onClose={() => setModalOpen(false)}
         backdropBgColor="bg-base-brand/60"
         backdropBlur="backdrop-blur-[4px]"
+        scrollBehavior="content"
         showCloseButton={false}
       >
         <div className="relative w-full h-full max-w-[666px] mx-auto bg-white flex flex-col md:shadow-2xl md:my-8 md:h-[auto] md:max-h-[85vh] md:border md:border-gray-100 overflow-hidden">
-          {/* HEADER */}
-          <div className="w-full h-[80px] bg-white border-b border-ui-ghost flex items-center justify-between px-6 md:px-8 shrink-0">
-            <div className="w-11" /> {/* Layout spacer */}
-            <h2 className="font-display font-bold text-text-on-light-strong text-[40px] md:text-[54px] leading-none text-center select-none tracking-normal">
-              {modalTitleLabel}
-            </h2>
-            <button
-              onClick={() => setModalOpen(false)}
-              className="size-11 flex items-center justify-center hover:bg-gray-100 text-text-on-light-strong transition-colors duration-200 cursor-pointer border-0 outline-none focus:ring-2 focus:ring-base-brand/30"
-              aria-label={closeFiltersAriaLabel}
-            >
-              <DynamicIcon name="close" className="size-6" aria-hidden />
-            </button>
-          </div>
+          <Modal.Header
+            title={modalTitleLabel}
+            onClose={() => setModalOpen(false)}
+            className="h-[80px]"
+            closeButtonAriaLabel={closeFiltersAriaLabel}
+          />
 
-          {/* SCROLLABLE LIST OF SECTIONS */}
-          <div className="flex-1 overflow-y-auto px-6 py-6 md:px-8 md:py-8 flex flex-col gap-6 md:gap-8">
+          <Modal.Content className="px-6 py-6 md:px-8 md:py-8 flex flex-col gap-6 md:gap-8">
             {/* PRICE RANGE */}
             <div className="flex flex-col gap-4 w-full">
               <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
@@ -550,7 +542,9 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                         <div
                           className={cn(
                             "size-5 flex items-center justify-center shrink-0",
-                            isSelected ? "text-white" : "text-text-on-light-strong",
+                            isSelected
+                              ? "text-white"
+                              : "text-text-on-light-strong",
                           )}
                         >
                           {amenity.iconComponent}
@@ -560,7 +554,9 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                           name={amenity.iconName}
                           className={cn(
                             "size-5 shrink-0",
-                            isSelected ? "text-white" : "text-text-on-light-strong",
+                            isSelected
+                              ? "text-white"
+                              : "text-text-on-light-strong",
                           )}
                           aria-hidden
                         />
@@ -573,10 +569,10 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
                 })}
               </div>
             </div>
-          </div>
+          </Modal.Content>
 
           {/* STICKY FOOTER */}
-          <div className="w-full bg-white border-t border-ui-ghost flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
+          <Modal.Footer className="px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)] w-full bg-white border-t border-ui-ghost border-solid flex flex-row items-center justify-between">
             <button
               onClick={handleClearAll}
               className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-text-on-light-strong transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
@@ -589,7 +585,7 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
             >
               {applyLabel}
             </button>
-          </div>
+          </Modal.Footer>
         </div>
       </Modal>
     </div>
