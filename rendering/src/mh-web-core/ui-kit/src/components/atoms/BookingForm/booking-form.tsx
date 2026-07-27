@@ -217,8 +217,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
   return (
     <div className="flex flex-col gap-[12px] py-[24px] w-full font-sans text-text-on-light-strong select-none">
       {/* Cancellation Notice Alert Box */}
-      <div className="bg-base-information/10 border border-solid border-base-information flex gap-[8px] items-center p-[12px] w-full">
-        <DynamicIcon name="info" className="w-6 h-6 text-base-information shrink-0" />
+      <div className="bg-base-information border border-solid border-base-information flex gap-[8px] items-center p-[12px] w-full">
+        <DynamicIcon
+          name="info"
+          className="w-6 h-6 text-base-information shrink-0"
+        />
         <div className="flex-1 flex flex-col items-start justify-center leading-[20px]">
           <p className="font-normal text-base-information text-[14px]">
             {freeCancellationNotice}
@@ -609,7 +612,9 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             type="button"
             onClick={() => onToggleDiscoveryDollars(!useDiscoveryDollars)}
             className={`w-[56px] h-[24px] rounded-full p-[2px] transition-colors duration-300 focus:outline-none cursor-pointer relative border-0 ${
-              useDiscoveryDollars ? "bg-brand-minor-gold-700" : "bg-ui-brand-primary-x-light"
+              useDiscoveryDollars
+                ? "bg-brand-minor-gold-700"
+                : "bg-ui-brand-primary-x-light"
             }`}
           >
             <div

@@ -21,6 +21,10 @@ No raw Tailwind primitive color classes (e.g., `bg-blue-500`, `text-amber-300`) 
 
 All future component generations or styling refactoring must strictly bind elements to the Minor Hotels theme collections defined below.
 
+### Rule 4: Component Reuse & Iconography
+
+Always utilize existing standard UI components (e.g., `<Button/>`, `<Typography/>`) before attempting to construct custom DOM elements from scratch. For any iconography, you **MUST** use the `<DynamicIcon/>` component. If the exact requested icon is not available in the local library, you must fall back to the nearest semantic equivalent rather than omitting the icon, leaving a placeholder, or importing an external library.
+
 ---
 
 ## Semantic Tailwind Classes Cheat Sheet
@@ -29,32 +33,32 @@ All future component generations or styling refactoring must strictly bind eleme
 
 These responsive utility classes automatically scale down for mobile viewports (`max-width: 992px`) to ensure flawless mobile readability:
 
-| Utility Class         | Typeface              | Desktop Font Size (LH) | Mobile Font Size (LH) | Tracking          | Primary Usage                              |
-| --------------------- | --------------------- | ---------------------- | --------------------- | ----------------- | ------------------------------------------ |
-| `text-hero`           | Manuka Bold           | `170px` (`154px`)      | `96px` (`86px`)       | `0`               | Hero banner headings, splash pages         |
-| `text-h1`             | Manuka Bold           | `128px` (`116px`)      | `72px` (`64px`)       | `0`               | Primary page titles, major section headers |
-| `text-h2`             | Manuka Bold           | `96px` (`86px`)        | `54px` (`48px`)       | `0`               | Section headers                            |
-| `text-h3`             | Manuka Bold           | `72px` (`64px`)        | `40px` (`36px`)       | `0`               | Subsection headers, prominent callouts     |
-| `text-h4`             | Manuka Bold           | `56px` (`48px`)        | `30px` (`28px`)       | `0`               | Card titles, group labels                  |
-| `text-h5`             | Manuka Bold           | `40px` (`36px`)        | `30px` (`28px`)       | `0`               | Small card titles, widget headers          |
-| `text-subheading-sm`  | Plus Jakarta Sans SB  | `14px` (`20px`)        | `14px` (`20px`)       | `1.4px`           | Tags, badges, small labels                 |
-| `text-subheading-md`  | Plus Jakarta Sans SB  | `16px` (`24px`)        | `16px` (`24px`)       | `1.6px`           | Interactive labels, list headers           |
-| `text-subheading-lg`  | Plus Jakarta Sans SB  | `22px` (`30px`)        | `16px` (`24px`)       | `2.2px` / `1.6px` | Section subheadings                        |
-| `text-subheading-xl`  | Plus Jakarta Sans SB  | `30px` (`42px`)        | `22px` (`28px`)       | `3px` / `2.2px`   | Featured subheading blocks                 |
-| `text-subheading-2xl` | Plus Jakarta Sans SB  | `40px` (`56px`)        | `30px` (`42px`)       | `4px` / `3px`     | Major section subheadings                  |
-| `text-body-xs`        | Plus Jakarta Sans Reg | `12px` (`18px`)        | `12px` (`18px`)       | `0`               | Legal footers, fine print, timestamps      |
-| `text-body-sm`        | Plus Jakarta Sans Reg | `14px` (`20px`)        | `14px` (`20px`)       | `0`               | Secondary descriptions, captions           |
-| `text-body-md`        | Plus Jakarta Sans Reg | `16px` (`24px`)        | `16px` (`24px`)       | `0`               | Default body text                          |
-| `text-body-lg`        | Plus Jakarta Sans Reg | `22px` (`30px`)        | `16px` (`24px`)       | `0`               | Feature highlight descriptions             |
-| `text-body-xl`        | Plus Jakarta Sans Reg | `30px` (`42px`)        | `22px` (`36px`)       | `0`               | Intro paragraphs, pull quotes              |
-| `text-body-2xl`       | Plus Jakarta Sans Reg | `40px` (`56px`)        | `30px` (`42px`)       | `0`               | Hero introductory text block               |
-| `text-button-sm`      | Plus Jakarta Sans Med | `14px` (`20px`)        | `14px` (`20px`)       | `0`               | Small action triggers, minor links         |
-| `text-button-md`      | Plus Jakarta Sans Med | `16px` (`24px`)        | `16px` (`24px`)       | `0`               | Default buttons                            |
-| `text-button-lg`      | Plus Jakarta Sans Med | `22px` (`28px`)        | `22px` (`28px`)       | `0`               | Prominent call-to-actions, hero CTAs       |
-| `text-button-wide-sm` | Plus Jakarta Sans Med | `14px` (`20px`)        | `14px` (`20px`)       | `1.4px`           | Spaced action buttons (compact)            |
-| `text-button-wide-md` | Plus Jakarta Sans Med | `16px` (`24px`)        | `16px` (`24px`)       | `1.6px`           | Spaced action buttons (standard)           |
-| `text-button-wide-lg` | Plus Jakarta Sans Med | `22px` (`28px`)        | `22px` (`28px`)       | `2.2px`           | Spaced action buttons (large)              |
-| `text-caption`        | Plus Jakarta Sans Med | `12px` (`18px`)        | `12px` (`18px`)       | `0`               | Image captions, subtle metadata            |
+| Utility Class                 | Typeface              | Desktop Font Size (LH) | Mobile Font Size (LH) | Tracking          | Primary Usage                              |
+| :---------------------------- | :-------------------- | :--------------------- | :-------------------- | :---------------- | :----------------------------------------- |
+| `typography-hero`             | Manuka Bold           | `170px` (`154px`)      | `96px` (`86px`)       | `0`               | Hero banner headings, splash pages         |
+| `typography-h1`               | Manuka Bold           | `128px` (`116px`)      | `72px` (`64px`)       | `0`               | Primary page titles, major section headers |
+| `typography-h2`               | Manuka Bold           | `96px` (`86px`)        | `54px` (`48px`)       | `0`               | Section headers                            |
+| `typography-h3`               | Manuka Bold           | `72px` (`64px`)        | `40px` (`36px`)       | `0`               | Subsection headers, prominent callouts     |
+| `typography-h4`               | Manuka Bold           | `56px` (`48px`)        | `30px` (`28px`)       | `0`               | Card titles, group labels                  |
+| `typography-h5`               | Manuka Bold           | `40px` (`36px`)        | `30px` (`28px`)       | `0`               | Small card titles, widget headers          |
+| `typography-subheading-sm`    | Plus Jakarta Sans SB  | `14px` (`20px`)        | `14px` (`20px`)       | `1.4px`           | Tags, badges, small labels                 |
+| `typography-subheading-md`    | Plus Jakarta Sans SB  | `16px` (`24px`)        | `16px` (`24px`)       | `1.6px`           | Interactive labels, list headers           |
+| `typography-subheading-lg`    | Plus Jakarta Sans SB  | `22px` (`30px`)        | `16px` (`24px`)       | `2.2px` / `1.6px` | Section subheadings                        |
+| `typography-subheading-xl`    | Plus Jakarta Sans SB  | `30px` (`42px`)        | `22px` (`28px`)       | `3px` / `2.2px`   | Featured subheading blocks                 |
+| `typography-subheading-2xl`   | Plus Jakarta Sans SB  | `40px` (`56px`)        | `30px` (`42px`)       | `4px` / `3px`     | Major section subheadings                  |
+| `typography-body-xs`          | Plus Jakarta Sans Reg | `12px` (`18px`)        | `12px` (`18px`)       | `0`               | Legal footers, fine print, timestamps      |
+| `typography-body-sm`          | Plus Jakarta Sans Reg | `14px` (`20px`)        | `14px` (`20px`)       | `0`               | Secondary descriptions, captions           |
+| `typography-body-md`          | Plus Jakarta Sans Reg | `16px` (`24px`)        | `16px` (`24px`)       | `0`               | Default body text                          |
+| `typography-body-lg`          | Plus Jakarta Sans Reg | `22px` (`30px`)        | `16px` (`24px`)       | `0`               | Feature highlight descriptions             |
+| `typography-body-xl`          | Plus Jakarta Sans Reg | `30px` (`42px`)        | `22px` (`36px`)       | `0`               | Intro paragraphs, pull quotes              |
+| `typography-body-2xl`         | Plus Jakarta Sans Reg | `40px` (`56px`)        | `30px` (`42px`)       | `0`               | Hero introductory text block               |
+| `typography-button-sm`        | Plus Jakarta Sans Med | `14px` (`20px`)        | `14px` (`20px`)       | `0`               | Small action triggers, minor links         |
+| `typography-button-md`        | Plus Jakarta Sans Med | `16px` (`24px`)        | `16px` (`24px`)       | `0`               | Default buttons                            |
+| `typography-button-lg`        | Plus Jakarta Sans Med | `22px` (`28px`)        | `22px` (`28px`)       | `0`               | Prominent call-to-actions, hero CTAs       |
+| `typography-button-wide-sm`   | Plus Jakarta Sans Med | `14px` (`20px`)        | `14px` (`20px`)       | `1.4px`           | Spaced action buttons (compact)            |
+| `typography-button-wide-md`   | Plus Jakarta Sans Med | `16px` (`24px`)        | `16px` (`24px`)       | `1.6px`           | Spaced action buttons (standard)           |
+| `typography-button-wide-lg`   | Plus Jakarta Sans Med | `22px` (`28px`)        | `22px` (`28px`)       | `2.2px`           | Spaced action buttons (large)              |
+| `typography-caption`          | Plus Jakarta Sans Med | `12px` (`18px`)        | `12px` (`18px`)       | `0`               | Image captions, subtle metadata            |
 
 ### 2. Semantic Color Mappings
 
@@ -103,19 +107,19 @@ Reference these collections to apply colors contextually:
   - Desktop: `mx-margin-dsk-none` (`0px`), `mx-margin-dsk-xs` (`12px`), `mx-margin-dsk-md` (`16px`), `mx-margin-dsk-lg` (`24px`), `mx-margin-dsk-xl` (`32px`), `mx-margin-dsk-2xl` (`40px`), `mx-margin-dsk-3xl` (`48px`)
   - Mobile (Standard layout padding): `mx-margin-mob-none` (`0px`), `mx-margin-mob-xs` (`12px`), `mx-margin-mob-md-3xl` (`16px`)
 
-### 4. Corner Radius (`rounded-radius-*`):
+### 4. Corner Radius (`rounded-*`):
 
-- `rounded-radius-none` (`0px`)
-- `rounded-radius-xs` (`4px`)
-- `rounded-radius-sm` (`6px`)
-- `rounded-radius-md` (`8px`)
-- `rounded-radius-lg` (`16px`)
-- `rounded-radius-xl` (`24px`)
-- `rounded-radius-full` (`999px`)
+- `rounded-none` (`0px`)
+- `rounded-xs` (`4px`)
+- `rounded-sm` (`6px`)
+- `rounded-md` (`8px`)
+- `rounded-lg` (`16px`)
+- `rounded-xl` (`24px`)
+- `rounded-full` (`999px`)
 
-### 5. Border Widths (`border-width-*`):
+### 5. Border Widths (`border-*`):
 
-- `border-width-xs` (`0.5px`)
-- `border-width-sm` (`1px`)
-- `border-width-md` (`2px`)
-- `border-width-lg` (`2px`)
+- `border-xs` (`0.5px`)
+- `border-sm` (`1px`)
+- `border-md` (`2px`)
+- `border-lg` (`2px`)

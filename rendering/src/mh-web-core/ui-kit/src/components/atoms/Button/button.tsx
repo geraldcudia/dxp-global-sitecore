@@ -4,11 +4,20 @@ import React from "react";
 import { cn } from "../../../lib/utils";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 
-export type ButtonType = "primary" | "secondary" | "tertiary" | "default" | "ghost" | "link";
+export type ButtonType =
+  | "primary"
+  | "secondary"
+  | "tertiary"
+  | "default"
+  | "ghost"
+  | "link";
 export type ButtonSize = "L" | "M" | "S" | "large" | "medium" | "small";
 export type ButtonSurface = "on-light" | "on-dark" | "light" | "dark";
 
-export interface ButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "type" | "prefix"> {
+export interface ButtonProps extends Omit<
+  React.ButtonHTMLAttributes<HTMLButtonElement>,
+  "type" | "prefix"
+> {
   /** The style variant of the button: primary, secondary, tertiary, default, ghost, or link */
   type?: ButtonType;
   /** Alias for style variant */
@@ -63,32 +72,36 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       children,
       ...props
     },
-    ref
+    ref,
   ) => {
     // Resolve variant and size aliases
     const resolvedType = variant || type;
-    
+
     // Map backward compatible legacy types to modern design system equivalents
-    const designSystemType = 
-      resolvedType === "default" ? "secondary" : 
-      (resolvedType === "ghost" || resolvedType === "link") ? "tertiary" : 
-      resolvedType;
+    const designSystemType =
+      resolvedType === "default"
+        ? "secondary"
+        : resolvedType === "ghost" || resolvedType === "link"
+          ? "tertiary"
+          : resolvedType;
 
     const isLarge = size === "L" || size === "large";
     const isSmall = size === "S" || size === "small";
-    const isMedium = size === "M" || size === "medium" || (!isLarge && !isSmall);
+    const isMedium =
+      size === "M" || size === "medium" || (!isLarge && !isSmall);
     const resolvedSize = isLarge ? "L" : isSmall ? "S" : "M";
 
     const isFullWidth = fullWidth || block;
-    const resolvedSurface = surface === "on-dark" || surface === "dark" ? "on-dark" : "on-light";
+    const resolvedSurface =
+      surface === "on-dark" || surface === "dark" ? "on-dark" : "on-light";
 
     // Typography Mapping
     const typographyClass =
       resolvedSize === "L"
         ? "typography-button-wide-lg"
         : resolvedSize === "S"
-        ? "typography-button-wide-sm"
-        : "typography-button-wide-md";
+          ? "typography-button-wide-sm"
+          : "typography-button-wide-md";
 
     // Spacing Mapping (Padding and gap as defined by Figma Spec)
     // Sizing Specification (7102:19521):
@@ -99,10 +112,10 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       designSystemType === "tertiary"
         ? "px-0 py-0 gap-[var(--spacing-inline-md,8px)]"
         : resolvedSize === "L"
-        ? "px-[var(--spacing-padding-2xl,24px)] py-[var(--spacing-padding-lg,16px)] gap-[var(--spacing-inline-md,8px)]"
-        : resolvedSize === "S"
-        ? "px-[var(--spacing-padding-md,12px)] py-[var(--spacing-padding-xs,8px)] gap-[var(--spacing-inline-md,8px)]"
-        : "px-[var(--spacing-padding-xl,20px)] py-[var(--spacing-padding-md,12px)] gap-[var(--spacing-inline-md,8px)]";
+          ? "px-[var(--spacing-padding-2xl,24px)] py-[var(--spacing-padding-lg,16px)] gap-[var(--spacing-inline-md,8px)]"
+          : resolvedSize === "S"
+            ? "px-[var(--spacing-padding-md,12px)] py-[var(--spacing-padding-xs,8px)] gap-[var(--spacing-inline-md,8px)]"
+            : "px-[var(--spacing-padding-xl,20px)] py-[var(--spacing-padding-md,12px)] gap-[var(--spacing-inline-md,8px)]";
 
     // Style Mapping for each combination of Type, Surface, and state
     let buttonStyleClass = "";
@@ -111,21 +124,21 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       buttonStyleClass = cn(
         "bg-[#d43838] text-white border border-transparent", // functional-error-500
         "hover:bg-[#b22929]", // functional-error-600
-        "disabled:bg-[#facece] disabled:text-[#8e2020] disabled:pointer-events-none" // disabled error colors
+        "disabled:bg-[#facece] disabled:text-[#8e2020] disabled:pointer-events-none", // disabled error colors
       );
     } else if (designSystemType === "primary") {
       if (resolvedSurface === "on-light") {
         buttonStyleClass = cn(
           "bg-action-on-light-primary-bg-enabled text-action-on-light-primary-fg-enabled",
           "hover:bg-action-on-light-primary-bg-hover",
-          "disabled:bg-action-on-light-primary-bg-disabled disabled:text-action-on-light-primary-fg-disabled disabled:pointer-events-none"
+          "disabled:bg-action-on-light-primary-bg-disabled disabled:text-action-on-light-primary-fg-disabled disabled:pointer-events-none",
         );
       } else {
         // on-dark
         buttonStyleClass = cn(
           "bg-action-on-dark-primary-bg-enabled text-action-on-dark-primary-fg-enabled",
           "hover:bg-action-on-dark-primary-bg-hover",
-          "disabled:bg-action-on-dark-primary-bg-disabled disabled:text-action-on-dark-primary-fg-disabled disabled:pointer-events-none"
+          "disabled:bg-action-on-dark-primary-bg-disabled disabled:text-action-on-dark-primary-fg-disabled disabled:pointer-events-none",
         );
       }
     } else if (designSystemType === "secondary") {
@@ -133,14 +146,14 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         buttonStyleClass = cn(
           "bg-transparent border border-action-on-light-secondary-ol-enabled text-action-on-light-secondary-fg-enabled",
           "hover:border-action-on-light-secondary-ol-hover hover:text-action-on-light-secondary-fg-hover hover:bg-action-on-light-secondary-bg-hover",
-          "disabled:border-action-on-light-secondary-ol-disabled disabled:text-action-on-light-secondary-fg-disabled disabled:bg-transparent disabled:pointer-events-none"
+          "disabled:border-action-on-light-secondary-ol-disabled disabled:text-action-on-light-secondary-fg-disabled disabled:bg-transparent disabled:pointer-events-none",
         );
       } else {
         // on-dark
         buttonStyleClass = cn(
           "bg-transparent border border-action-on-dark-secondary-ol-enabled text-action-on-dark-secondary-fg-enabled",
           "hover:border-action-on-dark-secondary-ol-hover hover:text-action-on-dark-secondary-fg-hover hover:bg-action-on-dark-secondary-bg-hover",
-          "disabled:border-action-on-dark-secondary-ol-disabled disabled:text-action-on-dark-secondary-fg-disabled disabled:bg-transparent disabled:pointer-events-none"
+          "disabled:border-action-on-dark-secondary-ol-disabled disabled:text-action-on-dark-secondary-fg-disabled disabled:bg-transparent disabled:pointer-events-none",
         );
       }
     } else if (designSystemType === "tertiary") {
@@ -148,14 +161,14 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         buttonStyleClass = cn(
           "bg-transparent border-none text-action-on-light-tertiary-fg-enabled relative pb-0.5",
           "hover:text-action-on-light-tertiary-fg-hover",
-          "disabled:text-action-on-light-tertiary-fg-disabled disabled:pointer-events-none"
+          "disabled:text-action-on-light-tertiary-fg-disabled disabled:pointer-events-none",
         );
       } else {
         // on-dark
         buttonStyleClass = cn(
           "bg-transparent border-none text-action-on-dark-tertiary-fg-enabled relative pb-0.5",
           "hover:text-action-on-dark-tertiary-fg-hover",
-          "disabled:text-action-on-dark-tertiary-fg-disabled disabled:pointer-events-none"
+          "disabled:text-action-on-dark-tertiary-fg-disabled disabled:pointer-events-none",
         );
       }
     }
@@ -167,7 +180,14 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const renderIcon = (icon: React.ReactNode, key: string) => {
       if (!icon) return null;
       if (React.isValidElement(icon)) {
-        return <span className="inline-flex shrink-0 size-6 items-center justify-center" key={key}>{icon}</span>;
+        return (
+          <span
+            className="inline-flex shrink-0 size-6 items-center justify-center"
+            key={key}
+          >
+            {icon}
+          </span>
+        );
       }
       if (typeof icon === "string") {
         return (
@@ -185,6 +205,9 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const leftIcon = renderIcon(iconLeft || prefix, "left-icon");
     const rightIcon = renderIcon(iconRight || suffix, "right-icon");
 
+    const showUnderline =
+      designSystemType === "tertiary" && !leftIcon && !rightIcon;
+
     return (
       <button
         ref={ref}
@@ -198,7 +221,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
           typographyClass,
           paddingAndGapClass,
           buttonStyleClass,
-          className
+          className,
         )}
         {...props}
       >
@@ -241,12 +264,12 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         {rightIcon}
 
         {/* Custom Underline for Tertiary Variant */}
-        {designSystemType === "tertiary" && (
+        {showUnderline && (
           <span className="absolute bottom-0 left-0 right-0 h-[1px] bg-current transition-transform duration-300" />
         )}
       </button>
     );
-  }
+  },
 );
 
 Button.displayName = "Button";

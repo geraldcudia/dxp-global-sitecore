@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import React from "react";
 import { Button } from "./button";
+import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 
 const meta: Meta<typeof Button> = {
   title: "Atoms/Button",
@@ -106,6 +107,37 @@ export const TertiaryOnDark: Story = {
       default: "dark",
       values: [{ name: "dark", value: "#13213c" }],
     },
+  },
+};
+
+export const WithPrefixIcon: Story = {
+  args: {
+    type: "primary",
+    size: "M",
+    surface: "on-light",
+    children: "Search Destinations",
+    prefix: <DynamicIcon name="search" className="size-5" />,
+  },
+};
+
+export const WithSuffixIcon: Story = {
+  args: {
+    type: "primary",
+    size: "M",
+    surface: "on-light",
+    children: "Continue Booking",
+    suffix: <DynamicIcon name="arrow-right" className="size-5" />,
+  },
+};
+
+export const WithBothIcons: Story = {
+  args: {
+    type: "secondary",
+    size: "M",
+    surface: "on-light",
+    children: "Edit Information",
+    prefix: <DynamicIcon name="edit" className="size-5" />,
+    suffix: <DynamicIcon name="check" className="size-5" />,
   },
 };
 

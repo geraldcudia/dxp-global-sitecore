@@ -20,6 +20,8 @@
   --color-base-surface: var(--color-base-surface);
   --color-base-raised: var(--color-base-raised);
   --color-base-brand: var(--color-base-brand);
+  --color-brand-minor-navy-800: var(--color-brand-minor-navy-800);
+  --color-brand-minor-gold-700: var(--color-brand-minor-gold-700);
   --colors-ink: var(--color-base-brand);
   --colors-slate: var(--colors-brand-minor-navy-700);
   --colors-misty: var(--colors-brand-minor-navy-200);

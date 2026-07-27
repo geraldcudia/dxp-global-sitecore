@@ -202,7 +202,7 @@ export const Calendar: React.FC<CalendarProps> = ({
             if (isStart) cellClass += " rounded-tl-md";
             if (isEnd) cellClass += " rounded-br-md";
           } else if (range) {
-            cellClass += " bg-base-information/10 text-text-on-light-strong";
+            cellClass += " bg-base-information text-text-on-light-strong";
           } else {
             cellClass += " text-text-on-light-strong hover:bg-neutral-50";
           }
