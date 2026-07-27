@@ -393,13 +393,13 @@ function SecondaryCard({
           </div>
         )}
         {isActive && item.href && (
-          <div className="flex flex-col items-center gap-stack-3xl self-center mt-stack-4xl cursor-pointer group/link select-none">
-            <span className="typography-button-wide-sm font-semibold uppercase tracking-wider text-text-on-light-strong dark:text-text-on-dark-strong underline underline-offset-4 group-hover/link:text-text-on-light-accent transition-colors duration-200">
+          <div className="flex flex-col items-center gap-stack-3xl self-center mt-stack-4xl cursor-pointer select-none">
+            <span className="typography-button-wide-sm font-semibold uppercase tracking-wider text-text-on-light-strong dark:text-text-on-dark-strong underline underline-offset-4">
               {exploreMoreLabel}
             </span>
             <DynamicIcon
               name="chevron-right"
-              className="size-4 rotate-270 text-text-on-light-strong dark:text-text-on-dark-strong group-hover/link:text-text-on-light-accent transition-colors duration-200"
+              className="size-4 rotate-270 text-text-on-light-strong dark:text-text-on-dark-strong"
               aria-hidden="true"
             />
           </div>
