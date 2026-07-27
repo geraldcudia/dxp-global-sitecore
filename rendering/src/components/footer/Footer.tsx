@@ -102,45 +102,45 @@ export const Default = (props: FooterProps) => {
     ) : (
       <DynamicIcon name="minor-icon" className="h-12 w-auto" />
     );
-const appStoreBtnNode = fields?.AppStoreLink?.value?.href ? (
-  <Link
-    field={fields.AppStoreLink}
-    className="w-[120px] h-[40px] shrink-0 cursor-pointer"
-  >
-    {fields?.AppStoreIcon?.value?.src ? (
-      <Image
-        field={fields.AppStoreIcon}
-        className="w-full h-full object-contain"
-      />
+    const appStoreBtnNode = fields?.AppStoreLink?.value?.href ? (
+      <Link
+        field={fields.AppStoreLink}
+        className="w-[120px] h-[40px] shrink-0 cursor-pointer"
+      >
+        {fields?.AppStoreIcon?.value?.src ? (
+          <Image
+            field={fields.AppStoreIcon}
+            className="w-full h-full object-contain"
+          />
+        ) : (
+          <DynamicIcon name="app-store" className="w-full h-full" />
+        )}
+      </Link>
     ) : (
-      <DynamicIcon name="app-store" className="w-full h-full" />
-    )}
-  </Link>
-) : (
-  <NextLink href="#" className="w-[120px] h-[40px] shrink-0 cursor-pointer">
-    <DynamicIcon name="app-store" className="w-full h-full" />
-  </NextLink>
-);
+      <NextLink href="#" className="w-[120px] h-[40px] shrink-0 cursor-pointer">
+        <DynamicIcon name="app-store" className="w-full h-full" />
+      </NextLink>
+    );
 
-const googlePlayBtnNode = fields?.GooglePlayLink?.value?.href ? (
-  <Link
-    field={fields.GooglePlayLink}
-    className="w-[120px] h-[40px] shrink-0 cursor-pointer"
-  >
-    {fields?.GooglePlayIcon?.value?.src ? (
-      <Image
-        field={fields.GooglePlayIcon}
-        className="w-full h-full object-contain"
-      />
+    const googlePlayBtnNode = fields?.GooglePlayLink?.value?.href ? (
+      <Link
+        field={fields.GooglePlayLink}
+        className="w-[120px] h-[40px] shrink-0 cursor-pointer"
+      >
+        {fields?.GooglePlayIcon?.value?.src ? (
+          <Image
+            field={fields.GooglePlayIcon}
+            className="w-full h-full object-contain"
+          />
+        ) : (
+          <DynamicIcon name="play-store" className="w-full h-full" />
+        )}
+      </Link>
     ) : (
-      <DynamicIcon name="play-store" className="w-full h-full" />
-    )}
-  </Link>
-) : (
-  <NextLink href="#" className="w-[120px] h-[40px] shrink-0 cursor-pointer">
-    <DynamicIcon name="play-store" className="w-full h-full" />
-  </NextLink>
-);
+      <NextLink href="#" className="w-[120px] h-[40px] shrink-0 cursor-pointer">
+        <DynamicIcon name="play-store" className="w-full h-full" />
+      </NextLink>
+    );
     const bottomLogoNode = fields?.BottomBrandLogo?.value?.src ? (
       <div className="max-h-6 flex items-center shrink-0">
         <Image
