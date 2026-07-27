@@ -39,9 +39,30 @@ This ticket tracks the configuration of 5 service-specific API base URLs in the 
 6. **Fixes & Calibrations:**
    - Corrected a TypeScript compilation issue in `property-listing-state.ts` by removing the unsupported `infants` parameter from the `getPropertyListSearch` API payload, which is not defined in `GetPropertyListSearchParams` of the OpenAPI spec.
 
+## Legacy JSON API Cleanup & Refactoring
+To completely and cleanly remove all traces of the old JSON-based APIs (`openapi.json` and `dab.openapi.json`), the following refactoring steps were performed:
+1. **Orval Configuration Alignment:** Cleaned up the configurations in `orval.config.ts`. The config is perfectly streamlined to target only the new 4 service YAML-based API specifications.
+2. **Old Generated Client Deletion:** Completely deleted all outdated generated directories and files that previously supported the old JSON specs:
+   - `src/mh-web-core/sdk-api/src/generated/dab`
+   - `src/mh-web-core/sdk-api/src/generated/default`
+   - `src/mh-web-core/sdk-api/src/generated/models`
+   - `src/mh-web-core/ui-kit/src/api/generated`
+3. **Usage Scan & Purge:** Scanned the codebase for any direct imports or usages of the old generated clients and confirmed that all active components correctly use our clean abstraction wrappers (`reservation-api.ts`, `booking-reservation-api.ts`, and `property-details-content-api.ts`), resulting in a clean compilation with zero code-breaking usages.
+4. **Build Scripts Clean-up:** Removed outdated synchronization and generation scripts targeting the old JSON specs from `package.json` (specifically `openapi:sync:user`, `openapi:sync:dab`, `sync-api:user`, and `sync-api:dab`).
+5. **Full BFF and DAB Legacy Middleware Purge:** Removed all remnants of the older BFF and DAB routing logic, including:
+   - Deleted secure local API route proxies `src/app/api/bff-media/` and `src/app/api/dab/`.
+   - Purged old environment variable resolution helpers `resolveBffBaseUrl`, `resolveDabApiPrefix`, and default fallback `DEFAULT_BFF_BASE_URL` from `bff.ts`.
+   - Removed corresponding test cases from `bff.test.ts`.
+   - Cleared all associated variables (`MH_BFF_BASE_URL_RUNTIME`, `MH_BFF_BASE_URL_BUILD`, `BFF_API_PROXY_TARGET`, `MH_BFF_BASE_URL`, and `NEXT_PUBLIC_DAB_API_PREFIX`) from `.env.local`, `.env.remote.example`, and `.env.container.example`.
+6. **Verification Script Calibration:**
+   - Calibrated `rendering/scripts/verify-generated-api.mjs` to target the 4 new YAML specifications.
+   - Calibrated `rendering/scripts/verify-cutover-policy.mjs` to target the 4 new YAML specs and actual compat files.
+   - Calibrated `rendering/scripts/verify-core-facade.mjs` to handle both single and double-quoted webpack aliases.
+
 ## Verification & Build Compliance
 - Added extensive coverage to `rendering/src/lib/env/__tests__/bff.test.ts` for all 5 new base URL resolution functions.
 - Verified TypeScript compilation using `npm run type-check` (passed with 0 errors).
 - Ran all ESLint check rules using `npm run lint` (passed with 0 errors).
+- Verified cutover policies and core facade aliases using `npm run cutover:verify` (passed with 0 errors).
 - Verified core verification criteria using `npm run agent:verify:architecture` and `npm run agent:verify:component-behavior` (both passed successfully).
 - Verified unit tests using `npx tsx --test src/lib/env/__tests__/bff.test.ts` (9/9 tests passed successfully).
