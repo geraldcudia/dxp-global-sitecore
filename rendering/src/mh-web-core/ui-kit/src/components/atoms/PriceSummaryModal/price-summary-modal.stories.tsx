@@ -1,6 +1,9 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import React, { useState } from "react";
-import { PriceSummaryModal, PriceSummaryModalProps } from "./price-summary-modal";
+import {
+  PriceSummaryModal,
+  PriceSummaryModalProps,
+} from "./price-summary-modal";
 import { Button } from "../Button/button";
 
 const meta: Meta<typeof PriceSummaryModal> = {
@@ -15,14 +18,20 @@ const meta: Meta<typeof PriceSummaryModal> = {
 export default meta;
 type Story = StoryObj<typeof PriceSummaryModal>;
 
-const PriceSummaryModalWithState: React.FC<Omit<PriceSummaryModalProps, "isOpen" | "onClose">> = (props) => {
+const PriceSummaryModalWithState: React.FC<
+  Omit<PriceSummaryModalProps, "isOpen" | "onClose">
+> = (props) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <div className="p-12 flex flex-col items-center gap-4 bg-gray-50 min-h-[400px] font-body">
       <div className="text-center flex flex-col gap-1 mb-4">
-        <span className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Simulated Total</span>
-        <span className="text-3xl font-bold text-ink">{props.totalCost.toLocaleString()} {props.currency}</span>
+        <span className="text-sm font-semibold text-gray-500 uppercase tracking-wider">
+          Simulated Total
+        </span>
+        <span className="text-3xl font-bold text-base-brand">
+          {props.totalCost.toLocaleString()} {props.currency}
+        </span>
       </div>
       <Button type="primary" onClick={() => setIsOpen(true)}>
         View Price Summary

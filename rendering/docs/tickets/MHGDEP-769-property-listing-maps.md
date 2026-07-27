@@ -336,9 +336,9 @@ Create custom zoom in/out controls.
 
 Implementation:
 
-- Dark ink pill container (`rounded-full`, `bg-ink`, `px-1.5 py-2`)
+- Dark ink pill container (`rounded-full`, `bg-base-brand`, `px-1.5 py-2`)
 - Two white circle buttons (`h-7 w-7`, `rounded-full`, `bg-white`)
-- Plus/minus icons rendered via DynamicIcon (`h-3 w-3`, `text-ink`)
+- Plus/minus icons rendered via DynamicIcon (`h-3 w-3`, `text-base-brand`)
 - `gap-1.5` between buttons
 - Positioned via `<MapControl position={ControlPosition.RIGHT_BOTTOM}>` with `mb-6 mr-6` offset
 - Uses `useMap()` from @vis.gl/react-google-maps to programmatically adjust zoom

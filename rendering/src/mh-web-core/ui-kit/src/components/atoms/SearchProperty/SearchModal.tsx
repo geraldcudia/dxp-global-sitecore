@@ -182,9 +182,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                   <div className="flex items-center gap-2 py-1">
                     <DynamicIcon
                       name="info"
-                      className="w-6 h-6 text-[#13213c] shrink-0"
+                      className="w-6 h-6 text-text-on-light-strong shrink-0"
                     />
-                    <span className="font-sans font-normal text-[#13213c] text-[14px] leading-[20px] tracking-normal">
+                    <span className="font-sans font-normal text-text-on-light-strong text-[14px] leading-[20px] tracking-normal">
                       {labels.ageBasedRatesLabel}
                     </span>
                   </div>

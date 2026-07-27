@@ -14,7 +14,7 @@ function OverlayCard({ item }: { item: CarouselItem }) {
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-brand-1000 sm:h-[587px] sm:w-[440px]"
+      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px]"
     >
       <img
         alt={item.title}
@@ -25,12 +25,12 @@ function OverlayCard({ item }: { item: CarouselItem }) {
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
       {item.eyebrow && (
         <div className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
-          <Typography variant="sh4-responsive">{item.eyebrow}</Typography>
+          <Typography variant="sh4">{item.eyebrow}</Typography>
         </div>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center px-4 py-6 sm:px-6 sm:py-8">
         <p className="min-w-full text-center text-white">
-          <Typography variant="h3-responsive" as="span">
+          <Typography variant="h3" as="span">
             {item.title}
           </Typography>
         </p>
@@ -46,7 +46,7 @@ function BadgeCard({ item }: { item: CarouselItem }) {
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-brand-1000 sm:h-[587px] sm:w-[440px]"
+      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px]"
     >
       <img
         alt={item.title}
@@ -57,12 +57,12 @@ function BadgeCard({ item }: { item: CarouselItem }) {
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
       {item.badgeLabel && (
         <div className="absolute left-1/2 top-[12px] -translate-x-1/2 text-center text-white sm:top-[35px]">
-          <Typography variant="sh4-responsive">{item.badgeLabel}</Typography>
+          <Typography variant="sh4">{item.badgeLabel}</Typography>
         </div>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-2 px-4 py-6 sm:px-6 sm:py-8">
         <p className="min-w-full py-2 text-center text-white">
-          <Typography variant="h3-responsive" as="span">
+          <Typography variant="h3" as="span">
             {item.title}
           </Typography>
         </p>
@@ -84,7 +84,7 @@ function VariableCard({ item }: { item: CarouselItem }) {
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-brand-1000 sm:h-[587px] sm:w-[440px]"
+      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px]"
     >
       <img
         alt={item.title}
@@ -95,12 +95,12 @@ function VariableCard({ item }: { item: CarouselItem }) {
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-1/2 to-black/60 to-[70%]" />
       {item.eyebrow && (
         <div className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
-          <Typography variant="sh4-responsive">{item.eyebrow}</Typography>
+          <Typography variant="sh4">{item.eyebrow}</Typography>
         </div>
       )}
       <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-3 px-4 py-6 text-center sm:px-6 sm:py-8">
         <p className="min-w-full text-center text-white">
-          <Typography variant="h3-responsive" color="white" as="span">
+          <Typography variant="h3" color="white" as="span">
             {item.title}
           </Typography>
         </p>
@@ -130,11 +130,11 @@ function ThingsToDoCard({ item }: { item: CarouselItem }) {
       </div>
       <div className="flex flex-col gap-1 px-1 py-3">
         <div className="flex flex-col gap-1">
-          <p className="font-body text-[16px] font-semibold uppercase leading-[24px] tracking-[1.6px] text-brand-1000 dark:text-white sm:text-[22px] sm:leading-[36px] sm:tracking-[2.2px]">
+          <p className="font-body text-[16px] font-semibold uppercase leading-[24px] tracking-[1.6px] text-base-brand dark:text-white sm:text-[22px] sm:leading-[36px] sm:tracking-[2.2px]">
             {item.title}
           </p>
           {item.description && (
-            <p className="font-body text-[14px] font-normal leading-[20px] text-brand-1000 dark:text-white sm:text-[16px] sm:leading-[24px]">
+            <p className="font-body text-[14px] font-normal leading-[20px] text-base-brand dark:text-white sm:text-[16px] sm:leading-[24px]">
               {item.description}
             </p>
           )}
@@ -147,7 +147,7 @@ function ThingsToDoCard({ item }: { item: CarouselItem }) {
               aria-hidden="true"
             />
             <div className="rounded bg-blue-200 px-1 py-0.5 dark:bg-blue-800">
-              <span className="text-[14px] font-bold leading-[20px] text-brand-1000 dark:text-white sm:text-[16px]">
+              <span className="text-[14px] font-bold leading-[20px] text-base-brand dark:text-white sm:text-[16px]">
                 {item.rating}
               </span>
             </div>
@@ -179,7 +179,7 @@ function DotsIndicator({
           className={cn(
             "h-1 rounded-full transition-all duration-300",
             index === currentIndex
-              ? "w-8 bg-brand-1000 dark:bg-white"
+              ? "w-8 bg-base-brand dark:bg-white"
               : "w-2 bg-brand-300 dark:bg-white/40",
           )}
           role="tab"
@@ -213,9 +213,7 @@ export function Carousel({
 }: CarouselProps) {
   // Determine effective slider mode (prop override or variant default)
   const defaultMode =
-    variant === "primary" || variant === "tertiary"
-      ? "autoplay"
-      : "arrows";
+    variant === "primary" || variant === "tertiary" ? "autoplay" : "arrows";
   const effectiveMode = sliderMode ?? defaultMode;
 
   const isAutoplay = effectiveMode === "autoplay";
@@ -397,18 +395,18 @@ export function Carousel({
         <div className="flex w-full max-w-[320px] flex-col items-center gap-4 sm:max-w-[664px] sm:gap-8">
           {eyebrow && (
             <Typography
-              variant="sh4"
+              variant="sh3"
               color={titleColor ? "inherit" : "primary"}
-              className="w-full text-center text-[14px] font-medium uppercase tracking-[1.4px] sm:text-[22px] sm:tracking-[2.2px]"
+              className="w-full text-center"
               style={titleColor ? { color: titleColor } : undefined}
             >
               {eyebrow}
             </Typography>
           )}
           <Typography
-            variant="h3"
+            variant="h2"
             color={titleColor ? "inherit" : "primary"}
-            className="w-full text-center text-[40px] leading-[36px] sm:text-[96px] sm:leading-[86px]"
+            className="w-full text-center"
             style={titleColor ? { color: titleColor } : undefined}
           >
             {title}
@@ -462,13 +460,13 @@ export function Carousel({
           >
             <DynamicIcon
               name="arrow-forward"
-              className="rotate-180 size-3.5 text-brand-1000 dark:text-white"
+              className="rotate-180 size-3.5 text-base-brand dark:text-white"
               aria-hidden="true"
             />
           </button>
           {showCounter && (
             <span
-              className="font-sans text-sm font-medium text-brand-1000 dark:text-white"
+              className="font-sans text-sm font-medium text-base-brand dark:text-white"
               aria-live="polite"
             >
               <Typography variant="body-m" as="span">
@@ -485,7 +483,7 @@ export function Carousel({
           >
             <DynamicIcon
               name="arrow-forward"
-              className="size-3.5 text-brand-1000 dark:text-white"
+              className="size-3.5 text-base-brand dark:text-white"
               aria-hidden="true"
             />
           </button>

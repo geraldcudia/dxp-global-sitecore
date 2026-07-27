@@ -216,7 +216,7 @@ export const GridView: Story = {
   name: "Grid View",
   render: (args) => (
     <div className="flex flex-col gap-6 max-w-6xl mx-auto">
-      <h3 className="text-2xl font-display font-semibold uppercase text-[#13213c] tracking-wider border-b border-gray-100 pb-2">
+      <h3 className="text-2xl font-display font-semibold uppercase text-text-on-light-strong tracking-wider border-b border-gray-100 pb-2">
         Room Cards Grid
       </h3>
       <div className="flex flex-col gap-4">

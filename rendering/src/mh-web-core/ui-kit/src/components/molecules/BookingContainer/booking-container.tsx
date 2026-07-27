@@ -272,14 +272,14 @@ export const BookingContainer: React.FC<BookingContainerProps> = ({
   };
 
   return (
-    <div className="relative font-body text-ink min-h-[calc(100vh-64px)] w-full flex flex-col">
+    <div className="relative font-body text-base-brand min-h-[calc(100vh-64px)] w-full flex flex-col">
       <div className="w-full flex-1 flex flex-col lg:flex-row relative">
         {/* 
           LEFT SIDEBAR (BookingSummary)
           On Desktop: Fixed width (33.33%) and pinned to top-[64px], taking full viewport height except the header.
           On Mobile: Standard inline panel stacking naturally at the top.
         */}
-        <aside className="col-span-12 lg:col-span-4 lg:fixed lg:top-[64px] lg:bottom-0 lg:left-0 lg:w-[33.33%] bg-[#e2daca] lg:overflow-y-auto lg:z-10 w-full shrink-0">
+        <aside className="col-span-12 lg:col-span-4 lg:fixed lg:top-[64px] lg:bottom-0 lg:left-0 lg:w-[33.33%] bg-base-highlight-lower lg:overflow-y-auto lg:z-10 w-full shrink-0">
           <BookingSummary
             hotelName={hotelDetails.hotelName}
             imageUrl={hotelDetails.imageUrl}

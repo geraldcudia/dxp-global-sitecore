@@ -61,13 +61,35 @@ const sampleFooterLinks: FooterLink[] = [
 ];
 
 const sampleSocialLinks: SocialMediaLink[] = [
-  { id: "s1", name: "Facebook", href: "https://facebook.com/test", iconId: "facebook" },
-  { id: "s2", name: "Instagram", href: "https://instagram.com/test", iconId: "instagram" },
+  {
+    id: "s1",
+    name: "Facebook",
+    href: "https://facebook.com/test",
+    iconId: "facebook",
+  },
+  {
+    id: "s2",
+    name: "Instagram",
+    href: "https://instagram.com/test",
+    iconId: "instagram",
+  },
 ];
 
 const sampleAppButtons: AppDownloadButton[] = [
-  { id: "a1", label: "App Store", href: "https://apps.apple.com/test", iconId: "app-store", platform: "app-store" },
-  { id: "a2", label: "Google Play", href: "https://play.google.com/test", iconId: "google-play", platform: "google-play" },
+  {
+    id: "a1",
+    label: "App Store",
+    href: "https://apps.apple.com/test",
+    iconId: "app-store",
+    platform: "app-store",
+  },
+  {
+    id: "a2",
+    label: "Google Play",
+    href: "https://play.google.com/test",
+    iconId: "google-play",
+    platform: "google-play",
+  },
 ];
 
 const samplePartners: Partner[] = [
@@ -102,7 +124,12 @@ const fullProps: FooterProps = {
   socialMedia: { title: "Follow Us", links: sampleSocialLinks },
   appDownloads: { title: "Download App", buttons: sampleAppButtons },
   columns: sampleColumns,
-  partners: { title: "Our Partners", linkText: "View All", linkHref: "/partners", items: samplePartners },
+  partners: {
+    title: "Our Partners",
+    linkText: "View All",
+    linkHref: "/partners",
+    items: samplePartners,
+  },
   legalLinks: sampleFooterLinks,
   copyright: "\u00a9 2026 Test Corp. All rights reserved.",
   languageSelector: {
@@ -116,12 +143,20 @@ const fullProps: FooterProps = {
 
 describe("Footer", () => {
   it("renders data-slot footer", () => {
-    render(<Footer><div>child</div></Footer>);
+    render(
+      <Footer>
+        <div>child</div>
+      </Footer>,
+    );
     expect(screen.getByTestId("footer")).toBeDefined();
   });
 
   it("renders wave with default colors", () => {
-    const { container } = render(<Footer><div>child</div></Footer>);
+    const { container } = render(
+      <Footer>
+        <div>child</div>
+      </Footer>,
+    );
     const wave = container.querySelector('[data-slot="footer-wave"]');
     expect(wave).toBeInTheDocument();
     const rect = wave!.querySelector("rect");
@@ -130,7 +165,9 @@ describe("Footer", () => {
 
   it("renders wave with custom colors", () => {
     const { container } = render(
-      <Footer waveColor="#ff0000" waveBackgroundColor="#000000"><div>child</div></Footer>,
+      <Footer waveColor="#ff0000" waveBackgroundColor="#000000">
+        <div>child</div>
+      </Footer>,
     );
     const wave = container.querySelector('[data-slot="footer-wave"]');
     const rect = wave!.querySelector("rect");
@@ -140,45 +177,70 @@ describe("Footer", () => {
   });
 
   it("applies custom className", () => {
-    const { container } = render(<Footer className="my-custom-class"><div>child</div></Footer>);
+    const { container } = render(
+      <Footer className="my-custom-class">
+        <div>child</div>
+      </Footer>,
+    );
     expect(container.firstElementChild!.className).toContain("my-custom-class");
   });
 
   it("renders children", () => {
-    render(<Footer><div data-testid="inner-child">Hello</div></Footer>);
+    render(
+      <Footer>
+        <div data-testid="inner-child">Hello</div>
+      </Footer>,
+    );
     expect(screen.getByTestId("inner-child")).toBeInTheDocument();
   });
 });
 
 describe("FooterTopSection", () => {
   it("renders with data-slot footer-top-row", () => {
-    render(<FooterTopSection><div>Top content</div></FooterTopSection>);
+    render(
+      <FooterTopSection>
+        <div>Top content</div>
+      </FooterTopSection>,
+    );
     expect(screen.getByTestId("footer-top-row")).toBeInTheDocument();
   });
 
   it("applies custom className", () => {
     const { container } = render(
-      <FooterTopSection className="extra-class"><div>content</div></FooterTopSection>,
+      <FooterTopSection className="extra-class">
+        <div>content</div>
+      </FooterTopSection>,
     );
     expect(container.firstElementChild!.className).toContain("extra-class");
   });
 
   it("renders children", () => {
-    render(<FooterTopSection><div data-testid="top-child">child</div></FooterTopSection>);
+    render(
+      <FooterTopSection>
+        <div data-testid="top-child">child</div>
+      </FooterTopSection>,
+    );
     expect(screen.getByTestId("top-child")).toBeInTheDocument();
   });
 });
 
 describe("FooterContact", () => {
   it("renders title and content", () => {
-    render(<FooterContact title="Contact Us" content={<span>hello@test.com</span>} />);
+    render(
+      <FooterContact
+        title="Contact Us"
+        content={<span>hello@test.com</span>}
+      />,
+    );
     expect(screen.getByText("Contact Us")).toBeInTheDocument();
     expect(screen.getByText("hello@test.com")).toBeInTheDocument();
   });
 
   it("renders without title when title is undefined", () => {
     render(<FooterContact content={<span>hello@test.com</span>} />);
-    expect(screen.queryByTestId("footer-contact-title")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-contact-title"),
+    ).not.toBeInTheDocument();
     expect(screen.getByText("hello@test.com")).toBeInTheDocument();
   });
 
@@ -208,13 +270,20 @@ describe("FooterSocialMedia", () => {
 
   it("renders without title when title is undefined", () => {
     render(<FooterSocialMedia items={sampleSocialLinks} />);
-    expect(screen.queryByTestId("footer-social-media-title")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-social-media-title"),
+    ).not.toBeInTheDocument();
   });
 
   it("renders ReactNode icon when no iconId/iconUrl", () => {
     const customIcon = <span data-testid="custom-icon">Custom</span>;
     const items: SocialMediaLink[] = [
-      { id: "sn1", name: "Custom Social", href: "https://custom.com", icon: customIcon },
+      {
+        id: "sn1",
+        name: "Custom Social",
+        href: "https://custom.com",
+        icon: customIcon,
+      },
     ];
     render(<FooterSocialMedia items={items} />);
     expect(screen.getByTestId("custom-icon")).toBeInTheDocument();
@@ -248,13 +317,21 @@ describe("FooterAppDownload", () => {
 
   it("renders without title when title is undefined", () => {
     render(<FooterAppDownload items={sampleAppButtons} />);
-    expect(screen.queryByTestId("footer-app-downloads-title")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-app-downloads-title"),
+    ).not.toBeInTheDocument();
   });
 
   it("renders ReactNode icon when no iconId/iconUrl", () => {
     const customIcon = <span data-testid="custom-app-icon">CI</span>;
     const items: AppDownloadButton[] = [
-      { id: "ca1", label: "Custom App", href: "https://custom.app", icon: customIcon, platform: "custom" },
+      {
+        id: "ca1",
+        label: "Custom App",
+        href: "https://custom.app",
+        icon: customIcon,
+        platform: "custom",
+      },
     ];
     render(<FooterAppDownload items={items} />);
     expect(screen.getByTestId("custom-app-icon")).toBeInTheDocument();
@@ -263,13 +340,19 @@ describe("FooterAppDownload", () => {
 
 describe("FooterCenterSection", () => {
   it("renders with data-slot footer-center", () => {
-    render(<FooterCenterSection><div>Center content</div></FooterCenterSection>);
+    render(
+      <FooterCenterSection>
+        <div>Center content</div>
+      </FooterCenterSection>,
+    );
     expect(screen.getByTestId("footer-center")).toBeInTheDocument();
   });
 
   it("applies custom className", () => {
     const { container } = render(
-      <FooterCenterSection className="extra-class"><div>content</div></FooterCenterSection>,
+      <FooterCenterSection className="extra-class">
+        <div>content</div>
+      </FooterCenterSection>,
     );
     expect(container.firstElementChild!.className).toContain("extra-class");
   });
@@ -277,7 +360,13 @@ describe("FooterCenterSection", () => {
 
 describe("TitleWithLink", () => {
   it("renders title and link when both provided", () => {
-    render(<TitleWithLink title="Partners" linkText="View All" linkHref="/partners" />);
+    render(
+      <TitleWithLink
+        title="Partners"
+        linkText="View All"
+        linkHref="/partners"
+      />,
+    );
     expect(screen.getByText("Partners")).toBeInTheDocument();
     const link = screen.getByTestId("footer-partners-link");
     expect(link).toHaveTextContent("View All");
@@ -287,7 +376,9 @@ describe("TitleWithLink", () => {
   it("renders title only when no linkText", () => {
     render(<TitleWithLink title="Partners" />);
     expect(screen.getByText("Partners")).toBeInTheDocument();
-    expect(screen.queryByTestId("footer-partners-link")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-partners-link"),
+    ).not.toBeInTheDocument();
   });
 
   it("renders nothing when no title and no linkText", () => {
@@ -320,7 +411,9 @@ describe("FooterPartners", () => {
 
   it("renders ReactNode icon when no iconId/iconUrl", () => {
     const customIcon = <span data-testid="partner-custom">PC</span>;
-    const items: Partner[] = [{ id: "pc1", name: "Custom Partner", icon: customIcon }];
+    const items: Partner[] = [
+      { id: "pc1", name: "Custom Partner", icon: customIcon },
+    ];
     render(<FooterPartners items={items} />);
     expect(screen.getByTestId("partner-custom")).toBeInTheDocument();
   });
@@ -328,19 +421,27 @@ describe("FooterPartners", () => {
   it("renders nothing for partner with no icon at all", () => {
     const items: Partner[] = [{ id: "empty", name: "No Icon Partner" }];
     const { container } = render(<FooterPartners items={items} />);
-    expect(container.querySelector('[data-slot="footer-partner-logo"]')).toBeNull();
+    expect(
+      container.querySelector('[data-slot="footer-partner-logo"]'),
+    ).toBeNull();
   });
 });
 
 describe("FooterBottomSection", () => {
   it("renders with data-slot footer-bottom", () => {
-    render(<FooterBottomSection><div>Bottom content</div></FooterBottomSection>);
+    render(
+      <FooterBottomSection>
+        <div>Bottom content</div>
+      </FooterBottomSection>,
+    );
     expect(screen.getByTestId("footer-bottom")).toBeInTheDocument();
   });
 
   it("applies custom className", () => {
     const { container } = render(
-      <FooterBottomSection className="extra-class"><div>content</div></FooterBottomSection>,
+      <FooterBottomSection className="extra-class">
+        <div>content</div>
+      </FooterBottomSection>,
     );
     expect(container.firstElementChild!.className).toContain("extra-class");
   });
@@ -376,13 +477,17 @@ describe("FooterMenus", () => {
     const { container } = render(<FooterMenus items={sampleFooterLinks} />);
     const list = container.querySelector('[data-slot="footer-legal-links"]');
     const allLi = list!.querySelectorAll("li");
-    const secondLiSeparators = allLi[1].querySelectorAll('[aria-hidden="true"]');
+    const secondLiSeparators = allLi[1].querySelectorAll(
+      '[aria-hidden="true"]',
+    );
     expect(secondLiSeparators.length).toBe(1);
   });
 
   it("renders null when items is empty", () => {
     const { container } = render(<FooterMenus items={[]} />);
-    expect(container.querySelector('[data-slot="footer-legal-links"]')).toBeNull();
+    expect(
+      container.querySelector('[data-slot="footer-legal-links"]'),
+    ).toBeNull();
   });
 });
 
@@ -434,9 +539,13 @@ describe("FooterLanguageSelector", () => {
 
   it("renders nothing when languages array is empty", () => {
     const { container } = render(
-      <FooterLanguageSelector languageSelector={{ ...languageSelector, languages: [] }} />,
+      <FooterLanguageSelector
+        languageSelector={{ ...languageSelector, languages: [] }}
+      />,
     );
-    expect(container.querySelector('[data-slot="footer-language-selector"]')).toBeNull();
+    expect(
+      container.querySelector('[data-slot="footer-language-selector"]'),
+    ).toBeNull();
   });
 
   it("disables select when only one language", () => {
@@ -496,7 +605,9 @@ describe("FooterColumnComponent", () => {
     const column: FooterColumn = {};
     render(<FooterColumnComponent column={column} />);
     expect(screen.queryByTestId("footer-column-links")).not.toBeInTheDocument();
-    expect(screen.queryByTestId("footer-column-content")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-column-content"),
+    ).not.toBeInTheDocument();
   });
 
   it("renders column without title when title is undefined", () => {
@@ -565,7 +676,10 @@ describe("RootLayout", () => {
   });
 
   it("applies correct grid class for 3 columns", () => {
-    const threeCols = [...sampleColumns, { id: "c3", title: "Col3", links: [] as FooterLink[] }];
+    const threeCols = [
+      ...sampleColumns,
+      { id: "c3", title: "Col3", links: [] as FooterLink[] },
+    ];
     const { container } = render(<RootLayout columns={threeCols} />);
     const grid = container.querySelector('[data-slot="footer-columns-row"]');
     expect(grid!.className).toContain("grid-cols-1 md:grid-cols-3");
@@ -579,7 +693,9 @@ describe("RootLayout", () => {
     ];
     const { container } = render(<RootLayout columns={fourCols} />);
     const grid = container.querySelector('[data-slot="footer-columns-row"]');
-    expect(grid!.className).toContain("grid-cols-1 md:grid-cols-2 lg:grid-cols-4");
+    expect(grid!.className).toContain(
+      "grid-cols-1 md:grid-cols-2 lg:grid-cols-4",
+    );
   });
 
   it("clamps grid to max 4 columns when more than 4 provided", () => {
@@ -591,7 +707,9 @@ describe("RootLayout", () => {
     ];
     const { container } = render(<RootLayout columns={fiveCols} />);
     const grid = container.querySelector('[data-slot="footer-columns-row"]');
-    expect(grid!.className).toContain("grid-cols-1 md:grid-cols-2 lg:grid-cols-4");
+    expect(grid!.className).toContain(
+      "grid-cols-1 md:grid-cols-2 lg:grid-cols-4",
+    );
   });
 
   it("renders partners section when partners provided with items", () => {
@@ -609,7 +727,9 @@ describe("RootLayout", () => {
 
   it("renders copyright text", () => {
     render(<RootLayout {...fullProps} />);
-    expect(screen.getByText("\u00a9 2026 Test Corp. All rights reserved.")).toBeInTheDocument();
+    expect(
+      screen.getByText("\u00a9 2026 Test Corp. All rights reserved."),
+    ).toBeInTheDocument();
   });
 
   it("renders legal links in bottom section", () => {
@@ -626,7 +746,9 @@ describe("RootLayout", () => {
 
   it("does not render language selector when not provided", () => {
     render(<RootLayout copyright="\u00a9 2026" />);
-    expect(screen.queryByTestId("footer-language-selector")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-language-selector"),
+    ).not.toBeInTheDocument();
   });
 
   it("does not render language selector when languages is empty", () => {
@@ -639,7 +761,9 @@ describe("RootLayout", () => {
         }}
       />,
     );
-    expect(screen.queryByTestId("footer-language-selector")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-language-selector"),
+    ).not.toBeInTheDocument();
   });
 
   it("renders wave with custom colors through RootLayout", () => {
@@ -668,7 +792,9 @@ describe("RootLayout", () => {
     render(
       <RootLayout
         contact={{ title: "Should not show" }}
-        socialMedia={{ links: [{ id: "s1", name: "FB", href: "#", iconId: "fb" }] }}
+        socialMedia={{
+          links: [{ id: "s1", name: "FB", href: "#", iconId: "fb" }],
+        }}
       />,
     );
     expect(screen.queryByTestId("footer-contact")).not.toBeInTheDocument();
@@ -688,7 +814,11 @@ describe("RootLayout", () => {
 
   it("uses key from column.id for column mapping", () => {
     const cols: FooterColumn[] = [
-      { id: "unique-key", title: "Test", links: [{ id: "x", label: "X", href: "/x" }] },
+      {
+        id: "unique-key",
+        title: "Test",
+        links: [{ id: "x", label: "X", href: "/x" }],
+      },
     ];
     const { container } = render(<RootLayout columns={cols} />);
     const columns = container.querySelectorAll('[data-slot="footer-column"]');
@@ -706,7 +836,9 @@ describe("RootLayout", () => {
   it("hasTop is true when only socialMedia has links", () => {
     render(
       <RootLayout
-        socialMedia={{ links: [{ id: "s1", name: "FB", href: "#", iconId: "fb" }] }}
+        socialMedia={{
+          links: [{ id: "s1", name: "FB", href: "#", iconId: "fb" }],
+        }}
       />,
     );
     expect(screen.getByTestId("footer-top-row")).toBeInTheDocument();
@@ -716,7 +848,15 @@ describe("RootLayout", () => {
     render(
       <RootLayout
         appDownloads={{
-          buttons: [{ id: "a1", label: "App", href: "#", iconId: "ai", platform: "app-store" }],
+          buttons: [
+            {
+              id: "a1",
+              label: "App",
+              href: "#",
+              iconId: "ai",
+              platform: "app-store",
+            },
+          ],
         }}
       />,
     );
@@ -727,7 +867,9 @@ describe("RootLayout", () => {
     render(
       <RootLayout
         contact={{ title: "No Content" }}
-        socialMedia={{ links: [{ id: "s1", name: "FB", href: "#", iconId: "fb" }] }}
+        socialMedia={{
+          links: [{ id: "s1", name: "FB", href: "#", iconId: "fb" }],
+        }}
       />,
     );
     expect(screen.queryByTestId("footer-contact")).not.toBeInTheDocument();
@@ -753,6 +895,8 @@ describe("RootLayout", () => {
       />,
     );
     expect(screen.getByTestId("footer-contact")).toBeInTheDocument();
-    expect(screen.queryByTestId("footer-app-downloads")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("footer-app-downloads"),
+    ).not.toBeInTheDocument();
   });
 });

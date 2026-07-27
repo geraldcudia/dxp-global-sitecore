@@ -6,8 +6,18 @@ import { Header } from "./Header";
 
 jest.mock("next/link", () => {
   const MockLink = React.forwardRef<HTMLAnchorElement, any>(
-    ({ href, children, className, "aria-label": ariaLabel, onClick, ...rest }, ref) => (
-      <a ref={ref} href={href} className={className} aria-label={ariaLabel} onClick={onClick} {...rest}>
+    (
+      { href, children, className, "aria-label": ariaLabel, onClick, ...rest },
+      ref,
+    ) => (
+      <a
+        ref={ref}
+        href={href}
+        className={className}
+        aria-label={ariaLabel}
+        onClick={onClick}
+        {...rest}
+      >
         {children}
       </a>
     ),
@@ -26,7 +36,11 @@ jest.mock("../../assets/icons/DynamicIcon", () => ({
     className?: string;
     "aria-hidden"?: boolean;
   }) => (
-    <span data-testid={`icon-${name ?? "unknown"}`} className={className} aria-hidden={ariaHidden}>
+    <span
+      data-testid={`icon-${name ?? "unknown"}`}
+      className={className}
+      aria-hidden={ariaHidden}
+    >
       {name}
     </span>
   ),
@@ -74,18 +88,24 @@ describe("Header", () => {
 
     it("renders default DynamicIcon logo when no logo prop", () => {
       renderHeader();
-      expect(screen.getAllByTestId("icon-minor-hotels-logo").length).toBeGreaterThan(0);
+      expect(
+        screen.getAllByTestId("icon-minor-hotels-logo").length,
+      ).toBeGreaterThan(0);
     });
 
     it("renders custom logo when logo prop is provided", () => {
       renderHeader({ logo: <span data-testid="custom-logo">MyLogo</span> });
       expect(screen.getAllByTestId("custom-logo").length).toBeGreaterThan(0);
-      expect(screen.queryByTestId("icon-minor-hotels-logo")).not.toBeInTheDocument();
+      expect(
+        screen.queryByTestId("icon-minor-hotels-logo"),
+      ).not.toBeInTheDocument();
     });
 
     it("applies custom className", () => {
       const { container } = renderHeader({ className: "my-custom-class" });
-      expect(container.firstElementChild!.className).toContain("my-custom-class");
+      expect(container.firstElementChild!.className).toContain(
+        "my-custom-class",
+      );
     });
 
     it("renders the Toggle menu button", () => {
@@ -135,7 +155,11 @@ describe("Header", () => {
 
     it("renders custom myBookingLink instead of default button", () => {
       renderHeader({
-        myBookingLink: <Link href="/bookings" data-testid="custom-booking">Book Now</Link>,
+        myBookingLink: (
+          <Link href="/bookings" data-testid="custom-booking">
+            Book Now
+          </Link>
+        ),
       });
       expect(screen.getByTestId("custom-booking")).toBeInTheDocument();
       expect(screen.queryByText("My Bookings")).not.toBeInTheDocument();
@@ -143,7 +167,11 @@ describe("Header", () => {
 
     it("renders custom loginLink instead of default button", () => {
       renderHeader({
-        loginLink: <Link href="/signin" data-testid="custom-login">Sign In</Link>,
+        loginLink: (
+          <Link href="/signin" data-testid="custom-login">
+            Sign In
+          </Link>
+        ),
       });
       expect(screen.getByTestId("custom-login")).toBeInTheDocument();
       expect(screen.queryByText("Login")).not.toBeInTheDocument();
@@ -199,7 +227,11 @@ describe("Header", () => {
 
     it("renders custom ReactNode support link", () => {
       renderHeader({
-        supportLink: <Link href="/support" data-testid="custom-support">Custom Help</Link>,
+        supportLink: (
+          <Link href="/support" data-testid="custom-support">
+            Custom Help
+          </Link>
+        ),
       });
       expect(screen.getByTestId("custom-support")).toBeInTheDocument();
     });
@@ -287,7 +319,9 @@ describe("Header", () => {
         ],
       });
       await openMobileMenu();
-      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(
+        1,
+      );
       expect(screen.getAllByText("Dining").length).toBeGreaterThanOrEqual(1);
     });
   });
@@ -300,7 +334,9 @@ describe("Header", () => {
           { label: "Dining", href: "/dining" },
         ],
       });
-      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(
+        1,
+      );
       expect(screen.getAllByText("Dining").length).toBeGreaterThanOrEqual(1);
     });
 
@@ -342,7 +378,9 @@ describe("Header", () => {
 
     it("applies dark theme transparent background", () => {
       const { container } = renderHeader({ theme: "dark" });
-      expect(container.firstElementChild!.className).toContain("bg-transparent");
+      expect(container.firstElementChild!.className).toContain(
+        "bg-transparent",
+      );
     });
   });
 

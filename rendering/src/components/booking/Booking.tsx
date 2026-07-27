@@ -556,7 +556,7 @@ export const Default = (props: BookingProps): React.JSX.Element => {
           fields?.CancellationPolicyLink ? (
             <Link
               field={fields.CancellationPolicyLink}
-              className="font-bold text-[#1a66bf] text-[14px] underline cursor-pointer hover:opacity-85"
+              className="font-bold text-base-information text-[14px] underline cursor-pointer hover:opacity-85"
             />
           ) : undefined
         }

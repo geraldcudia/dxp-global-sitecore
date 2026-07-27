@@ -139,7 +139,7 @@ const HeaderContent = (props: HeaderProps) => {
 
   const linkBaseClass = `normal-case transition-colors duration-200 ${
     themeVal === "light"
-      ? "text-[#13213c]/90 hover:text-[#13213c]"
+      ? "text-text-on-light-strong/90 hover:text-text-on-light-strong"
       : "text-white/90 hover:text-white"
   }`;
 

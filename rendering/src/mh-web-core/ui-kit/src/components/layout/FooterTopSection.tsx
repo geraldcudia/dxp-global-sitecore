@@ -74,17 +74,18 @@ export function FooterSocialMedia({
       )}
       <div className="flex items-center gap-3">
         {items.map((link, index) => {
-          const icon = link.iconId || link.iconUrl ? (
-            <DynamicIcon
-              name={link.iconId}
-              url={link.iconUrl}
-              fallback={link.icon}
-              className="h-6 w-6 object-contain"
-              aria-hidden
-            />
-          ) : link.icon ? (
-            link.icon
-          ) : null;
+          const icon =
+            link.iconId || link.iconUrl ? (
+              <DynamicIcon
+                name={link.iconId}
+                url={link.iconUrl}
+                fallback={link.icon}
+                className="h-6 w-6 object-contain"
+                aria-hidden
+              />
+            ) : link.icon ? (
+              link.icon
+            ) : null;
           const key = link.id ?? `footer-social-${index}`;
 
           return (
@@ -128,17 +129,18 @@ export function FooterAppDownload({
       )}
       <div className="flex items-center gap-3">
         {items.map((button, index) => {
-          const icon = button.iconId || button.iconUrl ? (
-            <DynamicIcon
-              name={button.iconId}
-              url={button.iconUrl}
-              fallback={button.icon}
-              className="h-6 w-auto object-contain"
-              aria-hidden
-            />
-          ) : button.icon ? (
-            button.icon
-          ) : null;
+          const icon =
+            button.iconId || button.iconUrl ? (
+              <DynamicIcon
+                name={button.iconId}
+                url={button.iconUrl}
+                fallback={button.icon}
+                className="h-6 w-auto object-contain"
+                aria-hidden
+              />
+            ) : button.icon ? (
+              button.icon
+            ) : null;
           const key = button.id ?? `footer-app-${index}`;
 
           return (

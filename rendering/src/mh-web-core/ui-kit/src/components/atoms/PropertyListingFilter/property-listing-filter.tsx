@@ -329,21 +329,21 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
         {/* Filters Trigger Button */}
         <button
           onClick={() => setModalOpen(true)}
-          className="flex gap-3 items-center justify-center py-2 px-3 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none group border border-transparent focus-visible:ring-2 focus-visible:ring-[#13213c] focus-visible:border-transparent"
+          className="flex gap-3 items-center justify-center py-2 px-3 hover:bg-gray-100/50 transition-colors duration-200 cursor-pointer outline-none group border border-transparent focus-visible:ring-2 focus-visible:ring-base-brand focus-visible:border-transparent"
         >
           <DynamicIcon
             name="filter"
-            className="size-6 text-[#13213c]"
+            className="size-6 text-text-on-light-strong"
             aria-hidden
           />
-          <span className="font-body font-medium text-[16px] leading-[24px] text-[#13213c] tracking-[1.6px]">
+          <span className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px]">
             {filtersLabel}
           </span>
         </button>
 
         {/* View Switch Toggle */}
         {onViewModeChange && (
-          <div className="bg-[#e8e8e8] flex items-center p-[6px] gap-1 shrink-0 relative select-none">
+          <div className="bg-ui-ghost flex items-center p-[6px] gap-1 shrink-0 relative select-none">
             {/* List Button */}
             <button
               onClick={() => onViewModeChange("list")}
@@ -351,15 +351,15 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                 "flex items-center gap-1.5 px-3 py-2 cursor-pointer transition-all duration-300 outline-none",
                 viewMode === "list"
                   ? "bg-white shadow-sm border-0"
-                  : "bg-transparent text-[#13213c] hover:bg-white/40 border-0",
+                  : "bg-transparent text-text-on-light-strong hover:bg-white/40 border-0",
               )}
             >
               <DynamicIcon
                 name="list"
-                className="size-5 text-[#13213c]"
+                className="size-5 text-text-on-light-strong"
                 aria-hidden
               />
-              <span className="hidden md:inline font-body font-medium text-[14px] leading-[20px] text-[#13213c] capitalize whitespace-nowrap">
+              <span className="hidden md:inline font-body font-medium text-[14px] leading-[20px] text-text-on-light-strong capitalize whitespace-nowrap">
                 {listLabel}
               </span>
             </button>
@@ -371,15 +371,15 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                 "flex items-center gap-1.5 px-3 py-2 cursor-pointer transition-all duration-300 outline-none",
                 viewMode === "map"
                   ? "bg-white shadow-sm border-0"
-                  : "bg-transparent text-[#13213c] hover:bg-white/40 border-0",
+                  : "bg-transparent text-text-on-light-strong hover:bg-white/40 border-0",
               )}
             >
               <DynamicIcon
                 name="map"
-                className="size-5 text-[#13213c]"
+                className="size-5 text-text-on-light-strong"
                 aria-hidden
               />
-              <span className="hidden md:inline font-body font-medium text-[14px] leading-[20px] text-[#13213c] capitalize whitespace-nowrap">
+              <span className="hidden md:inline font-body font-medium text-[14px] leading-[20px] text-text-on-light-strong capitalize whitespace-nowrap">
                 {mapLabel}
               </span>
             </button>
@@ -391,18 +391,18 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
       <Modal
         isOpen={isModalOpen}
         onClose={() => setModalOpen(false)}
-        backdropBgColor="bg-[#13213c]/60"
+        backdropBgColor="bg-base-brand/60"
         backdropBlur="backdrop-blur-[4px]"
         showCloseButton={false} // We render our own premium close button
       >
         <div className="relative w-full h-full max-w-[666px] mx-auto bg-white flex flex-col md:shadow-2xl md:my-8 md:h-[auto] md:max-h-[85vh] md:border md:border-gray-100 overflow-hidden">
           {/* STICKY HEADER */}
-          <div className="w-full h-[80px] bg-white border-b border-[#e8e8e8] flex items-center justify-between px-6 md:px-8 shrink-0">
+          <div className="w-full h-[80px] bg-white border-b border-ui-ghost flex items-center justify-between px-6 md:px-8 shrink-0">
             <div className="w-11" /> {/* Spacer to center the title */}
             <Typography variant="h4">{modalTitleLabel}</Typography>
             <button
               onClick={() => setModalOpen(false)}
-              className="size-11 flex items-center justify-center hover:bg-gray-100 text-[#13213c] transition-colors duration-200 cursor-pointer border-0 outline-none focus:ring-2 focus:ring-[#13213c]/30"
+              className="size-11 flex items-center justify-center hover:bg-gray-100 text-text-on-light-strong transition-colors duration-200 cursor-pointer border-0 outline-none focus:ring-2 focus:ring-base-brand/30"
               aria-label="Close Filters"
             >
               <DynamicIcon name="close" className="size-6" aria-hidden />
@@ -413,7 +413,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
           <div className="flex-1 overflow-y-auto px-6 py-6 md:px-8 md:py-8 flex flex-col gap-8">
             {/* SECTION 1: PRICE RANGE */}
             <div className="flex flex-col gap-4">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {priceRangeLabel}
               </h3>
 
@@ -423,7 +423,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                   <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {minPriceLabel}
                   </span>
-                  <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
+                  <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
                     <span className="font-body font-bold text-[22px] md:text-[24px] leading-none">
                       {localValues.priceRange[0].toLocaleString()}
                     </span>
@@ -438,7 +438,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                   <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
                     {maxPriceLabel}
                   </span>
-                  <div className="flex items-baseline gap-1 mt-1 text-[#13213c]">
+                  <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
                     <span className="font-body font-bold text-[22px] md:text-[24px] leading-none">
                       {localValues.priceRange[1].toLocaleString()}
                     </span>
@@ -452,10 +452,10 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
               {/* Pure CSS Dual Handle Range Slider */}
               <div className="relative w-full h-8 flex items-center select-none">
                 {/* Visual Slider Tracks */}
-                <div className="relative w-full h-[8px] bg-[#e8e8e8] overflow-visible">
+                <div className="relative w-full h-[8px] bg-ui-ghost overflow-visible">
                   {/* Active Highlight Track */}
                   <div
-                    className="absolute bg-[#202b47] h-full"
+                    className="absolute bg-brand-minor-navy-800 h-full"
                     style={{
                       left: `${minPercent}%`,
                       width: `${maxPercent - minPercent}%`,
@@ -467,7 +467,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                     className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
                     style={{ left: `${minPercent}%` }}
                   >
-                    <div className="bg-[#13213c] h-6 w-[2px]" />
+                    <div className="bg-base-brand h-6 w-[2px]" />
                   </div>
 
                   {/* Right Handle Visual Indicator */}
@@ -475,7 +475,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                     className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
                     style={{ left: `${maxPercent}%` }}
                   >
-                    <div className="bg-[#13213c] h-6 w-[2px]" />
+                    <div className="bg-base-brand h-6 w-[2px]" />
                   </div>
                 </div>
 
@@ -519,15 +519,15 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
               </div>
             </div>
 
-            <hr className="border-0 border-b border-[#e8e8e8] w-full" />
+            <hr className="border-0 border-b border-ui-ghost w-full" />
 
             {/* SECTION 2: STAR RATING */}
             <div className="flex flex-col gap-4">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {starRatingSectionLabel}
               </h3>
 
-              <div className="border border-[#d4d4d4] flex items-center w-full select-none">
+              <div className="border border-ui-muted flex items-center w-full select-none">
                 {starRatingOptions.map((rating, idx) => {
                   const isSelected = localValues.starRatings.includes(
                     rating.value,
@@ -539,8 +539,8 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                         className={cn(
                           "flex-1 flex gap-1.5 items-center justify-center p-3 cursor-pointer transition-all duration-300 outline-none border-0",
                           isSelected
-                            ? "bg-[#13213c] text-white"
-                            : "bg-transparent text-[#13213c] hover:bg-gray-50",
+                            ? "bg-base-brand text-white"
+                            : "bg-transparent text-text-on-light-strong hover:bg-gray-50",
                         )}
                       >
                         <span className="font-body font-normal text-sm leading-[20px] select-none">
@@ -550,13 +550,13 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                           name="star-fill"
                           className={cn(
                             "size-6",
-                            isSelected ? "text-white" : "text-[#13213c]",
+                            isSelected ? "text-white" : "text-text-on-light-strong",
                           )}
                           aria-hidden
                         />
                       </button>
                       {idx < starRatingOptions.length - 1 && (
-                        <div className="h-8 w-px bg-[#d4d4d4] shrink-0" />
+                        <div className="h-8 w-px bg-ui-muted shrink-0" />
                       )}
                     </React.Fragment>
                   );
@@ -564,13 +564,13 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
               </div>
             </div>
 
-            <hr className="border-0 border-b border-[#e8e8e8] w-full" />
+            <hr className="border-0 border-b border-ui-ghost w-full" />
 
             {showBrand && (
               <>
                 {/* SECTION 3: BRAND */}
                 <div className="flex flex-col gap-4">
-                  <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+                  <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                     {brandSectionLabel}
                   </h3>
 
@@ -584,8 +584,8 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                           className={cn(
                             "relative bg-white flex items-center justify-center aspect-[193/70.6] px-4 border transition-all duration-300 cursor-pointer outline-none",
                             isSelected
-                              ? "border-[#13213c] border-2 shadow-[0_0_0_1px_#13213c]"
-                              : "border-[#d4d4d4] hover:border-[#13213c]",
+                              ? "border-base-brand border-2 shadow-[0_0_0_1px_#13213c]"
+                              : "border-ui-muted hover:border-base-brand",
                           )}
                         >
                           {/* White Brand Logo overlay */}
@@ -606,7 +606,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                               loading="lazy"
                             />
                           ) : (
-                            <span className="font-body font-bold text-sm tracking-widest text-[#13213c] uppercase select-none">
+                            <span className="font-body font-bold text-sm tracking-widest text-text-on-light-strong uppercase select-none">
                               {brand.name}
                             </span>
                           )}
@@ -620,7 +620,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                       onClick={() => setShowAllBrands(!showAllBrands)}
                       className="flex gap-2 items-center text-left hover:opacity-80 cursor-pointer select-none outline-none group shrink-0 mt-1 self-start"
                     >
-                      <span className="font-body font-medium text-[14px] leading-[20px] text-[#13213c] tracking-[1.4px] uppercase">
+                      <span className="font-body font-medium text-[14px] leading-[20px] text-text-on-light-strong tracking-[1.4px] uppercase">
                         {showAllBrands
                           ? showLessBrandsLabel
                           : showMoreBrandsLabel}
@@ -628,7 +628,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                       <DynamicIcon
                         name="chevron-down"
                         className={cn(
-                          "size-5 text-[#13213c] transition-transform duration-300",
+                          "size-5 text-text-on-light-strong transition-transform duration-300",
                           showAllBrands ? "rotate-180" : "",
                         )}
                         aria-hidden
@@ -637,13 +637,13 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                   )}
                 </div>
 
-                <hr className="border-0 border-b border-[#e8e8e8] w-full" />
+                <hr className="border-0 border-b border-ui-ghost w-full" />
               </>
             )}
 
             {/* SECTION 4: AMENITIES */}
             <div className="flex flex-col gap-4">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {amenitiesSectionLabel}
               </h3>
 
@@ -657,8 +657,8 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                       className={cn(
                         "flex gap-1.5 items-center justify-center h-[36px] px-3 py-2 rounded-full cursor-pointer transition-all duration-300 border outline-none",
                         isSelected
-                          ? "bg-[#13213c] border-[#13213c] text-white"
-                          : "bg-white border-[#d4d4d4] text-[#13213c] hover:border-[#13213c]",
+                          ? "bg-base-brand border-base-brand text-white"
+                          : "bg-white border-ui-muted text-text-on-light-strong hover:border-base-brand",
                       )}
                     >
                       <DynamicIcon
@@ -675,11 +675,11 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
               </div>
             </div>
 
-            <hr className="border-0 border-b border-[#e8e8e8] w-full" />
+            <hr className="border-0 border-b border-ui-ghost w-full" />
 
             {/* SECTION 5: PROPERTY TYPE */}
             <div className="flex flex-col gap-4 pb-4">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-[#161f38] tracking-[1.6px] uppercase select-none">
+              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
                 {propertyTypeSectionLabel}
               </h3>
 
@@ -699,10 +699,10 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                       {/* Checkbox Box Visual */}
                       <div
                         className={cn(
-                          "size-6 flex items-center justify-center shrink-0 border border-[#13213c] rounded-none transition-all duration-200",
+                          "size-6 flex items-center justify-center shrink-0 border border-base-brand rounded-none transition-all duration-200",
                           isChecked
-                            ? "bg-[#13213c]"
-                            : "bg-white group-hover:border-[#13213c]",
+                            ? "bg-base-brand"
+                            : "bg-white group-hover:border-base-brand",
                         )}
                       >
                         {isChecked && (
@@ -713,7 +713,7 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                           />
                         )}
                       </div>
-                      <span className="font-body font-normal text-sm text-[#13213c] leading-[20px] select-none">
+                      <span className="font-body font-normal text-sm text-text-on-light-strong leading-[20px] select-none">
                         {propType.label}
                       </span>
                     </button>
@@ -724,16 +724,16 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
           </div>
 
           {/* STICKY FOOTER */}
-          <div className="w-full bg-white border-t border-[#e8e8e8] flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
+          <div className="w-full bg-white border-t border-ui-ghost flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
             <button
               onClick={handleClearAll}
-              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-[#13213c] transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
+              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-text-on-light-strong transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
             >
               {clearAllLabel}
             </button>
             <button
               onClick={handleApply}
-              className="bg-[#13213c] hover:bg-[#202b47] text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] py-3 px-5 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#13213c]"
+              className="bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] py-3 px-5 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand"
             >
               {applyLabel}
             </button>

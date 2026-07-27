@@ -103,7 +103,7 @@ function mapHeroSliderItemToHeroItem(item?: HeroSliderItem): HeroItem {
   ) : undefined;
 
   const subtitleNode = subtitleText ? (
-    <Typography variant="sh2" color="white">
+    <Typography variant="sh4" color="white">
       {subtitleText}
     </Typography>
   ) : undefined;

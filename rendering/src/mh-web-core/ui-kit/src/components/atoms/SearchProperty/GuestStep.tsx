@@ -157,7 +157,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       <div className="w-full mx-auto flex flex-col gap-[20px] md:gap-[32px] px-[16px] md:px-0 py-[24px] md:py-[32px] max-w-[343px] md:max-w-[440px] select-none animate-fadeIn bg-white">
         {/* Subtitle / Heading 1 */}
         <div className="w-full px-[24px] text-center flex flex-col items-center shrink-0">
-          <p className="font-sans font-normal text-[16px] leading-[24px] text-[#13213c]">
+          <p className="font-sans font-normal text-[16px] leading-[24px] text-text-on-light-strong">
             {labels.whosStayingHeading}
           </p>
         </div>
@@ -171,7 +171,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
             >
               {/* Room Header with Optional Remove CTA */}
               <div className="flex justify-between items-center w-full py-2">
-                <h4 className="font-sans font-bold text-[#13213c] text-[16px] leading-[24px] tracking-[1.6px] uppercase">
+                <h4 className="font-sans font-bold text-text-on-light-strong text-[16px] leading-[24px] tracking-[1.6px] uppercase">
                   {labels.roomHeaderPrefix} {index + 1}
                 </h4>
                 {roomList.length > 1 && (
@@ -180,7 +180,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                     onClick={() => handleRemoveRoom(index)}
                     className="group flex flex-col items-center justify-center relative focus:outline-none"
                   >
-                    <span className="font-sans font-medium text-[#13213c] text-[14px] leading-[20px] tracking-[1.4px] uppercase whitespace-nowrap border-b border-[#13213c] group-hover:text-amber-600 group-hover:border-amber-600 transition-colors">
+                    <span className="font-sans font-medium text-text-on-light-strong text-[14px] leading-[20px] tracking-[1.4px] uppercase whitespace-nowrap border-b border-base-brand group-hover:text-amber-600 group-hover:border-amber-600 transition-colors">
                       {labels.removeLabel}
                     </span>
                   </button>
@@ -191,7 +191,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
               <div className="flex flex-col gap-3 w-full mt-1">
                 {/* Adults Row */}
                 <div className="flex items-center justify-between w-full py-1">
-                  <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
+                  <span className="font-sans font-medium text-text-on-light-strong text-[16px] leading-[24px]">
                     {labels.adultsLabel}
                   </span>
                   <div className="flex items-center gap-4">
@@ -203,8 +203,8 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                         onClick={() => handleAdultChange(index, -1)}
                         className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
                           room.adults <= 1
-                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
-                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                            ? "bg-ui-muted border-none text-text-on-light-subtle cursor-not-allowed"
+                            : "border border-base-brand border-solid bg-transparent text-text-on-light-strong hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
                       >
                         <div className="bg-current h-px w-3 relative shrink-0" />
@@ -213,7 +213,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
                     {/* Value */}
                     <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 size-[32px]">
-                      <span className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px] text-center select-none">
+                      <span className="font-sans font-normal text-text-on-light-strong text-[16px] leading-[24px] text-center select-none">
                         {room.adults}
                       </span>
                     </div>
@@ -226,8 +226,8 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                         onClick={() => handleAdultChange(index, 1)}
                         className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
                           room.adults >= 10
-                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
-                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                            ? "bg-ui-muted border-none text-text-on-light-subtle cursor-not-allowed"
+                            : "border border-base-brand border-solid bg-transparent text-text-on-light-strong hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
                       >
                         <div className="bg-current h-px w-3 absolute" />
@@ -239,7 +239,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
                 {/* Children Row */}
                 <div className="flex items-center justify-between w-full py-1">
-                  <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
+                  <span className="font-sans font-medium text-text-on-light-strong text-[16px] leading-[24px]">
                     {labels.childrenLabel}
                   </span>
                   <div className="flex items-center gap-4">
@@ -251,8 +251,8 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                         onClick={() => handleChildrenChange(index, -1)}
                         className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
                           room.children <= 0
-                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
-                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                            ? "bg-ui-muted border-none text-text-on-light-subtle cursor-not-allowed"
+                            : "border border-base-brand border-solid bg-transparent text-text-on-light-strong hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
                       >
                         <div className="bg-current h-px w-3 relative shrink-0" />
@@ -261,7 +261,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
                     {/* Value */}
                     <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 size-[32px]">
-                      <span className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px] text-center select-none">
+                      <span className="font-sans font-normal text-text-on-light-strong text-[16px] leading-[24px] text-center select-none">
                         {room.children}
                       </span>
                     </div>
@@ -274,8 +274,8 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                         onClick={() => handleChildrenChange(index, 1)}
                         className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
                           room.children >= 10
-                            ? "bg-[#d4d4d4] border-none text-[#7a7a7a] cursor-not-allowed"
-                            : "border border-[#13213c] border-solid bg-transparent text-[#13213c] hover:bg-neutral-50 active:bg-neutral-100"
+                            ? "bg-ui-muted border-none text-text-on-light-subtle cursor-not-allowed"
+                            : "border border-base-brand border-solid bg-transparent text-text-on-light-strong hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
                       >
                         <div className="bg-current h-px w-3 absolute" />
@@ -294,7 +294,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
           <button
             type="button"
             onClick={handleAddRoom}
-            className="w-full flex items-center justify-center gap-[8px] py-4 text-[#13213c] transition-colors focus:outline-none shrink-0"
+            className="w-full flex items-center justify-center gap-[8px] py-4 text-text-on-light-strong transition-colors focus:outline-none shrink-0"
           >
             <div className="size-[24px] flex items-center justify-center shrink-0">
               <svg
@@ -312,7 +312,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                 />
               </svg>
             </div>
-            <span className="font-sans font-medium text-[#13213c] text-[16px] leading-[24px] tracking-[1.6px] uppercase whitespace-nowrap">
+            <span className="font-sans font-medium text-text-on-light-strong text-[16px] leading-[24px] tracking-[1.6px] uppercase whitespace-nowrap">
               {labels.addAnotherRoomLabel}
             </span>
           </button>
@@ -326,7 +326,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
     <div className="flex flex-col gap-[20px] md:gap-[24px] py-[24px] md:py-[32px] px-[16px] md:px-[137px] w-full bg-white select-none animate-fadeIn h-full">
       {/* Title */}
       <div className="flex flex-col items-center w-full px-[24px] md:px-0">
-        <p className="text-[16px] font-normal leading-[24px] text-[#13213c] text-center w-full">
+        <p className="text-[16px] font-normal leading-[24px] text-text-on-light-strong text-center w-full">
           {labels.whosStayingHeading}
         </p>
       </div>
@@ -343,18 +343,18 @@ export const GuestStep: React.FC<GuestStepProps> = ({
               className="w-full text-left py-[12px] flex items-center justify-between gap-[12px] focus:outline-none rounded-lg hover:bg-neutral-50/50 transition-colors"
             >
               <div className="flex flex-col items-start">
-                <p className="text-[16px] font-semibold leading-[24px] text-[#13213c] tracking-[0px]">
+                <p className="text-[16px] font-semibold leading-[24px] text-text-on-light-strong tracking-[0px]">
                   {preset.name}
                 </p>
-                <p className="text-[14px] font-normal leading-[20px] text-[#5c5c5c] tracking-[0px] mt-0.5">
+                <p className="text-[14px] font-normal leading-[20px] text-ui-medium tracking-[0px] mt-0.5">
                   {preset.subtitle}
                 </p>
               </div>
               <div
                 className={`w-6 h-6 rounded-full flex items-center justify-center shrink-0 border transition-all ${
                   isSelected
-                    ? "bg-[#13213c] border-[#13213c] text-white"
-                    : "border-[#13213c] bg-transparent"
+                    ? "bg-base-brand border-base-brand text-white"
+                    : "border-base-brand bg-transparent"
                 }`}
               >
                 {isSelected && (
@@ -371,11 +371,11 @@ export const GuestStep: React.FC<GuestStepProps> = ({
 
       {/* OR Divider separator */}
       <div className="flex items-center w-full">
-        <div className="h-px bg-[#d4d4d4] flex-1" />
-        <span className="px-[16px] text-[12px] font-normal leading-[18px] text-[#7a7a7a] uppercase tracking-normal md:tracking-wider whitespace-nowrap">
+        <div className="h-px bg-ui-muted flex-1" />
+        <span className="px-[16px] text-[12px] font-normal leading-[18px] text-text-on-light-subtle uppercase tracking-normal md:tracking-wider whitespace-nowrap">
           {labels.orLabel}
         </span>
-        <div className="h-px bg-[#d4d4d4] flex-1" />
+        <div className="h-px bg-ui-muted flex-1" />
       </div>
 
       {/* Custom Navigation Button Option */}
@@ -385,16 +385,16 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         className="w-full text-left py-[16px] flex items-center justify-between gap-[12px] focus:outline-none rounded-lg hover:bg-neutral-50/50 transition-colors"
       >
         <div className="flex flex-col items-start">
-          <p className="text-[16px] font-semibold leading-[24px] text-[#13213c] tracking-[0px]">
+          <p className="text-[16px] font-semibold leading-[24px] text-text-on-light-strong tracking-[0px]">
             {labels.customLabel}
           </p>
-          <p className="text-[14px] font-normal leading-[20px] text-[#5c5c5c] tracking-[0px] mt-0.5">
+          <p className="text-[14px] font-normal leading-[20px] text-ui-medium tracking-[0px] mt-0.5">
             {labels.customSubtitle}
           </p>
         </div>
         <DynamicIcon
           name="arrow-right"
-          className="w-6 h-6 text-[#13213c] shrink-0"
+          className="w-6 h-6 text-text-on-light-strong shrink-0"
         />
       </button>
     </div>

@@ -215,18 +215,21 @@ export const BookingForm: React.FC<BookingFormProps> = ({
   const activeErrors = validateBookingFields(guests, phoneNumber);
 
   return (
-    <div className="flex flex-col gap-[12px] py-[24px] w-full font-sans text-[#13213c] select-none">
+    <div className="flex flex-col gap-[12px] py-[24px] w-full font-sans text-text-on-light-strong select-none">
       {/* Cancellation Notice Alert Box */}
-      <div className="bg-[#e5f0ff] border border-solid border-[#1a66bf] flex gap-[8px] items-center p-[12px] w-full">
-        <DynamicIcon name="info" className="w-6 h-6 text-[#1a66bf] shrink-0" />
+      <div className="bg-base-information border border-solid border-base-information flex gap-[8px] items-center p-[12px] w-full">
+        <DynamicIcon
+          name="info"
+          className="w-6 h-6 text-base-information shrink-0"
+        />
         <div className="flex-1 flex flex-col items-start justify-center leading-[20px]">
-          <p className="font-normal text-[#1a66bf] text-[14px]">
+          <p className="font-normal text-base-information text-[14px]">
             {freeCancellationNotice}
           </p>
           {cancellationPolicyLink || (
             <button
               type="button"
-              className="font-bold text-[#1a66bf] text-[14px] underline cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
+              className="font-bold text-base-information text-[14px] underline cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
             >
               Cancellation Policy
             </button>
@@ -241,12 +244,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           onClick={() => setIsGuestOpen(!isGuestOpen)}
           className="flex gap-[16px] items-center py-[20px] w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <span className="font-bold text-[#141a32] text-[16px] tracking-[1.6px] uppercase">
+          <span className="font-bold text-text-on-light-strong text-[16px] tracking-[1.6px] uppercase">
             {guestDetailsHeading}
           </span>
           <DynamicIcon
             name="chevron-down-small"
-            className={`w-6 h-6 text-[#13213c] shrink-0 transition-transform duration-300 ${isGuestOpen ? "rotate-180" : ""}`}
+            className={`w-6 h-6 text-text-on-light-strong shrink-0 transition-transform duration-300 ${isGuestOpen ? "rotate-180" : ""}`}
           />
         </button>
 
@@ -258,13 +261,13 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 key={idx}
                 className={`flex flex-col gap-[16px] w-full ${
                   idx > 0
-                    ? "border-t border-solid border-[#e5e5e5] pt-[16px]"
+                    ? "border-t border-solid border-outline-ghost pt-[16px]"
                     : ""
                 }`}
               >
                 {/* Guest Block Header */}
                 <div className="flex justify-between items-center w-full">
-                  <h4 className="text-[14px] font-bold uppercase tracking-[1.6px] text-[#13213c]">
+                  <h4 className="text-[14px] font-bold uppercase tracking-[1.6px] text-text-on-light-strong">
                     {idx === 0
                       ? "Primary Guest (Contact Booker)"
                       : `Additional Guest ${idx + 1}`}
@@ -287,7 +290,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       activeErrors[`guest-${idx}-firstName`] &&
                       (touched[`guest-${idx}-firstName`] || showAllErrors)
                         ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {firstNameLabel}
@@ -299,11 +302,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       onGuestChange(idx, "firstName", e.target.value)
                     }
                     onBlur={() => handleBlur(`guest-${idx}-firstName`)}
-                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-text-on-light-strong text-[14px] font-sans font-medium bg-white focus:border-base-brand transition-colors ${
                       activeErrors[`guest-${idx}-firstName`] &&
                       (touched[`guest-${idx}-firstName`] || showAllErrors)
                         ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                        : "border-[#b8b8b8]"
+                        : "border-outline-subtle"
                     }`}
                     placeholder="First Name"
                     required
@@ -323,7 +326,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       activeErrors[`guest-${idx}-lastName`] &&
                       (touched[`guest-${idx}-lastName`] || showAllErrors)
                         ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {lastNameLabel}
@@ -335,11 +338,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       onGuestChange(idx, "lastName", e.target.value)
                     }
                     onBlur={() => handleBlur(`guest-${idx}-lastName`)}
-                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-text-on-light-strong text-[14px] font-sans font-medium bg-white focus:border-base-brand transition-colors ${
                       activeErrors[`guest-${idx}-lastName`] &&
                       (touched[`guest-${idx}-lastName`] || showAllErrors)
                         ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                        : "border-[#b8b8b8]"
+                        : "border-outline-subtle"
                     }`}
                     placeholder="Last Name"
                     required
@@ -359,7 +362,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       activeErrors[`guest-${idx}-emailAddress`] &&
                       (touched[`guest-${idx}-emailAddress`] || showAllErrors)
                         ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {emailLabel}
@@ -371,11 +374,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       onGuestChange(idx, "emailAddress", e.target.value)
                     }
                     onBlur={() => handleBlur(`guest-${idx}-emailAddress`)}
-                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-text-on-light-strong text-[14px] font-sans font-medium bg-white focus:border-base-brand transition-colors ${
                       activeErrors[`guest-${idx}-emailAddress`] &&
                       (touched[`guest-${idx}-emailAddress`] || showAllErrors)
                         ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                        : "border-[#b8b8b8]"
+                        : "border-outline-subtle"
                     }`}
                     placeholder="Email Address"
                     required
@@ -395,7 +398,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       activeErrors[`guest-${idx}-nationality`] &&
                       (touched[`guest-${idx}-nationality`] || showAllErrors)
                         ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {nationalityLabel}
@@ -407,11 +410,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                         onGuestChange(idx, "nationality", e.target.value)
                       }
                       onBlur={() => handleBlur(`guest-${idx}-nationality`)}
-                      className={`w-full h-[44px] border border-solid px-[12px] bg-white outline-none text-[#13213c] text-[14px] font-sans font-medium focus:border-[#13213c] transition-colors cursor-pointer appearance-none ${
+                      className={`w-full h-[44px] border border-solid px-[12px] bg-white outline-none text-text-on-light-strong text-[14px] font-sans font-medium focus:border-base-brand transition-colors cursor-pointer appearance-none ${
                         activeErrors[`guest-${idx}-nationality`] &&
                         (touched[`guest-${idx}-nationality`] || showAllErrors)
                           ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                          : "border-[#b8b8b8]"
+                          : "border-outline-subtle"
                       }`}
                     >
                       {nationalities && nationalities.length > 0 ? (
@@ -431,7 +434,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                     </select>
                     <DynamicIcon
                       name="chevron-down-small"
-                      className="w-5 h-5 text-[#13213c] shrink-0 pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
+                      className="w-5 h-5 text-text-on-light-strong shrink-0 pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
                     />
                   </div>
                   {activeErrors[`guest-${idx}-nationality`] &&
@@ -446,14 +449,14 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 {idx === 0 && (
                   <div className="flex gap-[16px] w-full items-start">
                     <div className="flex-1 flex flex-col gap-[4px] items-start">
-                      <label className="text-[14px] font-normal text-[#13213c] leading-[20px] truncate w-full">
+                      <label className="text-[14px] font-normal text-text-on-light-strong leading-[20px] truncate w-full">
                         {countryCodeLabel}
                       </label>
                       <div className="relative w-full">
                         <select
                           value={countryCode}
                           onChange={(e) => onCountryCodeChange(e.target.value)}
-                          className="w-full h-[44px] border border-solid border-[#b8b8b8] px-[12px] bg-white outline-none text-[#13213c] text-[14px] font-sans font-medium focus:border-[#13213c] transition-colors cursor-pointer appearance-none"
+                          className="w-full h-[44px] border border-solid border-outline-subtle px-[12px] bg-white outline-none text-text-on-light-strong text-[14px] font-sans font-medium focus:border-base-brand transition-colors cursor-pointer appearance-none"
                         >
                           {countryCodes && countryCodes.length > 0 ? (
                             countryCodes.map((cc) => (
@@ -472,7 +475,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                         </select>
                         <DynamicIcon
                           name="chevron-down-small"
-                          className="w-5 h-5 text-[#13213c] shrink-0 pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
+                          className="w-5 h-5 text-text-on-light-strong shrink-0 pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
                         />
                       </div>
                     </div>
@@ -482,7 +485,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                           activeErrors["phoneNumber"] &&
                           (touched["phoneNumber"] || showAllErrors)
                             ? "text-red-600 font-semibold"
-                            : "text-[#13213c]"
+                            : "text-text-on-light-strong"
                         }`}
                       >
                         {phoneNumberLabel}
@@ -492,11 +495,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                         value={phoneNumber}
                         onChange={(e) => onPhoneNumberChange(e.target.value)}
                         onBlur={() => handleBlur("phoneNumber")}
-                        className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                        className={`w-full h-[44px] border border-solid px-[12px] outline-none text-text-on-light-strong text-[14px] font-sans font-medium bg-white focus:border-base-brand transition-colors ${
                           activeErrors["phoneNumber"] &&
                           (touched["phoneNumber"] || showAllErrors)
                             ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                            : "border-[#b8b8b8]"
+                            : "border-outline-subtle"
                         }`}
                         placeholder="06-666-6666"
                       />
@@ -518,7 +521,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
               onClick={onAddMoreGuests}
               className="flex h-[40px] items-center justify-center cursor-pointer border-0 bg-transparent p-0 hover:opacity-85 focus:outline-none"
             >
-              <span className="font-semibold text-[#13213c] text-[14px] tracking-[1.4px] uppercase underline">
+              <span className="font-semibold text-text-on-light-strong text-[14px] tracking-[1.4px] uppercase underline">
                 {addGuestsLabel}
               </span>
             </button>
@@ -533,29 +536,29 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           onClick={() => setIsPromoOpen(!isPromoOpen)}
           className="flex gap-[16px] items-center py-[20px] w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <span className="font-bold text-[#141a32] text-[16px] tracking-[1.6px] uppercase">
+          <span className="font-bold text-text-on-light-strong text-[16px] tracking-[1.6px] uppercase">
             {promoCodeHeading}
           </span>
           <DynamicIcon
             name="chevron-down-small"
-            className={`w-6 h-6 text-[#13213c] shrink-0 transition-transform duration-300 ${isPromoOpen ? "rotate-180" : ""}`}
+            className={`w-6 h-6 text-text-on-light-strong shrink-0 transition-transform duration-300 ${isPromoOpen ? "rotate-180" : ""}`}
           />
         </button>
 
         {isPromoOpen && (
           <div className="flex flex-col gap-[16px] pb-[16px] w-full items-start">
-            <p className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px]">
+            <p className="font-sans font-normal text-text-on-light-strong text-[16px] leading-[24px]">
               {promoCodeDesc}
             </p>
             <div className="flex flex-col gap-[4px] w-full items-start">
-              <label className="text-[14px] font-normal text-[#13213c] leading-[20px]">
+              <label className="text-[14px] font-normal text-text-on-light-strong leading-[20px]">
                 {promoCodeLabel}
               </label>
               <input
                 type="text"
                 value={promoCode}
                 onChange={(e) => onPromoCodeChange(e.target.value)}
-                className="w-full h-[44px] border border-solid border-[#b8b8b8] px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium uppercase bg-white focus:border-[#13213c] transition-colors"
+                className="w-full h-[44px] border border-solid border-outline-subtle px-[12px] outline-none text-text-on-light-strong text-[14px] font-sans font-medium uppercase bg-white focus:border-base-brand transition-colors"
                 placeholder="Promo Code"
                 disabled={isPromoCodeApplied}
               />
@@ -573,7 +576,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             <button
               type="button"
               onClick={onApplyPromoCode}
-              className="bg-[#13213c] hover:opacity-90 font-medium font-sans text-white text-[16px] leading-[24px] tracking-[1.6px] uppercase py-[12px] px-[20px] border-0 transition-all cursor-pointer focus:outline-none"
+              className="bg-base-brand hover:opacity-90 font-medium font-sans text-white text-[16px] leading-[24px] tracking-[1.6px] uppercase py-[12px] px-[20px] border-0 transition-all cursor-pointer focus:outline-none"
             >
               {isPromoCodeApplied ? "Remove" : promoCodeApplyLabel}
             </button>
@@ -583,12 +586,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
 
       {/* 4. SECTION: Use Discovery Dollars */}
       <div className="bg-white px-[16px] py-[16px] w-full flex flex-col gap-[16px] items-start relative">
-        <span className="font-bold text-[#13213c] text-[16px] tracking-[1.6px] uppercase">
+        <span className="font-bold text-text-on-light-strong text-[16px] tracking-[1.6px] uppercase">
           {useDiscoveryDollarsHeading}
         </span>
         <div className="flex justify-between items-center w-full gap-[16px]">
           <div className="flex flex-col justify-center">
-            <p className="font-bold text-[#998b68] text-[30px] leading-[42px]">
+            <p className="font-bold text-brand-minor-gold-700 text-[30px] leading-[42px]">
               D${" "}
               {useDiscoveryDollars
                 ? redeemedDiscoveryDollars
@@ -609,7 +612,9 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             type="button"
             onClick={() => onToggleDiscoveryDollars(!useDiscoveryDollars)}
             className={`w-[56px] h-[24px] rounded-full p-[2px] transition-colors duration-300 focus:outline-none cursor-pointer relative border-0 ${
-              useDiscoveryDollars ? "bg-[#998b68]" : "bg-[#cacfe0]"
+              useDiscoveryDollars
+                ? "bg-brand-minor-gold-700"
+                : "bg-ui-brand-primary-x-light"
             }`}
           >
             <div
@@ -625,7 +630,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             onClick={onOpenDiscoveryModal}
             className="flex flex-col gap-[2px] items-start cursor-pointer border-0 bg-transparent p-0 focus:outline-none hover:opacity-85"
           >
-            <span className="font-medium text-[#13213c] text-[14px] tracking-[1.4px] uppercase underline">
+            <span className="font-medium text-text-on-light-strong text-[14px] tracking-[1.4px] uppercase underline">
               {selectAmountLabel}
             </span>
           </button>
@@ -639,25 +644,25 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           onClick={() => setIsPaymentOpen(!isPaymentOpen)}
           className="flex gap-[16px] items-center py-[20px] w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <span className="font-bold text-[#141a32] text-[16px] tracking-[1.6px] uppercase">
+          <span className="font-bold text-text-on-light-strong text-[16px] tracking-[1.6px] uppercase">
             {paymentOptionsHeading}
           </span>
           <DynamicIcon
             name="chevron-down-small"
-            className={`w-6 h-6 text-[#13213c] shrink-0 transition-transform duration-300 ${isPaymentOpen ? "rotate-180" : ""}`}
+            className={`w-6 h-6 text-text-on-light-strong shrink-0 transition-transform duration-300 ${isPaymentOpen ? "rotate-180" : ""}`}
           />
         </button>
 
         {isPaymentOpen && (
           <div className="flex flex-col gap-[16px] pb-[16px] w-full items-start">
-            <p className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px]">
+            <p className="font-sans font-normal text-text-on-light-strong text-[16px] leading-[24px]">
               {paymentRedirectNotice}
             </p>
             <div className="flex flex-col gap-[8px] items-start w-full">
               {/* Option 1: Visa */}
               <div
                 onClick={() => onSelectPaymentMethod("visa")}
-                className="flex items-center justify-between py-[12px] w-full cursor-pointer hover:opacity-90 select-none border-b border-solid border-[#e5e5e5]"
+                className="flex items-center justify-between py-[12px] w-full cursor-pointer hover:opacity-90 select-none border-b border-solid border-outline-ghost"
               >
                 <div className="flex items-center gap-[12px]">
                   <DynamicIcon
@@ -665,10 +670,10 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                     className="w-6 h-6 select-none shrink-0 text-[#1A1F71]"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="font-sans font-semibold text-text-on-light-strong text-[16px] leading-[24px]">
                       Visa
                     </span>
-                    <span className="font-sans font-normal text-[#5c5c5c] text-[14px] leading-[20px]">
+                    <span className="font-sans font-normal text-ui-medium text-[14px] leading-[20px]">
                       **** **** **** 4444
                     </span>
                   </div>
@@ -676,12 +681,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 <div
                   className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
                     selectedPaymentMethod === "visa"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "visa" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>
@@ -694,10 +699,10 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 <div className="flex items-center gap-[12px]">
                   <DynamicIcon
                     name="credit-card"
-                    className="w-6 h-6 text-[#13213c] select-none shrink-0"
+                    className="w-6 h-6 text-text-on-light-strong select-none shrink-0"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="font-sans font-semibold text-text-on-light-strong text-[16px] leading-[24px]">
                       Credit card
                     </span>
                   </div>
@@ -705,12 +710,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 <div
                   className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
                     selectedPaymentMethod === "credit-card"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "credit-card" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>
@@ -726,7 +731,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                     className="w-6 h-6 text-black select-none shrink-0"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="font-sans font-semibold text-text-on-light-strong text-[16px] leading-[24px]">
                       Apple Pay
                     </span>
                   </div>
@@ -734,12 +739,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 <div
                   className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
                     selectedPaymentMethod === "apple-pay"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "apple-pay" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>
@@ -755,7 +760,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                     className="w-6 h-6 select-none shrink-0"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="font-sans font-semibold text-text-on-light-strong text-[16px] leading-[24px]">
                       Google Pay
                     </span>
                   </div>
@@ -763,12 +768,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                 <div
                   className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
                     selectedPaymentMethod === "google-pay"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "google-pay" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>

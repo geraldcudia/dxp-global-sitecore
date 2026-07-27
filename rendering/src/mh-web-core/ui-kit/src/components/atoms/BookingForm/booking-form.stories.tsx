@@ -116,7 +116,7 @@ export const Default: Story = {
     cancellationPolicyLink: (
       <button 
         type="button"
-        className="font-bold text-[#1a66bf] text-[14px] underline cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
+        className="font-bold text-base-information text-[14px] underline cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
       >
         Cancellation Policy
       </button>

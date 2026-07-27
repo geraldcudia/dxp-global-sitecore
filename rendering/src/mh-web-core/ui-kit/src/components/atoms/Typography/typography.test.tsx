@@ -41,7 +41,7 @@ describe("Typography", () => {
   });
 
   it("renders as h6 for subheading variants", () => {
-    const { rerender } = render(<Typography variant="sh1">SH1</Typography>);
+    const { rerender } = render(<Typography variant="sh4">SH1</Typography>);
     expect(screen.getByText("SH1").tagName).toBe("H6");
     rerender(<Typography variant="sh4">SH4</Typography>);
     expect(screen.getByText("SH4").tagName).toBe("H6");

@@ -118,13 +118,13 @@ export function Header({
   const isLight = theme === "light";
   const bgClass = isLight ? "bg-white" : "bg-transparent";
   const textClass = isLight
-    ? "text-[#0e1934] hover:text-[#0e1934]"
+    ? "text-text-on-light-strong hover:text-text-on-light-strong"
     : "text-white hover:text-white";
-  const separatorClass = isLight ? "bg-[#0e1934]/15" : "bg-white/15";
+  const separatorClass = isLight ? "bg-base-brand/15" : "bg-white/15";
   const dropdownBgClass = isLight
-    ? "bg-white text-[#0e1934] border border-[#0e1934]/10 shadow-lg"
-    : "bg-[#0e1934] text-white border border-white/10 shadow-lg";
-  const hoverBgClass = isLight ? "hover:bg-[#0e1934]/5" : "hover:bg-white/5";
+    ? "bg-white text-text-on-light-strong border border-[#0e1934]/10 shadow-lg"
+    : "bg-base-brand text-white border border-white/10 shadow-lg";
+  const hoverBgClass = isLight ? "hover:bg-base-brand/5" : "hover:bg-white/5";
 
   const hasNav = navItems && navItems.length > 0;
 
@@ -140,7 +140,7 @@ export function Header({
               : "relative",
           "w-full font-sans transition-all duration-200 z-50 h-auto",
           mobileMenuOpen
-            ? "fixed top-0 left-0 right-0 bg-[#13213c] border-b border-white/10"
+            ? "fixed top-0 left-0 right-0 bg-base-brand border-b border-white/10"
             : bgClass,
           mobileMenuOpen ? "text-white" : "", // keep existing text rules or dynamic styling
           className,
@@ -167,7 +167,7 @@ export function Header({
                   mobileMenuOpen
                     ? "text-white"
                     : isLight
-                      ? "text-[#0e1934]"
+                      ? "text-text-on-light-strong"
                       : "text-white",
                 )}
               >
@@ -181,7 +181,7 @@ export function Header({
                   mobileMenuOpen
                     ? "text-white"
                     : isLight
-                      ? "text-[#0e1934]"
+                      ? "text-text-on-light-strong"
                       : "text-white",
                 )}
               />
@@ -200,7 +200,7 @@ export function Header({
             {mobileMenuOpen ? (
               <DynamicIcon
                 name="close"
-                className="size-3 text-[#13213C] transition-all duration-200"
+                className="size-3 text-text-on-light-strong transition-all duration-200"
                 aria-hidden
               />
             ) : (
@@ -226,21 +226,21 @@ export function Header({
               <div
                 className={cn(
                   "h-[2px] w-[36px] transition-all duration-300",
-                  isLight ? "bg-[#0e1934]" : "bg-white",
+                  isLight ? "bg-base-brand" : "bg-white",
                   mobileMenuOpen && "rotate-45 translate-y-[9px] w-[36px]",
                 )}
               />
               <div
                 className={cn(
                   "h-[2px] w-[22px] transition-all duration-300",
-                  isLight ? "bg-[#0e1934]" : "bg-white",
+                  isLight ? "bg-base-brand" : "bg-white",
                   mobileMenuOpen && "opacity-0",
                 )}
               />
               <div
                 className={cn(
                   "h-[2px] w-[28px] transition-all duration-300",
-                  isLight ? "bg-[#0e1934]" : "bg-white",
+                  isLight ? "bg-base-brand" : "bg-white",
                   mobileMenuOpen && "-rotate-45 -translate-y-[9px] w-[36px]",
                 )}
               />
@@ -303,7 +303,7 @@ export function Header({
                     size === "big"
                       ? "md:h-[80px] md:w-[186px]"
                       : "md:h-[62px] md:w-[144px]",
-                    isLight ? "text-[#0e1934]" : "text-white",
+                    isLight ? "text-text-on-light-strong" : "text-white",
                   )}
                 >
                   {logo}
@@ -316,7 +316,7 @@ export function Header({
                     size === "big"
                       ? "md:h-[80px] md:w-[186px]"
                       : "md:h-[62px] md:w-[144px]",
-                    isLight ? "text-[#0e1934]" : "text-white",
+                    isLight ? "text-text-on-light-strong" : "text-white",
                   )}
                 />
               )}
@@ -476,7 +476,7 @@ export function Header({
                   className={cn(
                     "relative py-[10px] px-[24px] group m-0 text-[16px] transition-colors font-sans",
                     isLight
-                      ? "text-[#0e1934]/90 hover:text-[#0e1934]"
+                      ? "text-text-on-light-strong/90 hover:text-text-on-light-strong"
                       : "text-white/90 hover:text-white",
                   )}
                 >
@@ -489,7 +489,7 @@ export function Header({
 
         {/* Full-screen Mobile Menu Modal Overlay (Figma-accurate) */}
         {mobileMenuOpen && (
-          <div className="fixed inset-0 top-[64px] bg-[#13213c] z-50 overflow-y-auto flex flex-col pb-[32px] pt-[16px] px-[16px] gap-[16px] text-white md:hidden">
+          <div className="fixed inset-0 top-[64px] bg-base-brand z-50 overflow-y-auto flex flex-col pb-[32px] pt-[16px] px-[16px] gap-[16px] text-white md:hidden">
             {/* UserProfile-Bar */}
             <div
               className="flex items-center justify-between relative shrink-0 w-full py-2 cursor-pointer border-b border-white pb-4"
@@ -638,7 +638,7 @@ export function Header({
                     <option
                       key={lang.value}
                       value={lang.value}
-                      className="text-[#0e1934] bg-white"
+                      className="text-text-on-light-strong bg-white"
                     >
                       {typeof lang.label === "string" ||
                       typeof lang.label === "number"
@@ -691,7 +691,7 @@ export function Header({
                     if (onLogout) onLogout();
                     setMobileMenuOpen(false);
                   }}
-                  className="bg-white text-[#0e1934] flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
+                  className="bg-white text-text-on-light-strong flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
                 >
                   sign out
                 </button>
@@ -699,7 +699,7 @@ export function Header({
                 <>
                   {loginLink ? (
                     <div
-                      className="w-full flex items-center justify-center relative shrink-0 bg-white text-[#0e1934] px-[20px] py-[12px] font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors rounded-[4px]"
+                      className="w-full flex items-center justify-center relative shrink-0 bg-white text-text-on-light-strong px-[20px] py-[12px] font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors rounded-[4px]"
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {loginLink}
@@ -710,7 +710,7 @@ export function Header({
                         if (onLogin) onLogin();
                         setMobileMenuOpen(false);
                       }}
-                      className="bg-white text-[#0e1934] flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
+                      className="bg-white text-text-on-light-strong flex flex-col items-center justify-center px-[20px] py-[12px] relative shrink-0 w-full font-medium text-[16px] tracking-[1.6px] uppercase leading-[24px] hover:bg-white/90 transition-colors"
                     >
                       {loginText}
                     </button>

@@ -52,7 +52,7 @@ export const Default = (props: FooterProps) => {
   const isEditing = page?.mode?.isEditing;
 
   return (
-    <footer className="w-full bg-[#0E1934] text-white pt-16 pb-8 px-6 md:px-12 border-t border-gray-800/60 font-sans transition-colors duration-200">
+    <footer className="w-full bg-base-brand text-white pt-16 pb-8 px-6 md:px-12 border-t border-gray-800/60 font-sans transition-colors duration-200">
       <div className="max-w-7xl mx-auto">
         {/* Top Section: Three Columns */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 pb-12">
@@ -202,7 +202,10 @@ export const Default = (props: FooterProps) => {
                           className="h-10 w-auto object-contain"
                         />
                       ) : (
-                        <DynamicIcon name="google-play" className="h-10 w-auto" />
+                        <DynamicIcon
+                          name="google-play"
+                          className="h-10 w-auto"
+                        />
                       )}
                     </Link>
                   ) : (
@@ -217,7 +220,10 @@ export const Default = (props: FooterProps) => {
                           className="h-10 w-auto object-contain"
                         />
                       ) : (
-                        <DynamicIcon name="google-play" className="h-10 w-auto" />
+                        <DynamicIcon
+                          name="google-play"
+                          className="h-10 w-auto"
+                        />
                       )}
                     </a>
                   )}
