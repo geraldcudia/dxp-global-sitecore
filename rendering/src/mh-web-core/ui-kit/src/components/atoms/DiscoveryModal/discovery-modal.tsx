@@ -78,7 +78,6 @@ export const DiscoveryModal: React.FC<DiscoveryModalProps> = ({
     <Modal
       isOpen={isOpen}
       onClose={onClose}
-      showCloseButton={false}
       className="flex items-center justify-center p-4 md:p-6"
     >
       <div className="relative w-full max-w-[440px] bg-white shadow-2xl flex flex-col font-body">

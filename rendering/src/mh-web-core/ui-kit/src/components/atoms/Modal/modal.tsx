@@ -16,10 +16,6 @@ export interface ModalProps {
   backdropBlur?: string;
   /** Custom z-index class, default is 'z-[100]' */
   zIndex?: string;
-  /** If true, renders a default close button on top right, default is true */
-  showCloseButton?: boolean;
-  /** Custom close button wrapper class */
-  closeButtonClassName?: string;
   /** Additional backdrop/overlay CSS classes */
   className?: string;
   /** Content of the modal */
@@ -133,12 +129,15 @@ export const Modal: React.FC<ModalProps> & {
           position === "left" && "md:justify-start",
           position === "right" && "md:justify-end",
           // Desktop scroll and height configurations
-          scrollBehavior === "content" ? "md:h-full md:max-h-full md:overflow-hidden" : "md:h-auto md:min-h-full",
+          scrollBehavior === "content"
+            ? "md:h-full md:max-h-full md:overflow-hidden"
+            : "md:h-auto md:min-h-full",
           // Desktop vertical alignment based on position
           position === "center" && "md:items-center",
           position === "top" && "md:items-start",
           position === "top" && (topPositionClassName || "md:pt-24 md:pt-28"),
-          (position === "left" || position === "right") && "md:h-full md:max-h-full md:items-stretch",
+          (position === "left" || position === "right") &&
+            "md:h-full md:max-h-full md:items-stretch",
         )}
       >
         {children}
@@ -164,10 +163,10 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
     <div
       className={cn(
         "flex items-center justify-between px-padding-2xl py-padding-xl select-none w-full shrink-0 sticky top-0 z-10",
-        isDark 
-          ? "bg-base-brand text-text-on-dark-strong" 
+        isDark
+          ? "bg-base-brand text-text-on-dark-strong"
           : "bg-base-surface text-text-on-light-strong border-b border-solid border-outline-ghost",
-        className
+        className,
       )}
     >
       {/* Left box: back button or empty space */}
@@ -181,9 +180,14 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
             className="flex items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 size-10"
             aria-label="Go back"
           >
-            <DynamicIcon 
-              name="arrow-left" 
-              className={cn("size-6", isDark ? "text-text-on-dark-strong" : "text-text-on-light-strong")} 
+            <DynamicIcon
+              name="arrow-left"
+              className={cn(
+                "size-6",
+                isDark
+                  ? "text-text-on-dark-strong"
+                  : "text-text-on-light-strong",
+              )}
             />
           </button>
         ) : (
@@ -194,7 +198,12 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
       {/* Center box: title */}
       <div className="flex-1 text-center min-w-px truncate px-padding-md">
         {typeof title === "string" ? (
-          <h2 className={cn("typography-h5 font-heading truncate m-0", isDark ? "text-text-on-dark-strong" : "text-text-on-light-strong")}>
+          <h2
+            className={cn(
+              "typography-h5 font-heading truncate m-0",
+              isDark ? "text-text-on-dark-strong" : "text-text-on-light-strong",
+            )}
+          >
             {title}
           </h2>
         ) : (
@@ -212,9 +221,12 @@ const ModalHeader: React.FC<ModalHeaderProps> = ({
           className="flex items-center justify-center cursor-pointer transition-opacity hover:opacity-80 bg-transparent border-none outline-none p-0 size-11"
           aria-label={closeButtonAriaLabel}
         >
-          <DynamicIcon 
-            name="close" 
-            className={cn("size-6", isDark ? "text-text-on-dark-strong" : "text-text-on-light-strong")} 
+          <DynamicIcon
+            name="close"
+            className={cn(
+              "size-6",
+              isDark ? "text-text-on-dark-strong" : "text-text-on-light-strong",
+            )}
           />
         </button>
       </div>
@@ -233,7 +245,7 @@ const ModalContent: React.FC<ModalContentProps> = ({ children, className }) => {
         "flex-1 overflow-y-auto flex flex-col",
         !hasPadding && "px-padding-2xl py-padding-xl pb-padding-3xl",
         !hasGap && "gap-stack-xl",
-        className
+        className,
       )}
     >
       {children}
@@ -247,7 +259,7 @@ const ModalFooter: React.FC<ModalFooterProps> = ({ children, className }) => {
     <div
       className={cn(
         "px-padding-2xl py-padding-lg bg-base-surface border-t border-solid border-outline-ghost sticky bottom-0 z-10 w-full shrink-0",
-        className
+        className,
       )}
     >
       {children}

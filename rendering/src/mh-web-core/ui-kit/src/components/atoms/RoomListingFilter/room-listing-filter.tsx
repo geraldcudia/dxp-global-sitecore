@@ -353,7 +353,6 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
         backdropBgColor="bg-base-brand/60"
         backdropBlur="backdrop-blur-[4px]"
         scrollBehavior="content"
-        showCloseButton={false}
       >
         <div className="relative w-full h-full max-w-[666px] mx-auto bg-white flex flex-col md:shadow-2xl md:my-8 md:h-[auto] md:max-h-[85vh] md:border md:border-gray-100 overflow-hidden">
           <Modal.Header
