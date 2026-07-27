@@ -18,10 +18,10 @@ Languages:
   Fields:
   - ID: "19a69332-a23e-4e70-8d16-b2640cb24cc8"
     Hint: Title
-    Value: Use Current Location Label
+    Value: Recent Searches Section Title
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "ce4d8e8e-1123-497c-a5e8-9c5a049307d0"
+    Value: "050d8b1c-0d2a-448b-8592-a733e16ee6ee"
   Versions:
   - Version: 1
     Fields:
@@ -38,11 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "0eea2bce-737c-4cb0-8dfd-a2c921261ab8"
+      Value: "362ef9a1-837b-4631-87ad-cb7fd5a70e5c"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260724T110351Z
+      Value: 20260727T015447Z

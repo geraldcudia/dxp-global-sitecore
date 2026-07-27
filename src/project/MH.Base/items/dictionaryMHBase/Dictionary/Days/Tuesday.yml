@@ -18,10 +18,10 @@ Languages:
   Fields:
   - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
     Hint: Phrase
-    Value: Tuesday
+    Value: Tu
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
     Hint: __Unversioned revision
-    Value: "b156cad6-9c86-469f-a212-68ba4ab9567b"
+    Value: "dfbf33ec-226c-469b-86cf-ad8ec4b88437"
   Versions:
   - Version: 1
     Fields:
@@ -38,11 +38,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "935c7d12-1993-49b8-969c-c7074065ca3e"
+      Value: "9595dcc6-7df3-458c-a8a5-fb453e272d0e"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260723T080849Z
+      Value: 20260727T022618Z
