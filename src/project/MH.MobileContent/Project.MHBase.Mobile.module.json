@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.MH.MobileContent",
+  "references": ["Foundation.*", "Feature.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "dataMobileContentMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Mobile",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

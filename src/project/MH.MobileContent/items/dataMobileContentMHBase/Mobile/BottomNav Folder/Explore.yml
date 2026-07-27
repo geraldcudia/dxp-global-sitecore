@@ -1,0 +1,52 @@
+﻿---
+ID: "12633b5f-33ac-4911-acf9-fe76a2180103"
+Parent: "afa316f0-cc0b-41ac-81fe-c845f55200b6"
+Template: "b18c9532-0261-424a-ba2d-740dc6e69c50"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/BottomNav Folder/Explore"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ca345934-d38f-47f3-8bca-9a16212f8197"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d46f74f-e9d8-4b34-9430-998ee2eb94b6"
+      Hint: Icon
+      Value: |
+        <link linktype="external" url="https://drive.google.com/uc?export=view&amp;id=1BuWiX16V3yXWzoDW1UkV6aVFCJeYoMXF" anchor="" target="" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260727T093118Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "6b6fc932-4c48-436f-bf50-aeb2f899248b"
+      Hint: Title
+      Value: EXPLORE
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a9007bd7-7f3e-409d-956f-59df555ee49d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260727T093449Z
+    - ID: "fcddeac0-7995-424e-b9be-99a3b00421d5"
+      Hint: Action
+      Value: |
+        <link linktype="external" url="minorhotels://explore" />
+    - ID: "fdc9dd71-5f3e-470d-a745-3f69ec8df6db"
+      Hint: Id
+      Value: nav_explore
