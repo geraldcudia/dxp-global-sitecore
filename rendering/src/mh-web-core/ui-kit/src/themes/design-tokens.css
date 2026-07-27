@@ -214,6 +214,7 @@
   /* Functional Surfaces */
   --color-base-information: var(--color-functional-info-100);
   --color-ui-information-medium: var(--color-functional-info-400);
+  --color-text-information: var(--color-functional-info-600);
   --color-base-success: var(--color-functional-success-100);
   --color-base-warning: var(--color-functional-warning-100);
   --color-base-error: var(--color-functional-error-100);
@@ -225,6 +226,7 @@
   --color-outline-subtle: var(--color-neutral-500);
   --color-outline-muted: var(--color-neutral-300);
   --color-outline-ghost: var(--color-neutral-200);
+  --color-outline-information: var(--color-functional-info-400);
 
   /* Semantic UI Brand Collections */
   --color-ui-brand-primary-dark: var(--color-brand-minor-navy-1000);
@@ -246,6 +248,7 @@
   --color-text-on-light-muted: var(--color-neutral-400);
   --color-text-on-light-information: var(--color-functional-info-600);
   --color-text-on-light-tag-fg: var(--color-brand-minor-navy-600);
+  --color-text-on-light-accent: var(--color-brand-minor-gold-700);
 
   --color-text-on-dark-strong: var(--color-neutral-white);
   --color-text-on-dark-medium: var(--color-brand-minor-gold-200);
@@ -264,6 +267,7 @@
   --spacing-inline-5xl: var(--scale-40);
   --spacing-inline-6xl: var(--scale-56);
   --spacing-inline-7xl: var(--scale-72);
+  --spacing-inline-spotlight-gap: var(--scale-128);
 
   /* Vertical Stack Spacing */
   --spacing-stack-xxs: var(--scale-2);
@@ -326,47 +330,107 @@
      3. BUTTON & ACTION TOKENS (Figma node-id 7102:19412)
      ========================================================================== */
   /* Primary On Light */
-  --color-action-on-light-primary-bg-enabled: var(--color-brand-minor-navy-1000); /* #13213c */
-  --color-action-on-light-primary-bg-hover: var(--color-brand-minor-navy-800); /* #202b47 */
-  --color-action-on-light-primary-bg-disabled: var(--color-neutral-200); /* #e8e8e8 */
-  --color-action-on-light-primary-fg-enabled: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-light-primary-fg-disabled: var(--color-neutral-600); /* #7a7a7a */
+  --color-action-on-light-primary-bg-enabled: var(
+    --color-brand-minor-navy-1000
+  ); /* #13213c */
+  --color-action-on-light-primary-bg-hover: var(
+    --color-brand-minor-navy-800
+  ); /* #202b47 */
+  --color-action-on-light-primary-bg-disabled: var(
+    --color-neutral-200
+  ); /* #e8e8e8 */
+  --color-action-on-light-primary-fg-enabled: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-light-primary-fg-disabled: var(
+    --color-neutral-600
+  ); /* #7a7a7a */
 
   /* Secondary On Light */
-  --color-action-on-light-secondary-ol-enabled: var(--color-brand-minor-navy-1000); /* #13213c */
-  --color-action-on-light-secondary-ol-hover: var(--color-brand-minor-navy-800); /* #202b47 */
-  --color-action-on-light-secondary-ol-disabled: var(--color-neutral-300); /* #d4d4d4 */
-  --color-action-on-light-secondary-bg-hover: var(--color-brand-minor-navy-100); /* #e5e8f0 */
-  --color-action-on-light-secondary-fg-enabled: var(--color-brand-minor-navy-1000); /* #13213c */
-  --color-action-on-light-secondary-fg-hover: var(--color-brand-minor-navy-800); /* #202b47 */
-  --color-action-on-light-secondary-fg-disabled: var(--color-neutral-600); /* #7a7a7a */
+  --color-action-on-light-secondary-ol-enabled: var(
+    --color-brand-minor-navy-1000
+  ); /* #13213c */
+  --color-action-on-light-secondary-ol-hover: var(
+    --color-brand-minor-navy-800
+  ); /* #202b47 */
+  --color-action-on-light-secondary-ol-disabled: var(
+    --color-neutral-300
+  ); /* #d4d4d4 */
+  --color-action-on-light-secondary-bg-hover: var(
+    --color-brand-minor-navy-100
+  ); /* #e5e8f0 */
+  --color-action-on-light-secondary-fg-enabled: var(
+    --color-brand-minor-navy-1000
+  ); /* #13213c */
+  --color-action-on-light-secondary-fg-hover: var(
+    --color-brand-minor-navy-800
+  ); /* #202b47 */
+  --color-action-on-light-secondary-fg-disabled: var(
+    --color-neutral-600
+  ); /* #7a7a7a */
 
   /* Tertiary On Light */
-  --color-action-on-light-tertiary-fg-enabled: var(--color-brand-minor-navy-1000); /* #13213c */
-  --color-action-on-light-tertiary-fg-hover: var(--color-brand-minor-navy-800); /* #202b47 */
-  --color-action-on-light-tertiary-fg-disabled: var(--color-neutral-600); /* #7a7a7a */
+  --color-action-on-light-tertiary-fg-enabled: var(
+    --color-brand-minor-navy-1000
+  ); /* #13213c */
+  --color-action-on-light-tertiary-fg-hover: var(
+    --color-brand-minor-navy-800
+  ); /* #202b47 */
+  --color-action-on-light-tertiary-fg-disabled: var(
+    --color-neutral-600
+  ); /* #7a7a7a */
 
   /* Primary On Dark */
-  --color-action-on-dark-primary-bg-enabled: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-dark-primary-bg-hover: var(--color-brand-minor-navy-100); /* #e5e8f0 */
-  --color-action-on-dark-primary-bg-disabled: var(--color-neutral-800); /* #404040 */
-  --color-action-on-dark-primary-fg-enabled: var(--color-brand-minor-navy-1000); /* #13213c */
-  --color-action-on-dark-primary-fg-hover: var(--color-brand-minor-navy-1000); /* #13213c */
-  --color-action-on-dark-primary-fg-disabled: var(--color-neutral-500); /* #9a9a9a */
+  --color-action-on-dark-primary-bg-enabled: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-dark-primary-bg-hover: var(
+    --color-brand-minor-navy-100
+  ); /* #e5e8f0 */
+  --color-action-on-dark-primary-bg-disabled: var(
+    --color-neutral-800
+  ); /* #404040 */
+  --color-action-on-dark-primary-fg-enabled: var(
+    --color-brand-minor-navy-1000
+  ); /* #13213c */
+  --color-action-on-dark-primary-fg-hover: var(
+    --color-brand-minor-navy-1000
+  ); /* #13213c */
+  --color-action-on-dark-primary-fg-disabled: var(
+    --color-neutral-500
+  ); /* #9a9a9a */
 
   /* Secondary On Dark */
-  --color-action-on-dark-secondary-ol-enabled: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-dark-secondary-ol-hover: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-dark-secondary-ol-disabled: var(--color-neutral-700); /* #5c5c5c */
+  --color-action-on-dark-secondary-ol-enabled: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-dark-secondary-ol-hover: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-dark-secondary-ol-disabled: var(
+    --color-neutral-700
+  ); /* #5c5c5c */
   --color-action-on-dark-secondary-bg-hover: rgba(255, 255, 255, 0.1);
-  --color-action-on-dark-secondary-fg-enabled: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-dark-secondary-fg-hover: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-dark-secondary-fg-disabled: var(--color-neutral-500); /* #9a9a9a */
+  --color-action-on-dark-secondary-fg-enabled: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-dark-secondary-fg-hover: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-dark-secondary-fg-disabled: var(
+    --color-neutral-500
+  ); /* #9a9a9a */
 
   /* Tertiary On Dark */
-  --color-action-on-dark-tertiary-fg-enabled: var(--color-neutral-white); /* #ffffff */
-  --color-action-on-dark-tertiary-fg-hover: var(--color-brand-minor-gold-200); /* #f3eee2 */
-  --color-action-on-dark-tertiary-fg-disabled: var(--color-neutral-500); /* #9a9a9a */
+  --color-action-on-dark-tertiary-fg-enabled: var(
+    --color-neutral-white
+  ); /* #ffffff */
+  --color-action-on-dark-tertiary-fg-hover: var(
+    --color-brand-minor-gold-200
+  ); /* #f3eee2 */
+  --color-action-on-dark-tertiary-fg-disabled: var(
+    --color-neutral-500
+  ); /* #9a9a9a */
 
   /* Focus Ring */
   --color-action-ol-focus: var(--color-brand-minor-sky-blue-500); /* #6bb4de */

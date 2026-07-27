@@ -22,6 +22,7 @@ import * as Icon from 'src/components/icon/Icon';
 import * as HeroSlider from 'src/components/hero-slider/HeroSlider';
 import * as HeroBanner from 'src/components/hero-banner/HeroBanner';
 import * as Header from 'src/components/header/Header';
+import * as Footer from 'src/components/footer/Footer';
 import * as ContainerFullBleed from 'src/components/container-full-bleed/ContainerFullBleed';
 import * as MHContainer from 'src/components/container/MHContainer';
 import * as ConfirmationDetails from 'src/components/confirmation-details/ConfirmationDetails';
@@ -56,6 +57,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['HeroSlider', { ...HeroSlider }],
   ['HeroBanner', { ...HeroBanner }],
   ['Header', { ...Header }],
+  ['Footer', { ...Footer }],
   ['ContainerFullBleed', { ...ContainerFullBleed }],
   ['MHContainer', { ...MHContainer }],
   ['ConfirmationDetails', { ...ConfirmationDetails }],

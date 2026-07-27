@@ -12,13 +12,11 @@ import * as React from 'react';
 import { Slot } from '@radix-ui/react-slot';
 import { cva } from 'class-variance-authority';
 import { cn } from 'src/lib/utils';
-import { Link, Text, AppPlaceholder, NextImage, RichText, Image, withDatasourceCheck } from '@sitecore-content-sdk/nextjs';
+import { Link, Text, AppPlaceholder, NextImage, RichText, withDatasourceCheck } from '@sitecore-content-sdk/nextjs';
 import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { Typography } from '@mhadm/ui-kit/components/atoms/Typography/typography';
 import { NoDataFallback } from 'src/utils/NoDataFallback';
 import componentMap from '.sitecore/component-map';
-import NextLink from 'next/link';
-import { DynamicIcon } from 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon';
 
 const importMap = [
   {
@@ -54,7 +52,6 @@ const importMap = [
       { name: 'AppPlaceholder', value: AppPlaceholder },
       { name: 'NextImage', value: NextImage },
       { name: 'RichText', value: RichText },
-      { name: 'Image', value: Image },
       { name: 'withDatasourceCheck', value: withDatasourceCheck },
     ]
   },
@@ -80,18 +77,6 @@ const importMap = [
     module: '.sitecore/component-map',
     exports: [
       { name: 'default', value: componentMap },
-    ]
-  },
-  {
-    module: 'next/link',
-    exports: [
-      { name: 'default', value: NextLink },
-    ]
-  },
-  {
-    module: 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon',
-    exports: [
-      { name: 'DynamicIcon', value: DynamicIcon },
     ]
   }
 ] as ImportEntry[];

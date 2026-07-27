@@ -40,6 +40,7 @@
   /* Functional Colors */
   --color-base-information: var(--color-base-information);
   --color-ui-information-medium: var(--color-ui-information-medium);
+  --color-text-information: var(--color-text-information);
   --color-base-success: var(--color-base-success);
   --color-base-warning: var(--color-base-warning);
   --color-base-error: var(--color-base-error);
@@ -51,6 +52,7 @@
   --color-outline-subtle: var(--color-outline-subtle);
   --color-outline-muted: var(--color-outline-muted);
   --color-outline-ghost: var(--color-outline-ghost);
+  --color-outline-information: var(--color-outline-information);
 
   /* UI Collection Colors */
   --color-ui-brand-primary-dark: var(--color-ui-brand-primary-dark);
@@ -72,6 +74,7 @@
   --color-text-on-light-muted: var(--color-text-on-light-muted);
   --color-text-on-light-information: var(--color-text-on-light-information);
   --color-text-on-light-tag-fg: var(--color-text-on-light-tag-fg);
+  --color-text-on-light-accent: var(--color-text-on-light-accent);
 
   --color-text-on-dark-strong: var(--color-text-on-dark-strong);
   --color-text-on-dark-medium: var(--color-text-on-dark-medium);
@@ -90,6 +93,7 @@
   --spacing-inline-5xl: var(--spacing-inline-5xl);
   --spacing-inline-6xl: var(--spacing-inline-6xl);
   --spacing-inline-7xl: var(--spacing-inline-7xl);
+  --spacing-inline-spotlight-gap: var(--spacing-inline-spotlight-gap);
 
   --spacing-stack-xxs: var(--spacing-stack-xxs);
   --spacing-stack-xs: var(--spacing-stack-xs);
@@ -146,42 +150,104 @@
   --border-width-lg: var(--outline-lg);
 
   /* Button & Action Colors */
-  --color-action-on-light-primary-bg-enabled: var(--color-action-on-light-primary-bg-enabled);
-  --color-action-on-light-primary-bg-hover: var(--color-action-on-light-primary-bg-hover);
-  --color-action-on-light-primary-bg-disabled: var(--color-action-on-light-primary-bg-disabled);
-  --color-action-on-light-primary-fg-enabled: var(--color-action-on-light-primary-fg-enabled);
-  --color-action-on-light-primary-fg-disabled: var(--color-action-on-light-primary-fg-disabled);
+  --color-action-on-light-primary-bg-enabled: var(
+    --color-action-on-light-primary-bg-enabled
+  );
+  --color-action-on-light-primary-bg-hover: var(
+    --color-action-on-light-primary-bg-hover
+  );
+  --color-action-on-light-primary-bg-disabled: var(
+    --color-action-on-light-primary-bg-disabled
+  );
+  --color-action-on-light-primary-fg-enabled: var(
+    --color-action-on-light-primary-fg-enabled
+  );
+  --color-action-on-light-primary-fg-disabled: var(
+    --color-action-on-light-primary-fg-disabled
+  );
 
-  --color-action-on-light-secondary-ol-enabled: var(--color-action-on-light-secondary-ol-enabled);
-  --color-action-on-light-secondary-ol-hover: var(--color-action-on-light-secondary-ol-hover);
-  --color-action-on-light-secondary-ol-disabled: var(--color-action-on-light-secondary-ol-disabled);
-  --color-action-on-light-secondary-bg-hover: var(--color-action-on-light-secondary-bg-hover);
-  --color-action-on-light-secondary-fg-enabled: var(--color-action-on-light-secondary-fg-enabled);
-  --color-action-on-light-secondary-fg-hover: var(--color-action-on-light-secondary-fg-hover);
-  --color-action-on-light-secondary-fg-disabled: var(--color-action-on-light-secondary-fg-disabled);
+  --color-action-on-light-secondary-ol-enabled: var(
+    --color-action-on-light-secondary-ol-enabled
+  );
+  --color-action-on-light-secondary-ol-hover: var(
+    --color-action-on-light-secondary-ol-hover
+  );
+  --color-action-on-light-secondary-ol-disabled: var(
+    --color-action-on-light-secondary-ol-disabled
+  );
+  --color-action-on-light-secondary-bg-hover: var(
+    --color-action-on-light-secondary-bg-hover
+  );
+  --color-action-on-light-secondary-fg-enabled: var(
+    --color-action-on-light-secondary-fg-enabled
+  );
+  --color-action-on-light-secondary-fg-hover: var(
+    --color-action-on-light-secondary-fg-hover
+  );
+  --color-action-on-light-secondary-fg-disabled: var(
+    --color-action-on-light-secondary-fg-disabled
+  );
 
-  --color-action-on-light-tertiary-fg-enabled: var(--color-action-on-light-tertiary-fg-enabled);
-  --color-action-on-light-tertiary-fg-hover: var(--color-action-on-light-tertiary-fg-hover);
-  --color-action-on-light-tertiary-fg-disabled: var(--color-action-on-light-tertiary-fg-disabled);
+  --color-action-on-light-tertiary-fg-enabled: var(
+    --color-action-on-light-tertiary-fg-enabled
+  );
+  --color-action-on-light-tertiary-fg-hover: var(
+    --color-action-on-light-tertiary-fg-hover
+  );
+  --color-action-on-light-tertiary-fg-disabled: var(
+    --color-action-on-light-tertiary-fg-disabled
+  );
 
-  --color-action-on-dark-primary-bg-enabled: var(--color-action-on-dark-primary-bg-enabled);
-  --color-action-on-dark-primary-bg-hover: var(--color-action-on-dark-primary-bg-hover);
-  --color-action-on-dark-primary-bg-disabled: var(--color-action-on-dark-primary-bg-disabled);
-  --color-action-on-dark-primary-fg-enabled: var(--color-action-on-dark-primary-fg-enabled);
-  --color-action-on-dark-primary-fg-hover: var(--color-action-on-dark-primary-fg-hover);
-  --color-action-on-dark-primary-fg-disabled: var(--color-action-on-dark-primary-fg-disabled);
+  --color-action-on-dark-primary-bg-enabled: var(
+    --color-action-on-dark-primary-bg-enabled
+  );
+  --color-action-on-dark-primary-bg-hover: var(
+    --color-action-on-dark-primary-bg-hover
+  );
+  --color-action-on-dark-primary-bg-disabled: var(
+    --color-action-on-dark-primary-bg-disabled
+  );
+  --color-action-on-dark-primary-fg-enabled: var(
+    --color-action-on-dark-primary-fg-enabled
+  );
+  --color-action-on-dark-primary-fg-hover: var(
+    --color-action-on-dark-primary-fg-hover
+  );
+  --color-action-on-dark-primary-fg-disabled: var(
+    --color-action-on-dark-primary-fg-disabled
+  );
 
-  --color-action-on-dark-secondary-ol-enabled: var(--color-action-on-dark-secondary-ol-enabled);
-  --color-action-on-dark-secondary-ol-hover: var(--color-action-on-dark-secondary-ol-hover);
-  --color-action-on-dark-secondary-ol-disabled: var(--color-action-on-dark-secondary-ol-disabled);
-  --color-action-on-dark-secondary-bg-hover: var(--color-action-on-dark-secondary-bg-hover);
-  --color-action-on-dark-secondary-fg-enabled: var(--color-action-on-dark-secondary-fg-enabled);
-  --color-action-on-dark-secondary-fg-hover: var(--color-action-on-dark-secondary-fg-hover);
-  --color-action-on-dark-secondary-fg-disabled: var(--color-action-on-dark-secondary-fg-disabled);
+  --color-action-on-dark-secondary-ol-enabled: var(
+    --color-action-on-dark-secondary-ol-enabled
+  );
+  --color-action-on-dark-secondary-ol-hover: var(
+    --color-action-on-dark-secondary-ol-hover
+  );
+  --color-action-on-dark-secondary-ol-disabled: var(
+    --color-action-on-dark-secondary-ol-disabled
+  );
+  --color-action-on-dark-secondary-bg-hover: var(
+    --color-action-on-dark-secondary-bg-hover
+  );
+  --color-action-on-dark-secondary-fg-enabled: var(
+    --color-action-on-dark-secondary-fg-enabled
+  );
+  --color-action-on-dark-secondary-fg-hover: var(
+    --color-action-on-dark-secondary-fg-hover
+  );
+  --color-action-on-dark-secondary-fg-disabled: var(
+    --color-action-on-dark-secondary-fg-disabled
+  );
 
-  --color-action-on-dark-tertiary-fg-enabled: var(--color-action-on-dark-tertiary-fg-enabled);
-  --color-action-on-dark-tertiary-fg-hover: var(--color-action-on-dark-tertiary-fg-hover);
-  --color-action-on-dark-tertiary-fg-disabled: var(--color-action-on-dark-tertiary-fg-disabled);
+  --color-action-on-dark-tertiary-fg-enabled: var(
+    --color-action-on-dark-tertiary-fg-enabled
+  );
+  --color-action-on-dark-tertiary-fg-hover: var(
+    --color-action-on-dark-tertiary-fg-hover
+  );
+  --color-action-on-dark-tertiary-fg-disabled: var(
+    --color-action-on-dark-tertiary-fg-disabled
+  );
 
   --color-action-ol-focus: var(--color-action-ol-focus);
 }

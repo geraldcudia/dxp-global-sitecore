@@ -14,7 +14,7 @@ function OverlayCard({ item }: { item: CarouselItem }) {
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px]"
+      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px] rounded-md"
     >
       <img
         alt={item.title}
@@ -22,14 +22,14 @@ function OverlayCard({ item }: { item: CarouselItem }) {
         className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105"
         loading="lazy"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
+      <div className="absolute inset-0 bg-gradient-to-b from-base-scrim-x-light from-30% to-base-scrim-medium to-80%" />
       {item.eyebrow && (
-        <div className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
+        <div className="absolute left-1/2 top-padding-xl -translate-x-1/2 text-center text-text-on-dark-strong sm:top-padding-4xl select-none">
           <Typography variant="sh4">{item.eyebrow}</Typography>
         </div>
       )}
-      <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center px-4 py-6 sm:px-6 sm:py-8">
-        <p className="min-w-full text-center text-white">
+      <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center px-padding-lg py-padding-2xl sm:px-padding-xl sm:py-padding-3xl select-none">
+        <p className="min-w-full text-center text-text-on-dark-strong">
           <Typography variant="h3" as="span">
             {item.title}
           </Typography>
@@ -46,7 +46,7 @@ function BadgeCard({ item }: { item: CarouselItem }) {
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px]"
+      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px] rounded-md"
     >
       <img
         alt={item.title}
@@ -54,22 +54,22 @@ function BadgeCard({ item }: { item: CarouselItem }) {
         className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105"
         loading="lazy"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-30% to-black/40 to-80%" />
+      <div className="absolute inset-0 bg-gradient-to-b from-base-scrim-x-light from-30% to-base-scrim-medium to-80%" />
       {item.badgeLabel && (
-        <div className="absolute left-1/2 top-[12px] -translate-x-1/2 text-center text-white sm:top-[35px]">
+        <div className="absolute left-1/2 top-padding-md -translate-x-1/2 text-center text-text-on-dark-strong sm:top-[35px] select-none">
           <Typography variant="sh4">{item.badgeLabel}</Typography>
         </div>
       )}
-      <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-2 px-4 py-6 sm:px-6 sm:py-8">
-        <p className="min-w-full py-2 text-center text-white">
+      <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-stack-xxs px-padding-lg py-padding-2xl sm:px-padding-xl sm:py-padding-3xl select-none">
+        <p className="min-w-full py-padding-2xs text-center text-text-on-dark-strong">
           <Typography variant="h3" as="span">
             {item.title}
           </Typography>
         </p>
         {item.price != null && (
-          <p className="flex items-center justify-center gap-1 font-sans text-[14px] font-medium leading-[20px] text-white/90 sm:text-[16px]">
+          <p className="flex items-center justify-center gap-inline-xs font-sans text-xs sm:typography-body-sm font-medium text-text-on-dark-subtle">
             {prefix}
-            <Typography variant="body-l" as="span">
+            <Typography variant="body-l" as="span" className="text-text-on-dark-strong">
               {item.price?.toLocaleString()}
             </Typography>
             {item.currency} {suffix}
@@ -84,7 +84,7 @@ function VariableCard({ item }: { item: CarouselItem }) {
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px]"
+      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px] rounded-md"
     >
       <img
         alt={item.title}
@@ -92,14 +92,14 @@ function VariableCard({ item }: { item: CarouselItem }) {
         className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105"
         loading="lazy"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/10 from-1/2 to-black/60 to-[70%]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-base-scrim-x-light from-1/2 to-base-scrim-medium to-[70%]" />
       {item.eyebrow && (
-        <div className="absolute left-1/2 top-[28px] -translate-x-1/2 text-center text-white sm:top-[48px]">
+        <div className="absolute left-1/2 top-padding-xl -translate-x-1/2 text-center text-text-on-dark-strong sm:top-padding-4xl select-none">
           <Typography variant="sh4">{item.eyebrow}</Typography>
         </div>
       )}
-      <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-3 px-4 py-6 text-center sm:px-6 sm:py-8">
-        <p className="min-w-full text-center text-white">
+      <div className="absolute bottom-0 left-0 right-0 flex flex-col items-center gap-stack-lg px-padding-lg py-padding-2xl text-center sm:px-padding-xl sm:py-padding-3xl select-none">
+        <p className="min-w-full text-center text-text-on-dark-strong">
           <Typography variant="h3" color="white" as="span">
             {item.title}
           </Typography>
@@ -115,7 +115,7 @@ function ThingsToDoCard({ item }: { item: CarouselItem }) {
       href={item.href ?? "#"}
       className="group block w-[280px] shrink-0 sm:w-[440px]"
     >
-      <div className="relative overflow-hidden rounded-lg">
+      <div className="relative overflow-hidden rounded-md">
         <img
           alt={item.title}
           src={item.imageUrl}
@@ -123,31 +123,31 @@ function ThingsToDoCard({ item }: { item: CarouselItem }) {
           loading="lazy"
         />
         {item.tag && (
-          <span className="absolute left-2 top-2 rounded bg-brand-200 px-2 py-0.5 text-[12px] font-semibold leading-[18px] text-brand-700 dark:bg-brand-800 dark:text-brand-200 sm:text-[14px] sm:leading-[20px]">
+          <span className="absolute left-padding-xs top-padding-xs rounded bg-base-highlight-lower px-padding-xs py-padding-3xs typography-body-xs font-semibold text-text-on-light-strong select-none">
             {item.tag}
           </span>
         )}
       </div>
-      <div className="flex flex-col gap-1 px-1 py-3">
-        <div className="flex flex-col gap-1">
-          <p className="font-body text-[16px] font-semibold uppercase leading-[24px] tracking-[1.6px] text-base-brand dark:text-white sm:text-[22px] sm:leading-[36px] sm:tracking-[2.2px]">
+      <div className="flex flex-col gap-stack-xxs px-padding-3xs py-padding-md">
+        <div className="flex flex-col gap-stack-xxs">
+          <p className="typography-subheading-lg font-bold text-text-on-light-strong uppercase tracking-wide">
             {item.title}
           </p>
           {item.description && (
-            <p className="font-body text-[14px] font-normal leading-[20px] text-base-brand dark:text-white sm:text-[16px] sm:leading-[24px]">
+            <p className="typography-body-sm text-text-on-light-subtle">
               {item.description}
             </p>
           )}
         </div>
         {item.rating && (
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-inline-md select-none mt-spacing-stack-xxs">
             <DynamicIcon
               name="trip-advisory"
-              className="size-5 sm:size-6"
+              className="size-5 sm:size-6 text-text-on-light-strong"
               aria-hidden="true"
             />
-            <div className="rounded bg-blue-200 px-1 py-0.5 dark:bg-blue-800">
-              <span className="text-[14px] font-bold leading-[20px] text-base-brand dark:text-white sm:text-[16px]">
+            <div className="rounded bg-base-highlight-medium px-padding-xs py-padding-3xs flex items-center justify-center shrink-0">
+              <span className="typography-body-sm font-bold text-text-on-light-strong leading-none">
                 {item.rating}
               </span>
             </div>
@@ -169,7 +169,7 @@ function DotsIndicator({
 }) {
   return (
     <div
-      className={cn("flex items-center gap-2", className)}
+      className={cn("flex items-center gap-inline-md", className)}
       role="tablist"
       aria-label="Slide indicators"
     >
@@ -179,8 +179,8 @@ function DotsIndicator({
           className={cn(
             "h-1 rounded-full transition-all duration-300",
             index === currentIndex
-              ? "w-8 bg-base-brand dark:bg-white"
-              : "w-2 bg-brand-300 dark:bg-white/40",
+              ? "w-8 bg-base-brand dark:bg-text-on-dark-strong"
+              : "w-2 bg-ui-muted dark:bg-text-on-dark-muted",
           )}
           role="tab"
           aria-selected={index === currentIndex}
@@ -356,7 +356,7 @@ export function Carousel({
   if (!items.length) {
     return (
       <div className={className}>
-        <div className="flex min-h-[200px] items-center justify-center rounded-lg bg-gray-neutral-100 px-6 text-center text-sm text-gray-neutral-500 dark:bg-gray-neutral-800 dark:text-gray-neutral-400">
+        <div className="flex min-h-[200px] items-center justify-center rounded-md bg-base-secondary-lower px-padding-lg text-center typography-body-sm text-text-on-light-subtle">
           {emptyStateText}
         </div>
       </div>
@@ -381,7 +381,7 @@ export function Carousel({
   return (
     <div
       className={cn(
-        "flex flex-col items-center gap-6 px-4 py-10 sm:gap-8 sm:px-[48px] sm:py-16",
+        "flex flex-col items-center gap-stack-lg sm:gap-stack-xl px-padding-lg py-padding-4xl sm:px-padding-6xl sm:py-padding-7xl",
         className,
       )}
       style={sectionBgStyle}
@@ -391,8 +391,8 @@ export function Carousel({
       onKeyDown={handleKeyDown}
       tabIndex={hasArrows ? 0 : undefined}
     >
-      <div className="flex w-full max-w-full flex-col items-center gap-8 py-4 sm:max-w-[1344px] sm:gap-12 sm:py-6">
-        <div className="flex w-full max-w-[320px] flex-col items-center gap-4 sm:max-w-[664px] sm:gap-8">
+      <div className="flex w-full max-w-full flex-col items-center gap-stack-lg py-padding-xs sm:max-w-[1344px] sm:gap-stack-xl sm:py-padding-md">
+        <div className="flex w-full max-w-[320px] flex-col items-center gap-stack-xs sm:max-w-[664px] sm:gap-stack-md">
           {eyebrow && (
             <Typography
               variant="sh3"
@@ -415,7 +415,7 @@ export function Carousel({
       </div>
 
       <div
-        className="scrollbar-hide relative w-full overflow-hidden px-5 sm:px-0 sm:w-full sm:max-w-[1344px]"
+        className="scrollbar-hide relative w-full overflow-hidden px-padding-xl sm:px-0 sm:w-full sm:max-w-[1344px]"
         ref={emblaRef}
       >
         <div className="flex">
@@ -450,23 +450,23 @@ export function Carousel({
       </div>
 
       {hasArrows && (
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-inline-md">
           <button
             type="button"
             onClick={scrollPrev}
             disabled={!canScrollPrev}
             aria-label={previousLabel}
-            className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-2 disabled:cursor-default disabled:opacity-30"
+            className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-padding-2xs disabled:cursor-default disabled:opacity-30"
           >
             <DynamicIcon
               name="arrow-forward"
-              className="rotate-180 size-3.5 text-base-brand dark:text-white"
+              className="rotate-180 size-3.5 text-base-brand dark:text-text-on-dark-strong"
               aria-hidden="true"
             />
           </button>
           {showCounter && (
             <span
-              className="font-sans text-sm font-medium text-base-brand dark:text-white"
+              className="typography-body-sm font-medium text-text-on-light-strong dark:text-text-on-dark-strong select-none"
               aria-live="polite"
             >
               <Typography variant="body-m" as="span">
@@ -479,11 +479,11 @@ export function Carousel({
             onClick={scrollNext}
             disabled={!canScrollNext}
             aria-label={nextLabel}
-            className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-2 disabled:cursor-default disabled:opacity-30"
+            className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-padding-2xs disabled:cursor-default disabled:opacity-30"
           >
             <DynamicIcon
               name="arrow-forward"
-              className="size-3.5 text-base-brand dark:text-white"
+              className="size-3.5 text-base-brand dark:text-text-on-dark-strong"
               aria-hidden="true"
             />
           </button>

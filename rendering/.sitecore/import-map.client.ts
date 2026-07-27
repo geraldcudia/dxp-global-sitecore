@@ -16,6 +16,7 @@ import { useSitecore, RichText, Text, Link, Image, NextImage, AppPlaceholder, Cd
 import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import { SearchProperty, DEFAULT_LABELS, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
 import dayjs from 'dayjs';
+import { useTranslations, useLocale } from 'next-intl';
 import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
 import { usePropertyListing } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
@@ -25,13 +26,14 @@ import { PropertyDetailsStateProvider } from 'src/app/[site]/[locale]/property-d
 import { PropertyDetailsRouteSync } from 'src/app/[site]/[locale]/property-details/_components/PropertyDetailsRouteSync';
 import { usePropertyDetails, usePropertySearchParams } from 'src/app/[site]/[locale]/property-details/_state/usePropertyDetailsState';
 import { createNewReservation } from 'src/mh-web-core/sdk-api/src/reservation-api';
-import { Button, HeaderAtom, CarouselSpotlight } from '@mhadm/core';
+import { Button, HeaderAtom, FooterAtom, CarouselSpotlight, CardKeyPoints } from '@mhadm/core';
 import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
 import { cn } from 'lib/utils';
 import { IconName } from 'src/enumerations/Icon.enum';
 import componentMap from '.sitecore/component-map';
-import { useLocale } from 'next-intl';
+import NextLink from 'next/link';
+import { DynamicIcon } from 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon';
 import client from 'src/lib/sitecore-client';
 import config from 'sitecore.config';
 import { useBookingConfirmation } from 'src/app/[site]/[locale]/confirmation/_state/useBookingConfirmationState';
@@ -103,6 +105,13 @@ const importMap = [
     ]
   },
   {
+    module: 'next-intl',
+    exports: [
+      { name: 'useTranslations', value: useTranslations },
+      { name: 'useLocale', value: useLocale },
+    ]
+  },
+  {
     module: '@mhadm/ui-kit/components/molecules',
     exports: [
       { name: 'PropertyListingContainer', value: PropertyListingContainer },
@@ -165,7 +174,9 @@ const importMap = [
     exports: [
       { name: 'Button', value: Button },
       { name: 'HeaderAtom', value: HeaderAtom },
+      { name: 'FooterAtom', value: FooterAtom },
       { name: 'CarouselSpotlight', value: CarouselSpotlight },
+      { name: 'CardKeyPoints', value: CardKeyPoints },
     ]
   },
   {
@@ -199,9 +210,15 @@ const importMap = [
     ]
   },
   {
-    module: 'next-intl',
+    module: 'next/link',
     exports: [
-      { name: 'useLocale', value: useLocale },
+      { name: 'default', value: NextLink },
+    ]
+  },
+  {
+    module: 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon',
+    exports: [
+      { name: 'DynamicIcon', value: DynamicIcon },
     ]
   },
   {
