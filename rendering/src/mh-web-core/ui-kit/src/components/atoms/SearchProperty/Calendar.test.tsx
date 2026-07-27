@@ -46,8 +46,8 @@ describe("Calendar shouldShowPrice logic", () => {
       expect(yesterdayCell.textContent).not.toMatch(/(12\.5K|10\.3K)/);
     }
 
-    // 4. Any other active future date, e.g. 5 days from now - should show price
-    const futureDateStr = dayjs().add(5, "day").format("YYYY-MM-DD");
+    // 4. Any other active future date, e.g. 3 days from now - should show price
+    const futureDateStr = dayjs().add(3, "day").format("YYYY-MM-DD");
     const futureCell = screen.getByTestId(`day-cell-${futureDateStr}`);
     expect(futureCell).toBeInTheDocument();
     expect(futureCell.textContent).toMatch(/(12\.5K|10\.3K)/);
