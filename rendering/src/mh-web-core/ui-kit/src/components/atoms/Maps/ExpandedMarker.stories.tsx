@@ -26,7 +26,7 @@ const meta = {
 } satisfies Meta<typeof ExpandedMarker>;
 
 export default meta;
-type Story = StoryObj<typeof ExpandedMarker>;
+type Story = StoryObj<typeof meta>;
 
 const baseMarker = {
   id: "1",
@@ -34,6 +34,7 @@ const baseMarker = {
   longitude: 100.5018,
   variant: "compact" as const,
   rate: "12,500",
+  price: "12,500",
   currencyCode: "THB",
 };
 
@@ -87,8 +88,10 @@ export const WithRatingBadge: Story = {
     marker: {
       ...baseMarker,
       rate: "6,800",
+      price: "6,800",
       hotelName: "Avani Riverside Bangkok Hotel",
       rating: "4.8",
+      tripadvisorReviewScore: 4.8,
       images: [
         {
           id: "img-1",
@@ -113,6 +116,7 @@ export const LongHotelName: Story = {
       hotelName:
         "The Most Luxurious Anantara Siam Bangkok Hotel & Resort, Thailand",
       rating: "4.8",
+      tripadvisorReviewScore: 4.8,
       images: [
         {
           id: "img-1",

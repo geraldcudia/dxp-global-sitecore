@@ -20,6 +20,8 @@ export type MarkerData = {
   longitude: number;
   variant: MarkerVariant;
   rate?: string;
+  price?: string;
+  tripadvisorReviewScore?: number;
   currency?: string;
   currencyCode?: string;
   imageUrl?: string;
@@ -44,4 +46,6 @@ export type MapsProps = {
   className?: string;
   height?: string;
   fallback?: React.ReactNode;
+  perNightLabel?: string;
+  viewRoomRateLabel?: string;
 };

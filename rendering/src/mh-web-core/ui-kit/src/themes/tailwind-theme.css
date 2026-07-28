@@ -30,6 +30,8 @@
   --color-base-secondary-lower: var(--color-base-secondary-lower);
   --color-base-highlight-lower: var(--color-base-highlight-lower);
   --color-base-highlight-medium: var(--color-base-highlight-medium);
+  --color-base-marker-active: var(--color-functional-info-600);
+  --color-base-marker-new: var(--color-brand-minor-gold-600);
 
   /* Scrim Colors */
   --color-base-scrim-x-light: var(--color-base-scrim-x-light);

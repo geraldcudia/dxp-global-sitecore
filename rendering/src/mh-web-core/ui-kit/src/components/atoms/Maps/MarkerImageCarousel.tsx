@@ -62,7 +62,7 @@ export const MarkerImageCarousel = React.memo(function MarkerImageCarousel({
           <button
             type="button"
             onClick={handlePrevImage}
-            className="flex size-8 items-center justify-center bg-black/40 hover:bg-black/60 text-white pointer-events-auto"
+            className="flex size-8 items-center justify-center bg-black/40 hover:bg-black/60 text-white"
             aria-label="Previous image"
           >
             <DynamicIcon
@@ -74,7 +74,7 @@ export const MarkerImageCarousel = React.memo(function MarkerImageCarousel({
           <button
             type="button"
             onClick={handleNextImage}
-            className="flex size-8 items-center justify-center bg-black/40 hover:bg-black/60 text-white pointer-events-auto"
+            className="flex size-8 items-center justify-center bg-black/40 hover:bg-black/60 text-white"
             aria-label="Next image"
           >
             <DynamicIcon

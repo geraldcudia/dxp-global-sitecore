@@ -108,6 +108,19 @@ describe("Maps Component Suite", () => {
       render(<Maps {...defaultProps} center={{ lat: NaN, lng: NaN }} />);
       expect(screen.getByText("Map center coordinates are invalid.")).toBeInTheDocument();
     });
+
+    it("shows ExpandedMarker details overlay directly above the compact marker when clicked", async () => {
+      const user = userEvent.setup();
+      render(<Maps {...defaultProps} />);
+
+      const markerBtn = screen.getByRole("button", { name: /Anantara Siam/i });
+      await user.click(markerBtn);
+
+      expect(screen.getAllByText("Anantara Siam").length).toBe(2);
+      expect(screen.getAllByText("5,000").length).toBe(3);
+      expect(screen.getAllByText("THB").length).toBe(4);
+      expect(screen.getAllByText("4.8/5").length).toBe(2);
+    });
   });
 
   describe("ZoomControls Component", () => {
@@ -139,7 +152,7 @@ describe("Maps Component Suite", () => {
       expect(screen.getByText("4,500")).toBeInTheDocument();
       expect(screen.getByText("THB")).toBeInTheDocument();
       expect(screen.getByText("New")).toBeInTheDocument();
-      expect(screen.getByText("Anantara")).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Anantara/i })).toBeInTheDocument();
     });
   });
 
@@ -154,15 +167,23 @@ describe("Maps Component Suite", () => {
       expect(onClick).toHaveBeenCalledWith("1");
     });
 
-    it("renders ExpandedMarker when isActive is true", () => {
+    it("renders CompactMarker inside MapMarker as selected when isActive is true", () => {
       render(<MapMarker marker={defaultProps.markers[0]} isActive={true} />);
+      expect(screen.getByRole("button", { name: /Anantara Siam/i }).querySelector(".bg-base-marker-active")).toBeInTheDocument();
+      expect(screen.getAllByText("5,000").length).toBe(2);
+      expect(screen.getAllByText("THB").length).toBe(2);
+    });
+
+    it("renders ExpandedMarker component directly with details", () => {
+      render(<ExpandedMarker marker={defaultProps.markers[0]} />);
       expect(screen.getByText("Anantara Siam")).toBeInTheDocument();
-      expect(screen.getByText("5,000 THB")).toBeInTheDocument();
+      expect(screen.getByText("5,000")).toBeInTheDocument();
+      expect(screen.getByText("THB")).toBeInTheDocument();
       expect(screen.getByText("4.8/5")).toBeInTheDocument();
     });
 
-    it("renders expanded marker empty state when no images are provided", () => {
-      render(<MapMarker marker={defaultProps.markers[1]} isActive={true} />);
+    it("renders ExpandedMarker empty state when no images are provided", () => {
+      render(<ExpandedMarker marker={defaultProps.markers[1]} />);
       expect(screen.getByText("No image available")).toBeInTheDocument();
     });
 

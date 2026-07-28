@@ -13,6 +13,7 @@ import {
 import { PropertyCard } from "../../atoms/PropertyCard/property-card";
 import { Maps } from "../../atoms/Maps/maps";
 import type { MarkerData } from "../../atoms/Maps/maps.types";
+import { useRouter } from "next/navigation";
 
 import type { PropertyListItem } from "./property-listing-container.types";
 
@@ -76,19 +77,6 @@ export interface PropertyListingContainerProps {
   propertiesTrackedTemplate?: string;
 }
 
-const formatPrice = (amount: number, currency: string): string => {
-  try {
-    return new Intl.NumberFormat("en-US", {
-      style: "currency",
-      currency,
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 0,
-    }).format(amount);
-  } catch {
-    return `${currency} ${amount.toLocaleString("en-US")}`;
-  }
-};
-
 const defaultMapCenter = {
   lat: 13.7563,
   lng: 100.5018,
@@ -146,6 +134,7 @@ export const PropertyListingContainer: React.FC<
   noMatchingPropertiesLabel = "No Matching Properties",
   noMatchingPropertiesDescription = "Try widening your price range or other filter categories.",
 }) => {
+  const router = useRouter();
   const [viewMode, setViewMode] = useState<"list" | "map">(defaultViewMode);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [mapMounted, setMapMounted] = useState(false);
@@ -211,8 +200,11 @@ export const PropertyListingContainer: React.FC<
           latitude: p.location!.coordinates!.latitude,
           longitude: p.location!.coordinates!.longitude,
           variant: "compact" as const,
-          rate: formatPrice(p.pricePerNight, p.currency),
+          rate: p.pricePerNight?.toLocaleString("en-US") || "",
+          price: p.pricePerNight?.toLocaleString("en-US") || "",
+          currencyCode: p.currency || "",
           currency: p.currency,
+          tripadvisorReviewScore: p.tripadvisorReviewScore,
           hotelName: p.title || "",
           images:
             p.media?.gallery?.map((img) => ({
@@ -331,6 +323,14 @@ export const PropertyListingContainer: React.FC<
                   variant="light"
                   markers={markers}
                   className="h-full w-full"
+                  perNightLabel={perNightLabel}
+                  viewRoomRateLabel={bookingLabel}
+                  onViewRoomRate={(markerId) => {
+                    const marker = markers.find((m) => m.id === markerId);
+                    if (marker?.bookingUrl && marker.bookingUrl !== "#") {
+                      router.push(marker.bookingUrl);
+                    }
+                  }}
                 />
               )}
             </div>

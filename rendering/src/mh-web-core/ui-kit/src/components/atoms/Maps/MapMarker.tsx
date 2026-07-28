@@ -11,16 +11,20 @@ type MapMarkerProps = {
   marker: MarkerData;
   isActive?: boolean;
   onClick?: (id: string) => void;
-  onViewRoomRate?: (markerId: string) => void;
+  onViewRoomRate?: (id: string) => void;
   onOutsideClick?: () => void;
+  perNightLabel?: string;
+  viewRoomRateLabel?: string;
 };
 
 export const MapMarker = React.memo(function MapMarker({
   marker,
-  isActive,
+  isActive = false,
   onClick,
   onViewRoomRate,
   onOutsideClick,
+  perNightLabel,
+  viewRoomRateLabel,
 }: MapMarkerProps) {
   return (
     <AdvancedMarker
@@ -32,19 +36,27 @@ export const MapMarker = React.memo(function MapMarker({
       }}
       zIndex={isActive ? 100 : undefined}
     >
-      {isActive ? (
-        <ExpandedMarker
-          marker={marker}
-          onViewRoomRate={onViewRoomRate}
-          onOutsideClick={onOutsideClick}
-        />
-      ) : (
+      <div className="relative flex flex-col items-center">
+        {isActive && (
+          <div className="absolute bottom-full mb-3 z-50 hidden md:block">
+            <ExpandedMarker
+              marker={marker}
+              onViewRoomRate={onViewRoomRate}
+              onOutsideClick={onOutsideClick}
+              isModal={false}
+              perNightLabel={perNightLabel}
+              viewRoomRateLabel={viewRoomRateLabel}
+            />
+          </div>
+        )}
         <CompactMarker
           rate={marker.rate ?? ""}
           currencyCode={marker.currencyCode ?? ""}
           isNew={marker.isNew}
+          hotelName={marker.hotelName}
+          isSelected={isActive}
         />
-      )}
+      </div>
     </AdvancedMarker>
   );
 });

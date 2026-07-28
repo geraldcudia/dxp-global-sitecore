@@ -11,6 +11,7 @@ import {
 import type { MapsProps, MapVariant, MapStyle } from "./maps.types";
 import { MapMarker } from "./MapMarker";
 import { ZoomControls } from "./ZoomControls";
+import { ExpandedMarker } from "./ExpandedMarker";
 
 const MAP_STYLES: Record<MapVariant, MapStyle[] | undefined> = {
   light: undefined,
@@ -116,6 +117,8 @@ export const Maps = React.memo(function Maps({
   className,
   height = "100%",
   fallback,
+  perNightLabel = " / night",
+  viewRoomRateLabel = "View room rate",
 }: MapsProps) {
   const [activeMarkerId, setActiveMarkerId] = useState<string | null>(null);
 
@@ -134,9 +137,14 @@ export const Maps = React.memo(function Maps({
     [markers],
   );
 
+  const activeMarker = useMemo(
+    () => markers.find((m) => m.id === activeMarkerId),
+    [markers, activeMarkerId],
+  );
+
   const handleMarkerClick = useCallback(
     (id: string) => {
-      setActiveMarkerId(id);
+      setActiveMarkerId((prev) => (prev === id ? null : id));
       onMarkerClick?.(id);
     },
     [onMarkerClick],
@@ -167,7 +175,7 @@ export const Maps = React.memo(function Maps({
   }
 
   return (
-    <div className={className} style={{ height, width: "100%" }}>
+    <div className={`relative ${className || ""}`} style={{ height, width: "100%" }}>
       <APIProvider apiKey={apiKey}>
         <Map
           renderingType="RASTER"
@@ -192,6 +200,8 @@ export const Maps = React.memo(function Maps({
               onClick={handleMarkerClick}
               onViewRoomRate={onViewRoomRate}
               onOutsideClick={handleOutsideClick}
+              perNightLabel={perNightLabel}
+              viewRoomRateLabel={viewRoomRateLabel}
             />
           ))}
 
@@ -202,6 +212,19 @@ export const Maps = React.memo(function Maps({
           </MapControl>
         </Map>
       </APIProvider>
+
+      {activeMarker && (
+        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-[9999] w-full max-w-[300px] md:hidden">
+          <ExpandedMarker
+            marker={activeMarker}
+            onViewRoomRate={onViewRoomRate}
+            onOutsideClick={handleOutsideClick}
+            isModal={true}
+            perNightLabel={perNightLabel}
+            viewRoomRateLabel={viewRoomRateLabel}
+          />
+        </div>
+      )}
     </div>
   );
 });
