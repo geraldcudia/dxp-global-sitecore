@@ -24,10 +24,12 @@ export interface SearchInputPlaceItem {
 interface Fields {
   //Main Content
   PropertyListingUrl?: LinkField;
+  propertyDetailUrl?: LinkField;
   headerSearchTitle?: Field<string>;
   byDestinationLabel?: Field<string>;
   byExperienceLabel?: Field<string>;
   useCurrentLocationLabel?: Field<string>;
+  turnOnLocationAccessLabel?: Field<string>;
   recentSearchesSectionTitle?: Field<string>;
   exploreTheWorldSectionTitle?: Field<string>;
   curatedExperiencesSectionTitle?: Field<string>;
@@ -120,7 +122,7 @@ const SearchPanelInner = ({
     const checkIn = searchParams.get("checkIn") || dayjs().format("YYYY-MM-DD");
     const checkOut =
       searchParams.get("checkOut") ||
-      dayjs().add(1, "day").format("YYYY-MM-DD");
+      dayjs().add(2, "day").format("YYYY-MM-DD");
 
     const roomsStr = searchParams.get("rooms");
     const rooms = roomsStr ? parseInt(roomsStr, 10) : 1;
@@ -151,7 +153,9 @@ const SearchPanelInner = ({
   });
 
   const propertyListUrl =
-    fields?.PropertyListingUrl?.value?.href || "/properties";
+    fields?.PropertyListingUrl?.value?.href || "/property-listing";
+  const propertyDetailUrl =
+    fields?.propertyDetailUrl?.value?.href || "/property-details";
 
   const constructQueryString = (data: SearchData) => {
     const params = new URLSearchParams();
@@ -265,6 +269,9 @@ const SearchPanelInner = ({
     useCurrentLocationLabel:
       fields?.useCurrentLocationLabel?.value ||
       DEFAULT_LABELS.useCurrentLocationLabel,
+    turnOnLocationAccessLabel:
+      fields?.turnOnLocationAccessLabel?.value ||
+      DEFAULT_LABELS.turnOnLocationAccessLabel,
     recentSearchesSectionTitle:
       fields?.recentSearchesSectionTitle?.value ||
       DEFAULT_LABELS.recentSearchesSectionTitle,
@@ -346,6 +353,7 @@ const SearchPanelInner = ({
       initialSearchData={searchData}
       onSearch={handleSearch}
       labels={labels}
+      propertyDetailUrl={propertyDetailUrl}
     />
   );
 };

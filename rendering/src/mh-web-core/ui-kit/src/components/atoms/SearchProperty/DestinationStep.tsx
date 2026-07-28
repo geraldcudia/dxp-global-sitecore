@@ -1,30 +1,36 @@
 /* eslint-disable @next/next/no-img-element */
 import React, { useState, useEffect, useRef } from "react";
+import { useRouter } from "next/navigation";
 import { SearchData, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
-import { getDestinationSearch, type DestinationSearchData } from "../../../../../sdk-api/src";
+import {
+  getDestinationSearch,
+  type DestinationSearchData,
+} from "../../../../../sdk-api/src";
 import { useAtomValue, useSetAtom } from "jotai";
 import { searchExploreAtom, loadSearchExploreAtom } from "./search-state";
 
 interface DestinationStepProps {
   searchData: SearchData;
-  onChange: (destination: string, selectedExperience?: string) => void;
+  onChange: (
+    destination: string,
+    selectedExperience?: string,
+    cityCode?: string,
+    countryCode?: string,
+  ) => void;
   onContinue: () => void;
   labels: Required<SearchPropertyLabels>;
+  propertyDetailUrl?: string;
 }
-
-const RECENT_SEARCHES = [
-  { name: "Koh Samui, Thailand", subtitle: "Thailand · 14 properties" },
-  { name: "Anvani Riverside", subtitle: "Thailand · 14 properties" },
-  { name: "Anantara Bangkok", subtitle: "Thailand · 14 properties" },
-];
 
 export const DestinationStep: React.FC<DestinationStepProps> = ({
   searchData,
   onChange,
   onContinue,
   labels,
+  propertyDetailUrl,
 }) => {
+  const router = useRouter();
   const [activeTab, setActiveTab] = useState<"destination" | "experience">(
     searchData.selectedExperience ? "experience" : "destination",
   );
@@ -41,6 +47,19 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     useState<DestinationSearchData | null>(null);
   const [isSearching, setIsSearching] = useState(false);
 
+  const [recentSearches, setRecentSearches] = useState<
+    Array<{
+      name: string;
+      subtitle: string;
+      cityCode?: string;
+      countryCode?: string;
+      destinationType?: string;
+    }>
+  >([]);
+
+  const [hasLocationAccess, setHasLocationAccess] = useState<boolean>(false);
+  const [currentLocationText, setCurrentLocationText] = useState<string>("");
+
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -53,6 +72,161 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
   useEffect(() => {
     loadSearchExplore();
   }, [loadSearchExplore]);
+
+  useEffect(() => {
+    try {
+      const stored = localStorage.getItem("recent_searches");
+      if (stored) {
+        setRecentSearches(JSON.parse(stored));
+      }
+    } catch (e) {
+      console.error("Failed to read recent searches from localStorage:", e);
+    }
+  }, []);
+
+  const fetchLocationString = async (
+    lat: number,
+    lon: number,
+  ): Promise<string> => {
+    const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
+    if (!apiKey) {
+      console.warn("Google Maps API Key is missing.");
+      return "";
+    }
+
+    try {
+      const res = await fetch(
+        `https://maps.googleapis.com/maps/api/geocode/json?latlng=${lat},${lon}&key=${apiKey}`,
+      );
+
+      if (!res.ok) return "";
+
+      const data = await res.json();
+      if (data.status !== "OK" || !data.results || data.results.length === 0) {
+        return "";
+      }
+
+      const result = data.results[0];
+      const addressComponents = result.address_components || [];
+
+      // Find city (locality, suburb, administrative_area_level_2)
+      let city = "";
+      const cityTypes = [
+        "locality",
+        "sublocality_level_1",
+        "administrative_area_level_2",
+        "postal_town",
+      ];
+      for (const type of cityTypes) {
+        const comp = addressComponents.find(
+          (c: { types: string[]; long_name: string }) => c.types.includes(type),
+        );
+        if (comp) {
+          city = comp.long_name;
+          break;
+        }
+      }
+
+      // Find country
+      let country = "";
+      const countryComp = addressComponents.find(
+        (c: { types: string[]; long_name: string }) =>
+          c.types.includes("country"),
+      );
+      if (countryComp) {
+        country = countryComp.long_name;
+      }
+
+      return city && country ? `${city}, ${country}` : city || country || "";
+    } catch (e) {
+      console.error("Failed to reverse geocode:", e);
+      return "";
+    }
+  };
+
+  useEffect(() => {
+    if (typeof window !== "undefined" && navigator.geolocation) {
+      // Small wrapper to handle setting state after getting coords
+      const handleLocationSuccess = async (pos: GeolocationPosition) => {
+        const locText = await fetchLocationString(
+          pos.coords.latitude,
+          pos.coords.longitude,
+        );
+        if (locText) {
+          setCurrentLocationText(locText);
+        }
+      };
+
+      if (navigator.permissions) {
+        navigator.permissions
+          .query({ name: "geolocation" as PermissionName })
+          .then((result) => {
+            if (result.state === "granted") {
+              setHasLocationAccess(true);
+              navigator.geolocation.getCurrentPosition(
+                handleLocationSuccess,
+                () => setHasLocationAccess(false),
+              );
+            } else {
+              setHasLocationAccess(false);
+            }
+
+            // Listen for permission changes in real-time
+            result.onchange = () => {
+              if (result.state === "granted") {
+                setHasLocationAccess(true);
+                navigator.geolocation.getCurrentPosition(
+                  handleLocationSuccess,
+                  () => setHasLocationAccess(false),
+                );
+              } else {
+                setHasLocationAccess(false);
+                setCurrentLocationText("");
+              }
+            };
+          })
+          .catch((err) => console.error("Permissions query error:", err));
+      }
+    }
+  }, []);
+
+  const handleCurrentLocationClick = () => {
+    // If we already have access and text, just autofill it.
+    if (hasLocationAccess && currentLocationText) {
+      setInputValue(currentLocationText);
+      return;
+    }
+
+    // Otherwise, request position (triggers browser prompt if unasked)
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(
+        async (position) => {
+          setHasLocationAccess(true);
+          const locText = await fetchLocationString(
+            position.coords.latitude,
+            position.coords.longitude,
+          );
+
+          if (locText) {
+            setCurrentLocationText(locText);
+            setInputValue(locText);
+          }
+        },
+        (err) => {
+          console.error("Failed to get geolocation on click:", err);
+          setHasLocationAccess(false);
+          if (err.code === err.PERMISSION_DENIED) {
+            alert(
+              "Location access is blocked. Please allow location access in your browser settings to use this feature.",
+            );
+          }
+        },
+        { timeout: 10000 },
+      );
+    } else {
+      alert("Geolocation is not supported by your browser.");
+    }
+  };
 
   useEffect(() => {
     if (!inputValue || inputValue.trim().length < 2) {
@@ -110,6 +284,112 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     }
   };
 
+  const handleDestinationSelect = (dest: {
+    title: string;
+    destinationType: string;
+    cityCode?: string;
+    countryCode?: string;
+    countryName?: string;
+    propertyCount?: number;
+  }) => {
+    try {
+      const stored = localStorage.getItem("recent_searches");
+      let recent: Array<{
+        name: string;
+        subtitle: string;
+        cityCode?: string;
+        countryCode?: string;
+        destinationType?: string;
+      }> = stored ? JSON.parse(stored) : [];
+
+      const subtitleParts: string[] = [];
+      if (dest.countryName) subtitleParts.push(dest.countryName);
+      if (dest.propertyCount) {
+        subtitleParts.push(
+          `${dest.propertyCount} ${dest.propertyCount === 1 ? "property" : "properties"}`,
+        );
+      }
+      const subtitle =
+        subtitleParts.join(", ") ||
+        (dest.destinationType ? `Destination, ${dest.destinationType}` : "");
+
+      const newItem = {
+        name: dest.title,
+        subtitle: subtitle,
+        cityCode: dest.cityCode,
+        countryCode: dest.countryCode,
+        destinationType: dest.destinationType,
+      };
+
+      recent = recent.filter((item) => item.name !== newItem.name);
+      recent.unshift(newItem);
+      if (recent.length > 3) {
+        recent = recent.slice(0, 3);
+      }
+
+      localStorage.setItem("recent_searches", JSON.stringify(recent));
+      setRecentSearches(recent);
+    } catch (e) {
+      console.error("Failed to update recent searches in localStorage:", e);
+    }
+
+    setInputValue(dest.title);
+
+    const cityCode =
+      dest.destinationType === "city" ? dest.cityCode : undefined;
+    const countryCode =
+      dest.destinationType === "country" ? dest.countryCode : undefined;
+
+    onChange(dest.title, undefined, cityCode, countryCode);
+    setTimeout(onContinue, 150);
+  };
+
+  const handlePropertySelect = (property: {
+    propertyId: string;
+    title: string;
+  }) => {
+    onChange(property.title, undefined);
+
+    const updatedSearchData = {
+      ...searchData,
+      destination: property.title,
+    };
+
+    const params = new URLSearchParams();
+    if (updatedSearchData.destination)
+      params.set("destination", updatedSearchData.destination);
+    if (updatedSearchData.checkIn)
+      params.set("checkIn", updatedSearchData.checkIn);
+    if (updatedSearchData.checkOut)
+      params.set("checkOut", updatedSearchData.checkOut);
+    if (updatedSearchData.rooms)
+      params.set("rooms", updatedSearchData.rooms.toString());
+    if (updatedSearchData.adults)
+      params.set("adults", updatedSearchData.adults.toString());
+    if (updatedSearchData.children !== undefined)
+      params.set("child", updatedSearchData.children.toString());
+    if (updatedSearchData.selectedExperience)
+      params.set("selectedExperience", updatedSearchData.selectedExperience);
+    if (updatedSearchData.promoCode)
+      params.set("promoCode", updatedSearchData.promoCode);
+    if (updatedSearchData.cityCode)
+      params.set("cityCode", updatedSearchData.cityCode);
+    if (updatedSearchData.countryCode)
+      params.set("countryCode", updatedSearchData.countryCode);
+
+    let baseUrl = "";
+    const detailUrl = propertyDetailUrl || "/property-details";
+    if (detailUrl.includes("{propertyId}")) {
+      baseUrl = detailUrl.replace("{propertyId}", property.propertyId);
+    } else {
+      const base = detailUrl.endsWith("/") ? detailUrl.slice(0, -1) : detailUrl;
+      baseUrl = `${base}/${property.propertyId}`;
+    }
+
+    const finalUrl = `${baseUrl}?${params.toString()}`;
+    router.push(finalUrl);
+  };
+
   const handleOptionSelect = (name: string, isExperience = false) => {
     setInputValue(name);
     if (isExperience) {
@@ -128,7 +408,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       <>
         {parts.map((part, i) =>
           regex.test(part) ? (
-            <span key={i} className="text-base-information">
+            <span key={i} className="text-functional-info-500">
               {part}
             </span>
           ) : (
@@ -267,7 +547,16 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                             {apiSearchResults.destinations.map((r) => (
                               <button
                                 key={r.id}
-                                onClick={() => handleOptionSelect(r.title)}
+                                onClick={() =>
+                                  handleDestinationSelect({
+                                    title: r.title,
+                                    destinationType: r.destinationType,
+                                    cityCode: r.cityCode,
+                                    countryCode: r.countryCode,
+                                    countryName: r.countryName,
+                                    propertyCount: r.propertyCount,
+                                  })
+                                }
                                 className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
                               >
                                 <DynamicIcon
@@ -275,7 +564,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                                   className="size-[24px] text-text-on-light-strong shrink-0"
                                 />
                                 <div className="flex-1 min-w-0 flex flex-col">
-                                  <span className="font-sans font-semibold text-[16px] leading-[24px] text-base-information">
+                                  <span className="font-sans font-semibold text-[16px] leading-[24px] text-functional-info-500">
                                     {renderHighlightedText(r.title, inputValue)}
                                   </span>
                                   <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
@@ -302,7 +591,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                             {apiSearchResults.properties.map((r) => (
                               <button
                                 key={r.id}
-                                onClick={() => handleOptionSelect(r.title)}
+                                onClick={() => handlePropertySelect(r)}
                                 className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
                               >
                                 <DynamicIcon
@@ -340,9 +629,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 {/* Use my current location */}
                 <button
                   type="button"
-                  onClick={() =>
-                    handleOptionSelect(labels.nearLabel || "Bangkok, Thailand")
-                  }
+                  onClick={handleCurrentLocationClick}
                   className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
                 >
                   <div className="flex gap-[8px] items-center min-h-[44px] w-full">
@@ -354,41 +641,56 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                       <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
                         {labels.useCurrentLocationLabel}
                       </span>
-                      <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                        {labels.nearLabel}
-                      </span>
+                      {hasLocationAccess === false ? (
+                        <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
+                          {labels.turnOnLocationAccessLabel}
+                        </span>
+                      ) : currentLocationText ? (
+                        <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                          {`${labels.nearLabel} ${currentLocationText}`}
+                        </span>
+                      ) : null}
                     </div>
                   </div>
                 </button>
 
                 {/* RECENT SEARCHES */}
-                <div className="flex flex-col gap-[8px] items-start w-full">
-                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
-                    {labels.recentSearchesSectionTitle}
-                  </span>
-                  <div className="flex flex-col gap-[4px] w-full">
-                    {RECENT_SEARCHES.map((item) => (
-                      <button
-                        key={item.name}
-                        onClick={() => handleOptionSelect(item.name)}
-                        className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
-                      >
-                        <DynamicIcon
-                          name="recent"
-                          className="size-[24px] text-text-on-light-strong shrink-0"
-                        />
-                        <div className="flex-1 min-w-0 flex flex-col">
-                          <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
-                            {item.name}
-                          </span>
-                          <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                            {item.subtitle}
-                          </span>
-                        </div>
-                      </button>
-                    ))}
+                {recentSearches.length > 0 && (
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
+                      {labels.recentSearchesSectionTitle}
+                    </span>
+                    <div className="flex flex-col gap-[4px] w-full">
+                      {recentSearches.map((item) => (
+                        <button
+                          key={item.name}
+                          onClick={() =>
+                            handleDestinationSelect({
+                              title: item.name,
+                              destinationType: item.destinationType || "",
+                              cityCode: item.cityCode,
+                              countryCode: item.countryCode,
+                            })
+                          }
+                          className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
+                        >
+                          <DynamicIcon
+                            name="recent"
+                            className="size-[24px] text-text-on-light-strong shrink-0"
+                          />
+                          <div className="flex-1 min-w-0 flex flex-col">
+                            <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
+                              {item.name}
+                            </span>
+                            <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                              {item.subtitle}
+                            </span>
+                          </div>
+                        </button>
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
 
                 {/* TRENDING WORLDWIDE */}
                 {trendingItems.length > 0 && (
@@ -403,11 +705,12 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                           key={item.id}
                           type="button"
                           onClick={() =>
-                            handleOptionSelect(
-                              item.subtitle
+                            handleDestinationSelect({
+                              title: item.subtitle
                                 ? `${item.title}, ${item.subtitle}`
                                 : item.title,
-                            )
+                              destinationType: "",
+                            })
                           }
                           className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
                         >
@@ -444,9 +747,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               {/* Use my current location (also shown on Experience tab in Figma) */}
               <button
                 type="button"
-                onClick={() =>
-                  handleOptionSelect(labels.nearLabel || "Bangkok, Thailand")
-                }
+                onClick={handleCurrentLocationClick}
                 className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
               >
                 <div className="flex gap-[8px] items-center min-h-[44px] w-full">
@@ -458,9 +759,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                     <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
                       {labels.useCurrentLocationLabel}
                     </span>
-                    <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                      {labels.nearLabel}
-                    </span>
+                    {hasLocationAccess === false ? (
+                      <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
+                        {labels.turnOnLocationAccessLabel}
+                      </span>
+                    ) : currentLocationText ? (
+                      <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                        {`${labels.nearLabel} ${currentLocationText}`}
+                      </span>
+                    ) : null}
                   </div>
                 </div>
               </button>

@@ -24,6 +24,7 @@ interface SearchModalProps {
   onSearch: (data: SearchData) => void;
   maxMonth?: number;
   labels: Required<SearchPropertyLabels>;
+  propertyDetailUrl?: string;
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({
@@ -36,6 +37,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   onSearch,
   maxMonth,
   labels,
+  propertyDetailUrl,
 }) => {
   const [mounted, setMounted] = useState(false);
   const [isCustomGuestActive, setIsCustomGuestActive] = useState(false);
@@ -114,11 +116,19 @@ export const SearchModal: React.FC<SearchModalProps> = ({
             {currentStep === "destination" && (
               <DestinationStep
                 searchData={searchData}
-                onChange={(dest: string, experience?: string) => {
+                propertyDetailUrl={propertyDetailUrl}
+                onChange={(
+                  dest: string,
+                  experience?: string,
+                  cityCode?: string,
+                  countryCode?: string
+                ) => {
                   setSearchData((prev) => ({
                     ...prev,
                     destination: dest,
                     selectedExperience: experience,
+                    cityCode,
+                    countryCode,
                   }));
                 }}
                 onContinue={() => setCurrentStep("dates")}

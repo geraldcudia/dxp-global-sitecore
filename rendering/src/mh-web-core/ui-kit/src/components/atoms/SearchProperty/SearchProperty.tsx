@@ -1,5 +1,10 @@
 import React, { useState } from "react";
-import { SearchData, SearchStep, SearchPropertyLabels, DEFAULT_LABELS } from "./types";
+import {
+  SearchData,
+  SearchStep,
+  SearchPropertyLabels,
+  DEFAULT_LABELS,
+} from "./types";
 import { SearchInput } from "./SearchInput";
 import { SearchModal } from "./SearchModal";
 import dayjs from "dayjs";
@@ -13,12 +18,13 @@ export interface SearchPropertyProps {
   onSearch?: (data: SearchData) => void;
   maxMonth?: number;
   labels?: SearchPropertyLabels;
+  propertyDetailUrl?: string;
 }
 
 const DEFAULT_SEARCH_DATA: SearchData = {
   destination: "",
   checkIn: dayjs().format("YYYY-MM-DD"),
-  checkOut: dayjs().add(1, "day").format("YYYY-MM-DD"),
+  checkOut: dayjs().add(2, "day").format("YYYY-MM-DD"),
   rooms: 1,
   adults: 2,
   children: 0,
@@ -31,6 +37,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
   onSearch,
   maxMonth = 18,
   labels,
+  propertyDetailUrl,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [currentStep, setCurrentStep] = useState<SearchStep>("destination");
@@ -80,6 +87,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
         onSearch={handleSearchSubmit}
         maxMonth={maxMonth}
         labels={mergedLabels}
+        propertyDetailUrl={propertyDetailUrl}
       />
     </div>
   );
