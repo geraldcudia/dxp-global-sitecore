@@ -102,6 +102,17 @@ export interface PropertyListingFields {
   ClearAllLabel: Field<string>;
   ApplyLabel: Field<string>;
 
+  // Maps Labels
+  MapApiKeyRequiredLabel: Field<string>;
+  MapInvalidCoordinatesLabel: Field<string>;
+  NewLabel: Field<string>;
+  NoImageAvailableLabel: Field<string>;
+  PreviousImageLabel: Field<string>;
+  NextImageLabel: Field<string>;
+  MapZoomControlsLabel: Field<string>;
+  ZoomInLabel: Field<string>;
+  ZoomOutLabel: Field<string>;
+
   // Occupancy Picker Labels & Help Texts
   RoomLabel: Field<string>;
   AdultLabel: Field<string>;
@@ -166,6 +177,17 @@ const FALLBACKS = {
   childrenHelpText: { value: "Ages 0 to 11" },
   infantHelpText: { value: "Ages under 2" },
 
+  // Maps Labels
+  mapApiKeyRequiredLabel: { value: "Google Maps API key is required." },
+  mapInvalidCoordinatesLabel: { value: "Map center coordinates are invalid." },
+  newLabel: { value: "New" },
+  noImageAvailableLabel: { value: "No image available" },
+  previousImageLabel: { value: "Previous image" },
+  nextImageLabel: { value: "Next image" },
+  mapZoomControlsLabel: { value: "Map zoom controls" },
+  zoomInLabel: { value: "Zoom in" },
+  zoomOutLabel: { value: "Zoom out" },
+
   promoCodeLink: { value: { href: "#", text: "Have a Promo Code?" } },
   propertyDetailUrl: {
     value: {
@@ -222,6 +244,21 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     fields?.ChildrenHelpText ?? FALLBACKS.childrenHelpText;
   const infantHelpText = fields?.InfantHelpText ?? FALLBACKS.infantHelpText;
 
+  const mapApiKeyRequiredLabel =
+    fields?.MapApiKeyRequiredLabel ?? FALLBACKS.mapApiKeyRequiredLabel;
+  const mapInvalidCoordinatesLabel =
+    fields?.MapInvalidCoordinatesLabel ?? FALLBACKS.mapInvalidCoordinatesLabel;
+  const newLabel = fields?.NewLabel ?? FALLBACKS.newLabel;
+  const noImageAvailableLabel =
+    fields?.NoImageAvailableLabel ?? FALLBACKS.noImageAvailableLabel;
+  const previousImageLabel =
+    fields?.PreviousImageLabel ?? FALLBACKS.previousImageLabel;
+  const nextImageLabel = fields?.NextImageLabel ?? FALLBACKS.nextImageLabel;
+  const mapZoomControlsLabel =
+    fields?.MapZoomControlsLabel ?? FALLBACKS.mapZoomControlsLabel;
+  const zoomInLabel = fields?.ZoomInLabel ?? FALLBACKS.zoomInLabel;
+  const zoomOutLabel = fields?.ZoomOutLabel ?? FALLBACKS.zoomOutLabel;
+
   const promoCodeLink = fields?.PromoCodeLink ?? FALLBACKS.promoCodeLink;
   const propertyDetailUrl =
     fields?.PropertyDetailUrl ?? FALLBACKS.propertyDetailUrl;
@@ -264,6 +301,16 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     AdultHelpText: adultHelpText,
     ChildrenHelpText: childrenHelpText,
     InfantHelpText: infantHelpText,
+
+    MapApiKeyRequiredLabel: mapApiKeyRequiredLabel,
+    MapInvalidCoordinatesLabel: mapInvalidCoordinatesLabel,
+    NewLabel: newLabel,
+    NoImageAvailableLabel: noImageAvailableLabel,
+    PreviousImageLabel: previousImageLabel,
+    NextImageLabel: nextImageLabel,
+    MapZoomControlsLabel: mapZoomControlsLabel,
+    ZoomInLabel: zoomInLabel,
+    ZoomOutLabel: zoomOutLabel,
 
     PromoCodeLink: promoCodeLink,
     PropertyDetailUrl: propertyDetailUrl,
@@ -323,6 +370,15 @@ const PropertyListingContent = (props: PropertyListingProps) => {
       brandOptions={brandOptions}
       showBrand={guardedFields.ShowBrand?.value}
       propertyDetailUrl={propertyDetailUrlString}
+      mapApiKeyRequiredLabel={guardedFields.MapApiKeyRequiredLabel?.value}
+      mapInvalidCoordinatesLabel={guardedFields.MapInvalidCoordinatesLabel?.value}
+      newLabel={guardedFields.NewLabel?.value}
+      noImageAvailableLabel={guardedFields.NoImageAvailableLabel?.value}
+      previousImageLabel={guardedFields.PreviousImageLabel?.value}
+      nextImageLabel={guardedFields.NextImageLabel?.value}
+      mapZoomControlsLabel={guardedFields.MapZoomControlsLabel?.value}
+      zoomInLabel={guardedFields.ZoomInLabel?.value}
+      zoomOutLabel={guardedFields.ZoomOutLabel?.value}
     />
   );
 };

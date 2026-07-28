@@ -32,4 +32,9 @@ type Story = StoryObj<typeof ZoomControls>;
 
 export const Default: Story = {
   name: "Default",
+  args: {
+    mapZoomControlsLabel: "Map zoom controls",
+    zoomInLabel: "Zoom in",
+    zoomOutLabel: "Zoom out",
+  },
 };

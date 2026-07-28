@@ -28,11 +28,30 @@ const tivoliImages = [
   "https://images.unsplash.com/photo-1561501900-3701fa6a0864?auto=format&fit=crop&w=800&q=80",
 ];
 
+const BRAND_LOGOS: Record<string, { domain?: string; path: string }> = {
+  anantara: { path: "https://cdn.example.com/brands/anantara.svg" },
+  elewana: { path: "https://cdn.example.com/brands/elewana.svg" },
+  tivoli: { path: "https://cdn.example.com/brands/tivoli.svg" },
+  "nh-collection": { path: "https://cdn.example.com/brands/nh-collection.svg" },
+  avani: { path: "https://cdn.example.com/brands/avani.svg" },
+};
+
+type PropertyCardStoryProps = React.ComponentProps<typeof PropertyCard> & {
+  brandId?: "anantara" | "elewana" | "tivoli" | "nh-collection" | "avani" | "oaks" | "minor-reserve";
+};
+
 const meta = {
   title: "Atoms/PropertyCard",
   component: PropertyCard,
+  render: ({ brandId, ...args }: PropertyCardStoryProps) => {
+    const brandIcon = brandId ? BRAND_LOGOS[brandId] : undefined;
+    return <PropertyCard {...args} brandIcon={brandIcon} />;
+  },
   parameters: {
     layout: "padded",
+    nextjs: {
+      appDirectory: true,
+    },
     docs: {
       description: {
         component:
@@ -61,7 +80,7 @@ const meta = {
     },
     isRecommended: { control: "boolean", description: "Displays Info-Blue Recommended tag in image overlay" },
   },
-} satisfies Meta<typeof PropertyCard>;
+} satisfies Meta<PropertyCardStoryProps>;
 
 export default meta;
 
@@ -156,7 +175,7 @@ export const NHCollectionHorizontal: Story = {
     rating: 4.5,
     reviewCount: 112,
     stars: 4,
-    location: "Phuket, Thailand",
+    location: "Ph Phuket, Thailand",
     images: nhImages,
     currency: "THB",
     pricePerNight: 5500,
@@ -189,6 +208,20 @@ export const SingleImageNoCarousel: Story = {
 };
 
 export const GridView: Story = {
+  parameters: {
+    nextjs: {
+      appDirectory: true,
+    },
+  },
+  args: {
+    title: "",
+    rating: 0,
+    reviewCount: 0,
+    location: "",
+    images: [],
+    currency: "",
+    pricePerNight: 0,
+  },
   render: () => (
     <div className="flex flex-col gap-12 max-w-7xl mx-auto">
       <div className="flex flex-col gap-6">
@@ -205,7 +238,7 @@ export const GridView: Story = {
           currency="THB"
           pricePerNight={12500}
           tags={["Beach front", "Water sports centre", "Private beach"]}
-          brandId="anantara"
+          brandIcon={BRAND_LOGOS.anantara}
           isRecommended={true}
           variant="horizontal"
         />
@@ -219,7 +252,7 @@ export const GridView: Story = {
           currency="THB"
           pricePerNight={5500}
           tags={["Wellness", "Romantic", "Pet-friendly"]}
-          brandId="nh-collection"
+          brandIcon={BRAND_LOGOS["nh-collection"]}
           isRecommended={true}
           variant="horizontal"
         />
@@ -240,7 +273,7 @@ export const GridView: Story = {
             currency="THB"
             pricePerNight={12500}
             tags={["Beach front", "Private beach"]}
-            brandId="anantara"
+            brandIcon={BRAND_LOGOS.anantara}
             isRecommended={true}
             variant="vertical"
           />
@@ -254,7 +287,7 @@ export const GridView: Story = {
             currency="THB"
             pricePerNight={18500}
             tags={["Pool", "Nature Safari"]}
-            brandId="elewana"
+            brandIcon={BRAND_LOGOS.elewana}
             isRecommended={true}
             variant="vertical"
           />
@@ -268,7 +301,7 @@ export const GridView: Story = {
             currency="THB"
             pricePerNight={8500}
             tags={["Family", "Beach"]}
-            brandId="avani"
+            brandIcon={BRAND_LOGOS.avani}
             isRecommended={false}
             variant="vertical"
           />
