@@ -59,7 +59,7 @@ export interface SearchPropertyLabels {
   searchInputPlaceholders?: string[];
   phuketFallbackLabel?: string;
   bangkokFallbackLabel?: string;
-  nearBangkokLabel?: string;
+  nearLabel?: string;
   whereCanWeTakeYouLabel?: string;
   findWhatMovesYouLabel?: string;
 
@@ -133,7 +133,20 @@ export const DEFAULT_LABELS: Required<SearchPropertyLabels> = {
   headerRoomGuestTitle: "Room & Guest",
   headerReviewDetailsTitle: "Review details",
 
-  monthLabels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  monthLabels: [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ],
 
   searchInputPlaceholders: [
     "WHERE CAN WE TAKE YOU?",
@@ -143,7 +156,7 @@ export const DEFAULT_LABELS: Required<SearchPropertyLabels> = {
   ],
   phuketFallbackLabel: "Phuket",
   bangkokFallbackLabel: "Bangkok, Thailand",
-  nearBangkokLabel: "Near Bangkok, Thailand",
+  nearLabel: "Near Bangkok, Thailand",
   whereCanWeTakeYouLabel: "WHERE CAN WE TAKE YOU?",
   findWhatMovesYouLabel: "Find what moves you",
 

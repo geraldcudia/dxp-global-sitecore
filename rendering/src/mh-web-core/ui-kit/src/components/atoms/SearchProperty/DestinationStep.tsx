@@ -2,6 +2,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import { SearchData, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
+import { getDestinationSearch, type DestinationSearchData } from "../../../../../sdk-api/src";
+import { useAtomValue, useSetAtom } from "jotai";
+import { searchExploreAtom, loadSearchExploreAtom } from "./search-state";
 
 interface DestinationStepProps {
   searchData: SearchData;
@@ -15,81 +18,6 @@ const RECENT_SEARCHES = [
   { name: "Anvani Riverside", subtitle: "Thailand · 14 properties" },
   { name: "Anantara Bangkok", subtitle: "Thailand · 14 properties" },
 ];
-
-const TRENDING_WORLDWIDE = [
-  { name: "Sydney", country: "Australia" },
-  { name: "Paris", country: "France" },
-  { name: "Bangkok", country: "Thailand" },
-  { name: "Sanya", country: "China" },
-];
-
-const CURATED_EXPERIENCES = [
-  { name: "FIFA World Cup", country: "United States" },
-  { name: "Wimbledon Championships", country: "United Kingdom" },
-  { name: "Tennis", country: "Australia" },
-  { name: "Golf", country: "France" },
-];
-
-const SUGGESTED_RESULTS = [
-  {
-    name: "Phuket",
-    type: "destination",
-    subtitle: "Thailand · 14 properties",
-    icon: "marker-pin-01",
-  },
-  {
-    name: "Phuket International Airport (HKT)",
-    type: "destination",
-    subtitle: "Thailand · Airport",
-    icon: "airport",
-  },
-  {
-    name: "Anantara Mai Khao Phuket Villas",
-    type: "property",
-    subtitle: "Phuket, Thailand",
-    icon: "apartment",
-  },
-  {
-    name: "Avani+ Patong Phuket",
-    type: "property",
-    subtitle: "Phuket, Thailand",
-    icon: "apartment",
-  },
-  {
-    name: "Elephant Care Park Phuket",
-    type: "poi",
-    subtitle: "Phuket, Thailand",
-    icon: "things-to-do",
-  },
-  {
-    name: "Aquaria Phuket",
-    type: "poi",
-    subtitle: "Phuket, Thailand",
-    icon: "things-to-do",
-  },
-];
-
-// Beautiful high-resolution placeholder images from Unsplash for mockup data
-const TRENDING_IMGS: Record<string, string> = {
-  Sydney:
-    "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=600&q=80",
-  Paris:
-    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80",
-  Bangkok:
-    "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=600&q=80",
-  Sanya:
-    "https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=600&q=80",
-};
-
-const EXPERIENCES_IMGS: Record<string, string> = {
-  "FIFA World Cup":
-    "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=600&q=80",
-  "Wimbledon Championships":
-    "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=600&q=80",
-  Tennis:
-    "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=600&q=80",
-  Golf: "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?auto=format&fit=crop&w=600&q=80",
-};
 
 export const DestinationStep: React.FC<DestinationStepProps> = ({
   searchData,
@@ -105,6 +33,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       ? searchData.destination || ""
       : searchData.selectedExperience || "",
   );
+  const exploreState = useAtomValue(searchExploreAtom);
+  const loadSearchExplore = useSetAtom(loadSearchExploreAtom);
+  const { trendingItems, experienceItems, exploreTitles } = exploreState;
+
+  const [apiSearchResults, setApiSearchResults] =
+    useState<DestinationSearchData | null>(null);
+  const [isSearching, setIsSearching] = useState(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -114,6 +49,34 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     }, 100);
     return () => clearTimeout(timer);
   }, []);
+
+  useEffect(() => {
+    loadSearchExplore();
+  }, [loadSearchExplore]);
+
+  useEffect(() => {
+    if (!inputValue || inputValue.trim().length < 2) {
+      setApiSearchResults(null);
+      setIsSearching(false);
+      return;
+    }
+
+    setIsSearching(true);
+    const delayDebounceFn = setTimeout(async () => {
+      try {
+        const response = await getDestinationSearch({ q: inputValue });
+        if (response.status === 200 && response.data) {
+          setApiSearchResults(response.data.data);
+        }
+      } catch (err) {
+        console.error("Failed to fetch destination search results:", err);
+      } finally {
+        setIsSearching(false);
+      }
+    }, 300);
+
+    return () => clearTimeout(delayDebounceFn);
+  }, [inputValue]);
 
   const handleTabChange = (tab: "destination" | "experience") => {
     setActiveTab(tab);
@@ -175,22 +138,6 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       </>
     );
   };
-
-  const filteredResults = inputValue
-    ? SUGGESTED_RESULTS.filter(
-        (item) =>
-          item.name.toLowerCase().includes(inputValue.toLowerCase()) ||
-          item.subtitle.toLowerCase().includes(inputValue.toLowerCase()),
-      )
-    : [];
-
-  const filteredExperiences = inputValue
-    ? CURATED_EXPERIENCES.filter(
-        (item) =>
-          item.name.toLowerCase().includes(inputValue.toLowerCase()) ||
-          item.country.toLowerCase().includes(inputValue.toLowerCase()),
-      )
-    : CURATED_EXPERIENCES;
 
   return (
     <div className="flex flex-col h-full bg-white select-none">
@@ -305,120 +252,97 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
           {activeTab === "destination" ? (
             inputValue ? (
               // Filled input destination tab results
-              filteredResults.length > 0 ? (
-                <div className="flex flex-col gap-[24px] w-full">
-                  {/* Categorized Suggestions */}
-                  {/* 1. DESTINATION */}
-                  {filteredResults.some((r) => r.type === "destination") && (
-                    <div className="flex flex-col gap-[8px] items-start w-full">
-                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
-                        {labels.destinationsSectionTitle}
-                      </span>
-                      <div className="flex flex-col gap-[4px] w-full">
-                        {filteredResults
-                          .filter((r) => r.type === "destination")
-                          .map((r) => (
-                            <button
-                              key={r.name}
-                              onClick={() => handleOptionSelect(r.name)}
-                              className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
-                            >
-                              <DynamicIcon
-                                name={r.icon}
-                                className="size-[24px] text-text-on-light-strong shrink-0"
-                              />
-                              <div className="flex-1 min-w-0 flex flex-col">
-                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-base-information">
-                                  {renderHighlightedText(r.name, inputValue)}
-                                </span>
-                                <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                                  {r.subtitle}
-                                </span>
-                              </div>
-                            </button>
-                          ))}
-                      </div>
-                    </div>
-                  )}
+              inputValue.trim().length >= 2 ? (
+                (apiSearchResults?.destinations?.length || 0) > 0 ||
+                (apiSearchResults?.properties?.length || 0) > 0 ? (
+                  <div className="flex flex-col gap-[24px] w-full">
+                    {/* 1. DESTINATION FROM API */}
+                    {apiSearchResults?.destinations &&
+                      apiSearchResults.destinations.length > 0 && (
+                        <div className="flex flex-col gap-[8px] items-start w-full">
+                          <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
+                            {labels.destinationsSectionTitle}
+                          </span>
+                          <div className="flex flex-col gap-[4px] w-full">
+                            {apiSearchResults.destinations.map((r) => (
+                              <button
+                                key={r.id}
+                                onClick={() => handleOptionSelect(r.title)}
+                                className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
+                              >
+                                <DynamicIcon
+                                  name="marker-pin-01"
+                                  className="size-[24px] text-text-on-light-strong shrink-0"
+                                />
+                                <div className="flex-1 min-w-0 flex flex-col">
+                                  <span className="font-sans font-semibold text-[16px] leading-[24px] text-base-information">
+                                    {renderHighlightedText(r.title, inputValue)}
+                                  </span>
+                                  <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                                    {r.countryName || ""}
+                                    {r.propertyCount
+                                      ? ` · ${r.propertyCount} properties`
+                                      : ""}
+                                  </span>
+                                </div>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
 
-                  {/* 2. PROPERTIES */}
-                  {filteredResults.some((r) => r.type === "property") && (
-                    <div className="flex flex-col gap-[8px] items-start w-full">
-                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
-                        {labels.propertiesSectionTitle}
-                      </span>
-                      <div className="flex flex-col gap-[4px] w-full">
-                        {filteredResults
-                          .filter((r) => r.type === "property")
-                          .map((r) => (
-                            <button
-                              key={r.name}
-                              onClick={() => handleOptionSelect(r.name)}
-                              className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
-                            >
-                              <DynamicIcon
-                                name={r.icon}
-                                className="size-[24px] text-text-on-light-strong shrink-0"
-                              />
-                              <div className="flex-1 min-w-0 flex flex-col">
-                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
-                                  {renderHighlightedText(r.name, inputValue)}
-                                </span>
-                                <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                                  {r.subtitle}
-                                </span>
-                              </div>
-                            </button>
-                          ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {/* 3. POINTS OF INTEREST */}
-                  {filteredResults.some((r) => r.type === "poi") && (
-                    <div className="flex flex-col gap-[8px] items-start w-full">
-                      <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
-                        {labels.pointsOfInterestSectionTitle}
-                      </span>
-                      <div className="flex flex-col gap-[4px] w-full">
-                        {filteredResults
-                          .filter((r) => r.type === "poi")
-                          .map((r) => (
-                            <button
-                              key={r.name}
-                              onClick={() => handleOptionSelect(r.name)}
-                              className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
-                            >
-                              <DynamicIcon
-                                name={r.icon}
-                                className="size-[24px] text-text-on-light-strong shrink-0"
-                              />
-                              <div className="flex-1 min-w-0 flex flex-col">
-                                <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
-                                  {renderHighlightedText(r.name, inputValue)}
-                                </span>
-                                <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                                  {r.subtitle}
-                                </span>
-                              </div>
-                            </button>
-                          ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              ) : (
-                <div className="text-center py-12 text-text-on-light-subtle text-[16px]">
-                  {labels.noMatchingDestinationsLabel}
-                </div>
-              )
+                    {/* 2. PROPERTIES FROM API */}
+                    {apiSearchResults?.properties &&
+                      apiSearchResults.properties.length > 0 && (
+                        <div className="flex flex-col gap-[8px] items-start w-full">
+                          <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
+                            {labels.propertiesSectionTitle}
+                          </span>
+                          <div className="flex flex-col gap-[4px] w-full">
+                            {apiSearchResults.properties.map((r) => (
+                              <button
+                                key={r.id}
+                                onClick={() => handleOptionSelect(r.title)}
+                                className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
+                              >
+                                <DynamicIcon
+                                  name="apartment"
+                                  className="size-[24px] text-text-on-light-strong shrink-0"
+                                />
+                                <div className="flex-1 min-w-0 flex flex-col">
+                                  <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
+                                    {renderHighlightedText(r.title, inputValue)}
+                                  </span>
+                                  <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                                    {r.cityName}
+                                    {r.countryName ? `, ${r.countryName}` : ""}
+                                  </span>
+                                </div>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                  </div>
+                ) : isSearching ? (
+                  <div className="text-center py-12 text-text-on-light-subtle text-[16px]">
+                    {"Searching..."}
+                  </div>
+                ) : (
+                  <div className="text-center py-12 text-text-on-light-subtle text-[16px]">
+                    {labels.noMatchingDestinationsLabel}
+                  </div>
+                )
+              ) : null
             ) : (
               // Empty input destination tab defaults (Current location + Recent searches + Trending worldwide)
               <div className="flex flex-col gap-[24px] w-full">
                 {/* Use my current location */}
                 <button
                   type="button"
-                  onClick={() => handleOptionSelect(labels.nearBangkokLabel || "Bangkok, Thailand")}
+                  onClick={() =>
+                    handleOptionSelect(labels.nearLabel || "Bangkok, Thailand")
+                  }
                   className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
                 >
                   <div className="flex gap-[8px] items-center min-h-[44px] w-full">
@@ -431,7 +355,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                         {labels.useCurrentLocationLabel}
                       </span>
                       <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                        {labels.nearBangkokLabel}
+                        {labels.nearLabel}
                       </span>
                     </div>
                   </div>
@@ -467,42 +391,51 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                 </div>
 
                 {/* TRENDING WORLDWIDE */}
-                <div className="flex flex-col gap-[8px] items-start w-full">
-                  <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
-                    {labels.exploreTheWorldSectionTitle}
-                  </span>
-                  <div className="grid grid-cols-2 gap-[11px] sm:gap-[12px] w-full">
-                    {TRENDING_WORLDWIDE.map((item) => (
-                      <button
-                        key={item.name}
-                        type="button"
-                        onClick={() =>
-                          handleOptionSelect(`${item.name}, ${item.country}`)
-                        }
-                        className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
-                      >
-                        <img
-                          src={TRENDING_IMGS[item.name]}
-                          alt={item.name}
-                          className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-500 pointer-events-none"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(0,0,0,0.1)] from-[30%] to-[rgba(0,0,0,0.4)] to-[80%] pointer-events-none" />
+                {trendingItems.length > 0 && (
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
+                      {exploreTitles.destination ||
+                        labels.exploreTheWorldSectionTitle}
+                    </span>
+                    <div className="grid grid-cols-2 gap-[11px] sm:gap-[12px] w-full">
+                      {trendingItems.map((item) => (
+                        <button
+                          key={item.id}
+                          type="button"
+                          onClick={() =>
+                            handleOptionSelect(
+                              item.subtitle
+                                ? `${item.title}, ${item.subtitle}`
+                                : item.title,
+                            )
+                          }
+                          className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
+                        >
+                          <img
+                            src={item.imageUrl}
+                            alt={item.title}
+                            className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-500 pointer-events-none"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-b from-[rgba(0,0,0,0.1)] from-[30%] to-[rgba(0,0,0,0.4)] to-[80%] pointer-events-none" />
 
-                        <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center text-center pointer-events-none">
-                          <span className="font-sans font-semibold text-[14px] leading-[16px] tracking-[1.4px] uppercase text-white">
-                            {item.country}
-                          </span>
-                        </div>
+                          {item.subtitle && (
+                            <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center text-center pointer-events-none">
+                              <span className="font-sans font-semibold text-[14px] leading-[16px] tracking-[1.4px] uppercase text-white">
+                                {item.subtitle}
+                              </span>
+                            </div>
+                          )}
 
-                        <div className="absolute bottom-[0.33px] left-0 right-0 p-[24px] flex flex-col items-center justify-center text-center pointer-events-none">
-                          <span className="font-display font-bold text-[30px] leading-[27px] text-white uppercase tracking-normal">
-                            {item.name}
-                          </span>
-                        </div>
-                      </button>
-                    ))}
+                          <div className="absolute bottom-[0.33px] left-0 right-0 p-[24px] flex flex-col items-center justify-center text-center pointer-events-none">
+                            <span className="font-display font-bold text-[30px] leading-[27px] text-white uppercase tracking-normal">
+                              {item.title}
+                            </span>
+                          </div>
+                        </button>
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
             )
           ) : (
@@ -511,7 +444,9 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               {/* Use my current location (also shown on Experience tab in Figma) */}
               <button
                 type="button"
-                onClick={() => handleOptionSelect(labels.nearBangkokLabel || "Bangkok, Thailand")}
+                onClick={() =>
+                  handleOptionSelect(labels.nearLabel || "Bangkok, Thailand")
+                }
                 className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
               >
                 <div className="flex gap-[8px] items-center min-h-[44px] w-full">
@@ -524,45 +459,46 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                       {labels.useCurrentLocationLabel}
                     </span>
                     <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                      {labels.nearBangkokLabel}
+                      {labels.nearLabel}
                     </span>
                   </div>
                 </div>
               </button>
 
               {/* CURATED EXPERIENCES */}
-              {filteredExperiences.length > 0 && (
+              {!inputValue && experienceItems.length > 0 && (
                 <div className="flex flex-col gap-[8px] items-start w-full">
                   <span className="font-sans font-bold text-[16px] leading-[24px] tracking-[1.6px] uppercase text-text-on-light-strong w-full">
-                    {labels.curatedExperiencesSectionTitle}
+                    {exploreTitles.experience ||
+                      labels.curatedExperiencesSectionTitle}
                   </span>
 
                   <div className="grid grid-cols-2 gap-[11px] sm:gap-[12px] w-full">
-                    {filteredExperiences.map((item) => (
+                    {experienceItems.map((item) => (
                       <button
-                        key={item.name}
+                        key={item.id}
                         type="button"
-                        onClick={() => handleOptionSelect(item.name, true)}
+                        onClick={() => handleOptionSelect(item.title, true)}
                         className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
                       >
                         <img
-                          src={
-                            EXPERIENCES_IMGS[item.name] || TRENDING_IMGS.Sydney
-                          }
-                          alt={item.name}
+                          src={item.imageUrl}
+                          alt={item.title}
                           className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-500 pointer-events-none"
                         />
                         <div className="absolute inset-0 bg-gradient-to-b from-[rgba(0,0,0,0.1)] from-[30%] to-[rgba(0,0,0,0.4)] to-[80%] pointer-events-none" />
 
-                        <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center pointer-events-none">
-                          <span className="font-sans font-semibold text-[14px] leading-[16px] tracking-[1.4px] uppercase text-white">
-                            {item.country}
-                          </span>
-                        </div>
+                        {item.subtitle && (
+                          <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center pointer-events-none">
+                            <span className="font-sans font-semibold text-[14px] leading-[16px] tracking-[1.4px] uppercase text-white">
+                              {item.subtitle}
+                            </span>
+                          </div>
+                        )}
 
                         <div className="absolute bottom-[0.33px] left-0 right-0 p-[24px] flex flex-col items-center justify-center text-center pointer-events-none">
                           <span className="font-display font-bold text-[30px] leading-[27px] text-white uppercase tracking-normal whitespace-normal break-words">
-                            {item.name}
+                            {item.title}
                           </span>
                         </div>
                       </button>

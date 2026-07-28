@@ -18,7 +18,7 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "contentInstance",
         },
       },
     },
@@ -36,7 +36,7 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "memberInstance",
         },
       },
     },
@@ -55,7 +55,7 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "reservationInstance",
         },
       },
     },
@@ -74,7 +74,7 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "paymentInstance",
         },
       },
     },

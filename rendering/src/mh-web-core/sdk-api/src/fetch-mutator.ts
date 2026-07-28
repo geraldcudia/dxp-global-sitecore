@@ -1,37 +1,20 @@
 import { BFF_BASE_URL } from "./config";
 
-export const customInstance = async <T>(
+// 1. Create a generic core fetcher that takes an API prefix
+const coreFetch = async <T>(
+  apiPrefix: string,
   url: string,
-  options?: RequestInit
+  options?: RequestInit,
 ): Promise<T> => {
-  let targetUrl = url;
-  if (
-    url.startsWith("/content/") ||
-    url.startsWith("/v1/properties") ||
-    url.startsWith("/v1/destination-search") ||
-    url.startsWith("/v1/search/") ||
-    url.startsWith("/v1/home/") ||
-    url.startsWith("/v1/layout/") ||
-    url.startsWith("/v1/price-calendar") ||
-    url.startsWith("/v1/static-resources")
-  ) {
-    if (url.startsWith("/content/")) {
-      targetUrl = `/api${url}`;
-    } else {
-      targetUrl = `/api/content${url}`;
-    }
-  } else if (url.startsWith("/v1/reservations") || url.startsWith("/v1/reference")) {
-    targetUrl = `/api/reservations${url}`;
-  } else if (url.startsWith("/v1/gha/")) {
-    targetUrl = `/api/member${url}`;
-  } else if (url.startsWith("/v1/payment/") || url.startsWith("/v1/juspay-demo/")) {
-    targetUrl = `/api/payment${url}`;
-  }
+  // apiPrefix will be something like "/api/content"
+  // url will be something like "/v1/properties"
+
+  // Clean up URL formatting
+  const formattedUrl = url.startsWith("/") ? url : `/${url}`;
+  const targetUrl = `${apiPrefix}${formattedUrl}`;
 
   const base = BFF_BASE_URL.replace(/\/$/, "");
-  const fullUrl = base
-    ? `${base}${targetUrl.startsWith("/") ? targetUrl : `/${targetUrl}`}`
-    : targetUrl;
+  const fullUrl = base ? `${base}${targetUrl}` : targetUrl;
 
   const res = await fetch(fullUrl, {
     ...options,
@@ -44,7 +27,7 @@ export const customInstance = async <T>(
   const body = await res.text();
   if (!res.ok) {
     const err = new Error(
-      `Request failed: ${res.status} ${res.statusText}`
+      `Request failed: ${res.status} ${res.statusText}`,
     ) as Error & {
       status?: number;
       body?: string;
@@ -57,3 +40,20 @@ export const customInstance = async <T>(
   const data = body ? JSON.parse(body) : null;
   return { data, status: res.status, headers: res.headers } as T;
 };
+
+// 2. Export named instances for Orval to consume
+export const contentInstance = <T>(url: string, options?: RequestInit) =>
+  coreFetch<T>(
+    url.startsWith("/content/") ? "/api" : "/api/content",
+    url,
+    options,
+  );
+
+export const reservationInstance = <T>(url: string, options?: RequestInit) =>
+  coreFetch<T>("/api/reservations", url, options);
+
+export const memberInstance = <T>(url: string, options?: RequestInit) =>
+  coreFetch<T>("/api/member", url, options);
+
+export const paymentInstance = <T>(url: string, options?: RequestInit) =>
+  coreFetch<T>("/api/payment", url, options);

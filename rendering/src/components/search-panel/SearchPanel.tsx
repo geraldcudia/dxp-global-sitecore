@@ -14,7 +14,6 @@ import {
 import dayjs from "dayjs";
 import { useTranslations } from "next-intl";
 
-
 export interface SearchInputPlaceItem {
   id?: string;
   fields: {
@@ -181,99 +180,163 @@ const SearchPanelInner = ({
 
   // Map Sitecore Fields directly falling back to DEFAULT_LABELS values
   const labels: SearchPropertyLabels = {
+    editLabel: fields?.editLabel?.value || DEFAULT_LABELS.editLabel,
+    continueLabel: fields?.continueLabel?.value || DEFAULT_LABELS.continueLabel,
+    chooseDatesLabel:
+      fields?.chooseDatesLabel?.value || DEFAULT_LABELS.chooseDatesLabel,
+    selectDatesLabel:
+      fields?.selectDatesLabel?.value || DEFAULT_LABELS.selectDatesLabel,
+    roomSingleLabel:
+      fields?.roomSingleLabel?.value || DEFAULT_LABELS.roomSingleLabel,
+    roomPluralLabel:
+      fields?.roomPluralLabel?.value || DEFAULT_LABELS.roomPluralLabel,
+    guestSingleLabel:
+      fields?.guestSingleLabel?.value || DEFAULT_LABELS.guestSingleLabel,
+    guestPluralLabel:
+      fields?.guestPluralLabel?.value || DEFAULT_LABELS.guestPluralLabel,
+    nightSingleLabel:
+      fields?.nightSingleLabel?.value || DEFAULT_LABELS.nightSingleLabel,
+    nightPluralLabel:
+      fields?.nightPluralLabel?.value || DEFAULT_LABELS.nightPluralLabel,
+    searchPropertiesLabel:
+      fields?.searchPropertiesLabel?.value ||
+      DEFAULT_LABELS.searchPropertiesLabel,
+    ageBasedRatesLabel:
+      fields?.ageBasedRatesLabel?.value || DEFAULT_LABELS.ageBasedRatesLabel,
+    orLabel: fields?.orLabel?.value || DEFAULT_LABELS.orLabel,
+    customLabel: fields?.customLabel?.value || DEFAULT_LABELS.customLabel,
+    customSubtitle:
+      fields?.customSubtitle?.value || DEFAULT_LABELS.customSubtitle,
+    removeLabel: fields?.removeLabel?.value || DEFAULT_LABELS.removeLabel,
+    headerSearchTitle:
+      fields?.headerSearchTitle?.value || DEFAULT_LABELS.headerSearchTitle,
+    headerDatesTitle:
+      fields?.headerDatesTitle?.value || DEFAULT_LABELS.headerDatesTitle,
+    headerRoomGuestTitle:
+      fields?.headerRoomGuestTitle?.value ||
+      DEFAULT_LABELS.headerRoomGuestTitle,
+    headerReviewDetailsTitle:
+      fields?.headerReviewDetailsTitle?.value ||
+      DEFAULT_LABELS.headerReviewDetailsTitle,
 
-  editLabel: fields?.editLabel?.value || DEFAULT_LABELS.editLabel,
-  continueLabel: fields?.continueLabel?.value || DEFAULT_LABELS.continueLabel,
-  chooseDatesLabel: fields?.chooseDatesLabel?.value || DEFAULT_LABELS.chooseDatesLabel,
-  selectDatesLabel: fields?.selectDatesLabel?.value || DEFAULT_LABELS.selectDatesLabel,
-  roomSingleLabel: fields?.roomSingleLabel?.value || DEFAULT_LABELS.roomSingleLabel,
-  roomPluralLabel: fields?.roomPluralLabel?.value || DEFAULT_LABELS.roomPluralLabel,
-  guestSingleLabel: fields?.guestSingleLabel?.value || DEFAULT_LABELS.guestSingleLabel,
-  guestPluralLabel: fields?.guestPluralLabel?.value || DEFAULT_LABELS.guestPluralLabel,
-  nightSingleLabel: fields?.nightSingleLabel?.value || DEFAULT_LABELS.nightSingleLabel,
-  nightPluralLabel: fields?.nightPluralLabel?.value || DEFAULT_LABELS.nightPluralLabel,
-  searchPropertiesLabel: fields?.searchPropertiesLabel?.value || DEFAULT_LABELS.searchPropertiesLabel,
-  ageBasedRatesLabel: fields?.ageBasedRatesLabel?.value || DEFAULT_LABELS.ageBasedRatesLabel,
-  orLabel: fields?.orLabel?.value || DEFAULT_LABELS.orLabel,
-  customLabel: fields?.customLabel?.value || DEFAULT_LABELS.customLabel,
-  customSubtitle: fields?.customSubtitle?.value || DEFAULT_LABELS.customSubtitle,
-  removeLabel: fields?.removeLabel?.value || DEFAULT_LABELS.removeLabel,
-  headerSearchTitle: fields?.headerSearchTitle?.value || DEFAULT_LABELS.headerSearchTitle,
-  headerDatesTitle: fields?.headerDatesTitle?.value || DEFAULT_LABELS.headerDatesTitle,
-  headerRoomGuestTitle: fields?.headerRoomGuestTitle?.value || DEFAULT_LABELS.headerRoomGuestTitle,
-  headerReviewDetailsTitle: fields?.headerReviewDetailsTitle?.value || DEFAULT_LABELS.headerReviewDetailsTitle,
- 
-  monthLabels: [
-    t("January"),
-    t("February"),
-    t("March"),
-    t("April"),
-    t("May"),
-    t("June"),
-    t("July"),
-    t("August"),
-    t("September"),
-    t("October"),
-    t("November"),
-    t("December"),
-  ],
- 
-  searchInputPlaceholders: fields?.searchInputPlaceholders
-        .map((item) => item?.fields?.Text?.value)
-        .filter((val): val is string => !!val),
-        
-  nearBangkokLabel: fields?.nearLabel?.value || DEFAULT_LABELS.nearBangkokLabel,
-  whereCanWeTakeYouLabel: fields?.whereCanWeTakeYouLabel?.value || DEFAULT_LABELS.whereCanWeTakeYouLabel,
-  findWhatMovesYouLabel: fields?.findWhatMovesYouLabel?.value || DEFAULT_LABELS.findWhatMovesYouLabel,
+    monthLabels: [
+      t("January"),
+      t("February"),
+      t("March"),
+      t("April"),
+      t("May"),
+      t("June"),
+      t("July"),
+      t("August"),
+      t("September"),
+      t("October"),
+      t("November"),
+      t("December"),
+    ],
 
-  byDestinationLabel: fields?.byDestinationLabel?.value || DEFAULT_LABELS.byDestinationLabel,
-  byExperienceLabel: fields?.byExperienceLabel?.value || DEFAULT_LABELS.byExperienceLabel,
-  destinationsSectionTitle: fields?.destinationsSectionTitle?.value || DEFAULT_LABELS.destinationsSectionTitle,
-  propertiesSectionTitle: fields?.propertiesSectionTitle?.value || DEFAULT_LABELS.propertiesSectionTitle,
-  pointsOfInterestSectionTitle: fields?.pointsOfInterestSectionTitle?.value || DEFAULT_LABELS.pointsOfInterestSectionTitle,
-  noMatchingDestinationsLabel: fields?.noMatchingDestinationsLabel?.value || DEFAULT_LABELS.noMatchingDestinationsLabel,
-  useCurrentLocationLabel: fields?.useCurrentLocationLabel?.value || DEFAULT_LABELS.useCurrentLocationLabel,
-  recentSearchesSectionTitle: fields?.recentSearchesSectionTitle?.value || DEFAULT_LABELS.recentSearchesSectionTitle,
-  exploreTheWorldSectionTitle: fields?.exploreTheWorldSectionTitle?.value || DEFAULT_LABELS.exploreTheWorldSectionTitle,
-  curatedExperiencesSectionTitle: fields?.curatedExperiencesSectionTitle?.value || DEFAULT_LABELS.curatedExperiencesSectionTitle,
- 
-  exactDateTabLabel: fields?.exactDateTabLabel?.value || DEFAULT_LABELS.exactDateTabLabel,
-  flexibleTabLabel: fields?.flexibleTabLabel?.value || DEFAULT_LABELS.flexibleTabLabel,
-  whenAreYouStayingHeading: fields?.whenAreYouStayingHeading?.value || DEFAULT_LABELS.whenAreYouStayingHeading,
-  checkInLabel: fields?.checkInLabel?.value || DEFAULT_LABELS.checkInLabel,
-  checkOutLabel: fields?.checkOutLabel?.value || DEFAULT_LABELS.checkOutLabel,
+    searchInputPlaceholders: fields?.searchInputPlaceholders
+      .map((item) => item?.fields?.Text?.value)
+      .filter((val): val is string => !!val),
 
-  whosStayingHeading: fields?.whosStayingHeading?.value || DEFAULT_LABELS.whosStayingHeading,
-  roomHeaderPrefix: fields?.roomHeaderPrefix?.value || DEFAULT_LABELS.roomHeaderPrefix,
-  adultsLabel: fields?.adultsLabel?.value || DEFAULT_LABELS.adultsLabel,
-  childrenLabel: fields?.childrenLabel?.value || DEFAULT_LABELS.childrenLabel,
-  addAnotherRoomLabel: fields?.addAnotherRoomLabel?.value || DEFAULT_LABELS.addAnotherRoomLabel,
-  presetLastBookingName: fields?.presetLastBookingName?.value || DEFAULT_LABELS.presetLastBookingName,
-  presetLastBookingSubtitle: fields?.presetLastBookingSubtitle?.value || DEFAULT_LABELS.presetLastBookingSubtitle,
-  presetJustMeName: fields?.presetJustMeName?.value || DEFAULT_LABELS.presetJustMeName,
-  presetJustMeSubtitle: fields?.presetJustMeSubtitle?.value || DEFAULT_LABELS.presetJustMeSubtitle,
-  presetTwoOfUsName: fields?.presetTwoOfUsName?.value || DEFAULT_LABELS.presetTwoOfUsName,
-  presetTwoOfUsSubtitle: fields?.presetTwoOfUsSubtitle?.value || DEFAULT_LABELS.presetTwoOfUsSubtitle,
-  presetGroupFriendsName: fields?.presetGroupFriendsName?.value || DEFAULT_LABELS.presetGroupFriendsName,
-  presetGroupFriendsSubtitle: fields?.presetGroupFriendsSubtitle?.value || DEFAULT_LABELS.presetGroupFriendsSubtitle,
+    nearLabel: fields?.nearLabel?.value || DEFAULT_LABELS.nearLabel,
+    whereCanWeTakeYouLabel:
+      fields?.whereCanWeTakeYouLabel?.value ||
+      DEFAULT_LABELS.whereCanWeTakeYouLabel,
+    findWhatMovesYouLabel:
+      fields?.findWhatMovesYouLabel?.value ||
+      DEFAULT_LABELS.findWhatMovesYouLabel,
 
-  destinationLabel: fields?.destinationLabel?.value || DEFAULT_LABELS.destinationLabel,
-  datesLabel: fields?.datesLabel?.value || DEFAULT_LABELS.datesLabel,
-  roomsLabel: fields?.roomsLabel?.value || DEFAULT_LABELS.roomsLabel,
-  addPromoCodeLabel: fields?.addPromoCodeLabel?.value || DEFAULT_LABELS.addPromoCodeLabel,
-  enterPromoCodePlaceholder: fields?.enterPromoCodePlaceholder?.value || DEFAULT_LABELS.enterPromoCodePlaceholder,
-  includeTaxesLabel: fields?.includeTaxesLabel?.value || DEFAULT_LABELS.includeTaxesLabel,
+    byDestinationLabel:
+      fields?.byDestinationLabel?.value || DEFAULT_LABELS.byDestinationLabel,
+    byExperienceLabel:
+      fields?.byExperienceLabel?.value || DEFAULT_LABELS.byExperienceLabel,
+    destinationsSectionTitle:
+      fields?.destinationsSectionTitle?.value ||
+      DEFAULT_LABELS.destinationsSectionTitle,
+    propertiesSectionTitle:
+      fields?.propertiesSectionTitle?.value ||
+      DEFAULT_LABELS.propertiesSectionTitle,
+    pointsOfInterestSectionTitle:
+      fields?.pointsOfInterestSectionTitle?.value ||
+      DEFAULT_LABELS.pointsOfInterestSectionTitle,
+    noMatchingDestinationsLabel:
+      fields?.noMatchingDestinationsLabel?.value ||
+      DEFAULT_LABELS.noMatchingDestinationsLabel,
+    useCurrentLocationLabel:
+      fields?.useCurrentLocationLabel?.value ||
+      DEFAULT_LABELS.useCurrentLocationLabel,
+    recentSearchesSectionTitle:
+      fields?.recentSearchesSectionTitle?.value ||
+      DEFAULT_LABELS.recentSearchesSectionTitle,
+    exploreTheWorldSectionTitle:
+      fields?.exploreTheWorldSectionTitle?.value ||
+      DEFAULT_LABELS.exploreTheWorldSectionTitle,
+    curatedExperiencesSectionTitle:
+      fields?.curatedExperiencesSectionTitle?.value ||
+      DEFAULT_LABELS.curatedExperiencesSectionTitle,
 
-  weekdayLabels: [
-    t("Monday"),
-    t("Tuesday"),
-    t("Wednesday"),
-    t("Thursday"),
-    t("Friday"),
-    t("Saturday"),
-    t("Sunday")
-  ],
-    
+    exactDateTabLabel:
+      fields?.exactDateTabLabel?.value || DEFAULT_LABELS.exactDateTabLabel,
+    flexibleTabLabel:
+      fields?.flexibleTabLabel?.value || DEFAULT_LABELS.flexibleTabLabel,
+    whenAreYouStayingHeading:
+      fields?.whenAreYouStayingHeading?.value ||
+      DEFAULT_LABELS.whenAreYouStayingHeading,
+    checkInLabel: fields?.checkInLabel?.value || DEFAULT_LABELS.checkInLabel,
+    checkOutLabel: fields?.checkOutLabel?.value || DEFAULT_LABELS.checkOutLabel,
+
+    whosStayingHeading:
+      fields?.whosStayingHeading?.value || DEFAULT_LABELS.whosStayingHeading,
+    roomHeaderPrefix:
+      fields?.roomHeaderPrefix?.value || DEFAULT_LABELS.roomHeaderPrefix,
+    adultsLabel: fields?.adultsLabel?.value || DEFAULT_LABELS.adultsLabel,
+    childrenLabel: fields?.childrenLabel?.value || DEFAULT_LABELS.childrenLabel,
+    addAnotherRoomLabel:
+      fields?.addAnotherRoomLabel?.value || DEFAULT_LABELS.addAnotherRoomLabel,
+    presetLastBookingName:
+      fields?.presetLastBookingName?.value ||
+      DEFAULT_LABELS.presetLastBookingName,
+    presetLastBookingSubtitle:
+      fields?.presetLastBookingSubtitle?.value ||
+      DEFAULT_LABELS.presetLastBookingSubtitle,
+    presetJustMeName:
+      fields?.presetJustMeName?.value || DEFAULT_LABELS.presetJustMeName,
+    presetJustMeSubtitle:
+      fields?.presetJustMeSubtitle?.value ||
+      DEFAULT_LABELS.presetJustMeSubtitle,
+    presetTwoOfUsName:
+      fields?.presetTwoOfUsName?.value || DEFAULT_LABELS.presetTwoOfUsName,
+    presetTwoOfUsSubtitle:
+      fields?.presetTwoOfUsSubtitle?.value ||
+      DEFAULT_LABELS.presetTwoOfUsSubtitle,
+    presetGroupFriendsName:
+      fields?.presetGroupFriendsName?.value ||
+      DEFAULT_LABELS.presetGroupFriendsName,
+    presetGroupFriendsSubtitle:
+      fields?.presetGroupFriendsSubtitle?.value ||
+      DEFAULT_LABELS.presetGroupFriendsSubtitle,
+
+    destinationLabel:
+      fields?.destinationLabel?.value || DEFAULT_LABELS.destinationLabel,
+    datesLabel: fields?.datesLabel?.value || DEFAULT_LABELS.datesLabel,
+    roomsLabel: fields?.roomsLabel?.value || DEFAULT_LABELS.roomsLabel,
+    addPromoCodeLabel:
+      fields?.addPromoCodeLabel?.value || DEFAULT_LABELS.addPromoCodeLabel,
+    enterPromoCodePlaceholder:
+      fields?.enterPromoCodePlaceholder?.value ||
+      DEFAULT_LABELS.enterPromoCodePlaceholder,
+    includeTaxesLabel:
+      fields?.includeTaxesLabel?.value || DEFAULT_LABELS.includeTaxesLabel,
+
+    weekdayLabels: [
+      t("Monday"),
+      t("Tuesday"),
+      t("Wednesday"),
+      t("Thursday"),
+      t("Friday"),
+      t("Saturday"),
+      t("Sunday"),
+    ],
   };
 
   return (

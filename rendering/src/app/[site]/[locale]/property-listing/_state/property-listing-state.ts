@@ -1,6 +1,6 @@
 import { atom } from "jotai";
 import dayjs from "dayjs";
-import { getPropertyListSearch } from "../../../../../mh-web-core/sdk-api/src/generated/content/properties/properties";
+import { getPropertyListSearch } from "src/mh-web-core/sdk-api/src";
 import type { PropertyListItem } from "src/mh-web-core/ui-kit/src/components/molecules/PropertyListingContainer/property-listing-container";
 
 export type PropertyListingStatus = "idle" | "loading" | "success" | "error";
