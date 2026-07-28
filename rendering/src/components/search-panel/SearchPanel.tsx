@@ -134,6 +134,9 @@ const SearchPanelInner = ({
     const child = childStr ? parseInt(childStr, 10) : 0;
 
     const promoCode = searchParams.get("promoCode") || undefined;
+    const cityCode = searchParams.get("cityCode") || undefined;
+    const countryCode = searchParams.get("countryCode") || undefined;
+    const destinationType = searchParams.get("destinationType") || undefined;
 
     const roomList: RoomSelection[] = Array.from({ length: rooms }, (_, i) => {
       if (i === 0) return { adults, children: child };
@@ -149,6 +152,9 @@ const SearchPanelInner = ({
       children: child,
       roomList,
       promoCode,
+      cityCode,
+      countryCode,
+      destinationType,
     };
   });
 
@@ -169,6 +175,15 @@ const SearchPanelInner = ({
     if (data.selectedExperience)
       params.set("selectedExperience", data.selectedExperience);
     if (data.promoCode) params.set("promoCode", data.promoCode);
+
+    if (data.destinationType) {
+      params.set("destinationType", data.destinationType);
+      if (data.destinationType === "city" && data.cityCode) {
+        params.set("cityCode", data.cityCode);
+      } else if (data.destinationType === "country" && data.countryCode) {
+        params.set("countryCode", data.countryCode);
+      }
+    }
     return params.toString();
   };
 

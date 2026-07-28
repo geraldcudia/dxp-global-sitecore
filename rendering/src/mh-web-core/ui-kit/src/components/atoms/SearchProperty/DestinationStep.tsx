@@ -17,6 +17,7 @@ interface DestinationStepProps {
     selectedExperience?: string,
     cityCode?: string,
     countryCode?: string,
+    destinationType?: string,
   ) => void;
   onContinue: () => void;
   labels: Required<SearchPropertyLabels>;
@@ -332,7 +333,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     const countryCode =
       dest.destinationType === "country" ? dest.countryCode : undefined;
 
-    onChange(dest.title, undefined, cityCode, countryCode);
+    onChange(dest.title, undefined, cityCode, countryCode, dest.destinationType);
     setTimeout(onContinue, 150);
   };
 

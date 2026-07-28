@@ -138,7 +138,9 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
 
             {/* Bottom Region Title: City Name */}
             <div className="absolute bottom-0 left-0 right-0 pb-[32px] pt-[16px] px-[12px] flex flex-col items-center">
-              <span className="typography-h3 text-white">{city}</span>
+              <span className="typography-h3 text-white text-center">
+                {city}
+              </span>
             </div>
           </div>
 

@@ -225,6 +225,21 @@ export const PropertyListingContainer: React.FC<
     [filteredProperties, getBookingUrl],
   );
 
+  const resolvedMapCenter = useMemo(() => {
+    const firstWithCoords = filteredProperties.find(
+      (p) =>
+        typeof p.location?.coordinates?.latitude === "number" &&
+        typeof p.location?.coordinates?.longitude === "number",
+    );
+    if (firstWithCoords && firstWithCoords.location?.coordinates) {
+      return {
+        lat: firstWithCoords.location.coordinates.latitude,
+        lng: firstWithCoords.location.coordinates.longitude,
+      };
+    }
+    return mapCenter;
+  }, [filteredProperties, mapCenter]);
+
   const handleClearFilters = () => {
     setFilters({
       priceRange: [priceRangeLimit.min, priceRangeLimit.max],
@@ -326,7 +341,7 @@ export const PropertyListingContainer: React.FC<
                 <Maps
                   apiKey={googleMapsApiKey}
                   mapId={googleMapId}
-                  center={mapCenter}
+                  center={resolvedMapCenter}
                   zoom={12}
                   variant="light"
                   markers={markers}

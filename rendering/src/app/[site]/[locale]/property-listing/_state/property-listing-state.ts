@@ -16,7 +16,9 @@ type LoadPropertyListingInput = {
   rooms?: number;
   adults?: number;
   children?: number;
-  infants?: number;
+  cityCode?: string;
+  countryCode?: string;
+  destinationType?: string;
 };
 
 function asErrorMessage(error: unknown, fallback: string): string {
@@ -34,7 +36,9 @@ export const loadPropertyListingAtom = atom(
     let queryRooms: number | undefined;
     let queryAdults: number | undefined;
     let queryChildren: number | undefined;
-    let queryInfants: number | undefined;
+    let queryCityCode: string | undefined;
+    let queryCountryCode: string | undefined;
+    let queryDestinationType: string | undefined;
 
     if (typeof window !== "undefined") {
       const searchParams = new URLSearchParams(window.location.search);
@@ -52,8 +56,9 @@ export const loadPropertyListingAtom = atom(
       const c = searchParams.get("child") || searchParams.get("children");
       if (c) queryChildren = parseInt(c, 10);
 
-      const inf = searchParams.get("infant") || searchParams.get("infants");
-      if (inf) queryInfants = parseInt(inf, 10);
+      queryCityCode = searchParams.get("cityCode") || undefined;
+      queryCountryCode = searchParams.get("countryCode") || undefined;
+      queryDestinationType = searchParams.get("destinationType") || undefined;
     }
 
     const from = input?.from || queryFrom || dayjs().format("YYYY-MM-DD");
@@ -62,9 +67,18 @@ export const loadPropertyListingAtom = atom(
     const rooms = input?.rooms ?? queryRooms ?? 1;
     const adults = input?.adults ?? queryAdults ?? 2;
     const children = input?.children ?? queryChildren ?? 0;
-    const infants = input?.infants ?? queryInfants ?? 0;
 
-    const requestKey = `${from}:${to}:${rooms}:${adults}:${children}:${infants}`;
+    const destinationType = input?.destinationType || queryDestinationType;
+    let cityCode: string | undefined;
+    let countryCode: string | undefined;
+
+    if (destinationType === "city") {
+      cityCode = input?.cityCode || queryCityCode;
+    } else if (destinationType === "country") {
+      countryCode = input?.countryCode || queryCountryCode;
+    }
+
+    const requestKey = `${from}:${to}:${rooms}:${adults}:${children}:${destinationType}:${cityCode || ""}:${countryCode || ""}`;
     const currentKey = get(propertyListingRequestKeyAtom);
     const currentStatus = get(propertyListingStatusAtom);
 
@@ -81,13 +95,22 @@ export const loadPropertyListingAtom = atom(
     set(propertyListingErrorAtom, null);
 
     try {
-      const response = await getPropertyListSearch({
-        from,
-        to,
-        rooms,
-        adults,
-        children,
-      });
+      const response = await getPropertyListSearch(
+        {
+          from,
+          to,
+          rooms,
+          adults,
+          children,
+          cityCode,
+          countryCode,
+        },
+        {
+          headers: {
+            "x-currency": "USD",
+          },
+        }
+      );
 
       if (response.status === 200) {
         const body = response.data;

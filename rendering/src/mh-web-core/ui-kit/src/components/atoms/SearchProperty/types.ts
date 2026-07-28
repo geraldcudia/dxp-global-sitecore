@@ -15,6 +15,7 @@ export interface SearchData {
   promoCode?: string;
   cityCode?: string;
   countryCode?: string;
+  destinationType?: string;
 }
 
 export type SearchStep = "destination" | "dates" | "guests" | "summary";
