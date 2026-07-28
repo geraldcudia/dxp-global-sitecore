@@ -131,17 +131,14 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
 
             {/* Top Region Title: Country Name */}
             <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center">
-              <span className="font-sans font-semibold text-[16px] leading-[24px] text-white tracking-[1.6px] uppercase text-center drop-shadow-sm">
+              <span className="typography-subheading-md text-white font-semibold uppercase">
                 {country}
               </span>
             </div>
 
             {/* Bottom Region Title: City Name */}
             <div className="absolute bottom-0 left-0 right-0 pb-[32px] pt-[16px] px-[12px] flex flex-col items-center">
-              <span className="font-header md:text-[72px] text-[30px] md:leading-[64px] leading-[27px] font-semibold text-white tracking-normal text-center uppercase drop-shadow-md">
-                {city}
-              </span>
-              <div className="h-[20px] w-[1px] bg-white/60 mt-2" />
+              <span className="typography-h3 text-white">{city}</span>
             </div>
           </div>
 

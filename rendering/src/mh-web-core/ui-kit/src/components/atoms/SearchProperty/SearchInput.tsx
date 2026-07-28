@@ -66,7 +66,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
   }, [isEdit]);
 
   if (isEdit) {
-    const displayDestination = destination || labels.phuketFallbackLabel;
+    const displayDestination = destination;
     const dateRangeStr = formatDateRange(
       checkIn,
       checkOut,
@@ -145,7 +145,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
       />
       <div className="flex-1 min-w-0 h-6 flex items-center relative overflow-hidden">
         {destination ? (
-          <span className="typography-button-wide-md text-text-on-light-strong truncate uppercase whitespace-nowrap">
+          <span className="typography-button-wide-md text-text-on-light-strong truncate whitespace-nowrap">
             {destination}
           </span>
         ) : (

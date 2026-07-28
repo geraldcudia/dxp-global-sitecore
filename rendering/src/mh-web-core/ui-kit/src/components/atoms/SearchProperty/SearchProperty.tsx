@@ -41,6 +41,14 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [currentStep, setCurrentStep] = useState<SearchStep>("destination");
+  
+  // This holds the confirmed search data rendered on the page's SearchInput presentation bar
+  const [confirmedSearchData, setConfirmedSearchData] = useState<SearchData>({
+    ...DEFAULT_SEARCH_DATA,
+    ...initialSearchData,
+  });
+
+  // This holds the active draft search data manipulated inside the modal wizard
   const [searchData, setSearchData] = useState<SearchData>({
     ...DEFAULT_SEARCH_DATA,
     ...initialSearchData,
@@ -50,10 +58,14 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
 
   const handleOpen = (step: SearchStep = "destination") => {
     setCurrentStep(step);
+    // On open, synchronize the draft modal state with last confirmed data
+    setSearchData(confirmedSearchData);
     setIsOpen(true);
   };
 
   const handleSearchSubmit = (data: SearchData) => {
+    // Only update searchData on SearchInput once user clicks final "search property" button on summary step
+    setConfirmedSearchData(data);
     if (onSearch) {
       onSearch(data);
     } else {
@@ -66,12 +78,12 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
       {/* Visual Search input trigger */}
       <SearchInput
         isEdit={isEdit}
-        destination={searchData.destination || searchData.selectedExperience}
-        checkIn={searchData.checkIn}
-        checkOut={searchData.checkOut}
-        rooms={searchData.rooms}
-        adults={searchData.adults}
-        childrenCount={searchData.children}
+        destination={confirmedSearchData.destination || confirmedSearchData.selectedExperience}
+        checkIn={confirmedSearchData.checkIn}
+        checkOut={confirmedSearchData.checkOut}
+        rooms={confirmedSearchData.rooms}
+        adults={confirmedSearchData.adults}
+        childrenCount={confirmedSearchData.children}
         onClick={() => handleOpen(isEdit ? "summary" : "destination")}
         labels={mergedLabels}
       />

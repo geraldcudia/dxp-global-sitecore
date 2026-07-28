@@ -49,11 +49,12 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
 
   const [recentSearches, setRecentSearches] = useState<
     Array<{
-      name: string;
-      subtitle: string;
+      title: string;
+      destinationType: string;
       cityCode?: string;
       countryCode?: string;
-      destinationType?: string;
+      countryName?: string;
+      propertyCount?: number;
     }>
   >([]);
 
@@ -295,33 +296,24 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     try {
       const stored = localStorage.getItem("recent_searches");
       let recent: Array<{
-        name: string;
-        subtitle: string;
+        title: string;
+        destinationType: string;
         cityCode?: string;
         countryCode?: string;
-        destinationType?: string;
+        countryName?: string;
+        propertyCount?: number;
       }> = stored ? JSON.parse(stored) : [];
 
-      const subtitleParts: string[] = [];
-      if (dest.countryName) subtitleParts.push(dest.countryName);
-      if (dest.propertyCount) {
-        subtitleParts.push(
-          `${dest.propertyCount} ${dest.propertyCount === 1 ? "property" : "properties"}`,
-        );
-      }
-      const subtitle =
-        subtitleParts.join(", ") ||
-        (dest.destinationType ? `Destination, ${dest.destinationType}` : "");
-
       const newItem = {
-        name: dest.title,
-        subtitle: subtitle,
+        title: dest.title,
+        destinationType: dest.destinationType,
         cityCode: dest.cityCode,
         countryCode: dest.countryCode,
-        destinationType: dest.destinationType,
+        countryName: dest.countryName,
+        propertyCount: dest.propertyCount,
       };
 
-      recent = recent.filter((item) => item.name !== newItem.name);
+      recent = recent.filter((item) => item.title !== newItem.title);
       recent.unshift(newItem);
       if (recent.length > 3) {
         recent = recent.slice(0, 3);
@@ -509,7 +501,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
               type="text"
               value={inputValue}
               onChange={(e) => handleInputChange(e.target.value)}
-              className="w-full bg-transparent font-sans font-bold text-[16px] leading-[24px] text-text-on-light-strong tracking-[0px] placeholder:text-neutral-400 focus:outline-none focus:ring-0 focus:border-none p-0 border-none select-text uppercase"
+              className="w-full bg-transparent font-sans font-bold text-[16px] leading-[24px] text-text-on-light-strong tracking-[0px] placeholder:text-neutral-400 focus:outline-none focus:ring-0 focus:border-none p-0 border-none select-text"
             />
           </div>
 
@@ -570,7 +562,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                                   <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
                                     {r.countryName || ""}
                                     {r.propertyCount
-                                      ? ` · ${r.propertyCount} properties`
+                                      ? `, ${r.propertyCount} properties`
                                       : ""}
                                   </span>
                                 </div>
@@ -663,27 +655,32 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                     <div className="flex flex-col gap-[4px] w-full">
                       {recentSearches.map((item) => (
                         <button
-                          key={item.name}
+                          key={item.title}
                           onClick={() =>
                             handleDestinationSelect({
-                              title: item.name,
-                              destinationType: item.destinationType || "",
+                              title: item.title,
+                              destinationType: item.destinationType,
                               cityCode: item.cityCode,
                               countryCode: item.countryCode,
+                              countryName: item.countryName,
+                              propertyCount: item.propertyCount,
                             })
                           }
                           className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
                         >
                           <DynamicIcon
-                            name="recent"
+                            name="marker-pin-01"
                             className="size-[24px] text-text-on-light-strong shrink-0"
                           />
                           <div className="flex-1 min-w-0 flex flex-col">
                             <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
-                              {item.name}
+                              {item.title}
                             </span>
                             <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                              {item.subtitle}
+                              {item.countryName || ""}
+                              {item.propertyCount
+                                ? `, ${item.propertyCount} properties`
+                                : ""}
                             </span>
                           </div>
                         </button>
@@ -704,14 +701,14 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                         <button
                           key={item.id}
                           type="button"
-                          onClick={() =>
-                            handleDestinationSelect({
-                              title: item.subtitle
-                                ? `${item.title}, ${item.subtitle}`
-                                : item.title,
-                              destinationType: "",
-                            })
-                          }
+                          // onClick={() =>
+                          //   handleDestinationSelect({
+                          //     title: item.subtitle
+                          //       ? `${item.title}, ${item.subtitle}`
+                          //       : item.title,
+                          //     destinationType: "",
+                          //   })
+                          // }
                           className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
                         >
                           <img
@@ -785,7 +782,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                       <button
                         key={item.id}
                         type="button"
-                        onClick={() => handleOptionSelect(item.title, true)}
+                        // onClick={() => handleOptionSelect(item.title, true)}
                         className="bg-base-brand h-[222px] sm:h-[202px] rounded-[8px] overflow-hidden relative cursor-pointer group w-full text-left focus:outline-none"
                       >
                         <img
