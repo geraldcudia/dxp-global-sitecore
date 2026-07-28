@@ -3,8 +3,10 @@
 import { spawnSync } from "node:child_process";
 
 const TARGETS = [
-  "src/mh-web-core/sdk-api/src/specs/openapi.json",
-  "src/mh-web-core/sdk-api/src/specs/dab.openapi.json",
+  "src/mh-web-core/sdk-api/src/specs/content-service-openapi.yaml",
+  "src/mh-web-core/sdk-api/src/specs/member-service-openapi.yaml",
+  "src/mh-web-core/sdk-api/src/specs/payment-service-openapi.yaml",
+  "src/mh-web-core/sdk-api/src/specs/reservation-service-openapi.yaml",
   "src/mh-web-core/sdk-api/src/generated",
 ];
 

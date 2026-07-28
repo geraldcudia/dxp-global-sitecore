@@ -60,4 +60,23 @@ export default defineConfig({
       },
     },
   },
+  mhPayment: {
+    input: {
+      target:
+        "./src/mh-web-core/sdk-api/src/specs/payment-service-openapi.yaml",
+    },
+    output: {
+      mode: "tags-split",
+      target: "./src/mh-web-core/sdk-api/src/generated/payment",
+      schemas: "./src/mh-web-core/sdk-api/src/generated/payment/models",
+      client: "fetch",
+      baseUrl: "",
+      override: {
+        mutator: {
+          path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
+          name: "customInstance",
+        },
+      },
+    },
+  },
 });

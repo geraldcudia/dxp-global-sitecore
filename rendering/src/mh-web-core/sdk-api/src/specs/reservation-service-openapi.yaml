@@ -11,6 +11,8 @@ info:
 servers:
   - url: http://localhost:8080
     description: Local development
+  - url: https://cdm-dev.minorhotelgroup.com/cch/reservation
+    description: Development CCH gateway
 tags:
   - name: Health
   - name: Reservations
@@ -60,7 +62,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /reservations/v1/reservations/{reservationId}:
+  /v1/reservations/{reservationId}:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
       - name: reservationId
@@ -303,7 +305,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /reservations/v1/reservations:
+  /v1/reservations:
     parameters:
       - $ref: '#/components/parameters/LegacyRequestId'
     post:
@@ -430,7 +432,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /reservations/v1/reservations/{reservationId}/confirm:
+  /v1/reservations/{reservationId}/confirm:
     parameters:
       - name: reservationId
         in: path
@@ -582,7 +584,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /reservations/v1/reservations/{reservationId}/cancel:
+  /v1/reservations/{reservationId}/cancel:
     parameters:
       - name: reservationId
         in: path
@@ -650,7 +652,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /reservations/v1/reference/nationalities:
+  /v1/reference/nationalities:
     get:
       operationId: getReferenceNationalities
       summary: Get supported nationalities
@@ -688,7 +690,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
 
-  /reservations/v1/reference/country-codes:
+  /v1/reference/country-codes:
     get:
       operationId: getReferenceCountryCodes
       summary: Get country calling codes
@@ -729,7 +731,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
 
-  /reservations/v1/reference/room-preferences:
+  /v1/reference/room-preferences:
     get:
       operationId: getReferenceRoomPreferences
       summary: Get room preference selection metadata
@@ -756,8 +758,10 @@ paths:
                       questions:
                         - type: BED_TYPE
                           text: What is your preferred bed type?
+                          multiple: false
                         - type: SMOKING_PREFERENCE
                           text: Do you prefer a smoking or non-smoking room?
+                          multiple: false
                       options:
                         - type: BED_TYPE
                           label: King Bed

@@ -87,7 +87,6 @@ export const loadPropertyListingAtom = atom(
         rooms,
         adults,
         children,
-        infants,
       });
 
       if (response.status === 200) {

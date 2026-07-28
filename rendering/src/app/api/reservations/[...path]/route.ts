@@ -1,14 +1,14 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { resolveBffBaseUrl } from "src/lib/env/bff";
+import { resolveReservationBaseUrl } from "src/lib/env/bff";
 
 async function proxyReservationsRequest(
   request: NextRequest,
   { params }: { params: Promise<{ path: string[] }> },
   method: string,
 ) {
-  const bffTarget = resolveBffBaseUrl();
+  const bffTarget = resolveReservationBaseUrl();
   const { path } = await params;
-  const upstream = `${bffTarget}/reservations/${path.join("/")}${request.nextUrl.search}`;
+  const upstream = `${bffTarget}/${path.join("/")}${request.nextUrl.search}`;
 
   try {
     const forwardedAuthorization = request.headers.get("authorization");
