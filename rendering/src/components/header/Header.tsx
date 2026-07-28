@@ -132,7 +132,7 @@ const HeaderContent = (props: HeaderProps) => {
       <Image
         field={companyLogoField}
         className="h-full w-full object-contain"
-        fallbackTarget={{ alt: FALLBACKS.logoAlt }}
+        alt={FALLBACKS.logoAlt}
       />
     ) : (
       <span className="text-xl font-bold tracking-widest text-white">

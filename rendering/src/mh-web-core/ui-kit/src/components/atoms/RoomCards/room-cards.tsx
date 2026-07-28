@@ -177,7 +177,7 @@ export const RoomCards = React.memo(function RoomCards({
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className={cn(
-        "bg-base-secondary-lower flex flex-col md:flex-row items-stretch w-full rounded-md overflow-hidden",
+        "bg-base-secondary-lower flex flex-col md:flex-row items-stretch w-full overflow-hidden",
         className,
       )}
     >
@@ -366,7 +366,10 @@ export const RoomCards = React.memo(function RoomCards({
               <div className="h-px bg-base-brand w-full" />
             </button>
           ) : (
-            <Link href={viewDetailsUrl} className="w-fit group flex flex-col items-start gap-y-0.5">
+            <Link
+              href={viewDetailsUrl}
+              className="w-fit group flex flex-col items-start gap-y-0.5"
+            >
               <span className="typography-subheading-sm text-text-on-light-strong uppercase cursor-pointer leading-none font-semibold tracking-wide">
                 {viewDetailsLabel}
               </span>

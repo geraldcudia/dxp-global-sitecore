@@ -61,6 +61,7 @@ export const Light: Story = {
     variant: "light",
     markers: sampleMarkers,
     height: "600px",
+    newLabel: "New"
   },
 };
 
@@ -74,6 +75,8 @@ export const Dark: Story = {
     variant: "dark",
     markers: sampleMarkers,
     height: "600px",
+    newLabel: "New",
+    viewRoomRateLabel: "VIEW Room rate"
   },
 };
 
@@ -87,6 +90,7 @@ export const SingleHotel: Story = {
     variant: "light",
     markers: singleMarker,
     height: "600px",
+    newLabel: "New"
   },
 };
 

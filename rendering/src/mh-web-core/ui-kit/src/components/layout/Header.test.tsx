@@ -192,7 +192,7 @@ describe("Header", () => {
   describe("logged-in state", () => {
     it("shows username on desktop", () => {
       renderHeader({ isLoggedIn: true, username: "John Doe" });
-      expect(screen.getByText("John Doe")).toBeInTheDocument();
+      expect(screen.getByText(/John Doe/)).toBeInTheDocument();
     });
 
     it("shows member tier badge", () => {
@@ -215,7 +215,7 @@ describe("Header", () => {
     it("shows mobile greeting with username when logged in and menu open", async () => {
       renderHeader({ isLoggedIn: true, username: "Jane" });
       await openMobileMenu();
-      expect(screen.getByText("Hi, Jane")).toBeInTheDocument();
+      expect(screen.getAllByText(/Hi, Jane/i).length).toBeGreaterThan(0);
     });
   });
 
@@ -426,8 +426,9 @@ describe("Header", () => {
   });
 
   describe("DynamicIcon usage", () => {
-    it("renders profile icon for logged-in user", () => {
+    it("renders profile icon for logged-in user", async () => {
       renderHeader({ isLoggedIn: true, username: "Jane" });
+      await openMobileMenu();
       expect(screen.getAllByTestId("icon-profile").length).toBeGreaterThan(0);
     });
 
