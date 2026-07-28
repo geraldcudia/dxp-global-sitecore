@@ -227,12 +227,15 @@ function RoomRateContent({
   closeAriaLabel,
   onClose,
 }: Omit<RoomRateProps, "isOpen" | "className">) {
-  const effectiveBenefits = rates[0]?.directBookingBenefits && rates[0].directBookingBenefits.length > 0
-    ? rates[0].directBookingBenefits
-    : [
-        ...(benefit1Label ? [{ label: benefit1Label, icon: "gift" }] : []),
-        ...(benefit2Label ? [{ label: benefit2Label, icon: "verified" }] : []),
-      ];
+  const effectiveBenefits =
+    rates[0]?.directBookingBenefits && rates[0].directBookingBenefits.length > 0
+      ? rates[0].directBookingBenefits
+      : [
+          ...(benefit1Label ? [{ label: benefit1Label, icon: "gift" }] : []),
+          ...(benefit2Label
+            ? [{ label: benefit2Label, icon: "verified" }]
+            : []),
+        ];
 
   return (
     <>
@@ -337,7 +340,7 @@ export const RoomRate = React.memo(function RoomRate({
     <>
       {/* Mobile — full-screen modal */}
       {isMobile && (
-        <Modal isOpen={isOpen} onClose={onClose} showCloseButton={false}>
+        <Modal isOpen={isOpen} onClose={onClose}>
           <div className="h-full w-full bg-base-brand flex flex-col gap-stack-3xl p-padding-lg overflow-y-auto">
             <RoomRateContent
               rates={rates}

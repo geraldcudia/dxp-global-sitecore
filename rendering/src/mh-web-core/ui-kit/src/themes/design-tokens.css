@@ -226,6 +226,7 @@
   --color-outline-subtle: var(--color-neutral-500);
   --color-outline-muted: var(--color-neutral-300);
   --color-outline-ghost: var(--color-neutral-200);
+  --color-outline-error: var(--color-functional-error-500);
   --color-outline-information: var(--color-functional-info-400);
 
   /* Semantic UI Brand Collections */
@@ -248,8 +249,10 @@
   --color-text-on-light-muted: var(--color-neutral-400);
   --color-text-on-light-information: var(--color-functional-info-600);
   --color-text-on-light-tag-fg: var(--color-brand-minor-navy-600);
+  --color-text-on-light-error: var(--color-functional-error-600);
+  --color-text-on-light-success: var(--color-functional-success-600);
   --color-text-on-light-accent: var(--color-brand-minor-gold-700);
-  --color-badge-gold-bg: #D8C89B;
+  --color-badge-gold-bg: #d8c89b;
 
   --color-text-on-dark-strong: var(--color-neutral-white);
   --color-text-on-dark-medium: var(--color-brand-minor-gold-200);

@@ -350,247 +350,240 @@ export const RoomListingFilter: React.FC<RoomListingFilterProps> = ({
       <Modal
         isOpen={isModalOpen}
         onClose={() => setModalOpen(false)}
-        backdropBgColor="bg-base-brand/60"
-        backdropBlur="backdrop-blur-[4px]"
-        showCloseButton={false}
+        width="medium"
+        position="center"
       >
-        <div className="relative w-full h-full max-w-[666px] mx-auto bg-white flex flex-col md:shadow-2xl md:my-8 md:h-[auto] md:max-h-[85vh] md:border md:border-gray-100 overflow-hidden">
-          {/* HEADER */}
-          <div className="w-full h-[80px] bg-white border-b border-ui-ghost flex items-center justify-between px-6 md:px-8 shrink-0">
-            <div className="w-11" /> {/* Layout spacer */}
-            <h2 className="font-display font-bold text-text-on-light-strong text-[40px] md:text-[54px] leading-none text-center select-none tracking-normal">
-              {modalTitleLabel}
-            </h2>
-            <button
-              onClick={() => setModalOpen(false)}
-              className="size-11 flex items-center justify-center hover:bg-gray-100 text-text-on-light-strong transition-colors duration-200 cursor-pointer border-0 outline-none focus:ring-2 focus:ring-base-brand/30"
-              aria-label={closeFiltersAriaLabel}
-            >
-              <DynamicIcon name="close" className="size-6" aria-hidden />
-            </button>
+        <Modal.Header
+          title={modalTitleLabel}
+          onClose={() => setModalOpen(false)}
+          className="h-[80px]"
+          closeButtonAriaLabel={closeFiltersAriaLabel}
+          theme="light"
+        />
+
+        <Modal.Content className="px-6 py-6 md:px-8 md:py-8 flex flex-col gap-6 md:gap-8">
+          {/* PRICE RANGE */}
+          <div className="flex flex-col gap-4 w-full">
+            <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
+              {priceRangeLabel}
+            </h3>
+
+            <div className="flex justify-between items-center w-full">
+              {/* Min price display */}
+              <div className="flex flex-col items-start">
+                <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
+                  {minPriceLabel}
+                </span>
+                <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
+                  <span className="font-body font-bold text-[22px] md:text-[30px] leading-none">
+                    {localValues.priceRange[0].toLocaleString()}
+                  </span>
+                  <span className="font-body font-normal text-[12px] uppercase tracking-normal">
+                    {currentCurrency}
+                  </span>
+                </div>
+              </div>
+
+              {/* Max price display */}
+              <div className="flex flex-col items-end">
+                <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
+                  {maxPriceLabel}
+                </span>
+                <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
+                  <span className="font-body font-bold text-[22px] md:text-[30px] leading-none">
+                    {localValues.priceRange[1].toLocaleString()}
+                  </span>
+                  <span className="font-body font-normal text-[12px] uppercase tracking-normal">
+                    {currentCurrency}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* Dual Slider */}
+            <div className="relative w-full h-8 flex items-center select-none">
+              <div className="relative w-full h-[8px] bg-ui-ghost overflow-visible">
+                <div
+                  className="absolute bg-brand-minor-navy-800 h-full"
+                  style={{
+                    left: `${minPercent}%`,
+                    width: `${maxPercent - minPercent}%`,
+                  }}
+                />
+
+                {/* Left Handle slider touch area */}
+                <div
+                  className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
+                  style={{ left: `${minPercent}%` }}
+                >
+                  <div className="bg-base-brand h-6 w-[2px]" />
+                </div>
+
+                {/* Right Handle slider touch area */}
+                <div
+                  className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
+                  style={{ left: `${maxPercent}%` }}
+                >
+                  <div className="bg-base-brand h-6 w-[2px]" />
+                </div>
+              </div>
+
+              {/* Overlaid Inputs */}
+              <input
+                type="range"
+                min={priceRangeLimit.min}
+                max={priceRangeLimit.max}
+                value={localValues.priceRange[0]}
+                onChange={handleMinSliderChange}
+                className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
+                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
+                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
+                style={{
+                  zIndex:
+                    localValues.priceRange[0] >
+                    (priceRangeLimit.max - priceRangeLimit.min) / 2
+                      ? 20
+                      : 10,
+                }}
+                aria-label={minPriceSliderAriaLabel}
+              />
+              <input
+                type="range"
+                min={priceRangeLimit.min}
+                max={priceRangeLimit.max}
+                value={localValues.priceRange[1]}
+                onChange={handleMaxSliderChange}
+                className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
+                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
+                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
+                style={{
+                  zIndex:
+                    localValues.priceRange[0] >
+                    (priceRangeLimit.max - priceRangeLimit.min) / 2
+                      ? 10
+                      : 20,
+                }}
+                aria-label={maxPriceSliderAriaLabel}
+              />
+            </div>
           </div>
 
-          {/* SCROLLABLE LIST OF SECTIONS */}
-          <div className="flex-1 overflow-y-auto px-6 py-6 md:px-8 md:py-8 flex flex-col gap-6 md:gap-8">
-            {/* PRICE RANGE */}
-            <div className="flex flex-col gap-4 w-full">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
-                {priceRangeLabel}
-              </h3>
+          <hr className="border-0 border-b border-ui-ghost w-full" />
 
-              <div className="flex justify-between items-center w-full">
-                {/* Min price display */}
-                <div className="flex flex-col items-start">
-                  <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
-                    {minPriceLabel}
-                  </span>
-                  <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
-                    <span className="font-body font-bold text-[22px] md:text-[30px] leading-none">
-                      {localValues.priceRange[0].toLocaleString()}
-                    </span>
-                    <span className="font-body font-normal text-[12px] uppercase tracking-normal">
-                      {currentCurrency}
-                    </span>
-                  </div>
-                </div>
+          {/* ROOM TYPE SECTION */}
+          <div className="flex flex-col gap-4 w-full">
+            <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
+              {roomTypeSectionLabel}
+            </h3>
 
-                {/* Max price display */}
-                <div className="flex flex-col items-end">
-                  <span className="font-body font-normal text-sm text-gray-neutral-600 leading-[20px] select-none">
-                    {maxPriceLabel}
-                  </span>
-                  <div className="flex items-baseline gap-1 mt-1 text-text-on-light-strong">
-                    <span className="font-body font-bold text-[22px] md:text-[30px] leading-none">
-                      {localValues.priceRange[1].toLocaleString()}
-                    </span>
-                    <span className="font-body font-normal text-[12px] uppercase tracking-normal">
-                      {currentCurrency}
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              {/* Dual Slider */}
-              <div className="relative w-full h-8 flex items-center select-none">
-                <div className="relative w-full h-[8px] bg-ui-ghost overflow-visible">
-                  <div
-                    className="absolute bg-brand-minor-navy-800 h-full"
-                    style={{
-                      left: `${minPercent}%`,
-                      width: `${maxPercent - minPercent}%`,
-                    }}
-                  />
-
-                  {/* Left Handle slider touch area */}
-                  <div
-                    className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
-                    style={{ left: `${minPercent}%` }}
+            <div className="flex flex-col gap-4 items-start w-full">
+              {roomTypeOptions.map((roomType) => {
+                const isChecked = localValues.roomTypes.includes(roomType.id);
+                return (
+                  <button
+                    key={roomType.id}
+                    onClick={() => toggleRoomType(roomType.id)}
+                    className="flex gap-2 items-center w-full text-left cursor-pointer outline-none group bg-transparent border-none py-1"
                   >
-                    <div className="bg-base-brand h-6 w-[2px]" />
-                  </div>
-
-                  {/* Right Handle slider touch area */}
-                  <div
-                    className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center size-[44px]"
-                    style={{ left: `${maxPercent}%` }}
-                  >
-                    <div className="bg-base-brand h-6 w-[2px]" />
-                  </div>
-                </div>
-
-                {/* Overlaid Inputs */}
-                <input
-                  type="range"
-                  min={priceRangeLimit.min}
-                  max={priceRangeLimit.max}
-                  value={localValues.priceRange[0]}
-                  onChange={handleMinSliderChange}
-                  className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
-                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
-                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
-                  style={{
-                    zIndex:
-                      localValues.priceRange[0] >
-                      (priceRangeLimit.max - priceRangeLimit.min) / 2
-                        ? 20
-                        : 10,
-                  }}
-                  aria-label={minPriceSliderAriaLabel}
-                />
-                <input
-                  type="range"
-                  min={priceRangeLimit.min}
-                  max={priceRangeLimit.max}
-                  value={localValues.priceRange[1]}
-                  onChange={handleMaxSliderChange}
-                  className="pointer-events-none absolute w-full h-8 appearance-none bg-transparent outline-none
-                    [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-11 [&::-webkit-slider-thumb]:h-6 [&::-webkit-slider-thumb]:rounded-none [&::-webkit-slider-thumb]:bg-transparent [&::-webkit-slider-thumb]:pointer-events-auto [&::-webkit-slider-thumb]:cursor-pointer
-                    [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:w-11 [&::-moz-range-thumb]:h-6 [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:rounded-none [&::-moz-range-thumb]:bg-transparent [&::-moz-range-thumb]:pointer-events-auto [&::-moz-range-thumb]:cursor-pointer"
-                  style={{
-                    zIndex:
-                      localValues.priceRange[0] >
-                      (priceRangeLimit.max - priceRangeLimit.min) / 2
-                        ? 10
-                        : 20,
-                  }}
-                  aria-label={maxPriceSliderAriaLabel}
-                />
-              </div>
-            </div>
-
-            <hr className="border-0 border-b border-ui-ghost w-full" />
-
-            {/* ROOM TYPE SECTION */}
-            <div className="flex flex-col gap-4 w-full">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
-                {roomTypeSectionLabel}
-              </h3>
-
-              <div className="flex flex-col gap-4 items-start w-full">
-                {roomTypeOptions.map((roomType) => {
-                  const isChecked = localValues.roomTypes.includes(roomType.id);
-                  return (
-                    <button
-                      key={roomType.id}
-                      onClick={() => toggleRoomType(roomType.id)}
-                      className="flex gap-2 items-center w-full text-left cursor-pointer outline-none group bg-transparent border-none py-1"
-                    >
-                      {/* Checkbox box */}
-                      <div
-                        className={cn(
-                          "size-[24px] border flex items-center justify-center shrink-0 transition-all duration-200 rounded-none",
-                          isChecked
-                            ? "bg-base-brand border-base-brand"
-                            : "bg-white border-ui-muted group-hover:border-base-brand",
-                        )}
-                      >
-                        {isChecked && (
-                          <DynamicIcon
-                            name="check"
-                            className="size-4 text-white"
-                            strokeWidth={3}
-                          />
-                        )}
-                      </div>
-                      {/* Label */}
-                      <span className="font-body font-normal text-sm text-text-on-light-strong leading-[20px] select-none">
-                        {roomType.label}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <hr className="border-0 border-b border-ui-ghost w-full" />
-
-            {/* ROOM AMENITIES SECTION */}
-            <div className="flex flex-col gap-4 w-full">
-              <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
-                {roomAmenitiesSectionLabel}
-              </h3>
-
-              <div className="flex flex-wrap gap-2 w-full select-none">
-                {roomAmenityOptions.map((amenity) => {
-                  const isSelected = localValues.roomAmenities.includes(
-                    amenity.id,
-                  );
-                  return (
-                    <button
-                      key={amenity.id}
-                      onClick={() => toggleRoomAmenity(amenity.id)}
+                    {/* Checkbox box */}
+                    <div
                       className={cn(
-                        "flex gap-1.5 items-center justify-center h-[36px] px-3 py-2 rounded-full cursor-pointer transition-all duration-300 border outline-none",
-                        isSelected
-                          ? "bg-base-brand border-base-brand text-white"
-                          : "bg-white border-ui-muted text-text-on-light-strong hover:border-base-brand",
+                        "size-[24px] border flex items-center justify-center shrink-0 transition-all duration-200 rounded-none",
+                        isChecked
+                          ? "bg-base-brand border-base-brand"
+                          : "bg-white border-ui-muted group-hover:border-base-brand",
                       )}
                     >
-                      {amenity.iconComponent ? (
-                        <div
-                          className={cn(
-                            "size-5 flex items-center justify-center shrink-0",
-                            isSelected ? "text-white" : "text-text-on-light-strong",
-                          )}
-                        >
-                          {amenity.iconComponent}
-                        </div>
-                      ) : amenity.iconName ? (
+                      {isChecked && (
                         <DynamicIcon
-                          name={amenity.iconName}
-                          className={cn(
-                            "size-5 shrink-0",
-                            isSelected ? "text-white" : "text-text-on-light-strong",
-                          )}
-                          aria-hidden
+                          name="check"
+                          className="size-4 text-white"
+                          strokeWidth={3}
                         />
-                      ) : null}
-                      <span className="font-body font-normal text-sm leading-[20px] whitespace-nowrap">
-                        {amenity.label}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
+                      )}
+                    </div>
+                    {/* Label */}
+                    <span className="font-body font-normal text-sm text-text-on-light-strong leading-[20px] select-none">
+                      {roomType.label}
+                    </span>
+                  </button>
+                );
+              })}
             </div>
           </div>
 
-          {/* STICKY FOOTER */}
-          <div className="w-full bg-white border-t border-ui-ghost flex items-center justify-between px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]">
-            <button
-              onClick={handleClearAll}
-              className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-text-on-light-strong transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
-            >
-              {clearAllLabel}
-            </button>
-            <button
-              onClick={handleApply}
-              className="bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] py-3 px-5 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand"
-            >
-              {applyLabel}
-            </button>
+          <hr className="border-0 border-b border-ui-ghost w-full" />
+
+          {/* ROOM AMENITIES SECTION */}
+          <div className="flex flex-col gap-4 w-full">
+            <h3 className="font-body font-medium text-[16px] leading-[24px] text-text-on-light-strong tracking-[1.6px] uppercase select-none">
+              {roomAmenitiesSectionLabel}
+            </h3>
+
+            <div className="flex flex-wrap gap-2 w-full select-none">
+              {roomAmenityOptions.map((amenity) => {
+                const isSelected = localValues.roomAmenities.includes(
+                  amenity.id,
+                );
+                return (
+                  <button
+                    key={amenity.id}
+                    onClick={() => toggleRoomAmenity(amenity.id)}
+                    className={cn(
+                      "flex gap-1.5 items-center justify-center h-[36px] px-3 py-2 rounded-full cursor-pointer transition-all duration-300 border outline-none",
+                      isSelected
+                        ? "bg-base-brand border-base-brand text-white"
+                        : "bg-white border-ui-muted text-text-on-light-strong hover:border-base-brand",
+                    )}
+                  >
+                    {amenity.iconComponent ? (
+                      <div
+                        className={cn(
+                          "size-5 flex items-center justify-center shrink-0",
+                          isSelected
+                            ? "text-white"
+                            : "text-text-on-light-strong",
+                        )}
+                      >
+                        {amenity.iconComponent}
+                      </div>
+                    ) : amenity.iconName ? (
+                      <DynamicIcon
+                        name={amenity.iconName}
+                        className={cn(
+                          "size-5 shrink-0",
+                          isSelected
+                            ? "text-white"
+                            : "text-text-on-light-strong",
+                        )}
+                        aria-hidden
+                      />
+                    ) : null}
+                    <span className="font-body font-normal text-sm leading-[20px] whitespace-nowrap">
+                      {amenity.label}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
-        </div>
+        </Modal.Content>
+
+        {/* STICKY FOOTER */}
+        <Modal.Footer className="px-6 py-4 md:px-8 md:py-6 shrink-0 z-10 shadow-[0_-4px_12px_rgba(0,0,0,0.03)] w-full bg-white border-t border-ui-ghost border-solid flex flex-row items-center justify-between">
+          <button
+            onClick={handleClearAll}
+            className="font-body font-medium text-[16px] leading-[24px] text-gray-neutral-600 hover:text-text-on-light-strong transition-colors duration-200 tracking-[1.6px] uppercase cursor-pointer border-0 bg-transparent outline-none py-2"
+          >
+            {clearAllLabel}
+          </button>
+          <button
+            onClick={handleApply}
+            className="bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[16px] font-body font-medium uppercase tracking-[1.6px] py-3 px-5 transition-colors duration-200 cursor-pointer h-12 flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-base-brand"
+          >
+            {applyLabel}
+          </button>
+        </Modal.Footer>
       </Modal>
     </div>
   );

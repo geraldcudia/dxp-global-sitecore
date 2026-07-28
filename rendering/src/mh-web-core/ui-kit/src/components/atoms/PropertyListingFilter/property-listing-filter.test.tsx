@@ -97,6 +97,43 @@ describe("PropertyListingFilter", () => {
       brands: ["anantara"],
       amenities: ["pool"],
       propertyTypes: ["hotel"],
+      sort: "recommended",
+    });
+  });
+
+  it("handles changing sort option in dropdown", async () => {
+    const user = userEvent.setup();
+    const onApply = jest.fn();
+    render(
+      <PropertyListingFilter
+        {...defaultProps}
+        onApply={onApply}
+        sortOptions={[
+          { id: "recommended", label: "Recommended" },
+          { id: "price-low-to-high", label: "Price: Low to High" },
+        ]}
+      />
+    );
+
+    // Open sort dropdown trigger button
+    const sortBtn = screen.getByRole("button", { name: /Recommended/i });
+    await user.click(sortBtn);
+
+    // Click on alternative sort option in listbox
+    const lowToHighOption = screen.getByRole("option", { name: "Price: Low to High" });
+    await user.click(lowToHighOption);
+
+    // Click Apply
+    const applyBtn = screen.getByRole("button", { name: "Apply" });
+    await user.click(applyBtn);
+
+    expect(onApply).toHaveBeenCalledWith({
+      priceRange: [0, 10000],
+      starRatings: [],
+      brands: [],
+      amenities: [],
+      propertyTypes: [],
+      sort: "price-low-to-high",
     });
   });
 

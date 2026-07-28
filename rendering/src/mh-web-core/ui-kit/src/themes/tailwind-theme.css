@@ -52,6 +52,7 @@
   --color-outline-subtle: var(--color-outline-subtle);
   --color-outline-muted: var(--color-outline-muted);
   --color-outline-ghost: var(--color-outline-ghost);
+  --color-outline-error: var(--color-outline-error);
   --color-outline-information: var(--color-outline-information);
 
   /* UI Collection Colors */
@@ -74,6 +75,8 @@
   --color-text-on-light-muted: var(--color-text-on-light-muted);
   --color-text-on-light-information: var(--color-text-on-light-information);
   --color-text-on-light-tag-fg: var(--color-text-on-light-tag-fg);
+  --color-text-on-light-error: var(--color-text-on-light-error);
+  --color-text-on-light-success: var(--color-text-on-light-success);
   --color-text-on-light-accent: var(--color-text-on-light-accent);
   --color-badge-gold-bg: var(--color-badge-gold-bg);
 
@@ -390,7 +393,6 @@
   /* Body Collection (Plus Jakarta Sans Regular/Medium) */
   .typography-body-xs {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 0.75rem; /* 12px */
     line-height: 1.125rem; /* 18px */
     letter-spacing: 0;
@@ -398,7 +400,6 @@
 
   .typography-body-sm {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 0.875rem; /* 14px */
     line-height: 1.25rem; /* 20px */
     letter-spacing: 0;
@@ -406,7 +407,6 @@
 
   .typography-body-md {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 1rem; /* 16px */
     line-height: 1.5rem; /* 24px */
     letter-spacing: 0;
@@ -414,7 +414,6 @@
 
   .typography-body-lg {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 1.375rem; /* 22px */
     line-height: 1.875rem; /* 30px */
     letter-spacing: 0;
@@ -426,7 +425,6 @@
 
   .typography-body-xl {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 1.875rem; /* 30px */
     line-height: 2.625rem; /* 42px */
     letter-spacing: 0;
@@ -438,7 +436,6 @@
 
   .typography-body-2xl {
     font-family: var(--font-body);
-    font-weight: 400;
     font-size: 2.5rem; /* 40px */
     line-height: 3.5rem; /* 56px */
     letter-spacing: 0;

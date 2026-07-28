@@ -3,6 +3,7 @@
 
 import * as React from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 import { cn } from "../../../lib/utils";
 import { Typography } from "../Typography/typography";
@@ -96,6 +97,7 @@ export function PropertyCard({
   isRecommended = true,
   onClick,
 }: PropertyCardProps) {
+  const router = useRouter();
   const [activeImageIndex, setActiveImageIndex] = React.useState(0);
   const [isHovered, setIsHovered] = React.useState(false);
 
@@ -114,9 +116,25 @@ export function PropertyCard({
     setActiveImageIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
   };
 
+  const handleCardClick = (e: React.MouseEvent) => {
+    if (onClick) {
+      onClick();
+      return;
+    }
+
+    if (typeof window !== "undefined" && window.innerWidth < 768 && bookingUrl && bookingUrl !== "#") {
+      e.preventDefault();
+      if (bookingUrl.startsWith("http://") || bookingUrl.startsWith("https://")) {
+        window.location.href = bookingUrl;
+      } else {
+        router.push(bookingUrl);
+      }
+    }
+  };
+
   return (
     <div
-      onClick={onClick}
+      onClick={handleCardClick}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className={cn(
@@ -126,7 +144,7 @@ export function PropertyCard({
           : "md:max-w-[440px] md:w-[440px]",
         // Base stacked/mobile card styles
         "bg-base-sunken rounded-md shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:shadow-[0_8px_16px_rgba(0,0,0,0.15)]",
-        onClick ? "cursor-pointer" : "",
+        onClick || (bookingUrl && bookingUrl !== "#") ? "cursor-pointer" : "",
         className,
       )}
     >
