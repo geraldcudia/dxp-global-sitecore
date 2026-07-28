@@ -12,6 +12,9 @@ type ExpandedMarkerProps = {
   isModal?: boolean;
   perNightLabel?: string;
   viewRoomRateLabel?: string;
+  noImageAvailableLabel?: string;
+  previousImageLabel?: string;
+  nextImageLabel?: string;
 };
 
 export const ExpandedMarker = React.memo(function ExpandedMarker({
@@ -19,8 +22,11 @@ export const ExpandedMarker = React.memo(function ExpandedMarker({
   onViewRoomRate,
   onOutsideClick,
   isModal = false,
-  perNightLabel = " / night",
-  viewRoomRateLabel = "View room rate",
+  perNightLabel,
+  viewRoomRateLabel,
+  noImageAvailableLabel,
+  previousImageLabel,
+  nextImageLabel,
 }: ExpandedMarkerProps) {
   const cardRef = useRef<HTMLDivElement>(null);
   const ctaTappedRef = useRef(false);
@@ -92,7 +98,13 @@ export const ExpandedMarker = React.memo(function ExpandedMarker({
                 {formattedScore}
               </span>
             )}
-            <MarkerImageCarousel images={images} hotelName={marker.hotelName} />
+            <MarkerImageCarousel
+              images={images}
+              hotelName={marker.hotelName}
+              noImageAvailableLabel={noImageAvailableLabel}
+              previousImageLabel={previousImageLabel}
+              nextImageLabel={nextImageLabel}
+            />
           </div>
         </div>
 

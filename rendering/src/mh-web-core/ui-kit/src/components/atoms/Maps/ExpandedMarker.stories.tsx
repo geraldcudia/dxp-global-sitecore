@@ -28,6 +28,14 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
+const defaultLabels = {
+  perNightLabel: "/ night",
+  viewRoomRateLabel: "View room rate",
+  noImageAvailableLabel: "No image available",
+  previousImageLabel: "Previous image",
+  nextImageLabel: "Next image",
+};
+
 const baseMarker = {
   id: "1",
   latitude: 13.7563,
@@ -52,6 +60,7 @@ export const Default: Story = {
         },
       ],
     },
+    ...defaultLabels,
   },
 };
 
@@ -79,6 +88,7 @@ export const MultipleImages: Story = {
         },
       ],
     },
+    ...defaultLabels,
   },
 };
 
@@ -105,6 +115,7 @@ export const WithRatingBadge: Story = {
         },
       ],
     },
+    ...defaultLabels,
   },
 };
 
@@ -125,6 +136,7 @@ export const LongHotelName: Story = {
         },
       ],
     },
+    ...defaultLabels,
   },
 };
 
@@ -136,6 +148,7 @@ export const MissingImages: Story = {
       hotelName: "Tivoli Bangkok Hotel",
       images: [],
     },
+    ...defaultLabels,
   },
 };
 
@@ -152,5 +165,6 @@ export const MissingHotelName: Story = {
         },
       ],
     },
+    ...defaultLabels,
   },
 };

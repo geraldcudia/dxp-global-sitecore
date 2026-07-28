@@ -48,4 +48,13 @@ export type MapsProps = {
   fallback?: React.ReactNode;
   perNightLabel?: string;
   viewRoomRateLabel?: string;
+  mapApiKeyRequiredLabel?: string;
+  mapInvalidCoordinatesLabel?: string;
+  newLabel?: string;
+  noImageAvailableLabel?: string;
+  previousImageLabel?: string;
+  nextImageLabel?: string;
+  mapZoomControlsLabel?: string;
+  zoomInLabel?: string;
+  zoomOutLabel?: string;
 };

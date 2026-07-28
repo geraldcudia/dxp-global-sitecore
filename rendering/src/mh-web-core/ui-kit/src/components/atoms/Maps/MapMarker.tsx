@@ -15,6 +15,10 @@ type MapMarkerProps = {
   onOutsideClick?: () => void;
   perNightLabel?: string;
   viewRoomRateLabel?: string;
+  newLabel?: string;
+  noImageAvailableLabel?: string;
+  previousImageLabel?: string;
+  nextImageLabel?: string;
 };
 
 export const MapMarker = React.memo(function MapMarker({
@@ -25,6 +29,10 @@ export const MapMarker = React.memo(function MapMarker({
   onOutsideClick,
   perNightLabel,
   viewRoomRateLabel,
+  newLabel,
+  noImageAvailableLabel,
+  previousImageLabel,
+  nextImageLabel,
 }: MapMarkerProps) {
   return (
     <AdvancedMarker
@@ -46,6 +54,9 @@ export const MapMarker = React.memo(function MapMarker({
               isModal={false}
               perNightLabel={perNightLabel}
               viewRoomRateLabel={viewRoomRateLabel}
+              noImageAvailableLabel={noImageAvailableLabel}
+              previousImageLabel={previousImageLabel}
+              nextImageLabel={nextImageLabel}
             />
           </div>
         )}
@@ -55,6 +66,7 @@ export const MapMarker = React.memo(function MapMarker({
           isNew={marker.isNew}
           hotelName={marker.hotelName}
           isSelected={isActive}
+          newLabel={newLabel}
         />
       </div>
     </AdvancedMarker>

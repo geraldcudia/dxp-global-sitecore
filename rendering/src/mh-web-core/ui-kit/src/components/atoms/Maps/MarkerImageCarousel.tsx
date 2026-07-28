@@ -8,11 +8,17 @@ import type { MarkerImage } from "./maps.types";
 type MarkerImageCarouselProps = {
   images: MarkerImage[];
   hotelName?: string;
+  noImageAvailableLabel?: string;
+  previousImageLabel?: string;
+  nextImageLabel?: string;
 };
 
 export const MarkerImageCarousel = React.memo(function MarkerImageCarousel({
   images,
   hotelName,
+  noImageAvailableLabel,
+  previousImageLabel,
+  nextImageLabel,
 }: MarkerImageCarouselProps) {
   const [activeImageIndex, setActiveImageIndex] = React.useState(0);
   const [isHovered, setIsHovered] = React.useState(false);
@@ -35,7 +41,7 @@ export const MarkerImageCarousel = React.memo(function MarkerImageCarousel({
   if (!hasImages) {
     return (
       <div className="flex size-full items-center justify-center bg-gray-neutral-100 text-sm text-gray-neutral-500">
-        No image available
+        {noImageAvailableLabel}
       </div>
     );
   }
@@ -63,7 +69,7 @@ export const MarkerImageCarousel = React.memo(function MarkerImageCarousel({
             type="button"
             onClick={handlePrevImage}
             className="flex size-8 items-center justify-center bg-black/40 hover:bg-black/60 text-white"
-            aria-label="Previous image"
+            aria-label={previousImageLabel}
           >
             <DynamicIcon
               name="arrow-left"
@@ -75,7 +81,7 @@ export const MarkerImageCarousel = React.memo(function MarkerImageCarousel({
             type="button"
             onClick={handleNextImage}
             className="flex size-8 items-center justify-center bg-black/40 hover:bg-black/60 text-white"
-            aria-label="Next image"
+            aria-label={nextImageLabel}
           >
             <DynamicIcon
               name="arrow-right"

@@ -8,6 +8,7 @@ type CompactMarkerProps = {
   isNew?: boolean;
   hotelName?: string;
   isSelected?: boolean;
+  newLabel?: string;
 };
 
 export const CompactMarker = React.memo(function CompactMarker({
@@ -16,6 +17,7 @@ export const CompactMarker = React.memo(function CompactMarker({
   isNew,
   hotelName,
   isSelected = false,
+  newLabel,
 }: CompactMarkerProps) {
   const bgClass = isSelected ? "bg-base-marker-active" : "bg-base-brand";
   const borderClass = isSelected
@@ -25,23 +27,23 @@ export const CompactMarker = React.memo(function CompactMarker({
   return (
     <button
       type="button"
-      aria-label={`${hotelName ? hotelName + ", " : ""}${currencyCode} ${rate}${isNew ? " - New" : ""}`}
+      aria-label={`${hotelName ? hotelName + ", " : ""}${currencyCode} ${rate}${isNew ? ` - ${newLabel}` : ""}`}
       className="flex flex-col items-center drop-shadow-[0_8px_16px_rgba(0,0,0,0.25)] transition-all duration-200 cursor-pointer outline-none border-none"
     >
       {isNew && (
         <span className="relative z-10 mb-[-8px] rounded-xs bg-base-marker-new px-2 py-0.5 typography-body-sm font-semibold text-black select-none">
-          New
+          {newLabel}
         </span>
       )}
 
       <div
         className={`flex items-end gap-inline-xs rounded-xs p-padding-xs whitespace-nowrap text-text-on-dark-strong transition-colors duration-200 ${bgClass}`}
       >
-        <span className="typography-caption uppercase leading-none">
-          {currencyCode}
-        </span>
         <span className="typography-body-sm font-semibold leading-none">
           {rate}
+        </span>
+        <span className="typography-caption uppercase font-normal">
+          {currencyCode}
         </span>
       </div>
 

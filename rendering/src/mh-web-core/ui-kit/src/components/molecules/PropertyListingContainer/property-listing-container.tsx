@@ -66,6 +66,17 @@ export interface PropertyListingContainerProps {
   googleMapId?: string;
   mapCenter?: { lat: number; lng: number };
 
+  // Maps labels
+  mapApiKeyRequiredLabel?: string;
+  mapInvalidCoordinatesLabel?: string;
+  newLabel?: string;
+  noImageAvailableLabel?: string;
+  previousImageLabel?: string;
+  nextImageLabel?: string;
+  mapZoomControlsLabel?: string;
+  zoomInLabel?: string;
+  zoomOutLabel?: string;
+
   // Internal component labels
   noPropertiesMatchedLabel?: string;
   noPropertiesMatchedDescription?: string;
@@ -126,6 +137,17 @@ export const PropertyListingContainer: React.FC<
   googleMapsApiKey,
   googleMapId,
   mapCenter = defaultMapCenter,
+
+  // Maps labels
+  mapApiKeyRequiredLabel,
+  mapInvalidCoordinatesLabel,
+  newLabel,
+  noImageAvailableLabel,
+  previousImageLabel,
+  nextImageLabel,
+  mapZoomControlsLabel,
+  zoomInLabel,
+  zoomOutLabel,
 
   // Internal/container labels
   noPropertiesMatchedLabel = "No Properties Matched Your Filters",
@@ -325,6 +347,15 @@ export const PropertyListingContainer: React.FC<
                   className="h-full w-full"
                   perNightLabel={perNightLabel}
                   viewRoomRateLabel={bookingLabel}
+                  mapApiKeyRequiredLabel={mapApiKeyRequiredLabel}
+                  mapInvalidCoordinatesLabel={mapInvalidCoordinatesLabel}
+                  newLabel={newLabel}
+                  noImageAvailableLabel={noImageAvailableLabel}
+                  previousImageLabel={previousImageLabel}
+                  nextImageLabel={nextImageLabel}
+                  mapZoomControlsLabel={mapZoomControlsLabel}
+                  zoomInLabel={zoomInLabel}
+                  zoomOutLabel={zoomOutLabel}
                   onViewRoomRate={(markerId) => {
                     const marker = markers.find((m) => m.id === markerId);
                     if (marker?.bookingUrl && marker.bookingUrl !== "#") {

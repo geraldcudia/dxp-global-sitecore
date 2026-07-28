@@ -117,8 +117,17 @@ export const Maps = React.memo(function Maps({
   className,
   height = "100%",
   fallback,
-  perNightLabel = " / night",
-  viewRoomRateLabel = "View room rate",
+  perNightLabel,
+  viewRoomRateLabel,
+  mapApiKeyRequiredLabel,
+  mapInvalidCoordinatesLabel,
+  newLabel,
+  noImageAvailableLabel,
+  previousImageLabel,
+  nextImageLabel,
+  mapZoomControlsLabel,
+  zoomInLabel,
+  zoomOutLabel,
 }: MapsProps) {
   const [activeMarkerId, setActiveMarkerId] = useState<string | null>(null);
 
@@ -158,7 +167,7 @@ export const Maps = React.memo(function Maps({
     return (
       <div className={className} style={{ height, width: "100%" }}>
         <div className="flex h-full min-h-[200px] items-center justify-center rounded-lg bg-gray-neutral-100 px-6 text-center text-sm text-gray-neutral-500">
-          {fallback ?? "Google Maps API key is required."}
+          {fallback ?? mapApiKeyRequiredLabel}
         </div>
       </div>
     );
@@ -168,7 +177,7 @@ export const Maps = React.memo(function Maps({
     return (
       <div className={className} style={{ height, width: "100%" }}>
         <div className="flex h-full min-h-[200px] items-center justify-center rounded-lg bg-gray-neutral-100 px-6 text-center text-sm text-gray-neutral-500">
-          Map center coordinates are invalid.
+          {mapInvalidCoordinatesLabel}
         </div>
       </div>
     );
@@ -202,12 +211,20 @@ export const Maps = React.memo(function Maps({
               onOutsideClick={handleOutsideClick}
               perNightLabel={perNightLabel}
               viewRoomRateLabel={viewRoomRateLabel}
+              newLabel={newLabel}
+              noImageAvailableLabel={noImageAvailableLabel}
+              previousImageLabel={previousImageLabel}
+              nextImageLabel={nextImageLabel}
             />
           ))}
 
           <MapControl position={ControlPosition.RIGHT_BOTTOM}>
             <div className="mb-6 mr-6">
-              <ZoomControls />
+              <ZoomControls
+              mapZoomControlsLabel={mapZoomControlsLabel}
+              zoomInLabel={zoomInLabel}
+              zoomOutLabel={zoomOutLabel}
+            />
             </div>
           </MapControl>
         </Map>
@@ -222,6 +239,9 @@ export const Maps = React.memo(function Maps({
             isModal={true}
             perNightLabel={perNightLabel}
             viewRoomRateLabel={viewRoomRateLabel}
+            noImageAvailableLabel={noImageAvailableLabel}
+            previousImageLabel={previousImageLabel}
+            nextImageLabel={nextImageLabel}
           />
         </div>
       )}
