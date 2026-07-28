@@ -10,3 +10,5 @@ export {
 
 export type { SearchExploreItem } from "./generated/content/models/searchExploreItem";
 export type { DestinationSearchData } from "./generated/content/models/destinationSearchData";
+export type { DestinationSuggestion } from "./generated/content/models/destinationSuggestion";
+export type { PropertySuggestion } from "./generated/content/models/propertySuggestion";

@@ -43,11 +43,7 @@ const coreFetch = async <T>(
 
 // 2. Export named instances for Orval to consume
 export const contentInstance = <T>(url: string, options?: RequestInit) =>
-  coreFetch<T>(
-    url.startsWith("/content/") ? "/api" : "/api/content",
-    url,
-    options,
-  );
+  coreFetch<T>("/api/content", url, options);
 
 export const reservationInstance = <T>(url: string, options?: RequestInit) =>
   coreFetch<T>("/api/reservations", url, options);

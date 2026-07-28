@@ -41,6 +41,7 @@
   --color-base-information: var(--color-base-information);
   --color-ui-information-medium: var(--color-ui-information-medium);
   --color-text-information: var(--color-text-information);
+  --color-functional-info-500: var(--color-functional-info-500);
   --color-base-success: var(--color-base-success);
   --color-base-warning: var(--color-base-warning);
   --color-base-error: var(--color-base-error);
@@ -268,7 +269,7 @@
     font-size: 10.625rem; /* 170px */
     line-height: 9.625rem; /* 154px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 6rem; /* 96px */
       line-height: 5.375rem; /* 86px */
     }
@@ -280,7 +281,7 @@
     font-size: 8rem; /* 128px */
     line-height: 7.25rem; /* 116px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 4.5rem; /* 72px */
       line-height: 4rem; /* 64px */
     }
@@ -292,7 +293,7 @@
     font-size: 6rem; /* 96px */
     line-height: 5.375rem; /* 86px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 3.375rem; /* 54px */
       line-height: 3rem; /* 48px */
     }
@@ -304,7 +305,7 @@
     font-size: 4.5rem; /* 72px */
     line-height: 4rem; /* 64px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 2.5rem; /* 40px */
       line-height: 2.25rem; /* 36px */
     }
@@ -316,7 +317,7 @@
     font-size: 3.5rem; /* 56px */
     line-height: 3rem; /* 48px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1.875rem; /* 30px */
       line-height: 1.75rem; /* 28px */
     }
@@ -328,7 +329,7 @@
     font-size: 2.5rem; /* 40px */
     line-height: 2.25rem; /* 36px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1.875rem; /* 30px */
       line-height: 1.75rem; /* 28px */
     }
@@ -357,7 +358,7 @@
     font-size: 1.375rem; /* 22px */
     line-height: 1.875rem; /* 30px */
     letter-spacing: 2.2px;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1rem; /* 16px */
       line-height: 1.5rem; /* 24px */
       letter-spacing: 1.6px;
@@ -370,7 +371,7 @@
     font-size: 1.875rem; /* 30px */
     line-height: 2.625rem; /* 42px */
     letter-spacing: 3px;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1.375rem; /* 22px */
       line-height: 1.75rem; /* 28px */
       letter-spacing: 2.2px;
@@ -383,7 +384,7 @@
     font-size: 2.5rem; /* 40px */
     line-height: 3.5rem; /* 56px */
     letter-spacing: 4px;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1.875rem; /* 30px */
       line-height: 2.625rem; /* 42px */
       letter-spacing: 3px;
@@ -417,7 +418,7 @@
     font-size: 1.375rem; /* 22px */
     line-height: 1.875rem; /* 30px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1rem; /* 16px */
       line-height: 1.5rem; /* 24px */
     }
@@ -428,7 +429,7 @@
     font-size: 1.875rem; /* 30px */
     line-height: 2.625rem; /* 42px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1.375rem; /* 22px */
       line-height: 2.25rem; /* 36px */
     }
@@ -439,7 +440,7 @@
     font-size: 2.5rem; /* 40px */
     line-height: 3.5rem; /* 56px */
     letter-spacing: 0;
-    @media (max-width: 992px) {
+    @media (max-width: 768px) {
       font-size: 1.875rem; /* 30px */
       line-height: 2.625rem; /* 42px */
     }

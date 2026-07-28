@@ -18,13 +18,18 @@ async function proxyRequest(
     const hasBody = ["POST", "PUT", "PATCH", "DELETE"].includes(method);
     const requestBody = hasBody ? await request.text() : undefined;
 
+    const resolvedLanguage = request.headers.get("x-language") ?? "en";
     const headers: Record<string, string> = {
       accept: "application/json",
+      "x-language": resolvedLanguage,
       ...(request.headers.get("x-channel")
         ? { "x-channel": request.headers.get("x-channel")! }
         : {}),
       ...(request.headers.get("accept-language")
         ? { "accept-language": request.headers.get("accept-language")! }
+        : {}),
+      ...(request.headers.get("x-currency")
+        ? { "x-currency": request.headers.get("x-currency")! }
         : {}),
       ...(request.headers.get("content-type")
         ? { "content-type": request.headers.get("content-type")! }
@@ -53,10 +58,7 @@ async function proxyRequest(
       });
     }
   } catch (error) {
-    console.error(
-      `Proxy failed for ${method} ${upstream}:`,
-      error,
-    );
+    console.error(`Proxy failed for ${method} ${upstream}:`, error);
     return NextResponse.json(
       { error: "Upstream request failed" },
       { status: 502 },
