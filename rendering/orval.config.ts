@@ -6,7 +6,7 @@ export default defineConfig({
       target:
         "./src/mh-web-core/sdk-api/src/specs/content-service-openapi.yaml",
       filters: {
-        tags: ["Properties", "Search"],
+        tags: ["Properties", "Search", "PriceCalendar"],
       },
     },
     output: {

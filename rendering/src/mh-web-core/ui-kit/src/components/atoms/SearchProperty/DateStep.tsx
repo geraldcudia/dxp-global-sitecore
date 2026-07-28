@@ -107,6 +107,8 @@ export const DateStep: React.FC<DateStepProps> = ({
           onChange={onChange}
           maxMonth={maxMonth}
           labels={labels}
+          cityCode={searchData.cityCode}
+          countryCode={searchData.countryCode}
         />
       </div>
     </div>
