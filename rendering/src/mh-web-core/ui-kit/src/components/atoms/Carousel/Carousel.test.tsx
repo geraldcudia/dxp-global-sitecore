@@ -134,6 +134,8 @@ describe("Carousel", () => {
       return {
         observe: jest.fn(),
         disconnect: jest.fn(),
+        unobserve: jest.fn(),
+        takeRecords: jest.fn(),
       };
     }) as unknown as typeof global.IntersectionObserver;
 
