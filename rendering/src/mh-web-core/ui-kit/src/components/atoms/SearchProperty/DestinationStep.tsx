@@ -249,7 +249,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       } finally {
         setIsSearching(false);
       }
-    }, 300);
+    }, 1000);
 
     return () => clearTimeout(delayDebounceFn);
   }, [inputValue]);
@@ -333,7 +333,13 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     const countryCode =
       dest.destinationType === "country" ? dest.countryCode : undefined;
 
-    onChange(dest.title, undefined, cityCode, countryCode, dest.destinationType);
+    onChange(
+      dest.title,
+      undefined,
+      cityCode,
+      countryCode,
+      dest.destinationType,
+    );
     setTimeout(onContinue, 150);
   };
 

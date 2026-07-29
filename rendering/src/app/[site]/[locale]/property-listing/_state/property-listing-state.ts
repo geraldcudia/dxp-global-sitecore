@@ -1,6 +1,8 @@
 import { atom } from "jotai";
 import dayjs from "dayjs";
 import { getPropertyListSearch } from "src/mh-web-core/sdk-api/src";
+import type { PropertyListFilter } from "src/mh-web-core/sdk-api/src";
+import type { PropertyListingFilterValues } from "@mhadm/ui-kit";
 import type { PropertyListItem } from "src/mh-web-core/ui-kit/src/components/molecules/PropertyListingContainer/property-listing-container";
 
 export type PropertyListingStatus = "idle" | "loading" | "success" | "error";
@@ -9,6 +11,16 @@ export const propertyListingStatusAtom = atom<PropertyListingStatus>("idle");
 export const propertyListingErrorAtom = atom<string | null>(null);
 export const propertyListingDataAtom = atom<PropertyListItem[]>([]);
 export const propertyListingRequestKeyAtom = atom<string>("");
+
+export const propertyListingFilterDataAtom = atom<PropertyListFilter | null>(null);
+
+export const propertyListingFilterValuesAtom = atom<PropertyListingFilterValues>({
+  priceRange: [0, 100000],
+  starRatings: [],
+  brands: [],
+  amenities: [],
+  propertyTypes: [],
+});
 
 type LoadPropertyListingInput = {
   from?: string;
@@ -115,14 +127,37 @@ export const loadPropertyListingAtom = atom(
       if (response.status === 200) {
         const body = response.data;
         const apiProperties = body?.data?.properties || [];
+        const apiFilter = body?.data?.filter || null;
 
         set(propertyListingDataAtom, apiProperties);
+        set(propertyListingFilterDataAtom, apiFilter);
+
+        if (apiFilter) {
+          const min = apiFilter.priceMin ?? 0;
+          const max = apiFilter.priceMax ?? 100000;
+          set(propertyListingFilterValuesAtom, {
+            priceRange: [min, max],
+            starRatings: [],
+            brands: [],
+            amenities: [],
+            propertyTypes: [],
+          });
+        }
+
         set(propertyListingStatusAtom, "success");
       } else {
         throw new Error("Invalid response format");
       }
     } catch (error) {
       set(propertyListingDataAtom, []);
+      set(propertyListingFilterDataAtom, null);
+      set(propertyListingFilterValuesAtom, {
+        priceRange: [0, 100000],
+        starRatings: [],
+        brands: [],
+        amenities: [],
+        propertyTypes: [],
+      });
       set(propertyListingStatusAtom, "error");
       set(
         propertyListingErrorAtom,
@@ -137,4 +172,12 @@ export const resetPropertyListingAtom = atom(null, (_get, set) => {
   set(propertyListingErrorAtom, null);
   set(propertyListingDataAtom, []);
   set(propertyListingRequestKeyAtom, "");
+  set(propertyListingFilterDataAtom, null);
+  set(propertyListingFilterValuesAtom, {
+    priceRange: [0, 100000],
+    starRatings: [],
+    brands: [],
+    amenities: [],
+    propertyTypes: [],
+  });
 });

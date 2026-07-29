@@ -112,4 +112,86 @@ describe("PropertyListingContainer", () => {
     expect(mapsElement).toHaveAttribute("data-center-lat", "1.234");
     expect(mapsElement).toHaveAttribute("data-center-lng", "5.678");
   });
+
+  it("filters properties by propertyBrand name if available", () => {
+    const brandOptions = [{ id: "anantara", name: "Anantara" }];
+    const filters = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: ["anantara"],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+    };
+    const properties = [
+      {
+        id: "1",
+        searchId: "search-1",
+        title: "Some Hotel",
+        propertyBrand: {
+          name: "Anantara Hotels & Resorts"
+        },
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+      {
+        id: "2",
+        searchId: "search-2",
+        title: "Other Hotel",
+        propertyBrand: {
+          name: "Other Brand"
+        },
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+    ];
+
+    render(
+      <PropertyListingContainer
+        properties={properties}
+        brandOptions={brandOptions}
+        filters={filters}
+      />
+    );
+
+    expect(screen.getByText("Some Hotel")).toBeInTheDocument();
+    expect(screen.queryByText("Other Hotel")).not.toBeInTheDocument();
+  });
+
+  it("filters properties by brand name in title if brand ID does not exist", () => {
+    const brandOptions = [{ id: "anantara", name: "Anantara" }];
+    const filters = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: ["anantara"],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+    };
+    const properties = [
+      {
+        id: "1",
+        searchId: "search-1",
+        title: "Beautiful Anantara Resort",
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+      {
+        id: "2",
+        searchId: "search-2",
+        title: "Luxury Beach Resort",
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+    ];
+
+    render(
+      <PropertyListingContainer
+        properties={properties}
+        brandOptions={brandOptions}
+        filters={filters}
+      />
+    );
+
+    expect(screen.getByText("Beautiful Anantara Resort")).toBeInTheDocument();
+    expect(screen.queryByText("Luxury Beach Resort")).not.toBeInTheDocument();
+  });
 });

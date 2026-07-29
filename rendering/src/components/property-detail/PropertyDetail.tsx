@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useCallback, useMemo } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import { PropertyDetailContainer } from "@mhadm/ui-kit/components/molecules";
 import type { RateCardData } from "src/mh-web-core/ui-kit/src/components/atoms/RoomRate/room-rate";
 import { PropertyDetailsStateProvider } from "src/app/[site]/[locale]/property-details/_state/PropertyDetailsStateProvider";
@@ -11,6 +11,7 @@ import {
   usePropertySearchParams,
 } from "src/app/[site]/[locale]/property-details/_state/usePropertyDetailsState";
 import { createNewReservation } from "src/mh-web-core/sdk-api/src/reservation-api";
+import { isPropertyDetailsPath } from "src/app/[site]/[locale]/property-details/_state/property-details-flow.config";
 import type { PropertyDetailProps } from "./PropertyDetail.types";
 
 // ─── HELPERS ─────────────────────────────────────────────────────────────────
@@ -336,6 +337,14 @@ const PropertyDetailContent = (props: PropertyDetailProps) => {
 
 // ─── MAIN DEFAULT EXPORT ──────────────────────────────────────────────────────
 export const Default = (props: PropertyDetailProps): React.JSX.Element => {
+  const pathname = usePathname() || "";
+  const segments = pathname.split("/").filter(Boolean);
+  const isDetailsPath = isPropertyDetailsPath(segments);
+
+  if (isDetailsPath) {
+    return <PropertyDetailContent {...props} />;
+  }
+
   return (
     <PropertyDetailsStateProvider>
       <PropertyDetailsRouteSync />

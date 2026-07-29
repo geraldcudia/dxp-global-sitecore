@@ -11,3 +11,4 @@ export {
 export type { GetPropertyListSearchParams } from "./generated/content/models/getPropertyListSearchParams";
 export type { PropertyDetailResponse } from "./generated/content/models/propertyDetailResponse";
 export type { PropertyListSearchResponse } from "./generated/content/models/propertyListSearchResponse";
+export type { PropertyListFilter } from "./generated/content/models/propertyListFilter";
