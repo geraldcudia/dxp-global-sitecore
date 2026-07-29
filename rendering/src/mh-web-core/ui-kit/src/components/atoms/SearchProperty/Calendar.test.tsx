@@ -6,7 +6,9 @@ import { DEFAULT_LABELS } from "./types";
 import { getPriceCalendar } from "../../../../../sdk-api/src";
 
 jest.mock("@mhadm/ui-kit/assets/icons", () => ({
-  DynamicIcon: ({ name }: { name: string }) => <span data-testid={`icon-${name}`}>{name}</span>,
+  DynamicIcon: ({ name }: { name: string }) => (
+    <span data-testid={`icon-${name}`}>{name}</span>
+  ),
 }));
 
 // Mock the getPriceCalendar function from sdk-api
@@ -58,7 +60,7 @@ describe("Calendar shouldShowPrice logic", () => {
           checkOut={dayAfterTomorrowStr}
           onChange={onChangeMock}
           labels={DEFAULT_LABELS}
-        />
+        />,
       );
     });
 
@@ -123,7 +125,7 @@ describe("Calendar price-calendar API integration", () => {
           labels={DEFAULT_LABELS}
           cityCode="BKK"
           countryCode="TH"
-        />
+        />,
       );
     });
 
@@ -134,7 +136,7 @@ describe("Calendar price-calendar API integration", () => {
         countryCode: "TH",
         from: expect.any(String),
         to: expect.any(String),
-      })
+      }),
     );
 
     // Verify tomorrow shows 15.5K (from API data)
@@ -148,7 +150,9 @@ describe("Calendar price-calendar API integration", () => {
     expect(dayAfterCell.textContent).toContain("8.2K");
 
     // Check that day after is flagged as the lowest price (isLowest is true)
-    const rateTextContainer = dayAfterCell.querySelector(".bg-gold-secondary-300");
+    const rateTextContainer = dayAfterCell.querySelector(
+      ".bg-gold-secondary-300",
+    );
     expect(rateTextContainer).toBeInTheDocument();
   });
 
@@ -164,7 +168,7 @@ describe("Calendar price-calendar API integration", () => {
           checkOut=""
           onChange={onChangeMock}
           labels={DEFAULT_LABELS}
-        />
+        />,
       );
     });
 

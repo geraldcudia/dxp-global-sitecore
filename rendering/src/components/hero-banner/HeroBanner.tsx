@@ -80,7 +80,7 @@ export const Default = ({ rendering }: HeroBannerProps): JSX.Element => {
 
   const finalSubtitleText = subtitleText || FALLBACKS.subtitle;
   const subtitleNode = (
-    <Typography variant="sh4" color="white">
+    <Typography variant="body-l" color="white">
       {finalSubtitleText}
     </Typography>
   );
