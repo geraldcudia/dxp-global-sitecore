@@ -6,6 +6,15 @@ import {
   TextField,
 } from "@sitecore-content-sdk/nextjs";
 
+export interface NavMenuItem {
+  icon: {
+    jsonValue: ImageField;
+  };
+  link: {
+    jsonValue: LinkField;
+  };
+}
+
 export interface LanguageItem {
   iso: {
     jsonValue: TextField;
@@ -31,6 +40,7 @@ export interface HeaderFields {
     jsonValue: LinkField;
   };
   languageSelector?: { targetItems: LanguageItem[] };
+  children?: { results: NavMenuItem[] };
 }
 
 export interface HeaderParams extends ComponentParams {
