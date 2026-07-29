@@ -56,4 +56,6 @@ export type PropertyListItem = {
   pricePerNight: number;
   /** Three-letter currency code (e.g. USD). List search only. */
   currency: string;
+  /** Whether the property is recommended */
+  isRecommended?: boolean;
 };

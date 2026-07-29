@@ -93,8 +93,8 @@ export interface PropertyListingContainerProps {
 }
 
 const defaultMapCenter = {
-  lat: 13.7563,
-  lng: 100.5018,
+  lat: 0,
+  lng: 0,
 };
 
 export const PropertyListingContainer: React.FC<
@@ -180,6 +180,7 @@ export const PropertyListingContainer: React.FC<
       brands: [],
       amenities: [],
       propertyTypes: [],
+      sort: "best-match",
     }),
   );
 
@@ -198,7 +199,7 @@ export const PropertyListingContainer: React.FC<
   }, [priceRangeLimit.min, priceRangeLimit.max, filters]);
 
   const filteredProperties = useMemo(() => {
-    return properties.filter((property) => {
+    const filtered = properties.filter((property) => {
       // 1. Price Range filter
       const price = property.pricePerNight;
       if (price !== undefined) {
@@ -286,6 +287,36 @@ export const PropertyListingContainer: React.FC<
 
       return true;
     });
+
+    // Frontend Sorting
+    const sorted = [...filtered];
+    if (activeFilters.sort === "top-guest-rating") {
+      sorted.sort((a, b) => {
+        const ratingA = a.tripadvisorReviewScore ?? 0;
+        const ratingB = b.tripadvisorReviewScore ?? 0;
+        return ratingB - ratingA;
+      });
+    } else if (activeFilters.sort === "price-low-to-high") {
+      sorted.sort((a, b) => {
+        const priceA = a.pricePerNight ?? 0;
+        const priceB = b.pricePerNight ?? 0;
+        return priceA - priceB;
+      });
+    } else if (activeFilters.sort === "price-high-to-low") {
+      sorted.sort((a, b) => {
+        const priceA = a.pricePerNight ?? 0;
+        const priceB = b.pricePerNight ?? 0;
+        return priceB - priceA;
+      });
+    } else if (activeFilters.sort === "recommendation") {
+      sorted.sort((a, b) => {
+        const recA = a.isRecommended ? 1 : 0;
+        const recB = b.isRecommended ? 1 : 0;
+        return recB - recA;
+      });
+    }
+
+    return sorted;
   }, [properties, activeFilters, brandOptions]);
 
   const getBookingUrl = useCallback(
@@ -366,6 +397,7 @@ export const PropertyListingContainer: React.FC<
       brands: [],
       amenities: [],
       propertyTypes: [],
+      sort: "best-match",
     });
   };
 
@@ -419,9 +451,9 @@ export const PropertyListingContainer: React.FC<
                       property.searchId
                     }
                     title={property.title || ""}
-                    rating={property.tripadvisorReviewScore || 4.5}
-                    reviewCount={120}
-                    stars={property.hotelStars || 5}
+                    rating={property.tripadvisorReviewScore || 0}
+                    stars={property.hotelStars || 0}
+                    isRecommended={property.isRecommended}
                     propertyBrand={property.propertyBrand}
                     location={property.locationName || property.cityName || ""}
                     images={
@@ -497,9 +529,9 @@ export const PropertyListingContainer: React.FC<
                     property.searchId
                   }
                   title={property.title || ""}
-                  rating={property.tripadvisorReviewScore || 4.5}
-                  reviewCount={120}
-                  stars={property.hotelStars || 5}
+                  rating={property.tripadvisorReviewScore || 0}
+                  stars={property.hotelStars || 0}
+                  isRecommended={property.isRecommended}
                   propertyBrand={property.propertyBrand}
                   location={property.locationName || property.cityName || ""}
                   images={property.media?.gallery?.map((img) => img.url) || []}

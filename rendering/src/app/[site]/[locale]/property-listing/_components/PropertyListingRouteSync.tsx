@@ -2,7 +2,7 @@
 
 import { useSetAtom } from "jotai";
 import { useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useParams, useSearchParams } from "next/navigation";
 import { loadPropertyListingAtom, resetPropertyListingAtom } from "../_state/property-listing-state";
 
 /**
@@ -12,10 +12,14 @@ function PropertyListingRouteSyncInner() {
   const loadListing = useSetAtom(loadPropertyListingAtom);
   const resetListing = useSetAtom(resetPropertyListingAtom);
   const searchParams = useSearchParams();
+  const params = useParams<{ locale?: string | string[] }>();
+
+  const localeFromParams = params?.locale;
+  const locale = typeof localeFromParams === "string" ? localeFromParams : undefined;
 
   useEffect(() => {
-    void loadListing();
-  }, [loadListing, searchParams]);
+    void loadListing({ locale });
+  }, [loadListing, searchParams, locale]);
 
   useEffect(() => {
     return () => {

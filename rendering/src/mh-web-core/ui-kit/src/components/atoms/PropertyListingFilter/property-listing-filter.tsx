@@ -152,10 +152,11 @@ const DEFAULT_STAR_RATINGS: StarRatingOption[] = [
 ];
 
 const DEFAULT_SORT_OPTIONS: SortOption[] = [
-  { id: "recommended", label: "Recommended" },
-  { id: "price-low-to-high", label: "Price: Low to High" },
-  { id: "price-high-to-low", label: "Price: High to Low" },
-  { id: "star-rating-high-to-low", label: "Star Rating: High to Low" },
+  { id: "best-match", label: "Best Match" },
+  { id: "recommendation", label: "Recommendation" },
+  { id: "price-low-to-high", label: "Price (low to high)" },
+  { id: "price-high-to-low", label: "Price (high to Low)" },
+  { id: "top-guest-rating", label: "Top Guest Rating" },
 ];
 
 export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({

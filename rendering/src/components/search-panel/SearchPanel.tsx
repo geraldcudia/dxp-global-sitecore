@@ -189,12 +189,8 @@ const SearchPanelInner = ({
 
   const handleSearch = (data: SearchData) => {
     const queryString = constructQueryString(data);
-    if (isEdit) {
-      setSearchData(data);
-      router.push(`?${queryString}`, { scroll: false });
-    } else {
-      router.push(`${propertyListUrl}?${queryString}`);
-    }
+    setSearchData(data);
+    router.push(`${propertyListUrl}?${queryString}`);
   };
 
   // Map Sitecore Fields directly falling back to DEFAULT_LABELS values

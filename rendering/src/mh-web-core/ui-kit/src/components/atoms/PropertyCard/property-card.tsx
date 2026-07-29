@@ -13,10 +13,10 @@ export type PropertyCardProps = {
   title: string;
   /** Numerical rating value, e.g. 4.8 */
   rating: number;
-  /** Total TripAdvisor reviews count */
-  reviewCount: number;
   /** Active stars count (0 to 5) */
   stars?: number;
+  /** Total TripAdvisor reviews */
+  reviewCount?: number;
   /** Physical location string */
   location: string;
   /** An array of image URLs for the image gallery/carousel */
@@ -66,11 +66,10 @@ export type PropertyCardProps = {
 export function PropertyCard({
   title,
   rating,
-  reviewCount,
-  stars = 5,
+  stars = 0,
   location,
   images = [],
-  currency = "THB",
+  currency,
   pricePerNight,
   tags = [],
   bookingUrl = "#",
@@ -85,7 +84,7 @@ export function PropertyCard({
   variant = "horizontal",
   className,
   propertyBrand,
-  isRecommended = true,
+  isRecommended = false,
   onClick,
 }: PropertyCardProps) {
   const router = useRouter();
@@ -113,9 +112,17 @@ export function PropertyCard({
       return;
     }
 
-    if (typeof window !== "undefined" && window.innerWidth < 768 && bookingUrl && bookingUrl !== "#") {
+    if (
+      typeof window !== "undefined" &&
+      window.innerWidth < 768 &&
+      bookingUrl &&
+      bookingUrl !== "#"
+    ) {
       e.preventDefault();
-      if (bookingUrl.startsWith("http://") || bookingUrl.startsWith("https://")) {
+      if (
+        bookingUrl.startsWith("http://") ||
+        bookingUrl.startsWith("https://")
+      ) {
         window.location.href = bookingUrl;
       } else {
         router.push(bookingUrl);
@@ -180,7 +187,11 @@ export function PropertyCard({
               {propertyBrand?.logo?.url ? (
                 <img
                   src={propertyBrand.logo.url}
-                  alt={propertyBrand.logo.altText || propertyBrand.name || brandLogoAlt}
+                  alt={
+                    propertyBrand.logo.altText ||
+                    propertyBrand.name ||
+                    brandLogoAlt
+                  }
                   className="h-10 w-auto object-contain brightness-0 invert filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]"
                   loading="lazy"
                 />
@@ -299,7 +310,7 @@ export function PropertyCard({
             </div>
 
             {/* TripAdvisor Rating Module */}
-            {reviewCount > 0 && (
+            {rating > 0 && (
               <div
                 className={cn(
                   "flex gap-inline-md items-center select-none shrink-0",
