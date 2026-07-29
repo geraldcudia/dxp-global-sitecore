@@ -26,12 +26,12 @@ export const SingleImage: Story = {
           alt: "Luxury Hotel Resort",
         },
         title: (
-          <Typography variant="hero" color="white">
+          <Typography variant="h1" color="white">
             Sustainably Luxury
           </Typography>
         ),
         subtitle: (
-          <Typography variant="sh2" color="white">
+          <Typography variant="body-l" color="white">
             Experience luxury that cares for the world around us.
           </Typography>
         ),
@@ -77,12 +77,12 @@ export const SingleVideo: Story = {
           mimeType: "video/mp4",
         },
         title: (
-          <Typography variant="hero" color="white">
+          <Typography variant="h1" color="white">
             Island Paradise
           </Typography>
         ),
         subtitle: (
-          <Typography variant="sh2" color="white">
+          <Typography variant="body-l" color="white">
             A private sanctuary in the middle of the ocean.
           </Typography>
         ),
@@ -116,12 +116,12 @@ export const MultipleItemsSlider: Story = {
           alt: "Luxury resort pool at dusk",
         },
         title: (
-          <Typography variant="hero" color="white">
+          <Typography variant="h1" color="white">
             Sustainability at Heart
           </Typography>
         ),
         subtitle: (
-          <Typography variant="sh2" color="white">
+          <Typography variant="body-l" color="white">
             Preserving the natural beauty of our local communities.
           </Typography>
         ),
@@ -145,12 +145,12 @@ export const MultipleItemsSlider: Story = {
           mimeType: "video/mp4",
         },
         title: (
-          <Typography variant="hero" color="white">
+          <Typography variant="h1" color="white">
             Immersive Experiences
           </Typography>
         ),
         subtitle: (
-          <Typography variant="sh2" color="white">
+          <Typography variant="body-l" color="white">
             Crafting memorable moments for every guest.
           </Typography>
         ),
@@ -191,12 +191,12 @@ export const MultipleItemsSlider: Story = {
           alt: "Beautiful luxury resort villa view",
         },
         title: (
-          <Typography variant="hero" color="white">
+          <Typography variant="h1" color="white">
             Exquisite Accommodation
           </Typography>
         ),
         subtitle: (
-          <Typography variant="sh2" color="white">
+          <Typography variant="body-l" color="white">
             Refined details that exceed standard luxury.
           </Typography>
         ),

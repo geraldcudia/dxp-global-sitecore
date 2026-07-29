@@ -87,8 +87,6 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     const isLarge = size === "L" || size === "large";
     const isSmall = size === "S" || size === "small";
-    const isMedium =
-      size === "M" || size === "medium" || (!isLarge && !isSmall);
     const resolvedSize = isLarge ? "L" : isSmall ? "S" : "M";
 
     const isFullWidth = fullWidth || block;

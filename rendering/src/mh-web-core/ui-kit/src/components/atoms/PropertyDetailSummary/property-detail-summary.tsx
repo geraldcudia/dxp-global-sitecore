@@ -287,8 +287,8 @@ export function PropertyDetailSummary({
 
             {/* Amenities row */}
             {hasAmenities && (
-              <div className="flex items-start gap-[12px] overflow-x-auto md:justify-between md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
-                <div className="flex items-start gap-[12px] shrink-0">
+              <div className="flex items-start gap-[12px] overflow-x-auto md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+                <div className="flex items-start gap-[12px] shrink-0 md:flex-[1_0_0] md:min-w-px">
                   {visibleAmenities.map((amenity, idx) => (
                     <div
                       key={idx}
@@ -317,7 +317,7 @@ export function PropertyDetailSummary({
                   <button
                     type="button"
                     onClick={() => setAmenitiesModalOpen(true)}
-                    className="flex shrink-0 items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-text-on-light-strong"
+                    className="flex shrink-0 items-center gap-[8px] self-center md:self-stretch px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-text-on-light-strong"
                   >
                     <span>{resolveValue(fields.allAmenitiesLabel)}</span>
                     <DynamicIcon
@@ -461,8 +461,8 @@ export function PropertyDetailSummary({
             <div className="flex min-w-px flex-1 flex-col gap-[16px]">
               {/* Amenities row */}
               {hasAmenities && (
-                <div className="flex items-start gap-[24px] overflow-x-auto md:justify-between md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
-                  <div className="flex items-start gap-[24px] shrink-0">
+                <div className="flex items-start gap-[24px] overflow-x-auto md:gap-[12px] md:overflow-visible [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+                  <div className="flex items-start gap-[24px] shrink-0 md:gap-[12px] md:flex-[1_0_0] md:min-w-px">
                     {visibleAmenities.map((amenity, idx) => (
                       <div
                         key={idx}
@@ -491,7 +491,7 @@ export function PropertyDetailSummary({
                     <button
                       type="button"
                       onClick={() => setAmenitiesModalOpen(true)}
-                      className="flex shrink-0 cursor-pointer items-center gap-[8px] self-center px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-text-on-light-strong"
+                      className="flex shrink-0 cursor-pointer items-center gap-[8px] self-center md:self-stretch px-[8px] py-0 text-[14px] font-medium leading-[24px] tracking-[1.4px] uppercase text-text-on-light-strong"
                     >
                       <span>{resolveValue(fields.allAmenitiesLabel)}</span>
                       <DynamicIcon
@@ -611,6 +611,13 @@ export function PropertyDetailSummary({
                     <DynamicIcon
                       name={amenity.icon}
                       className="size-8 shrink-0 text-text-primary"
+                      fallback={
+                        <DynamicIcon
+                          name="info"
+                          className="size-8 shrink-0 text-text-primary"
+                          aria-hidden
+                        />
+                      }
                       aria-hidden
                     />
                     <span className="max-w-[100px] w-full break-words text-center text-sm font-medium leading-5 text-text-primary">

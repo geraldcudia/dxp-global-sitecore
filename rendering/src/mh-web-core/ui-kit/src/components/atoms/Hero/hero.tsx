@@ -128,7 +128,7 @@ export function Hero({ items = [], className, children }: HeroProps) {
 
     return (
       <div
-        className="absolute inset-0 z-10 flex flex-col items-center justify-end px-4 pt-24 pb-20 md:px-12 md:pb-36 text-center text-white"
+        className="absolute inset-0 z-10 flex flex-col items-center justify-end px-4 pt-24 pb-20 md:px-12 md:pb-[72px] text-center text-white"
         style={{
           background:
             "linear-gradient(0deg, rgba(19, 33, 60, 0.3) 0%, rgba(19, 33, 60, 0.3) 50%, rgba(19, 33, 60, 1) 100%)",

@@ -21,11 +21,13 @@ import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationC
 import { usePropertyListing, usePropertyListingFilters } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
 import { PropertyListingRouteSync } from 'src/app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync';
+import { isPropertyListingPath } from 'src/app/[site]/[locale]/property-listing/_state/property-listing-flow.config';
 import { NoDataFallback } from 'src/utils/NoDataFallback';
 import { PropertyDetailsStateProvider } from 'src/app/[site]/[locale]/property-details/_state/PropertyDetailsStateProvider';
 import { PropertyDetailsRouteSync } from 'src/app/[site]/[locale]/property-details/_components/PropertyDetailsRouteSync';
 import { usePropertyDetails, usePropertySearchParams } from 'src/app/[site]/[locale]/property-details/_state/usePropertyDetailsState';
 import { createNewReservation } from 'src/mh-web-core/sdk-api/src/reservation-api';
+import { isPropertyDetailsPath } from 'src/app/[site]/[locale]/property-details/_state/property-details-flow.config';
 import { Button, Header, FooterAtom, CarouselSpotlight, CardKeyPoints } from '@mhadm/core';
 import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
@@ -140,6 +142,12 @@ const importMap = [
     ]
   },
   {
+    module: 'src/app/[site]/[locale]/property-listing/_state/property-listing-flow.config',
+    exports: [
+      { name: 'isPropertyListingPath', value: isPropertyListingPath },
+    ]
+  },
+  {
     module: 'src/utils/NoDataFallback',
     exports: [
       { name: 'NoDataFallback', value: NoDataFallback },
@@ -168,6 +176,12 @@ const importMap = [
     module: 'src/mh-web-core/sdk-api/src/reservation-api',
     exports: [
       { name: 'createNewReservation', value: createNewReservation },
+    ]
+  },
+  {
+    module: 'src/app/[site]/[locale]/property-details/_state/property-details-flow.config',
+    exports: [
+      { name: 'isPropertyDetailsPath', value: isPropertyDetailsPath },
     ]
   },
   {

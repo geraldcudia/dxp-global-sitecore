@@ -30,13 +30,11 @@ export const Calendar: React.FC<CalendarProps> = ({
   const [hoverDate, setHoverDate] = useState<string | null>(null);
 
   const [pricing, setPricing] = useState<Record<string, { price: string; isLowest: boolean }>>({});
-  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     let active = true;
 
     const fetchPrices = async () => {
-      setLoading(true);
       try {
         const today = dayjs().startOf("day");
         const startOfMonth = baseMonth.startOf("month");
@@ -89,10 +87,6 @@ export const Calendar: React.FC<CalendarProps> = ({
       } catch (err) {
         console.error("Error fetching price calendar:", err);
         setPricing({});
-      } finally {
-        if (active) {
-          setLoading(false);
-        }
       }
     };
 

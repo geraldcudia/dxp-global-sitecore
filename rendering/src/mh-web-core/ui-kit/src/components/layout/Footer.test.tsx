@@ -29,7 +29,6 @@ jest.mock("../../assets/icons/DynamicIcon", () => ({
   DynamicIcon: ({
     name,
     url,
-    fallback,
     className,
     "aria-hidden": ariaHidden,
   }: {
