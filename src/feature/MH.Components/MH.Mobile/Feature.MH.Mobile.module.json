@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Feature.MH.Mobile",
+  "references": ["Foundation.*"],
+  "items": {
+    "includes": [
+      {
+          "name": "renderingsMobile",
+          "path": "/sitecore/layout/Renderings/Feature/MH/Mobile",
+          "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "systemMobile",
+        "path": "/sitecore/system/Settings/Feature/MH/Mobile",
+        "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "templatesMobile",
+          "path": "/sitecore/templates/Feature/MH/Mobile",
+          "scope": "ItemAndDescendants"
+      },
+      {
+          "name": "branchesMobile",
+          "path": "/sitecore/templates/Branches/Feature/MH/Mobile",
+          "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

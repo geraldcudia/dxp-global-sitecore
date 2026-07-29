@@ -1,0 +1,23 @@
+﻿---
+ID: "f6dd75c1-a4e4-42ca-a526-ebb1651c060c"
+Parent: "b09c2f14-a0a2-4a68-aaa9-944acf13ca33"
+Template: "96c2f59a-458a-4433-8716-8e6719e3f189"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Benefits"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260709T030021Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3a30701b-7fed-4da6-a9c7-b49e0d4a491b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260716T084037Z
