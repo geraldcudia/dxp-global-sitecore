@@ -1,0 +1,37 @@
+﻿---
+ID: "1f4b2e85-782f-4128-a902-e77a29f69fca"
+Parent: "b09c2f14-a0a2-4a68-aaa9-944acf13ca33"
+Template: "627f167e-9279-49f8-901e-a7d2c1693f4b"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Stay Somewhere Extraordinary"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T075622Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "54f3a575-42d3-4e41-8cd8-a8a86288f28d"
+      Hint: Eyebrow
+      Value: Places To Discover
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e15210a0-1369-4c34-a1dd-92e907165c8e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "c85a6772-0da2-4f5a-8283-54020b8720d8"
+      Hint: Title
+      Value: Stay Somewhere Extraordinary
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T081529Z

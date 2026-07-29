@@ -1,0 +1,55 @@
+﻿---
+ID: "2e61ece0-ed2f-4ca2-a7b2-acf0b73e473f"
+Parent: "4987eb67-5ec0-4dd6-95ed-a78e9e28a2e0"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Carousel Spotlight Dining/Seen Rooftop"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "5c0145d3-e6bf-4cb4-9012-5fa352a79ff2"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T070110Z
+    - ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+      Hint: Title
+      Value: Seen Rooftop
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+      Hint: Description
+      Value: Signature cocktails, vibrant flavours and panoramic views above the Andaman Sea.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "70f2fcf1-fab9-4aaf-9b80-ee7f1b150e96"
+    - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+      Hint: CTALink
+      Value: |
+        <link linktype="internal" id="de774711-cec1-4bdf-859c-57e578d2cb03" anchor="" querystring="" target="" class="" text="Explore more" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+      Hint: Image
+      Value: |
+        <image mediaid="ef712646-43f6-49d8-9947-c4429bffb9fe" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T070421Z
+    - ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
+      Hint: SubTitle
+      Value: avani+ riverside

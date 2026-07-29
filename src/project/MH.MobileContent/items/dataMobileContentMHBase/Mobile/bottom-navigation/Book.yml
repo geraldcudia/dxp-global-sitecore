@@ -2,7 +2,7 @@
 ID: "0d088750-2f1a-49a5-b8b7-ba00124ebdee"
 Parent: "afa316f0-cc0b-41ac-81fe-c845f55200b6"
 Template: "b18c9532-0261-424a-ba2d-740dc6e69c50"
-Path: "/sitecore/content/mh/mh-base/Data/Mobile/BottomNav Folder/Book"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/bottom-navigation/Book"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
