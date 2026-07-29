@@ -8,6 +8,11 @@ import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
 import { cn } from "../../../lib/utils";
 import { Typography } from "../Typography/typography";
 
+export type PropertyImage = {
+  url: string;
+  alt?: string;
+};
+
 export type PropertyCardProps = {
   /** Property title/name */
   title: string;
@@ -19,8 +24,8 @@ export type PropertyCardProps = {
   reviewCount?: number;
   /** Physical location string */
   location: string;
-  /** An array of image URLs for the image gallery/carousel */
-  images: string[];
+  /** An array of image objects or URLs for the image gallery/carousel */
+  images: Array<string | PropertyImage>;
   /** Price currency code, e.g. "THB" */
   currency: string;
   /** Starting price per night */
@@ -91,19 +96,28 @@ export function PropertyCard({
   const [activeImageIndex, setActiveImageIndex] = React.useState(0);
   const [isHovered, setIsHovered] = React.useState(false);
 
-  const hasImages = images.length > 0;
-  const showGalleryControls = images.length > 1;
+  const normalizedImages = React.useMemo(() => {
+    return images.map((img) => {
+      if (typeof img === "string") {
+        return { url: img, alt: `${title} view` };
+      }
+      return { url: img.url, alt: img.alt || `${title} view` };
+    });
+  }, [images, title]);
+
+  const hasImages = normalizedImages.length > 0;
+  const showGalleryControls = normalizedImages.length > 1;
 
   const handlePrevImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    setActiveImageIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
+    setActiveImageIndex((prev) => (prev === 0 ? normalizedImages.length - 1 : prev - 1));
   };
 
   const handleNextImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    setActiveImageIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
+    setActiveImageIndex((prev) => (prev === normalizedImages.length - 1 ? 0 : prev + 1));
   };
 
   const handleCardClick = (e: React.MouseEvent) => {
@@ -157,8 +171,8 @@ export function PropertyCard({
       >
         {hasImages ? (
           <img
-            src={images[activeImageIndex]}
-            alt={`${title} view`}
+            src={normalizedImages[activeImageIndex]?.url}
+            alt={normalizedImages[activeImageIndex]?.alt || `${title} view`}
             className="absolute inset-0 size-full object-cover transition-transform duration-700 hover:scale-[1.02]"
             loading="lazy"
           />
@@ -248,7 +262,7 @@ export function PropertyCard({
         className={cn(
           "flex-1 flex flex-col justify-between bg-base-sunken self-stretch",
           variant === "horizontal"
-            ? "md:bg-base-secondary-lower p-padding-lg md:p-padding-2xl"
+            ? "md:bg-transparent p-padding-lg md:p-padding-2xl"
             : "p-padding-lg md:p-padding-2xl",
         )}
       >

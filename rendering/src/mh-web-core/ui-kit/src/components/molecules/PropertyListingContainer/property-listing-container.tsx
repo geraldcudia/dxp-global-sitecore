@@ -457,7 +457,10 @@ export const PropertyListingContainer: React.FC<
                     propertyBrand={property.propertyBrand}
                     location={property.locationName || property.cityName || ""}
                     images={
-                      property.media?.gallery?.map((img) => img.url) || []
+                      property.media?.gallery?.map((img) => ({
+                        url: img.url,
+                        alt: img.altText || `${property.title || "Property"} view`,
+                      })) || []
                     }
                     currency={property.currency}
                     pricePerNight={property.pricePerNight}
@@ -534,7 +537,12 @@ export const PropertyListingContainer: React.FC<
                   isRecommended={property.isRecommended}
                   propertyBrand={property.propertyBrand}
                   location={property.locationName || property.cityName || ""}
-                  images={property.media?.gallery?.map((img) => img.url) || []}
+                  images={
+                    property.media?.gallery?.map((img) => ({
+                      url: img.url,
+                      alt: img.altText || `${property.title || "Property"} view`,
+                    })) || []
+                  }
                   currency={property.currency}
                   pricePerNight={property.pricePerNight}
                   tags={

@@ -11,6 +11,27 @@ export interface SearchExploreState {
   status: "idle" | "loading" | "success" | "error";
 }
 
+export function resolveLocale(explicitLocale?: string): string {
+  if (explicitLocale) return explicitLocale;
+
+  if (typeof window !== "undefined") {
+    const pathname = window.location.pathname || "";
+    const segments = pathname.split("/").filter(Boolean);
+    const SITE_LOCALE_SEGMENT_PATTERN = /^[a-z]{2}(?:-[a-z]{2,4})?$/i;
+
+    if (segments.length >= 2 && SITE_LOCALE_SEGMENT_PATTERN.test(segments[1])) {
+      return segments[1];
+    }
+    if (segments.length >= 1 && SITE_LOCALE_SEGMENT_PATTERN.test(segments[0])) {
+      return segments[0];
+    }
+    if (typeof document !== "undefined" && document.documentElement?.lang) {
+      return document.documentElement.lang;
+    }
+  }
+  return "en";
+}
+
 export const searchExploreAtom = atom<SearchExploreState>({
   trendingItems: [],
   experienceItems: [],
@@ -20,7 +41,7 @@ export const searchExploreAtom = atom<SearchExploreState>({
 
 export const loadSearchExploreAtom = atom(
   null,
-  async (get, set) => {
+  async (get, set, locale?: string) => {
     const currentState = get(searchExploreAtom);
 
     // Prevent duplicate/repeated requests if already loading or successfully fetched
@@ -31,7 +52,12 @@ export const loadSearchExploreAtom = atom(
     set(searchExploreAtom, (prev) => ({ ...prev, status: "loading" }));
 
     try {
-      const response = await getSearchExploreSections();
+      const resolvedLocale = resolveLocale(locale);
+      const response = await getSearchExploreSections({
+        headers: {
+          "x-language": resolvedLocale,
+        },
+      });
       if (response.status === 200 && response.data) {
         const byDest = response.data.data?.byDestination;
         const byExp = response.data.data?.byExperience;

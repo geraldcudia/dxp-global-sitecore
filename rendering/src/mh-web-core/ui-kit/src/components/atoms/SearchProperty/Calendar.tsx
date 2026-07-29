@@ -26,10 +26,29 @@ export const Calendar: React.FC<CalendarProps> = ({
   countryCode,
 }) => {
   const currentMonth = dayjs().startOf("month");
-  const [baseMonth, setBaseMonth] = useState(dayjs().startOf("month"));
+  const [baseMonth, setBaseMonth] = useState(() => {
+    if (checkIn) {
+      const checkInDate = dayjs(checkIn);
+      if (checkInDate.isValid()) {
+        return checkInDate.startOf("month");
+      }
+    }
+    return dayjs().startOf("month");
+  });
   const [hoverDate, setHoverDate] = useState<string | null>(null);
 
-  const [pricing, setPricing] = useState<Record<string, { price: string; isLowest: boolean }>>({});
+  useEffect(() => {
+    if (checkIn) {
+      const checkInDate = dayjs(checkIn);
+      if (checkInDate.isValid()) {
+        setBaseMonth(checkInDate.startOf("month"));
+      }
+    }
+  }, [checkIn]);
+
+  const [pricing, setPricing] = useState<
+    Record<string, { price: string; isLowest: boolean }>
+  >({});
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
@@ -64,7 +83,10 @@ export const Calendar: React.FC<CalendarProps> = ({
               ? Math.min(...validItems.map((item) => item.amount))
               : null;
 
-          const newPricing: Record<string, { price: string; isLowest: boolean }> = {};
+          const newPricing: Record<
+            string,
+            { price: string; isLowest: boolean }
+          > = {};
 
           items.forEach((item) => {
             if (item.date && typeof item.amount === "number") {

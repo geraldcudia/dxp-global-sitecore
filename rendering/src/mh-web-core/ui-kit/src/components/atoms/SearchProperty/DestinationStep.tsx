@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React, { useState, useEffect, useRef } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, useParams } from "next/navigation";
 import { SearchData, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import {
@@ -8,7 +8,7 @@ import {
   type DestinationSearchData,
 } from "../../../../../sdk-api/src";
 import { useAtomValue, useSetAtom } from "jotai";
-import { searchExploreAtom, loadSearchExploreAtom } from "./search-state";
+import { searchExploreAtom, loadSearchExploreAtom, resolveLocale } from "./search-state";
 
 interface DestinationStepProps {
   searchData: SearchData;
@@ -71,9 +71,12 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     return () => clearTimeout(timer);
   }, []);
 
+  const params = useParams();
+  const locale = (params?.locale as string) || "";
+
   useEffect(() => {
-    loadSearchExplore();
-  }, [loadSearchExplore]);
+    loadSearchExplore(locale);
+  }, [loadSearchExplore, locale]);
 
   useEffect(() => {
     try {
@@ -240,7 +243,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     setIsSearching(true);
     const delayDebounceFn = setTimeout(async () => {
       try {
-        const response = await getDestinationSearch({ q: inputValue });
+        const resolvedLocale = resolveLocale(locale);
+        const response = await getDestinationSearch(
+          { q: inputValue },
+          {
+            headers: {
+              "x-language": resolvedLocale,
+            },
+          },
+        );
         if (response.status === 200 && response.data) {
           setApiSearchResults(response.data.data);
         }
@@ -252,7 +263,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     }, 1000);
 
     return () => clearTimeout(delayDebounceFn);
-  }, [inputValue]);
+  }, [inputValue, locale]);
 
   const handleTabChange = (tab: "destination" | "experience") => {
     setActiveTab(tab);
