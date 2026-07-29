@@ -235,7 +235,7 @@ pipelines:
       - step: *validate-commit-messages
       - parallel:
           - step: *validate-sitecore-backend
-          - step: *validate-sitecoreai-modules
+          # - step: *validate-sitecoreai-modules
           - step: *validate-rendering
           - step: *validate-storybook
 
