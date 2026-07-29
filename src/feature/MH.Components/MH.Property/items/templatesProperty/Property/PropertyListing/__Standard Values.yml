@@ -8,6 +8,14 @@ Languages:
   Versions:
   - Version: 1
     Fields:
+    - ID: "0610da35-e922-4d8c-a12d-a60b7a5a8f04"
+      Hint: StarRating
+      Value: |
+        {10BFD081-854D-4560-B26E-40DC66F2801A}
+        {795B2558-BA61-4C16-B02B-9495B84962D2}
+        {901C4D36-0BDC-43C9-A45A-02BE5A1CD2FD}
+        {3AC668F1-9234-42A4-866F-9F2B599D512A}
+        {26BB42E3-E0AF-496E-A146-0A3BBBC2B889}
     - ID: "074a55a9-c67b-434a-a5c9-9d2d60b71d81"
       Hint: ShowMinorDiscoveryMember
       Value: 1
@@ -107,7 +115,7 @@ Languages:
       Value: 1
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "b55f1d87-bbb6-4df0-aaab-0bbd6741a0dc"
+      Value: "9c356ced-7819-4a1e-bdc9-1747f8faf40c"
     - ID: "8cdc98a7-467f-493a-bc73-182e75bdb9dd"
       Hint: ExplorePropertyLabel
       Value: EXPLORE PROPERTY
@@ -123,7 +131,7 @@ Languages:
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
     - ID: "c9159936-7be9-41b0-b0a8-c03490973852"
       Hint: ListViewLabel
       Value: List
@@ -141,7 +149,7 @@ Languages:
       Value: View Room Rates
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260714T082228Z
+      Value: 20260729T074115Z
     - ID: "dc01c384-22c2-4d40-876e-28e0859b204a"
       Hint: PromoCodeLink
       Value: |

@@ -137,6 +137,12 @@ export interface PropertyListingFields {
   ShowAmenities: Field<boolean>;
   PropertyType: FilterItems[];
   ShowPropertyType: Field<boolean>;
+  StarRating: FilterItems[];
+  ShowStarRating: Field<boolean>;
+
+  //Sorting
+  SortByLabel: Field<string>;
+  SortValues: SortValueItem[];
 
   PropertyDetailUrl: LinkField;
 }
@@ -273,6 +279,10 @@ const PropertyListingContent = (props: PropertyListingProps) => {
   const showAmenities = fields?.ShowAmenities ?? { value: false };
   const propertyType = fields?.PropertyType ?? [];
   const showPropertyType = fields?.ShowPropertyType ?? { value: false };
+  const starRating = fields?.StarRating ?? [];
+  const showStarRating = fields?.ShowStarRating ?? { value: false };
+  const sortByLabel = fields?.SortByLabel ?? { value: "Sort By" };
+  const sortValues = fields?.SortValues ?? [];
   const guardedFields: PropertyListingFields = {
     ViewRoomRateLabel: viewRoomRateLabel,
     RatesFromLabel: ratesFromLabel,
@@ -325,6 +335,10 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     ShowAmenities: showAmenities,
     PropertyType: propertyType,
     ShowPropertyType: showPropertyType,
+    StarRating: starRating,
+    ShowStarRating: showStarRating,
+    SortByLabel: sortByLabel,
+    SortValues: sortValues,
   };
 
   const { data: properties, status, error, filterData } = usePropertyListing();
