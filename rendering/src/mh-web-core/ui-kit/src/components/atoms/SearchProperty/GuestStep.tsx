@@ -38,16 +38,16 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   );
 
   const presets: PresetOption[] = [
-    {
-      id: "from-last-booking",
-      name: labels.presetLastBookingName,
-      subtitle: labels.presetLastBookingSubtitle,
-      roomList: [
-        { adults: 2, children: 0 },
-        { adults: 2, children: 0 },
-        { adults: 2, children: 0 },
-      ],
-    },
+    // {
+    //   id: "from-last-booking",
+    //   name: labels.presetLastBookingName,
+    //   subtitle: labels.presetLastBookingSubtitle,
+    //   roomList: [
+    //     { adults: 2, children: 0 },
+    //     { adults: 2, children: 0 },
+    //     { adults: 2, children: 0 },
+    //   ],
+    // },
     {
       id: "just-me",
       name: labels.presetJustMeName,

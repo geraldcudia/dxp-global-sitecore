@@ -1,5 +1,10 @@
 import React, { useState } from "react";
-import { SearchData, SearchStep, SearchPropertyLabels, DEFAULT_LABELS } from "./types";
+import {
+  SearchData,
+  SearchStep,
+  SearchPropertyLabels,
+  DEFAULT_LABELS,
+} from "./types";
 import { SearchInput } from "./SearchInput";
 import { SearchModal } from "./SearchModal";
 import dayjs from "dayjs";
@@ -13,12 +18,13 @@ export interface SearchPropertyProps {
   onSearch?: (data: SearchData) => void;
   maxMonth?: number;
   labels?: SearchPropertyLabels;
+  propertyDetailUrl?: string;
 }
 
 const DEFAULT_SEARCH_DATA: SearchData = {
   destination: "",
   checkIn: dayjs().format("YYYY-MM-DD"),
-  checkOut: dayjs().add(1, "day").format("YYYY-MM-DD"),
+  checkOut: dayjs().add(2, "day").format("YYYY-MM-DD"),
   rooms: 1,
   adults: 2,
   children: 0,
@@ -31,9 +37,18 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
   onSearch,
   maxMonth = 18,
   labels,
+  propertyDetailUrl,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [currentStep, setCurrentStep] = useState<SearchStep>("destination");
+  
+  // This holds the confirmed search data rendered on the page's SearchInput presentation bar
+  const [confirmedSearchData, setConfirmedSearchData] = useState<SearchData>({
+    ...DEFAULT_SEARCH_DATA,
+    ...initialSearchData,
+  });
+
+  // This holds the active draft search data manipulated inside the modal wizard
   const [searchData, setSearchData] = useState<SearchData>({
     ...DEFAULT_SEARCH_DATA,
     ...initialSearchData,
@@ -43,10 +58,14 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
 
   const handleOpen = (step: SearchStep = "destination") => {
     setCurrentStep(step);
+    // On open, synchronize the draft modal state with last confirmed data
+    setSearchData(confirmedSearchData);
     setIsOpen(true);
   };
 
   const handleSearchSubmit = (data: SearchData) => {
+    // Only update searchData on SearchInput once user clicks final "search property" button on summary step
+    setConfirmedSearchData(data);
     if (onSearch) {
       onSearch(data);
     } else {
@@ -59,12 +78,12 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
       {/* Visual Search input trigger */}
       <SearchInput
         isEdit={isEdit}
-        destination={searchData.destination || searchData.selectedExperience}
-        checkIn={searchData.checkIn}
-        checkOut={searchData.checkOut}
-        rooms={searchData.rooms}
-        adults={searchData.adults}
-        childrenCount={searchData.children}
+        destination={confirmedSearchData.destination || confirmedSearchData.selectedExperience}
+        checkIn={confirmedSearchData.checkIn}
+        checkOut={confirmedSearchData.checkOut}
+        rooms={confirmedSearchData.rooms}
+        adults={confirmedSearchData.adults}
+        childrenCount={confirmedSearchData.children}
         onClick={() => handleOpen(isEdit ? "summary" : "destination")}
         labels={mergedLabels}
       />
@@ -80,6 +99,7 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
         onSearch={handleSearchSubmit}
         maxMonth={maxMonth}
         labels={mergedLabels}
+        propertyDetailUrl={propertyDetailUrl}
       />
     </div>
   );

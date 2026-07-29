@@ -1,12 +1,17 @@
 "use client";
 
 import React from "react";
+import { usePathname } from "next/navigation";
 import { ComponentProps } from "lib/component-props";
 import { Field, LinkField } from "@sitecore-content-sdk/nextjs";
 import { PropertyListingContainer } from "@mhadm/ui-kit/components/molecules";
-import { usePropertyListing } from "../../app/[site]/[locale]/property-listing/_state/usePropertyListingState";
+import {
+  usePropertyListing,
+  usePropertyListingFilters,
+} from "../../app/[site]/[locale]/property-listing/_state/usePropertyListingState";
 import { PropertyListingStateProvider } from "../../app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider";
 import { PropertyListingRouteSync } from "../../app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync";
+import { isPropertyListingPath } from "../../app/[site]/[locale]/property-listing/_state/property-listing-flow.config";
 
 export interface RateType {
   id: string;
@@ -322,12 +327,41 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     ShowPropertyType: showPropertyType,
   };
 
-  const { data: properties, status, error } = usePropertyListing();
+  const { data: properties, status, error, filterData } = usePropertyListing();
+  const { filters, setFilters } = usePropertyListingFilters();
 
-  // Convert brand FilterItems array to BrandOption[] expected by the child component
-  const brandOptions = brand?.map((item) => ({
-    id: item.fields?.Value?.value || item.name,
-    name: item.displayName || item.name,
+  // Dynamic price limits from API filter data
+  const priceRangeLimit = filterData
+    ? {
+        min: filterData.priceMin ?? 0,
+        max: filterData.priceMax ?? 100000,
+        currency: properties[0]?.currency || "USD",
+      }
+    : undefined;
+
+  // Dynamic brand options derived from API filter data if available, falling back to Sitecore brands
+  const brandOptions = filterData?.brands?.length
+    ? filterData.brands.map((b) => ({
+        id: b.name.toLowerCase().replace(/\s+/g, "-"),
+        name: b.name,
+        logoUrl: b.logo?.url,
+      }))
+    : brand?.map((item) => ({
+        id: item.fields?.Value?.value || item.name,
+        name: item.displayName || item.name,
+      }));
+
+  // Dynamic amenity options derived from API filter data if available
+  const amenityOptions = filterData?.amenities?.map((a) => ({
+    id: a.code,
+    label: a.label,
+    iconName: a.icon,
+  }));
+
+  // Dynamic property type options derived from API filter data if available
+  const propertyTypeOptions = filterData?.propertyTypes?.map((pt) => ({
+    id: pt.code,
+    label: pt.label,
   }));
 
   if (status === "loading") {
@@ -361,13 +395,18 @@ const PropertyListingContent = (props: PropertyListingProps) => {
   return (
     <PropertyListingContainer
       properties={properties}
+      filters={filters}
+      onFiltersChange={setFilters}
+      priceRangeLimit={priceRangeLimit}
+      brandOptions={brandOptions}
+      amenityOptions={amenityOptions}
+      propertyTypeOptions={propertyTypeOptions}
       bookingLabel={guardedFields.ViewRoomRateLabel?.value}
       ratesFromLabel={guardedFields.RatesFromLabel?.value}
       perNightLabel={guardedFields.PerNightLabel?.value}
       filtersLabel={guardedFields.FilterButtonLabel?.value}
       listLabel={guardedFields.ListViewLabel?.value}
       mapLabel={guardedFields.MapViewLabel?.value}
-      brandOptions={brandOptions}
       showBrand={guardedFields.ShowBrand?.value}
       propertyDetailUrl={propertyDetailUrlString}
       mapApiKeyRequiredLabel={guardedFields.MapApiKeyRequiredLabel?.value}
@@ -384,6 +423,14 @@ const PropertyListingContent = (props: PropertyListingProps) => {
 };
 
 export const Default = (props: PropertyListingProps) => {
+  const pathname = usePathname() || "";
+  const segments = pathname.split("/").filter(Boolean);
+  const isListingPath = isPropertyListingPath(segments);
+
+  if (isListingPath) {
+    return <PropertyListingContent {...props} />;
+  }
+
   return (
     <PropertyListingStateProvider>
       <PropertyListingRouteSync />

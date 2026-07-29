@@ -18,7 +18,7 @@ import { SearchProperty, DEFAULT_LABELS, Hero, Typography, Button as Button_19fd
 import dayjs from 'dayjs';
 import { useTranslations, useLocale } from 'next-intl';
 import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
-import { usePropertyListing } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
+import { usePropertyListing, usePropertyListingFilters } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
 import { PropertyListingRouteSync } from 'src/app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync';
 import { NoDataFallback } from 'src/utils/NoDataFallback';
@@ -124,6 +124,7 @@ const importMap = [
     module: 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState',
     exports: [
       { name: 'usePropertyListing', value: usePropertyListing },
+      { name: 'usePropertyListingFilters', value: usePropertyListingFilters },
     ]
   },
   {
