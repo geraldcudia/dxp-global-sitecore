@@ -242,10 +242,6 @@ pipelines:
   branches:
     develop:
       - step: *mirror-to-azure
-      - parallel:
-          - step: *validate-sitecore-backend
-          - step: *validate-rendering
-          - step: *validate-storybook
       - step: *deploy-sitecoreai-dev
       - parallel:
           # - step: *deploy-vercel-dev

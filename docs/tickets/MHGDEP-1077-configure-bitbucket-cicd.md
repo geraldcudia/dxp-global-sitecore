@@ -38,7 +38,7 @@
     - **Caches:** Caches `pnpm` (`rendering/node_modules`) and `dotnet` (`$HOME/.nuget/packages`) to optimize build performance and decrease feedback loops.
     - **Lint & Validation Anchors:** Configures dry-run validator scripts including `validate-branch-name`, `validate-commit-messages`, `validate-sitecore-backend`, `validate-xmc-modules`, `validate-rendering`, and `validate-storybook`.
     - **Deploy Anchors:** Configures deployment actions for Vercel, Sitecore Cloud Automation, and Sitecore Deploy Editing Hosts.
-    - **Workflow Pipelines:** Sequences actions safely across `pull-requests`, `develop`, `staging`, `main`, generic branches `**`, and tags.
+    - **Workflow Pipelines:** Sequences actions safely across `pull-requests`, `develop`, `staging`, `main`, generic branches `**`, and tags. The validation steps (`validate-sitecore-backend`, `validate-rendering`, and `validate-storybook`) are executed comprehensively during the pull request validation phase. To optimize build duration and resources, redundant validation steps have been removed from the `develop` branch pipeline itself, allowing successful pull requests to deploy swiftly to the Sitecore XM Cloud and Editing Host environments without duplicated build overhead.
   - `bitbucket-pipelines.yml.disabled` (Deleted): Removed to keep the repository base clean and avoid configuration confusion.
 
 ---
