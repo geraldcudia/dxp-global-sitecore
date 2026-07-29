@@ -5,8 +5,9 @@
 This repository contains **XM Cloud Front End Application Starter Kits** - multiple Next.js starter applications and SPA examples for Sitecore XM Cloud development. Each starter demonstrates modern headless CMS patterns with Sitecore XM Cloud integration.
 
 ### Repository Structure:
+
 - `/examples/` - Contains starter front-end applications (Next.js and SPA)
-- `/authoring/` - Sitecore content items, templates, and deployment configurations  
+- `/authoring/` - Sitecore content items, templates, and deployment configurations
 - `/local-containers/` - Docker setup for local development environments
 - `xmcloud.build.json` - Primary configuration for XM Cloud deployment
 
@@ -20,6 +21,7 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 - **basic-spa** - SPA starter kit with Angular and Node proxy
 
 ### Each starter demonstrates:
+
 - Tailwind-based styling with Shadcn/ui components
 - Personalized homepage via URL parameters
 - Modular component architecture with variants
@@ -28,6 +30,7 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 ## Technology Stack
 
 ### Core Technologies
+
 - **Next.js 14+** - React framework with App Router and Pages Router support
 - **TypeScript** - Strict type safety throughout all components
 - **Sitecore XM Cloud** - Headless content management and delivery
@@ -36,6 +39,7 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 - **Shadcn/ui** - Modern component library with accessibility features
 
 ### Additional Libraries
+
 - **Framer Motion** - Animation library for interactive components
 - **Lucide React** - Icon library for consistent iconography
 - **next-localization** - Internationalization with dictionary support
@@ -44,11 +48,13 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 - **Zod** - TypeScript-first schema validation
 
 ### Development Tools:
+
 - **Docker** - Containerized local development with Sitecore CM
 - **Node.js LTS** - JavaScript runtime environment
 - **npm** - Package management across all starter applications
 
 ### File Organization:
+
 - Component directories contain main file, variants, and props
 - Main component file should contain variants and props following the Locality of Behavior pattern
 - Using `.dev.tsx` files for variant implementations is discouraged unless maintainability becomes difficult for the component and separation cannot be avoided
@@ -58,6 +64,7 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 ## Coding Standards
 
 ### TypeScript Best Practices
+
 - Enable strict mode in all projects
 - Prefer explicit types over `any`
 - Use discriminated unions for complex state
@@ -65,6 +72,7 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 - Define proper interfaces for XM Cloud data structures
 
 ### Functional Programming:
+
 - Prefer pure functions where possible
 - Use immutable data patterns
 - Avoid side effects in business logic
@@ -74,6 +82,7 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 ### Component Development Patterns
 
 #### Sitecore Component Structure
+
 Follow the Locality of Behavior pattern:
 
 ```typescript
@@ -118,7 +127,9 @@ export const ThreeUp: React.FC<ComponentProps> = (props) => {
 ```
 
 #### Data Source Validation
+
 Always validate datasource existence:
+
 - Always check `fields?.data?.datasource` existence
 - Use `NoDataFallback` component for missing datasources
 - Handle both editing and preview modes
@@ -129,13 +140,13 @@ import { NoDataFallback } from '@/utils/NoDataFallback';
 
 export const ComponentDefault: React.FC<ComponentProps> = (props) => {
   const { fields, isPageEditing } = props;
-  
+
   if (!fields?.data?.datasource) {
     return <NoDataFallback componentName="ComponentName" />;
   }
-  
+
   const { title, description, image } = fields.data.datasource;
-  
+
   // Safe field access with optional chaining
   return (
     <section>
@@ -148,6 +159,7 @@ export const ComponentDefault: React.FC<ComponentProps> = (props) => {
 ```
 
 #### Safe Field Handling
+
 Handle destructuring errors gracefully:
 
 ```typescript
@@ -165,6 +177,7 @@ const { title } = fields.data.datasource; // Error if fields.data is null
 ```
 
 Sitecore Field Components:
+
 - Use `@sitecore-content-sdk/nextjs` field components
 - Access field values through `jsonValue` property
 - Handle optional fields with conditional rendering
@@ -198,23 +211,24 @@ import { Text, RichText, Image } from '@sitecore-content-sdk/nextjs';
 ### Editing Mode Handling
 
 Page Editing Support:
+
 - Use `useSitecore` hook to access page mode
 - Check `page.mode.isEditing` for editing state
 - Pass `isPageEditing` prop to variant components
 - Provide different rendering for editing vs. preview
 
 ```typescript
-import { useSitecore } from '@sitecore-content-sdk/nextjs';
+import { useSitecore } from "@sitecore-content-sdk/nextjs";
 
 export const Default: React.FC<ComponentProps> = (props) => {
   const { page } = useSitecore();
   const { isEditing } = page.mode;
   const isEditMode = props.isPageEditing || isEditing;
-  
+
   if (isEditMode) {
     // Simplified rendering for editing mode
   }
-  
+
   // Normal rendering
 };
 ```
@@ -222,60 +236,72 @@ export const Default: React.FC<ComponentProps> = (props) => {
 ### Sitecore Content SDK Import Guidelines
 
 SDK Submodule Usage:
+
 - **Main package**: Use for components and client-side functionality
 - **Submodules**: Only use appropriate submodules for specific contexts
 - **Server-only**: Never import `/config-cli` or `/tools` in client components
 
 #### Client-Safe Imports (Components & Client Code)
+
 ```typescript
 // ✅ SAFE - Client-side component usage
-import { 
-  Text, 
-  RichText, 
-  Image, 
+import {
+  Text,
+  RichText,
+  Image,
   Link,
-  Field, 
-  LinkField, 
+  Field,
+  LinkField,
   ImageField,
   useSitecore,
   SitecoreProvider,
-  Placeholder 
-} from '@sitecore-content-sdk/nextjs';
+  Placeholder,
+} from "@sitecore-content-sdk/nextjs";
 
 // ✅ SAFE - Middleware usage (edge runtime)
-import { 
+import {
   LocalizationMiddleware,
-  RedirectsMiddleware 
-} from '@sitecore-content-sdk/nextjs/middleware';
+  RedirectsMiddleware,
+} from "@sitecore-content-sdk/nextjs/middleware";
 ```
 
 #### Server-Only Imports (Configuration & Build)
+
 ```typescript
 // ❌ NEVER in client components
 // ✅ ONLY in server-side contexts (sitecore.config.ts, sitecore.cli.config.ts)
-import { defineConfig } from '@sitecore-content-sdk/nextjs/config';
-import { defineCliConfig } from '@sitecore-content-sdk/nextjs/config-cli';
-import { generateSites, generateMetadata, extractFiles } from '@sitecore-content-sdk/nextjs/tools';
+import { defineConfig } from "@sitecore-content-sdk/nextjs/config";
+import { defineCliConfig } from "@sitecore-content-sdk/nextjs/config-cli";
+import {
+  generateSites,
+  generateMetadata,
+  extractFiles,
+} from "@sitecore-content-sdk/nextjs/tools";
 
 // ✅ ONLY in lib/sitecore-client.ts or server utilities
-import { SitecoreClient, GraphQLRequestClient } from '@sitecore-content-sdk/nextjs/client';
+import {
+  SitecoreClient,
+  GraphQLRequestClient,
+} from "@sitecore-content-sdk/nextjs/client";
 ```
 
 ### Styling and UI Patterns
 
 #### Tailwind CSS Usage
+
 ```typescript
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 
 <div className={cn(
-  '@container bg-primary rounded-default',
+  '@container bg-base-brand rounded-default',
   'relative mx-auto my-6 max-w-7xl px-4 py-16',
   isActive && '@md:w-full'
 )}>
 ```
 
 #### Responsive Design
+
 - Use container queries (@container) for component-based responsive design
 - Implement mobile-first approach with Tailwind breakpoints
 - Use Shadcn/ui components for consistent accessibility
@@ -283,11 +309,13 @@ import { Button } from '@/components/ui/button';
 ### Naming Conventions
 
 #### Files and Directories
+
 - Component directories: kebab-case (`article-header/`, `product-listing/`)
 - Component files with all variants as well as the props: PascalCase (`Hero.tsx`, `ProductListing.tsx`)
 - Utility files: camelCase (`dateUtils.ts`, `componentProps.ts`)
 
 #### Variables and Functions
+
 - Variables: camelCase (`isActive`, `prefersReducedMotion`)
 - Boolean variables: prefix with `is`, `has`, `can`, `should`
 - Event handlers: prefix with `handle` (`handleClick`, `handleKeyDown`)
@@ -303,30 +331,33 @@ import { Button } from '@/components/ui/button';
 6. **Test with and without datasources** in editing mode
 
 ### Performance and Accessibility
+
 - Use `'use client'` directive for client-side interactivity
 - Implement proper ARIA attributes for interactive components
 - Use React hooks like `useState`, `useEffect`, `useRef` appropriately
 - Check for `prefers-reduced-motion` when using animations
 
 #### Client-Side Interactivity
-```typescript
-'use client';
 
-import { useState, useEffect } from 'react';
+```typescript
+"use client";
+
+import { useState, useEffect } from "react";
 
 export const InteractiveComponent: React.FC<Props> = (props) => {
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  
+
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     setPrefersReducedMotion(mediaQuery.matches);
   }, []);
-  
+
   // Component implementation with motion respect
 };
 ```
 
 #### SEO and Meta Tags
+
 - Use Next.js `Metadata` API for proper SEO
 - Implement structured data for rich snippets
 - Use semantic HTML elements for better accessibility
@@ -334,6 +365,7 @@ export const InteractiveComponent: React.FC<Props> = (props) => {
 ## Development Environment
 
 ### Local Development Setup
+
 ```bash
 # Navigate to any starter
 cd examples/kit-nextjs-article-starter
@@ -348,6 +380,7 @@ npm run dev
 ```
 
 ### Required Environment Variables
+
 ```env
 SITECORE_EDGE_CONTEXT_ID=your-context-id
 NEXT_PUBLIC_DEFAULT_SITE_NAME=your-site-name
@@ -358,6 +391,7 @@ SITECORE_EDITING_SECRET=your-editing-secret
 ## Safety Guidelines
 
 ### Never Edit These Files
+
 - `node_modules/` - Installed packages
 - `.next/`, `dist/`, `out/`, `build/` - Build outputs
 - `package-lock.json`, `yarn.lock` - Lock files
@@ -366,6 +400,7 @@ SITECORE_EDITING_SECRET=your-editing-secret
 - `.sitecore/user.json` - User-specific configs
 
 ### Focus on Source Files
+
 - `.ts`, `.tsx`, `.js`, `.jsx` files in `src/`
 - `next.config.js`, `tsconfig.json`, `package.json`
 - `.css`, `.scss` files

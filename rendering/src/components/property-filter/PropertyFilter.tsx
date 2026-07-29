@@ -22,7 +22,7 @@ interface Fields {
   ApplyButtonLabel?: Field<string>;
 
   Brand: FilterItems[];
-  ShowBrand: Field<boolean>; 
+  ShowBrand: Field<boolean>;
   MinorDiscoveryMember: FilterItems[];
   ShowMinorDiscoveryMember: Field<boolean>;
   BedType: FilterItems[];
@@ -87,9 +87,11 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
   const id = props.params?.RenderingIdentifier;
 
   // Active applied filters
-  const [appliedFilters, setAppliedFilters] = useState<FilterState>(INITIAL_FILTER_STATE);
+  const [appliedFilters, setAppliedFilters] =
+    useState<FilterState>(INITIAL_FILTER_STATE);
   // Draft filters (for in-drawer editing)
-  const [draftFilters, setDraftFilters] = useState<FilterState>(INITIAL_FILTER_STATE);
+  const [draftFilters, setDraftFilters] =
+    useState<FilterState>(INITIAL_FILTER_STATE);
 
   // Drawer Visibility State
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
@@ -135,8 +137,15 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
   };
 
   // Experience Editor helper to safely render field with fallback
-  const renderTextField = (field: Field<string> | undefined, fallback: string) => {
-    if (field && (isEditing || (typeof field.value === "string" && field.value.trim().length > 0))) {
+  const renderTextField = (
+    field: Field<string> | undefined,
+    fallback: string,
+  ) => {
+    if (
+      field &&
+      (isEditing ||
+        (typeof field.value === "string" && field.value.trim().length > 0))
+    ) {
       return <Text field={field} editable={isEditing} />;
     }
     return fallback;
@@ -184,15 +193,21 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
     return count;
   };
 
-  const getLabelForValue = (category: keyof FilterState, value: string): string => {
+  const getLabelForValue = (
+    category: keyof FilterState,
+    value: string,
+  ): string => {
     let items: FilterItems[] = [];
     if (category === "brands") items = props.fields?.Brand || [];
-    else if (category === "members") items = props.fields?.MinorDiscoveryMember || [];
+    else if (category === "members")
+      items = props.fields?.MinorDiscoveryMember || [];
     else if (category === "bedTypes") items = props.fields?.BedType || [];
     else if (category === "refunds") items = props.fields?.Refund || [];
-    else if (category === "paymentTerms") items = props.fields?.PaymentTerm || [];
+    else if (category === "paymentTerms")
+      items = props.fields?.PaymentTerm || [];
     else if (category === "rateTypes") items = props.fields?.RateType || [];
-    else if (category === "roomCategories") items = props.fields?.RoomCategories || [];
+    else if (category === "roomCategories")
+      items = props.fields?.RoomCategories || [];
 
     const matched = items.find((item) => getFilterItemValue(item) === value);
     return matched ? getFilterItemLabel(matched) : value;
@@ -200,14 +215,60 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
   // Gather all string-based selected filters for rendering pills
   const getActiveFilterPills = () => {
-    const pills: { category: keyof FilterState; value: string; label: string }[] = [];
-    appliedFilters.brands.forEach((v) => pills.push({ category: "brands", value: v, label: getLabelForValue("brands", v) }));
-    appliedFilters.members.forEach((v) => pills.push({ category: "members", value: v, label: getLabelForValue("members", v) }));
-    appliedFilters.bedTypes.forEach((v) => pills.push({ category: "bedTypes", value: v, label: getLabelForValue("bedTypes", v) }));
-    appliedFilters.refunds.forEach((v) => pills.push({ category: "refunds", value: v, label: getLabelForValue("refunds", v) }));
-    appliedFilters.paymentTerms.forEach((v) => pills.push({ category: "paymentTerms", value: v, label: getLabelForValue("paymentTerms", v) }));
-    appliedFilters.rateTypes.forEach((v) => pills.push({ category: "rateTypes", value: v, label: getLabelForValue("rateTypes", v) }));
-    appliedFilters.roomCategories.forEach((v) => pills.push({ category: "roomCategories", value: v, label: getLabelForValue("roomCategories", v) }));
+    const pills: {
+      category: keyof FilterState;
+      value: string;
+      label: string;
+    }[] = [];
+    appliedFilters.brands.forEach((v) =>
+      pills.push({
+        category: "brands",
+        value: v,
+        label: getLabelForValue("brands", v),
+      }),
+    );
+    appliedFilters.members.forEach((v) =>
+      pills.push({
+        category: "members",
+        value: v,
+        label: getLabelForValue("members", v),
+      }),
+    );
+    appliedFilters.bedTypes.forEach((v) =>
+      pills.push({
+        category: "bedTypes",
+        value: v,
+        label: getLabelForValue("bedTypes", v),
+      }),
+    );
+    appliedFilters.refunds.forEach((v) =>
+      pills.push({
+        category: "refunds",
+        value: v,
+        label: getLabelForValue("refunds", v),
+      }),
+    );
+    appliedFilters.paymentTerms.forEach((v) =>
+      pills.push({
+        category: "paymentTerms",
+        value: v,
+        label: getLabelForValue("paymentTerms", v),
+      }),
+    );
+    appliedFilters.rateTypes.forEach((v) =>
+      pills.push({
+        category: "rateTypes",
+        value: v,
+        label: getLabelForValue("rateTypes", v),
+      }),
+    );
+    appliedFilters.roomCategories.forEach((v) =>
+      pills.push({
+        category: "roomCategories",
+        value: v,
+        label: getLabelForValue("roomCategories", v),
+      }),
+    );
     return pills;
   };
 
@@ -225,25 +286,36 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
     >
       {/* 1. MAIN FILTER BAR */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 select-none">
-        
         {/* Left: All Filters button and current pills */}
         <div className="flex flex-wrap items-center gap-3 flex-1 min-w-0">
-          
           {/* "All Filters" Button */}
           <button
             type="button"
             onClick={handleOpenDrawer}
-            className="flex items-center gap-2 px-4 py-2 bg-[#0e1934] hover:bg-[#0e1934]/90 text-white font-medium text-sm rounded shadow transition-colors shrink-0"
+            className="flex items-center gap-2 px-4 py-2 bg-base-brand hover:bg-base-brand/90 text-white font-medium text-sm rounded shadow transition-colors shrink-0"
           >
             {/* Filter icon */}
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
+            <svg
+              className="w-5 h-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="2"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"
+              />
             </svg>
             <span className="capitalize">
-              {renderTextField(props.fields?.AllFiltersButtonLabel, "All Filters")}
+              {renderTextField(
+                props.fields?.AllFiltersButtonLabel,
+                "All Filters",
+              )}
             </span>
             {getActiveFilterCount() > 0 && (
-              <span className="ml-1 bg-white text-[#0e1934] rounded-full text-xs font-bold w-5 h-5 flex items-center justify-center animate-scaleIn">
+              <span className="ml-1 bg-white text-text-on-light-strong rounded-full text-xs font-bold w-5 h-5 flex items-center justify-center animate-scaleIn">
                 {getActiveFilterCount()}
               </span>
             )}
@@ -254,87 +326,169 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
             {activePills.map((pill) => (
               <div
                 key={`${pill.category}-${pill.value}`}
-                className="flex items-center gap-1.5 px-3 py-1.5 bg-[#cacfe0]/40 border border-[#0e1934]/15 rounded-full text-sm font-medium text-[#0e1934] shrink-0 animate-fadeIn"
+                className="flex items-center gap-1.5 px-3 py-1.5 bg-ui-brand-primary-x-light/40 border border-base-brand/15 rounded-full text-sm font-medium text-text-on-light-strong shrink-0 animate-fadeIn"
               >
                 {/* Specific Icons for selected categories */}
                 {pill.category === "brands" && (
-                  <svg className="w-4 h-4 opacity-75 text-[#0e1934]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  <svg
+                    className="w-4 h-4 opacity-75 text-text-on-light-strong"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                    />
                   </svg>
                 )}
                 {pill.category === "members" && (
-                  <svg className="w-4 h-4 opacity-75 text-[#0e1934]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  <svg
+                    className="w-4 h-4 opacity-75 text-text-on-light-strong"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                    />
                   </svg>
                 )}
                 {pill.category === "bedTypes" && (
-                  <svg className="w-4 h-4 opacity-75 text-[#0e1934]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                  <svg
+                    className="w-4 h-4 opacity-75 text-text-on-light-strong"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                    />
                   </svg>
                 )}
                 {pill.category === "refunds" && (
-                  <svg className="w-4 h-4 opacity-75 text-[#0e1934]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  <svg
+                    className="w-4 h-4 opacity-75 text-text-on-light-strong"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
                   </svg>
                 )}
                 <span className="capitalize">{pill.label}</span>
                 <button
                   type="button"
                   onClick={() => removeFilterTag(pill.category, pill.value)}
-                  className="p-0.5 hover:bg-[#0e1934]/10 rounded-full transition-colors"
+                  className="p-0.5 hover:bg-base-brand/10 rounded-full transition-colors"
                   aria-label={`Remove ${pill.label} filter`}
                 >
-                  <svg className="w-3.5 h-3.5 opacity-65 hover:opacity-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  <svg
+                    className="w-3.5 h-3.5 opacity-65 hover:opacity-100"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M6 18L18 6M6 6l12 12"
+                    />
                   </svg>
                 </button>
               </div>
             ))}
 
             {/* Price Pill if modified */}
-            {(appliedFilters.priceMin > 46 || appliedFilters.priceMax < 1080) && (
-              <div className="flex items-center gap-1.5 px-3 py-1.5 bg-[#cacfe0]/40 border border-[#0e1934]/15 rounded-full text-sm font-medium text-[#0e1934] shrink-0 animate-fadeIn">
-                <svg className="w-4 h-4 opacity-75 text-[#0e1934]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            {(appliedFilters.priceMin > 46 ||
+              appliedFilters.priceMax < 1080) && (
+              <div className="flex items-center gap-1.5 px-3 py-1.5 bg-ui-brand-primary-x-light/40 border border-base-brand/15 rounded-full text-sm font-medium text-text-on-light-strong shrink-0 animate-fadeIn">
+                <svg
+                  className="w-4 h-4 opacity-75 text-text-on-light-strong"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
                 </svg>
                 <span>{`$${appliedFilters.priceMin} - $${appliedFilters.priceMax}`}</span>
                 <button
                   type="button"
                   onClick={() => {
-                    setAppliedFilters((prev) => ({ ...prev, priceMin: 46, priceMax: 1080 }));
+                    setAppliedFilters((prev) => ({
+                      ...prev,
+                      priceMin: 46,
+                      priceMax: 1080,
+                    }));
                   }}
-                  className="p-0.5 hover:bg-[#0e1934]/10 rounded-full transition-colors"
+                  className="p-0.5 hover:bg-base-brand/10 rounded-full transition-colors"
                   aria-label="Reset price filter"
                 >
-                  <svg className="w-3.5 h-3.5 opacity-65 hover:opacity-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  <svg
+                    className="w-3.5 h-3.5 opacity-65 hover:opacity-100"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M6 18L18 6M6 6l12 12"
+                    />
                   </svg>
                 </button>
               </div>
             )}
           </div>
-
         </div>
 
         {/* Right: Map Toggle Switches */}
-        <div className="bg-[#e8e8e8] border border-[#e8e8e8] flex items-center p-[4px] rounded-full shrink-0 shadow-sm">
+        <div className="bg-ui-ghost border border-ui-ghost flex items-center p-[4px] rounded-full shrink-0 shadow-sm">
           {/* List Button */}
           <button
             type="button"
             onClick={() => setActiveView("list")}
             className={`flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold uppercase tracking-wider transition-all duration-300 ${
               activeView === "list"
-                ? "bg-[#0e1934] text-white shadow-md"
-                : "text-[#0e1934] hover:bg-[#0e1934]/5"
+                ? "bg-base-brand text-white shadow-md"
+                : "text-text-on-light-strong hover:bg-base-brand/5"
             }`}
           >
             {/* List Icon */}
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            <svg
+              className="w-4 h-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="2"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
             </svg>
-            <span>
-              {renderTextField(props.fields?.ListLabel, "List")}
-            </span>
+            <span>{renderTextField(props.fields?.ListLabel, "List")}</span>
           </button>
 
           {/* Map Button (Interactive but doesn't change content layout yet) */}
@@ -343,31 +497,40 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
             onClick={() => setActiveView("map")}
             className={`flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold uppercase tracking-wider transition-all duration-300 ${
               activeView === "map"
-                ? "bg-[#0e1934] text-white shadow-md"
-                : "text-[#0e1934] hover:bg-[#0e1934]/5"
+                ? "bg-base-brand text-white shadow-md"
+                : "text-text-on-light-strong hover:bg-base-brand/5"
             }`}
           >
             {/* Map Icon */}
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0022 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+            <svg
+              className="w-4 h-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="2"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0022 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"
+              />
             </svg>
-            <span>
-              {renderTextField(props.fields?.MapLabel, "Map")}
-            </span>
+            <span>{renderTextField(props.fields?.MapLabel, "Map")}</span>
           </button>
         </div>
-
       </div>
 
       {/* 2. ALL FILTERS DRAWER (SLIDE-OUT OVERLAY) */}
       <div
         className={`fixed inset-0 z-[100] flex justify-end transition-opacity duration-300 select-none ${
-          isDrawerOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+          isDrawerOpen
+            ? "opacity-100 pointer-events-auto"
+            : "opacity-0 pointer-events-none"
         }`}
       >
         {/* Drawer Backdrop */}
         <div
-          className="absolute inset-0 bg-[#0e1934]/40 backdrop-blur-[2px] transition-opacity duration-300"
+          className="absolute inset-0 bg-base-brand/40 backdrop-blur-[2px] transition-opacity duration-300"
           onClick={handleCloseDrawer}
         />
 
@@ -378,13 +541,16 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
           }`}
         >
           {/* Drawer Header */}
-          <div className="bg-[#0e1934] text-white px-8 py-6 flex items-center justify-between shrink-0">
+          <div className="bg-base-brand text-white px-8 py-6 flex items-center justify-between shrink-0">
             <div className="flex flex-col">
               <h2 className="text-3xl font-[family-name:var(--font\/family\/header,'Manuka:Bold')] tracking-wide uppercase leading-none">
                 {renderTextField(props.fields?.FiltersTitle, "Filters")}
               </h2>
               <p className="text-sm font-[family-name:var(--font\/family\/body,'Plus_Jakarta_Sans:Regular')] opacity-75 mt-1 leading-none">
-                {renderTextField(props.fields?.FiltersSubtitle, "Refine your stay")}
+                {renderTextField(
+                  props.fields?.FiltersSubtitle,
+                  "Refine your stay",
+                )}
               </p>
             </div>
             {/* Close Button */}
@@ -394,32 +560,54 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
               className="p-2 text-white/80 hover:text-white hover:bg-white/10 rounded transition-all cursor-pointer"
               aria-label="Close filters panel"
             >
-              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+              <svg
+                className="w-6 h-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth="2.5"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M6 18L18 6M6 6l12 12"
+                />
               </svg>
             </button>
           </div>
 
           {/* Drawer Scrollable Body */}
-          <div className="flex-1 overflow-y-auto bg-[#f5f5f5] px-8 py-10 space-y-8 scrollbar-thin">
-            
+          <div className="flex-1 overflow-y-auto bg-base-secondary-lower px-8 py-10 space-y-8 scrollbar-thin">
             {/* 2.1 PRICE RANGE SECTION */}
-            <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+            <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
               <div className="flex items-center gap-2">
-                <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                <svg
+                  className="w-5 h-5 text-text-on-light-strong opacity-80"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
                 </svg>
-                <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
-                  {renderTextField(props.fields?.PriceRangeLabel, "Price Range")}
+                <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
+                  {renderTextField(
+                    props.fields?.PriceRangeLabel,
+                    "Price Range",
+                  )}
                 </h3>
               </div>
 
               {/* Slider Component Simulation */}
               <div className="relative py-4 px-2">
-                <div className="h-1 bg-[#cacfe0] rounded-full w-full relative">
+                <div className="h-1 bg-ui-brand-primary-x-light rounded-full w-full relative">
                   {/* Selected Range Highlight track */}
                   <div
-                    className="absolute h-1 bg-[#0e1934] rounded-full"
+                    className="absolute h-1 bg-base-brand rounded-full"
                     style={{
                       left: `${((draftFilters.priceMin - 46) / (1080 - 46)) * 100}%`,
                       right: `${100 - ((draftFilters.priceMax - 46) / (1080 - 46)) * 100}%`,
@@ -427,13 +615,17 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                   />
                   {/* Left Thumbtack / Handle */}
                   <div
-                    className="absolute w-4 h-4 bg-[#0e1934] border-2 border-white rounded-full -top-1.5 cursor-pointer -ml-2"
-                    style={{ left: `${((draftFilters.priceMin - 46) / (1080 - 46)) * 100}%` }}
+                    className="absolute w-4 h-4 bg-base-brand border-2 border-white rounded-full -top-1.5 cursor-pointer -ml-2"
+                    style={{
+                      left: `${((draftFilters.priceMin - 46) / (1080 - 46)) * 100}%`,
+                    }}
                   />
                   {/* Right Thumbtack / Handle */}
                   <div
-                    className="absolute w-4 h-4 bg-[#0e1934] border-2 border-white rounded-full -top-1.5 cursor-pointer -ml-2"
-                    style={{ left: `${((draftFilters.priceMax - 46) / (1080 - 46)) * 100}%` }}
+                    className="absolute w-4 h-4 bg-base-brand border-2 border-white rounded-full -top-1.5 cursor-pointer -ml-2"
+                    style={{
+                      left: `${((draftFilters.priceMax - 46) / (1080 - 46)) * 100}%`,
+                    }}
                   />
                 </div>
                 {/* Real HTML inputs layered on top for interaction */}
@@ -443,7 +635,10 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                   max="1080"
                   value={draftFilters.priceMin}
                   onChange={(e) => {
-                    const val = Math.min(Number(e.target.value), draftFilters.priceMax - 10);
+                    const val = Math.min(
+                      Number(e.target.value),
+                      draftFilters.priceMax - 10,
+                    );
                     setDraftFilters((prev) => ({ ...prev, priceMin: val }));
                   }}
                   className="absolute inset-0 w-full opacity-0 pointer-events-auto cursor-pointer"
@@ -454,7 +649,10 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                   max="1080"
                   value={draftFilters.priceMax}
                   onChange={(e) => {
-                    const val = Math.max(Number(e.target.value), draftFilters.priceMin + 10);
+                    const val = Math.max(
+                      Number(e.target.value),
+                      draftFilters.priceMin + 10,
+                    );
                     setDraftFilters((prev) => ({ ...prev, priceMax: val }));
                   }}
                   className="absolute inset-0 w-full opacity-0 pointer-events-auto cursor-pointer"
@@ -464,8 +662,10 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
               {/* Min & Max Inputs boxes */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="flex flex-col gap-1.5">
-                  <span className="text-xs font-medium text-[#0e1934]/70">Min</span>
-                  <div className="border border-[#0e1934] bg-white px-4 py-2 flex items-center justify-between font-semibold text-[#0e1934]">
+                  <span className="text-xs font-medium text-text-on-light-strong/70">
+                    Min
+                  </span>
+                  <div className="border border-base-brand bg-white px-4 py-2 flex items-center justify-between font-semibold text-text-on-light-strong">
                     <span>$</span>
                     <input
                       type="number"
@@ -473,16 +673,24 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                       max={draftFilters.priceMax}
                       value={draftFilters.priceMin}
                       onChange={(e) => {
-                        const val = Math.max(46, Math.min(Number(e.target.value), draftFilters.priceMax - 1));
+                        const val = Math.max(
+                          46,
+                          Math.min(
+                            Number(e.target.value),
+                            draftFilters.priceMax - 1,
+                          ),
+                        );
                         setDraftFilters((prev) => ({ ...prev, priceMin: val }));
                       }}
-                      className="bg-transparent w-full text-right font-medium text-base text-[#0e1934] focus:outline-none focus:ring-0 p-0 border-0"
+                      className="bg-transparent w-full text-right font-medium text-base text-text-on-light-strong focus:outline-none focus:ring-0 p-0 border-0"
                     />
                   </div>
                 </div>
                 <div className="flex flex-col gap-1.5">
-                  <span className="text-xs font-medium text-[#0e1934]/70">Max</span>
-                  <div className="border border-[#0e1934] bg-white px-4 py-2 flex items-center justify-between font-semibold text-[#0e1934]">
+                  <span className="text-xs font-medium text-text-on-light-strong/70">
+                    Max
+                  </span>
+                  <div className="border border-base-brand bg-white px-4 py-2 flex items-center justify-between font-semibold text-text-on-light-strong">
                     <span>$</span>
                     <input
                       type="number"
@@ -490,10 +698,16 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                       max="1080"
                       value={draftFilters.priceMax}
                       onChange={(e) => {
-                        const val = Math.min(1080, Math.max(Number(e.target.value), draftFilters.priceMin + 1));
+                        const val = Math.min(
+                          1080,
+                          Math.max(
+                            Number(e.target.value),
+                            draftFilters.priceMin + 1,
+                          ),
+                        );
                         setDraftFilters((prev) => ({ ...prev, priceMax: val }));
                       }}
-                      className="bg-transparent w-full text-right font-medium text-base text-[#0e1934] focus:outline-none focus:ring-0 p-0 border-0"
+                      className="bg-transparent w-full text-right font-medium text-base text-text-on-light-strong focus:outline-none focus:ring-0 p-0 border-0"
                     />
                   </div>
                 </div>
@@ -502,12 +716,22 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
             {/* 2.1b BRAND SECTION */}
             {props.fields?.ShowBrand?.value && (
-              <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+              <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
                     Brand
                   </h3>
                 </div>
@@ -517,14 +741,19 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("brands", value)}
                           onChange={() => toggleFilterItem("brands", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
@@ -534,13 +763,26 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
             {/* 2.2 MINOR DISCOVERY MEMBER SECTION */}
             {props.fields?.ShowMinorDiscoveryMember?.value && (
-              <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+              <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
-                    {renderTextField(props.fields?.MemberLabel, "Minor Discovery Member")}
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
+                    {renderTextField(
+                      props.fields?.MemberLabel,
+                      "Minor Discovery Member",
+                    )}
                   </h3>
                 </div>
                 <div className="flex flex-col gap-3">
@@ -549,14 +791,19 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("members", value)}
                           onChange={() => toggleFilterItem("members", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
@@ -566,12 +813,22 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
             {/* 2.3 BED TYPE SECTION */}
             {props.fields?.ShowBedType?.value && (
-              <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+              <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
                     {renderTextField(props.fields?.BedTypeLabel, "Bed Type")}
                   </h3>
                 </div>
@@ -581,14 +838,19 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("bedTypes", value)}
                           onChange={() => toggleFilterItem("bedTypes", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
@@ -598,12 +860,22 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
             {/* 2.4 REFUND SECTION */}
             {props.fields?.ShowRefund?.value && (
-              <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+              <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
                     {renderTextField(props.fields?.RefundLabel, "Refund")}
                   </h3>
                 </div>
@@ -613,14 +885,19 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("refunds", value)}
                           onChange={() => toggleFilterItem("refunds", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
@@ -630,13 +907,26 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
             {/* 2.5 PAYMENT TERM SECTION */}
             {props.fields?.ShowPaymentTerm?.value && (
-              <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+              <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
-                    {renderTextField(props.fields?.PaymentTermLabel, "Payment Term")}
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
+                    {renderTextField(
+                      props.fields?.PaymentTermLabel,
+                      "Payment Term",
+                    )}
                   </h3>
                 </div>
                 <div className="flex flex-col gap-3">
@@ -645,14 +935,21 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("paymentTerms", value)}
-                          onChange={() => toggleFilterItem("paymentTerms", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          onChange={() =>
+                            toggleFilterItem("paymentTerms", value)
+                          }
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
@@ -662,12 +959,22 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
 
             {/* 2.6 RATE TYPE SECTION */}
             {props.fields?.ShowRateType?.value && (
-              <div className="flex flex-col gap-4 border-b border-[#cacfe0]/40 pb-6">
+              <div className="flex flex-col gap-4 border-b border-ui-brand-primary-x-light/40 pb-6">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M7 7h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M7 7h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
                     {renderTextField(props.fields?.RateTypeLabel, "Rate Type")}
                   </h3>
                 </div>
@@ -677,14 +984,19 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("rateTypes", value)}
                           onChange={() => toggleFilterItem("rateTypes", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
@@ -696,11 +1008,24 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
             {props.fields?.ShowRoomCategories?.value && (
               <div className="flex flex-col gap-4 pb-4">
                 <div className="flex items-center gap-2">
-                  <svg className="w-5 h-5 text-[#0e1934] opacity-80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  <svg
+                    className="w-5 h-5 text-text-on-light-strong opacity-80"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                    />
                   </svg>
-                  <h3 className="text-sm font-bold tracking-widest text-[#0e1934] uppercase">
-                    {renderTextField(props.fields?.RoomCategoriesLabel, "Room Categories")}
+                  <h3 className="text-sm font-bold tracking-widest text-text-on-light-strong uppercase">
+                    {renderTextField(
+                      props.fields?.RoomCategoriesLabel,
+                      "Room Categories",
+                    )}
                   </h3>
                 </div>
                 <div className="flex flex-col gap-3">
@@ -709,41 +1034,46 @@ export const Default = (props: PropertyFilterProps): JSX.Element => {
                     const label = getFilterItemLabel(item);
                     if (!value) return null;
                     return (
-                      <label key={value} className="flex items-center gap-3 cursor-pointer select-none">
+                      <label
+                        key={value}
+                        className="flex items-center gap-3 cursor-pointer select-none"
+                      >
                         <input
                           type="checkbox"
                           checked={isDraftChecked("roomCategories", value)}
-                          onChange={() => toggleFilterItem("roomCategories", value)}
-                          className="rounded text-[#0e1934] border-[#0e1934]/30 focus:ring-[#0e1934] w-5 h-5 cursor-pointer"
+                          onChange={() =>
+                            toggleFilterItem("roomCategories", value)
+                          }
+                          className="rounded text-text-on-light-strong border-base-brand/30 focus:ring-base-brand w-5 h-5 cursor-pointer"
                         />
-                        <span className="text-sm font-medium text-[#0e1934]">{label}</span>
+                        <span className="text-sm font-medium text-text-on-light-strong">
+                          {label}
+                        </span>
                       </label>
                     );
                   })}
                 </div>
               </div>
             )}
-
           </div>
 
           {/* Drawer Sticky Footer */}
-          <div className="bg-white border-t border-[#cacfe0] px-8 py-6 flex gap-4 shrink-0">
+          <div className="bg-white border-t border-ui-brand-primary-x-light px-8 py-6 flex gap-4 shrink-0">
             <button
               type="button"
               onClick={handleCancelFilters}
-              className="flex-1 h-12 flex items-center justify-center border border-black hover:bg-black/5 font-bold text-sm tracking-widest text-[#0e1934] transition-colors uppercase"
+              className="flex-1 h-12 flex items-center justify-center border border-black hover:bg-black/5 font-bold text-sm tracking-widest text-text-on-light-strong transition-colors uppercase"
             >
               {renderTextField(props.fields?.CancelButtonLabel, "Cancel")}
             </button>
             <button
               type="button"
               onClick={handleApplyFilters}
-              className="flex-1 h-12 flex items-center justify-center bg-[#0e1934] hover:bg-[#0e1934]/90 font-bold text-sm tracking-widest text-white transition-all uppercase"
+              className="flex-1 h-12 flex items-center justify-center bg-base-brand hover:bg-base-brand/90 font-bold text-sm tracking-widest text-white transition-all uppercase"
             >
               {renderTextField(props.fields?.ApplyButtonLabel, "Apply")}
             </button>
           </div>
-
         </div>
       </div>
     </div>

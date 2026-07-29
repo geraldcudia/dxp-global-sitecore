@@ -1,6 +1,8 @@
 "use client";
 
 import React from "react";
+import { Typography } from "../Typography/typography";
+import { Button } from "../Button/button";
 
 export interface BookingSummaryProps {
   /** Name of the hotel/resort */
@@ -56,11 +58,15 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
   editButtonLabel = "Edit",
 }) => {
   return (
-    <div className="bg-[#e2daca] text-[#13213c] p-6 md:p-12 w-full h-full flex flex-col justify-start gap-6 font-body">
+    <div className="bg-base-highlight-lower text-text-on-light-strong p-padding-2xl md:p-padding-5xl w-full h-full flex flex-col justify-start gap-stack-3xl">
       {/* Title */}
-      <h1 className="font-display text-[40px] md:text-[72px] font-bold uppercase leading-[36px] md:leading-[64px] tracking-[0px] text-[#13213c]">
+      <Typography
+        variant="h3"
+        color="on-light-strong"
+        className="uppercase"
+      >
         {hotelName}
-      </h1>
+      </Typography>
 
       {/* Hero Resort Image */}
       <div className="w-full aspect-[16/9] relative overflow-hidden">
@@ -74,66 +80,110 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
       </div>
 
       {/* Information Grid */}
-      <div className="flex flex-col gap-3 w-full">
+      <div className="flex flex-col gap-stack-lg w-full">
         {/* Check-In */}
-        <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+        <div className="flex gap-inline-lg w-full items-start">
+          <Typography
+            variant="sh4"
+            color="on-light-strong"
+            className="flex-1 uppercase"
+          >
             {checkInLabel}
-          </span>
-          <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+          </Typography>
+          <div className="flex-1 flex flex-col gap-stack-xs">
+            <Typography
+              variant="body-m"
+              color="on-light-strong"
+              className="font-bold"
+            >
               {checkInDate}
-            </span>
+            </Typography>
             {checkInTime && (
-              <span className="text-sm font-normal text-[#323d5e]">
+              <Typography
+                variant="body-s"
+                color="on-light-medium"
+              >
                 {checkInTime}
-              </span>
+              </Typography>
             )}
           </div>
         </div>
 
         {/* Check-Out */}
-        <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+        <div className="flex gap-inline-lg w-full items-start">
+          <Typography
+            variant="sh4"
+            color="on-light-strong"
+            className="flex-1 uppercase"
+          >
             {checkOutLabel}
-          </span>
-          <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+          </Typography>
+          <div className="flex-1 flex flex-col gap-stack-xs">
+            <Typography
+              variant="body-m"
+              color="on-light-strong"
+              className="font-bold"
+            >
               {checkOutDate}
-            </span>
-            <span className="text-sm font-normal text-[#323d5e]">
+            </Typography>
+            <Typography
+              variant="body-s"
+              color="on-light-medium"
+            >
               {checkOutTime ? `${checkOutTime}, ` : ""}{stayDuration}
-            </span>
+            </Typography>
           </div>
         </div>
 
         {/* Rooms */}
-        <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+        <div className="flex gap-inline-lg w-full items-start">
+          <Typography
+            variant="sh4"
+            color="on-light-strong"
+            className="flex-1 uppercase"
+          >
             {roomsLabel}
-          </span>
-          <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+          </Typography>
+          <div className="flex-1 flex flex-col gap-stack-xs">
+            <Typography
+              variant="body-m"
+              color="on-light-strong"
+              className="font-bold"
+            >
               {roomType}
-            </span>
-            <span className="text-sm font-normal text-[#323d5e]">
+            </Typography>
+            <Typography
+              variant="body-s"
+              color="on-light-medium"
+            >
               {guestsDetails}
-            </span>
+            </Typography>
           </div>
         </div>
 
         {/* Payment Terms */}
-        <div className="flex gap-3 w-full items-start">
-          <span className="flex-1 text-sm md:text-base font-medium uppercase tracking-[1.6px] text-[#13213c]">
+        <div className="flex gap-inline-lg w-full items-start">
+          <Typography
+            variant="sh4"
+            color="on-light-strong"
+            className="flex-1 uppercase"
+          >
             {paymentTermsLabel}
-          </span>
-          <div className="flex-1 flex flex-col gap-1">
-            <span className="font-bold text-base text-[#13213c]">
+          </Typography>
+          <div className="flex-1 flex flex-col gap-stack-xs">
+            <Typography
+              variant="body-m"
+              color="on-light-strong"
+              className="font-bold"
+            >
               {paymentTerms}
-            </span>
-            <span className="text-sm font-normal text-[#323d5e]">
+            </Typography>
+            <Typography
+              variant="body-s"
+              color="on-light-medium"
+            >
               {cancellationPolicySummary}
-            </span>
+            </Typography>
           </div>
         </div>
       </div>
@@ -141,12 +191,14 @@ export const BookingSummary: React.FC<BookingSummaryProps> = ({
       {/* Action Trigger */}
       {onEdit && (
         <div className="self-start">
-          <button
+          <Button
+            type="tertiary"
+            size="S"
+            surface="on-light"
             onClick={onEdit}
-            className="uppercase tracking-[1.4px] text-sm font-medium text-[#13213c] underline underline-offset-[6px] decoration-1 hover:opacity-80 transition-opacity cursor-pointer border-0 bg-transparent p-0 outline-none"
           >
             {editButtonLabel}
-          </button>
+          </Button>
         </div>
       )}
     </div>

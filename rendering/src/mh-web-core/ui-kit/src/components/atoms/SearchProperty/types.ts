@@ -13,6 +13,9 @@ export interface SearchData {
   roomList: RoomSelection[];
   selectedExperience?: string;
   promoCode?: string;
+  cityCode?: string;
+  countryCode?: string;
+  destinationType?: string;
 }
 
 export type SearchStep = "destination" | "dates" | "guests" | "summary";
@@ -59,7 +62,7 @@ export interface SearchPropertyLabels {
   searchInputPlaceholders?: string[];
   phuketFallbackLabel?: string;
   bangkokFallbackLabel?: string;
-  nearBangkokLabel?: string;
+  nearLabel?: string;
   whereCanWeTakeYouLabel?: string;
   findWhatMovesYouLabel?: string;
 
@@ -71,6 +74,7 @@ export interface SearchPropertyLabels {
   pointsOfInterestSectionTitle?: string;
   noMatchingDestinationsLabel?: string;
   useCurrentLocationLabel?: string;
+  turnOnLocationAccessLabel?: string;
   recentSearchesSectionTitle?: string;
   exploreTheWorldSectionTitle?: string;
   curatedExperiencesSectionTitle?: string;
@@ -133,7 +137,20 @@ export const DEFAULT_LABELS: Required<SearchPropertyLabels> = {
   headerRoomGuestTitle: "Room & Guest",
   headerReviewDetailsTitle: "Review details",
 
-  monthLabels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  monthLabels: [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ],
 
   searchInputPlaceholders: [
     "WHERE CAN WE TAKE YOU?",
@@ -143,7 +160,7 @@ export const DEFAULT_LABELS: Required<SearchPropertyLabels> = {
   ],
   phuketFallbackLabel: "Phuket",
   bangkokFallbackLabel: "Bangkok, Thailand",
-  nearBangkokLabel: "Near Bangkok, Thailand",
+  nearLabel: "Near",
   whereCanWeTakeYouLabel: "WHERE CAN WE TAKE YOU?",
   findWhatMovesYouLabel: "Find what moves you",
 
@@ -154,6 +171,7 @@ export const DEFAULT_LABELS: Required<SearchPropertyLabels> = {
   pointsOfInterestSectionTitle: "POINTS OF INTEREST",
   noMatchingDestinationsLabel: "No matching destinations found.",
   useCurrentLocationLabel: "Use my current location",
+  turnOnLocationAccessLabel: "Turn on location access",
   recentSearchesSectionTitle: "recent searches",
   exploreTheWorldSectionTitle: "EXPLORE THE WORLD",
   curatedExperiencesSectionTitle: "CURATED Experiences",

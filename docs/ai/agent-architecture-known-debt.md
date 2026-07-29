@@ -8,10 +8,6 @@ The goal is to prevent new drift without pretending the current migration baseli
 
 These files currently import generated API types from runtime-facing layers. Prefer adapter/domain types from `sdk-api` for new work.
 
-- `src/mh-web-core/ui-kit/src/api/generated/default/default.ts`
-- `src/mh-web-core/ui-kit/src/api/generated/models/index.ts`
-- `src/app/[site]/[locale]/property-listing/_state/property-listing-state.ts`
-
 ## Cleanup Direction
 
 - Move generated response shapes behind `sdk-api` adapter exports.

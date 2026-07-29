@@ -59,17 +59,18 @@ export function FooterPartners({ items }: { items: Partner[] }) {
   return (
     <div className="flex flex-wrap items-center justify-center gap-6 md:justify-start">
       {items.map((partner, index) => {
-        const logo = partner.iconId || partner.iconUrl ? (
-          <DynamicIcon
-            name={partner.iconId}
-            url={partner.iconUrl}
-            fallback={partner.icon}
-            className="h-8 w-auto object-contain opacity-70 grayscale transition duration-200 hover:opacity-100 hover:grayscale-0"
-            aria-hidden
-          />
-        ) : partner.icon ? (
-          partner.icon
-        ) : null;
+        const logo =
+          partner.iconId || partner.iconUrl ? (
+            <DynamicIcon
+              name={partner.iconId}
+              url={partner.iconUrl}
+              fallback={partner.icon}
+              className="h-8 w-auto object-contain opacity-70 grayscale transition duration-200 hover:opacity-100 hover:grayscale-0"
+              aria-hidden
+            />
+          ) : partner.icon ? (
+            partner.icon
+          ) : null;
 
         if (!logo) {
           return null;

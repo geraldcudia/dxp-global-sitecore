@@ -53,6 +53,7 @@ export const WithNewBadge: Story = {
     rate: "6,800",
     currencyCode: "THB",
     isNew: true,
+    newLabel: "New",
   },
 };
 
@@ -63,6 +64,7 @@ export const WithHotelName: Story = {
     currencyCode: "THB",
     isNew: true,
     hotelName: "Anantara Siam Bangkok Hotel",
+    newLabel: "New",
   },
 };
 
@@ -73,5 +75,6 @@ export const LongHotelName: Story = {
     currencyCode: "THB",
     isNew: true,
     hotelName: "The Most Luxurious Anantara Siam Bangkok Hotel & Resort",
+    newLabel: "New",
   },
 };

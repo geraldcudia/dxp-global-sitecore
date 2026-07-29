@@ -1,12 +1,17 @@
 "use client";
 
 import React from "react";
+import { usePathname } from "next/navigation";
 import { ComponentProps } from "lib/component-props";
 import { Field, LinkField } from "@sitecore-content-sdk/nextjs";
 import { PropertyListingContainer } from "@mhadm/ui-kit/components/molecules";
-import { usePropertyListing } from "../../app/[site]/[locale]/property-listing/_state/usePropertyListingState";
+import {
+  usePropertyListing,
+  usePropertyListingFilters,
+} from "../../app/[site]/[locale]/property-listing/_state/usePropertyListingState";
 import { PropertyListingStateProvider } from "../../app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider";
 import { PropertyListingRouteSync } from "../../app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync";
+import { isPropertyListingPath } from "../../app/[site]/[locale]/property-listing/_state/property-listing-flow.config";
 
 export interface RateType {
   id: string;
@@ -102,6 +107,17 @@ export interface PropertyListingFields {
   ClearAllLabel: Field<string>;
   ApplyLabel: Field<string>;
 
+  // Maps Labels
+  MapApiKeyRequiredLabel: Field<string>;
+  MapInvalidCoordinatesLabel: Field<string>;
+  NewLabel: Field<string>;
+  NoImageAvailableLabel: Field<string>;
+  PreviousImageLabel: Field<string>;
+  NextImageLabel: Field<string>;
+  MapZoomControlsLabel: Field<string>;
+  ZoomInLabel: Field<string>;
+  ZoomOutLabel: Field<string>;
+
   // Occupancy Picker Labels & Help Texts
   RoomLabel: Field<string>;
   AdultLabel: Field<string>;
@@ -166,6 +182,17 @@ const FALLBACKS = {
   childrenHelpText: { value: "Ages 0 to 11" },
   infantHelpText: { value: "Ages under 2" },
 
+  // Maps Labels
+  mapApiKeyRequiredLabel: { value: "Google Maps API key is required." },
+  mapInvalidCoordinatesLabel: { value: "Map center coordinates are invalid." },
+  newLabel: { value: "New" },
+  noImageAvailableLabel: { value: "No image available" },
+  previousImageLabel: { value: "Previous image" },
+  nextImageLabel: { value: "Next image" },
+  mapZoomControlsLabel: { value: "Map zoom controls" },
+  zoomInLabel: { value: "Zoom in" },
+  zoomOutLabel: { value: "Zoom out" },
+
   promoCodeLink: { value: { href: "#", text: "Have a Promo Code?" } },
   propertyDetailUrl: {
     value: {
@@ -222,6 +249,21 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     fields?.ChildrenHelpText ?? FALLBACKS.childrenHelpText;
   const infantHelpText = fields?.InfantHelpText ?? FALLBACKS.infantHelpText;
 
+  const mapApiKeyRequiredLabel =
+    fields?.MapApiKeyRequiredLabel ?? FALLBACKS.mapApiKeyRequiredLabel;
+  const mapInvalidCoordinatesLabel =
+    fields?.MapInvalidCoordinatesLabel ?? FALLBACKS.mapInvalidCoordinatesLabel;
+  const newLabel = fields?.NewLabel ?? FALLBACKS.newLabel;
+  const noImageAvailableLabel =
+    fields?.NoImageAvailableLabel ?? FALLBACKS.noImageAvailableLabel;
+  const previousImageLabel =
+    fields?.PreviousImageLabel ?? FALLBACKS.previousImageLabel;
+  const nextImageLabel = fields?.NextImageLabel ?? FALLBACKS.nextImageLabel;
+  const mapZoomControlsLabel =
+    fields?.MapZoomControlsLabel ?? FALLBACKS.mapZoomControlsLabel;
+  const zoomInLabel = fields?.ZoomInLabel ?? FALLBACKS.zoomInLabel;
+  const zoomOutLabel = fields?.ZoomOutLabel ?? FALLBACKS.zoomOutLabel;
+
   const promoCodeLink = fields?.PromoCodeLink ?? FALLBACKS.promoCodeLink;
   const propertyDetailUrl =
     fields?.PropertyDetailUrl ?? FALLBACKS.propertyDetailUrl;
@@ -265,6 +307,16 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     ChildrenHelpText: childrenHelpText,
     InfantHelpText: infantHelpText,
 
+    MapApiKeyRequiredLabel: mapApiKeyRequiredLabel,
+    MapInvalidCoordinatesLabel: mapInvalidCoordinatesLabel,
+    NewLabel: newLabel,
+    NoImageAvailableLabel: noImageAvailableLabel,
+    PreviousImageLabel: previousImageLabel,
+    NextImageLabel: nextImageLabel,
+    MapZoomControlsLabel: mapZoomControlsLabel,
+    ZoomInLabel: zoomInLabel,
+    ZoomOutLabel: zoomOutLabel,
+
     PromoCodeLink: promoCodeLink,
     PropertyDetailUrl: propertyDetailUrl,
     Brand: brand,
@@ -275,18 +327,47 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     ShowPropertyType: showPropertyType,
   };
 
-  const { data: properties, status, error } = usePropertyListing();
+  const { data: properties, status, error, filterData } = usePropertyListing();
+  const { filters, setFilters } = usePropertyListingFilters();
 
-  // Convert brand FilterItems array to BrandOption[] expected by the child component
-  const brandOptions = brand?.map((item) => ({
-    id: item.fields?.Value?.value || item.name,
-    name: item.displayName || item.name,
+  // Dynamic price limits from API filter data
+  const priceRangeLimit = filterData
+    ? {
+        min: filterData.priceMin ?? 0,
+        max: filterData.priceMax ?? 100000,
+        currency: properties[0]?.currency || "USD",
+      }
+    : undefined;
+
+  // Dynamic brand options derived from API filter data if available, falling back to Sitecore brands
+  const brandOptions = filterData?.brands?.length
+    ? filterData.brands.map((b) => ({
+        id: b.name.toLowerCase().replace(/\s+/g, "-"),
+        name: b.name,
+        logoUrl: b.logo?.url,
+      }))
+    : brand?.map((item) => ({
+        id: item.fields?.Value?.value || item.name,
+        name: item.displayName || item.name,
+      }));
+
+  // Dynamic amenity options derived from API filter data if available
+  const amenityOptions = filterData?.amenities?.map((a) => ({
+    id: a.code,
+    label: a.label,
+    iconName: a.icon,
+  }));
+
+  // Dynamic property type options derived from API filter data if available
+  const propertyTypeOptions = filterData?.propertyTypes?.map((pt) => ({
+    id: pt.code,
+    label: pt.label,
   }));
 
   if (status === "loading") {
     return (
       <div className="flex flex-col items-center justify-center py-40 select-none">
-        <div className="size-10 border-4 border-[#13213c] border-t-transparent rounded-full animate-spin"></div>
+        <div className="size-10 border-4 border-base-brand border-t-transparent rounded-full animate-spin"></div>
         <span className="text-sm text-gray-500 mt-4 font-sans font-medium uppercase tracking-[1.2px]">
           Loading Properties...
         </span>
@@ -298,7 +379,7 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     return (
       <div className="max-w-md mx-auto my-20 p-6 bg-white border border-gray-100 text-center shadow-sm rounded">
         <span className="text-5xl">⚠️</span>
-        <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+        <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
           Error Loading Catalog
         </h3>
         <p className="text-sm text-gray-500 mt-2">{error}</p>
@@ -314,20 +395,42 @@ const PropertyListingContent = (props: PropertyListingProps) => {
   return (
     <PropertyListingContainer
       properties={properties}
+      filters={filters}
+      onFiltersChange={setFilters}
+      priceRangeLimit={priceRangeLimit}
+      brandOptions={brandOptions}
+      amenityOptions={amenityOptions}
+      propertyTypeOptions={propertyTypeOptions}
       bookingLabel={guardedFields.ViewRoomRateLabel?.value}
       ratesFromLabel={guardedFields.RatesFromLabel?.value}
       perNightLabel={guardedFields.PerNightLabel?.value}
       filtersLabel={guardedFields.FilterButtonLabel?.value}
       listLabel={guardedFields.ListViewLabel?.value}
       mapLabel={guardedFields.MapViewLabel?.value}
-      brandOptions={brandOptions}
       showBrand={guardedFields.ShowBrand?.value}
       propertyDetailUrl={propertyDetailUrlString}
+      mapApiKeyRequiredLabel={guardedFields.MapApiKeyRequiredLabel?.value}
+      mapInvalidCoordinatesLabel={guardedFields.MapInvalidCoordinatesLabel?.value}
+      newLabel={guardedFields.NewLabel?.value}
+      noImageAvailableLabel={guardedFields.NoImageAvailableLabel?.value}
+      previousImageLabel={guardedFields.PreviousImageLabel?.value}
+      nextImageLabel={guardedFields.NextImageLabel?.value}
+      mapZoomControlsLabel={guardedFields.MapZoomControlsLabel?.value}
+      zoomInLabel={guardedFields.ZoomInLabel?.value}
+      zoomOutLabel={guardedFields.ZoomOutLabel?.value}
     />
   );
 };
 
 export const Default = (props: PropertyListingProps) => {
+  const pathname = usePathname() || "";
+  const segments = pathname.split("/").filter(Boolean);
+  const isListingPath = isPropertyListingPath(segments);
+
+  if (isListingPath) {
+    return <PropertyListingContent {...props} />;
+  }
+
   return (
     <PropertyListingStateProvider>
       <PropertyListingRouteSync />

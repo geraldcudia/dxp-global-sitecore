@@ -22,7 +22,7 @@
   - **Middle Column:** A mapped list of keypoints featuring prominent large numbers (e.g., `01`, `02`, `03`) and associated rich description blocks, followed by an main call-to-action (CTA) link.
   - **Right Column:** A highly stylized portrait hero image card fitting a `3/4` aspect ratio container.
 - **Theme Configurations:** Reads a standard parameter `Theme` from Sitecore parameters (defaulting to `"dark"`) to handle container color variations:
-  - `"dark"`: Renders with `bg-ink` and white text.
+  - `"dark"`: Renders with `bg-base-brand` and white text.
   - `"light"`: Renders with `bg-sand` and dark text.
 - **Defensive Fallback Management:** Utilizes a complete local static fallback structure (`FALLBACKS`) representing Minor DISCOVERY benefits (Extra 10% off, Room upgrades, Late check-out) to guarantee visual structure in unmapped configurations.
 
@@ -75,6 +75,7 @@
 The following selectively executed automated verification check suites passed successfully:
 
 - **Agent Architecture Rules:**
+
   ```bash
   > mh-global-website-sitecore@1.0.0 agent:verify:architecture
   > node scripts/verify-agent-architecture.mjs
@@ -83,6 +84,7 @@ The following selectively executed automated verification check suites passed su
   ```
 
 - **Component Behavior Registry Validation:**
+
   ```bash
   > mh-global-website-sitecore@1.0.0 agent:verify:component-behavior
   > node scripts/verify-component-behavior-registry.mjs
@@ -91,6 +93,7 @@ The following selectively executed automated verification check suites passed su
   ```
 
 - **Route and WebView Authorization Policies:**
+
   ```bash
   > mh-global-website-sitecore@1.0.0 agent:verify:route-auth
   > tsx --test "src/lib/webview/*.test.ts"
@@ -123,6 +126,7 @@ The following selectively executed automated verification check suites passed su
   ```
 
 - **Authentication claims normalization contexts:**
+
   ```bash
   > mh-global-website-sitecore@1.0.0 agent:verify:auth-context
   > tsx --test "src/mh-web-core/sdk-next/src/auth-context.test.ts" "src/mh-web-core/sdk-next/src/default-auth.test.ts"

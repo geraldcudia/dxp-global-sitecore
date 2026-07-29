@@ -6,9 +6,13 @@
  *
  * OpenAPI spec version: 0.3.0
  */
+import type { BrandIcon } from './brandIcon';
 import type { PropertyFields } from './propertyFields';
+import type { PropertyTag } from './propertyTag';
 
 export type PropertyDetail = PropertyFields & {
+  brandIcon: BrandIcon;
+  tags?: PropertyTag[];
   /** Primary hero image URL for property detail. */
   thumbnailUrl: string;
   /**

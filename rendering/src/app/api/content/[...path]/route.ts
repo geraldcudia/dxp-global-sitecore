@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { auth } from "@mhadm/sdk-next";
-import { resolveBffBaseUrl } from "src/lib/env/bff";
+import { resolveContentBaseUrl } from "src/lib/env/bff";
 
 export const dynamic = "force-dynamic";
 
@@ -30,7 +30,7 @@ async function proxyContentRequest(
   { params }: { params: Promise<{ path: string[] }> },
   method: "GET" | "POST",
 ): Promise<NextResponse> {
-  const bffBase = resolveBffBaseUrl();
+  const bffBase = resolveContentBaseUrl();
   const { path } = await params;
 
   if (!bffBase) {
@@ -42,19 +42,20 @@ async function proxyContentRequest(
 
   // Next.js API routes catch all [...path] params as an array.
   // We reconstruct the path to build the upstream URL: /content/[...path]
-  const upstream = `${bffBase}/content/${path.join("/")}${request.nextUrl.search}`;
+  const upstream = `${bffBase}/${path.join("/")}${request.nextUrl.search}`;
 
   const session = await auth();
   const authorization =
-    request.headers.get("authorization") ?? resolveSessionAuthorization(session);
+    request.headers.get("authorization") ??
+    resolveSessionAuthorization(session);
   const acceptLanguage =
     request.headers.get("accept-language") ??
     request.nextUrl.searchParams.get("acceptLanguage") ??
     "en";
 
+  const resolvedLanguage = request.headers.get("x-language") ?? "en";
   try {
-    const requestBody =
-      method === "POST" ? await request.text() : undefined;
+    const requestBody = method === "POST" ? await request.text() : undefined;
 
     const upstreamResponse = await fetch(upstream, {
       method,
@@ -62,7 +63,11 @@ async function proxyContentRequest(
       headers: {
         accept: "application/json",
         "accept-language": acceptLanguage,
+        "x-language": resolvedLanguage,
         "x-channel": request.headers.get("x-channel") ?? "web",
+        ...(request.headers.get("x-currency")
+          ? { "x-currency": request.headers.get("x-currency")! }
+          : {}),
         ...(method === "POST" ? { "content-type": "application/json" } : {}),
         ...(authorization ? { authorization } : {}),
       },

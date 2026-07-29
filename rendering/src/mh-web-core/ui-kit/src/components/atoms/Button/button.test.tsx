@@ -3,80 +3,92 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { Button } from "./button";
 
-describe("Button", () => {
-  it("renders children text", () => {
-    render(<Button>Click me</Button>);
-    expect(screen.getByRole("button", { name: "Click me" })).toBeInTheDocument();
+describe("Button component", () => {
+  it("renders with default props", () => {
+    render(<Button>Click Me</Button>);
+    const button = screen.getByRole("button", { name: "Click Me" });
+    expect(button).toBeInTheDocument();
+    expect(button).toHaveClass("bg-action-on-light-primary-bg-enabled");
   });
 
-  it("applies default type and size", () => {
-    render(<Button>Test</Button>);
-    const button = screen.getByRole("button");
-    expect(button).toHaveAttribute("data-type", "default");
-    expect(button).toHaveAttribute("data-size", "medium");
+  it("applies correct class names for primary, secondary, and tertiary variants", () => {
+    const { rerender } = render(<Button type="primary">Primary</Button>);
+    expect(screen.getByRole("button", { name: "Primary" })).toHaveClass(
+      "bg-action-on-light-primary-bg-enabled"
+    );
+
+    rerender(<Button type="secondary">Secondary</Button>);
+    expect(screen.getByRole("button", { name: "Secondary" })).toHaveClass(
+      "border-action-on-light-secondary-ol-enabled"
+    );
+
+    rerender(<Button type="tertiary">Tertiary</Button>);
+    expect(screen.getByRole("button", { name: "Tertiary" })).toHaveClass(
+      "text-action-on-light-tertiary-fg-enabled"
+    );
   });
 
-  it("applies custom type and size", () => {
-    render(<Button type="primary" size="large">Test</Button>);
+  it("applies correct class names for L, M, and S sizes", () => {
+    const { rerender } = render(<Button size="L">Large</Button>);
+    expect(screen.getByRole("button", { name: "Large" })).toHaveClass(
+      "typography-button-wide-lg"
+    );
+
+    rerender(<Button size="M">Medium</Button>);
+    expect(screen.getByRole("button", { name: "Medium" })).toHaveClass(
+      "typography-button-wide-md"
+    );
+
+    rerender(<Button size="S">Small</Button>);
+    expect(screen.getByRole("button", { name: "Small" })).toHaveClass(
+      "typography-button-wide-sm"
+    );
+  });
+
+  it("applies correct class names for on-dark surface context", () => {
+    render(<Button type="primary" surface="on-dark">On Dark</Button>);
+    expect(screen.getByRole("button", { name: "On Dark" })).toHaveClass(
+      "bg-action-on-dark-primary-bg-enabled"
+    );
+  });
+
+  it("supports fullWidth / block prop", () => {
+    render(<Button fullWidth>Full Width</Button>);
+    expect(screen.getByRole("button", { name: "Full Width" })).toHaveClass("w-full");
+  });
+
+  it("renders a loading spinner when loading is true and disables the button", () => {
+    render(<Button loading>Loading Text</Button>);
     const button = screen.getByRole("button");
-    expect(button).toHaveAttribute("data-type", "primary");
-    expect(button).toHaveAttribute("data-size", "large");
+    expect(button).toBeDisabled();
+    expect(button.querySelector("svg.animate-spin")).toBeInTheDocument();
   });
 
   it("calls onClick when clicked", async () => {
     const user = userEvent.setup();
-    const handleClick = jest.fn();
-    render(<Button onClick={handleClick}>Click</Button>);
-    await user.click(screen.getByRole("button"));
-    expect(handleClick).toHaveBeenCalledTimes(1);
+    const onClick = jest.fn();
+    render(<Button onClick={onClick}>Clickable</Button>);
+    await user.click(screen.getByRole("button", { name: "Clickable" }));
+    expect(onClick).toHaveBeenCalledTimes(1);
   });
 
   it("does not call onClick when disabled", async () => {
     const user = userEvent.setup();
-    const handleClick = jest.fn();
-    render(<Button onClick={handleClick} disabled>Click</Button>);
-    await user.click(screen.getByRole("button"));
-    expect(handleClick).not.toHaveBeenCalled();
+    const onClick = jest.fn();
+    render(<Button onClick={onClick} disabled>Disabled</Button>);
+    await user.click(screen.getByRole("button", { name: "Disabled" }));
+    expect(onClick).not.toHaveBeenCalled();
   });
 
-  it("shows loading spinner when loading", () => {
-    render(<Button loading>Loading</Button>);
-    const button = screen.getByRole("button");
-    expect(button).toHaveAttribute("data-loading", "true");
-    expect(button).toHaveAttribute("aria-busy", "true");
-  });
-
-  it("shows loadingLabel when loading and loadingLabel provided", () => {
-    render(<Button loading loadingLabel="Saving...">Submit</Button>);
-    expect(screen.getByText("Saving...")).toBeInTheDocument();
-    expect(screen.queryByText("Submit")).not.toBeInTheDocument();
-  });
-
-  it("renders prefix and suffix", () => {
-    render(<Button prefix={<span data-testid="prefix">P</span>} suffix={<span data-testid="suffix">S</span>}>Text</Button>);
-    expect(screen.getByTestId("prefix")).toBeInTheDocument();
-    expect(screen.getByTestId("suffix")).toBeInTheDocument();
-    expect(screen.getByText("Text")).toBeInTheDocument();
-  });
-
-  it("applies danger variant", () => {
-    render(<Button type="primary" danger>Danger</Button>);
-    const button = screen.getByRole("button");
-    expect(button).toHaveAttribute("data-type", "primary");
-  });
-
-  it("applies block style", () => {
-    render(<Button block>Full Width</Button>);
-    expect(screen.getByRole("button")).toBeInTheDocument();
-  });
-
-  it("sets htmlType correctly", () => {
-    render(<Button htmlType="submit">Submit</Button>);
-    expect(screen.getByRole("button")).toHaveAttribute("type", "submit");
-  });
-
-  it("defaults htmlType to button", () => {
-    render(<Button>Test</Button>);
-    expect(screen.getByRole("button")).toHaveAttribute("type", "button");
+  it("renders leading and trailing icons correctly", () => {
+    const leftIcon = <span data-testid="left-icon">Left</span>;
+    const rightIcon = <span data-testid="right-icon">Right</span>;
+    render(
+      <Button prefix={leftIcon} suffix={rightIcon}>
+        With Icons
+      </Button>
+    );
+    expect(screen.getByTestId("left-icon")).toBeInTheDocument();
+    expect(screen.getByTestId("right-icon")).toBeInTheDocument();
   });
 });

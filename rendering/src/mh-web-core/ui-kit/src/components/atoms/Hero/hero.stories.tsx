@@ -26,20 +26,12 @@ export const SingleImage: Story = {
           alt: "Luxury Hotel Resort",
         },
         title: (
-          <Typography
-            variant="hero"
-            color="white"
-            className="font-display text-4xl font-bold tracking-normal uppercase md:text-6xl lg:text-7xl"
-          >
+          <Typography variant="hero" color="white">
             Sustainably Luxury
           </Typography>
         ),
         subtitle: (
-          <Typography
-            variant="sh1"
-            color="white"
-            className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
-          >
+          <Typography variant="sh2" color="white">
             Experience luxury that cares for the world around us.
           </Typography>
         ),
@@ -85,20 +77,12 @@ export const SingleVideo: Story = {
           mimeType: "video/mp4",
         },
         title: (
-          <Typography
-            variant="hero"
-            color="white"
-            className="font-display text-4xl font-bold tracking-normal uppercase md:text-6xl lg:text-7xl"
-          >
+          <Typography variant="hero" color="white">
             Island Paradise
           </Typography>
         ),
         subtitle: (
-          <Typography
-            variant="sh1"
-            color="white"
-            className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
-          >
+          <Typography variant="sh2" color="white">
             A private sanctuary in the middle of the ocean.
           </Typography>
         ),
@@ -132,20 +116,12 @@ export const MultipleItemsSlider: Story = {
           alt: "Luxury resort pool at dusk",
         },
         title: (
-          <Typography
-            variant="hero"
-            color="white"
-            className="font-display text-4xl font-bold tracking-normal uppercase md:text-6xl lg:text-7xl"
-          >
+          <Typography variant="hero" color="white">
             Sustainability at Heart
           </Typography>
         ),
         subtitle: (
-          <Typography
-            variant="sh1"
-            color="white"
-            className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
-          >
+          <Typography variant="sh2" color="white">
             Preserving the natural beauty of our local communities.
           </Typography>
         ),
@@ -169,20 +145,12 @@ export const MultipleItemsSlider: Story = {
           mimeType: "video/mp4",
         },
         title: (
-          <Typography
-            variant="hero"
-            color="white"
-            className="font-display text-4xl font-bold tracking-normal uppercase md:text-6xl lg:text-7xl"
-          >
+          <Typography variant="hero" color="white">
             Immersive Experiences
           </Typography>
         ),
         subtitle: (
-          <Typography
-            variant="sh1"
-            color="white"
-            className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
-          >
+          <Typography variant="sh2" color="white">
             Crafting memorable moments for every guest.
           </Typography>
         ),
@@ -223,20 +191,12 @@ export const MultipleItemsSlider: Story = {
           alt: "Beautiful luxury resort villa view",
         },
         title: (
-          <Typography
-            variant="hero"
-            color="white"
-            className="font-display text-4xl font-bold tracking-normal uppercase md:text-6xl lg:text-7xl"
-          >
+          <Typography variant="hero" color="white">
             Exquisite Accommodation
           </Typography>
         ),
         subtitle: (
-          <Typography
-            variant="sh1"
-            color="white"
-            className="font-sans text-base font-light tracking-wide md:text-xl lg:text-2xl normal-case"
-          >
+          <Typography variant="sh2" color="white">
             Refined details that exceed standard luxury.
           </Typography>
         ),

@@ -6,7 +6,7 @@ export default defineConfig({
       target:
         "./src/mh-web-core/sdk-api/src/specs/content-service-openapi.yaml",
       filters: {
-        tags: ["Properties", "Search"],
+        tags: ["Properties", "Search", "PriceCalendar"],
       },
     },
     output: {
@@ -18,7 +18,7 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "contentInstance",
         },
       },
     },
@@ -36,7 +36,7 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "memberInstance",
         },
       },
     },
@@ -55,7 +55,26 @@ export default defineConfig({
       override: {
         mutator: {
           path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
-          name: "customInstance",
+          name: "reservationInstance",
+        },
+      },
+    },
+  },
+  mhPayment: {
+    input: {
+      target:
+        "./src/mh-web-core/sdk-api/src/specs/payment-service-openapi.yaml",
+    },
+    output: {
+      mode: "tags-split",
+      target: "./src/mh-web-core/sdk-api/src/generated/payment",
+      schemas: "./src/mh-web-core/sdk-api/src/generated/payment/models",
+      client: "fetch",
+      baseUrl: "",
+      override: {
+        mutator: {
+          path: "./src/mh-web-core/sdk-api/src/fetch-mutator.ts",
+          name: "paymentInstance",
         },
       },
     },

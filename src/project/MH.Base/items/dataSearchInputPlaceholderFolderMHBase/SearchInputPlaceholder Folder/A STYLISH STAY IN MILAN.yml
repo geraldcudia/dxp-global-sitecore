@@ -1,0 +1,34 @@
+﻿---
+ID: "ee2fadfe-43f0-40ce-9479-d0f214d1a7e7"
+Parent: "1ac891bc-d2b0-4f66-98d8-503de4bbc88a"
+Template: "cb495ed8-f7fa-4e77-9df5-38157df5cf8d"
+Path: "/sitecore/content/mh/mh-base/Data/SearchInputPlaceholder Folder/A STYLISH STAY IN MILAN"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260724T081309Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5966b630-d189-44c6-b9a4-1e896f59ef77"
+      Hint: Text
+      Value: A STYLISH STAY IN MILAN
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "89636c14-5ce6-4614-88db-ae2835cdb1c6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260724T081401Z

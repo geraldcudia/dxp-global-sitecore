@@ -6,7 +6,6 @@
  *
  * OpenAPI spec version: 0.3.0
  */
-import type { GetPropertyListSearchSort } from './getPropertyListSearchSort';
 
 export type GetPropertyListSearchParams = {
 cityCode?: string;
@@ -15,6 +14,7 @@ from: string;
 to: string;
 /**
  * @minimum 1
+ * @maximum 10
  */
 rooms: number;
 /**
@@ -23,16 +23,15 @@ rooms: number;
 adults: number;
 /**
  * @minimum 0
+ * @maximum 10
  */
 children: number;
 /**
- * @minimum 0
+ * Comma-separated child ages. Required when children is greater than zero.
+ * @maxItems 10
+ * @items.minimum 0
+ * @items.maximum 18
  */
-infants: number;
-/**
- * Comma-separated tag filters (OR semantics)
- */
-tags?: string;
+childrenAges?: number[];
 promoCode?: string;
-sort?: GetPropertyListSearchSort;
 };

@@ -82,158 +82,157 @@ export const PriceSummaryModal: React.FC<PriceSummaryModalProps> = ({
   disclaimerLabel = "The price shown is an estimate. You’ll be charged in the hotel’s local currency, based on today’s exchange rate.",
 }) => {
   return (
-    <Modal
-      isOpen={isOpen}
-      onClose={onClose}
-      showCloseButton={false} // Custom header close button matches Figma Screen Top design
-      className="flex items-center justify-center p-4 md:p-6"
-    >
-      <div className="relative w-full max-w-[440px] bg-white shadow-2xl flex flex-col font-body">
-        {/* Header */}
-        <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100">
-          <div className="w-10 h-10 opacity-0" aria-hidden="true" />
-          <h2 className="flex-1 text-center font-display text-[32px] md:text-[36px] font-bold text-ink uppercase tracking-wider">
-            {titleLabel}
-          </h2>
-          <button
-            onClick={onClose}
-            className="w-11 h-11 flex items-center justify-center text-ink/80 hover:text-ink transition-colors cursor-pointer border border-transparent hover:border-gray-200"
-            aria-label="Close modal"
-          >
-            <DynamicIcon name="close" className="w-4 h-4" />
-          </button>
+    <Modal isOpen={isOpen} onClose={onClose} width="small" position="center">
+      <Modal.Header title={titleLabel} onClose={onClose} theme="light" />
+
+      <Modal.Content>
+        {/* Rooms Section */}
+        <div className="flex flex-col gap-stack-md w-full">
+          <div className="flex justify-between items-center h-[24px]">
+            <h3 className="typography-subheading-md font-bold uppercase text-base-brand tracking-[1.6px]">
+              {roomsHeaderLabel}
+            </h3>
+            <span className="typography-body-sm font-semibold text-slate">
+              {roomPrice.toLocaleString()} {currency}
+            </span>
+          </div>
+          <div className="flex justify-between items-start typography-body-sm w-full pt-padding-2xs">
+            <div className="flex flex-col gap-stack-xxs text-base-brand">
+              <span className="font-medium text-text-on-light-strong">
+                {roomName}
+              </span>
+              <span className="text-text-on-light-subtle typography-body-sm">
+                {stayDetails}
+              </span>
+              {breakfastIncluded && (
+                <span className="text-text-on-light-subtle typography-body-sm">
+                  {breakfastLabel}
+                </span>
+              )}
+            </div>
+            <span className="text-text-on-light-subtle font-semibold">
+              {roomPrice.toLocaleString()}
+            </span>
+          </div>
         </div>
 
-        {/* Scrollable breakdown content */}
-        <div className="p-6 flex flex-col gap-6 overflow-y-auto max-h-[500px]">
-          {/* Rooms Section */}
-          <div className="flex flex-col gap-3">
-            <div className="flex justify-between items-baseline border-b border-gray-100 pb-1">
-              <h3 className="text-sm font-bold tracking-[1.6px] uppercase text-ink">
-                {roomsHeaderLabel}
+        {/* Taxes & Fees Section */}
+        <div className="flex flex-col gap-stack-md w-full">
+          <div className="flex justify-between items-center h-[24px]">
+            <div className="flex items-center gap-inline-md">
+              <h3 className="typography-subheading-md font-bold uppercase text-base-brand tracking-[1.6px]">
+                {taxesAndFeesHeaderLabel}
               </h3>
-              <span className="text-sm font-bold text-slate">
-                {roomPrice.toLocaleString()} {currency}
-              </span>
+              <DynamicIcon name="info" className="w-4 h-4 text-base-brand/70" />
             </div>
-            <div className="flex justify-between items-start text-sm">
-              <div className="flex flex-col gap-1 text-ink">
-                <span className="font-semibold">{roomName}</span>
-                <span className="text-gray-neutral-500 text-xs">{stayDetails}</span>
-                {breakfastIncluded && (
-                  <span className="text-gray-neutral-500 text-xs">{breakfastLabel}</span>
-                )}
-              </div>
-              <span className="text-gray-neutral-600 font-medium">
-                {roomPrice.toLocaleString()}
-              </span>
-            </div>
+            <span className="typography-body-sm font-semibold text-slate">
+              {taxesAndFees.toLocaleString()} {currency}
+            </span>
           </div>
 
-          {/* Taxes & Fees Section */}
-          <div className="flex flex-col gap-3">
-            <div className="flex justify-between items-baseline border-b border-gray-100 pb-1">
-              <div className="flex items-center gap-1.5">
-                <h3 className="text-sm font-bold tracking-[1.6px] uppercase text-ink">
-                  {taxesAndFeesHeaderLabel}
-                </h3>
-                <DynamicIcon name="info" className="w-4 h-4 text-ink/70" />
-              </div>
-              <span className="text-sm font-bold text-slate">
-                {taxesAndFees.toLocaleString()} {currency}
-              </span>
-            </div>
-
+          <div className="flex flex-col gap-stack-md w-full pt-padding-2xs">
             {/* VAT */}
             {vat !== undefined && (
-              <div className="flex justify-between text-sm text-ink">
+              <div className="flex justify-between typography-body-sm text-base-brand">
                 <span>{vatLabel}</span>
-                <span className="text-gray-neutral-600 font-medium">{vat.toLocaleString()}</span>
+                <span className="text-text-on-light-subtle font-semibold">
+                  {vat.toLocaleString()}
+                </span>
               </div>
             )}
 
             {/* Fees */}
             {fees !== undefined && (
-              <div className="flex justify-between text-sm text-ink">
+              <div className="flex justify-between typography-body-sm text-base-brand">
                 <span>{feesLabel}</span>
-                <span className="text-gray-neutral-600 font-medium">{fees.toLocaleString()}</span>
+                <span className="text-text-on-light-subtle font-semibold">
+                  {fees.toLocaleString()}
+                </span>
               </div>
             )}
           </div>
+        </div>
 
-          {/* Optional Discounts Section */}
-          {discountAmount > 0 && (
-            <div className="flex flex-col gap-2">
-              <div className="flex justify-between items-baseline border-b border-gray-100 pb-1 text-red-700">
-                <h3 className="text-sm font-bold tracking-[1.6px] uppercase">
-                  {discountsAppliedLabel}
-                </h3>
-                <span className="text-sm font-bold">
-                  -{discountAmount.toLocaleString()} {currency}
-                </span>
-              </div>
-            </div>
-          )}
-
-          {/* Split Pay Card Box */}
-          <div className="bg-[#faf6ef] border border-[#e2daca] rounded p-4 grid grid-cols-2 divide-x divide-[#e2daca]">
-            {/* Pay Today */}
-            <div className="flex flex-col gap-1 pr-4">
-              <span className="text-xs font-bold text-ink uppercase tracking-wider">
-                {payTodayHeaderLabel}
+        {/* Optional Discounts Section */}
+        {discountAmount > 0 && (
+          <div className="flex flex-col gap-stack-md w-full">
+            <div className="flex justify-between items-center h-[24px] text-text-on-light-error">
+              <h3 className="typography-subheading-md font-bold uppercase tracking-[1.6px]">
+                {discountsAppliedLabel}
+              </h3>
+              <span className="typography-body-sm font-semibold">
+                -{discountAmount.toLocaleString()} {currency}
               </span>
-              <div className="flex flex-col mt-1">
-                <span className="text-xs font-medium text-gray-neutral-500 uppercase">
-                  {currency}
-                </span>
-                <span className="text-brass font-bold text-2xl md:text-3xl leading-none my-1">
-                  {payToday.toLocaleString()}
-                </span>
-                <span className="text-xs text-gray-neutral-500">
-                  {payTodaySubLabel}
-                </span>
-              </div>
-            </div>
-
-            {/* Pay At Hotel */}
-            <div className="flex flex-col gap-1 pl-4">
-              <span className="text-xs font-bold text-ink uppercase tracking-wider">
-                {payAtHotelHeaderLabel}
-              </span>
-              <div className="flex flex-col mt-1">
-                <span className="text-xs font-medium text-gray-neutral-500 uppercase">
-                  {currency}
-                </span>
-                <span className="text-ink font-bold text-2xl md:text-3xl leading-none my-1">
-                  {payAtHotel.toLocaleString()}
-                </span>
-                <span className="text-xs text-gray-neutral-500">
-                  {payAtHotelSubLabel}
-                </span>
-              </div>
             </div>
           </div>
+        )}
 
-          {/* Total Cost Section */}
-          <div className="flex justify-between items-center py-2 border-t border-b border-gray-100">
-            <div className="flex flex-col">
-              <span className="font-semibold text-ink text-base">{totalCostHeaderLabel}</span>
-              <span className="text-gray-neutral-500 text-xs">{totalCostSubLabel}</span>
-            </div>
-            <span className="text-xl md:text-2xl font-bold text-ink">
-              {totalCost.toLocaleString()} {currency}
+        {/* Split Pay Card Box */}
+        <div className="bg-base-primary-lower border border-solid border-base-highlight-lower rounded-sm p-padding-lg grid grid-cols-2 divide-x divide-solid divide-base-highlight-lower w-full">
+          {/* Pay Today */}
+          <div className="flex flex-col gap-stack-xs pr-padding-lg">
+            <span className="typography-subheading-md font-bold text-base-brand uppercase tracking-[1.6px] leading-[24px]">
+              {payTodayHeaderLabel}
             </span>
+            <div className="flex flex-col mt-1">
+              <span className="typography-body-sm font-normal text-text-on-light-subtle leading-[20px]">
+                {currency}
+              </span>
+              <span className="text-brand-minor-gold-700 font-bold typography-subheading-xl my-1 leading-none">
+                {payToday.toLocaleString()}
+              </span>
+              <span className="typography-body-sm font-normal text-text-on-light-subtle leading-[20px]">
+                {payTodaySubLabel}
+              </span>
+            </div>
           </div>
 
-          {/* Disclaimers Info */}
-          <div className="flex gap-2 text-xs text-ink/75 leading-relaxed bg-blue-50/20 p-3 rounded">
-            <DynamicIcon name="info" className="w-4 h-4 text-ink shrink-0 mt-0.5" />
-            <p>
-              {disclaimerLabel}
-            </p>
+          {/* Pay At Hotel */}
+          <div className="flex flex-col gap-stack-xs pl-padding-lg">
+            <span className="typography-subheading-md font-bold text-base-brand uppercase tracking-[1.6px] leading-[24px]">
+              {payAtHotelHeaderLabel}
+            </span>
+            <div className="flex flex-col mt-1">
+              <span className="typography-body-sm font-normal text-text-on-light-subtle leading-[20px]">
+                {currency}
+              </span>
+              <span className="text-base-brand font-bold typography-subheading-xl my-1 leading-none">
+                {payAtHotel.toLocaleString()}
+              </span>
+              <span className="typography-body-sm font-normal text-text-on-light-subtle leading-[20px]">
+                {payAtHotelSubLabel}
+              </span>
+            </div>
           </div>
         </div>
-      </div>
+
+        {/* Total Cost Section */}
+        <div className="flex justify-between items-center py-padding-lg w-full">
+          <div className="flex flex-col gap-stack-xxs">
+            <span className="font-medium text-text-on-light-strong typography-body-md leading-[24px]">
+              {totalCostHeaderLabel}
+            </span>
+            <span className="text-text-on-light-subtle typography-body-sm leading-[20px]">
+              {totalCostSubLabel}
+            </span>
+          </div>
+          <div className="flex items-center gap-inline-xs font-bold text-text-on-light-strong typography-subheading-lg md:typography-subheading-xl">
+            <span>{totalCost.toLocaleString()}</span>
+            <span>{currency}</span>
+          </div>
+        </div>
+
+        {/* Disclaimers Info */}
+        <div className="flex gap-inline-md typography-body-sm text-text-on-light-strong bg-base-information p-padding-md rounded-xs leading-relaxed w-full">
+          <div className="flex items-center pt-[2px] shrink-0">
+            <DynamicIcon
+              name="info"
+              className="w-4 h-4 text-base-brand shrink-0"
+            />
+          </div>
+          <p className="leading-[20px]">{disclaimerLabel}</p>
+        </div>
+      </Modal.Content>
     </Modal>
   );
 };

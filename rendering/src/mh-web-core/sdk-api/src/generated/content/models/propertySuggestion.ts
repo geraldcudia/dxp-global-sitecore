@@ -6,10 +6,13 @@
  *
  * OpenAPI spec version: 0.3.0
  */
+import type { PropertySuggestionPlatform } from './propertySuggestionPlatform';
 
 export interface PropertySuggestion {
   id: string;
+  propertyId: string;
   title: string;
+  platform?: PropertySuggestionPlatform;
   cityName: string;
   countryName: string;
   regionName?: string;
@@ -20,4 +23,5 @@ export interface PropertySuggestion {
      * @maximum 5
      */
   tripadvisorReviewScore?: number;
+  minimumNights: number;
 }

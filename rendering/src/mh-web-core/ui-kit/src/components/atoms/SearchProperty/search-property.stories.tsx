@@ -17,7 +17,8 @@ const meta = {
   argTypes: {
     isEdit: {
       control: "boolean",
-      description: "Whether to render as a pre-populated Edit Summary bar or an empty search input trigger.",
+      description:
+        "Whether to render as a pre-populated Edit Summary bar or an empty search input trigger.",
     },
     initialSearchData: {
       control: "object",
@@ -25,11 +26,13 @@ const meta = {
     },
     onSearch: {
       action: "searched",
-      description: "Callback triggered when the multi-step search form is submitted with completed details.",
+      description:
+        "Callback triggered when the multi-step search form is submitted with completed details.",
     },
     maxMonth: {
       control: { type: "number", min: 1, max: 36 },
-      description: "Maximum number of months in the future allowed for date selection.",
+      description:
+        "Maximum number of months in the future allowed for date selection.",
       defaultValue: 18,
     },
     labels: {
@@ -56,7 +59,8 @@ export const DefaultInput: Story = {
   parameters: {
     docs: {
       description: {
-        story: "Default search input trigger view displaying cycling upper-case search ideas and suggestions.",
+        story:
+          "Default search input trigger view displaying cycling upper-case search ideas and suggestions.",
       },
     },
   },
@@ -78,7 +82,8 @@ export const EditSummaryBar: Story = {
   parameters: {
     docs: {
       description: {
-        story: "Pre-populated slate summary bar display, ideal for result page hero and navigation overlays.",
+        story:
+          "Pre-populated slate summary bar display, ideal for result page hero and navigation overlays.",
       },
     },
   },
@@ -103,7 +108,8 @@ export const PreFilledMultiRoom: Story = {
   parameters: {
     docs: {
       description: {
-        story: "Prefilled multi-room search configuration summarizing multiple adults and children across multiple rooms.",
+        story:
+          "Prefilled multi-room search configuration summarizing multiple adults and children across multiple rooms.",
       },
     },
   },
@@ -126,7 +132,8 @@ export const RestrictedMonthsBooking: Story = {
   parameters: {
     docs: {
       description: {
-        story: "Restricted booking window demonstrating maxMonth prop (set to 3 months) which disables dates and month navigation beyond the allowed duration.",
+        story:
+          "Restricted booking window demonstrating maxMonth prop (set to 3 months) which disables dates and month navigation beyond the allowed duration.",
       },
     },
   },
@@ -173,7 +180,7 @@ export const SpanishTranslation: Story = {
       ],
       phuketFallbackLabel: "Phuket",
       bangkokFallbackLabel: "Bangkok, Tailandia",
-      nearBangkokLabel: "Cerca de Bangkok, Tailandia",
+      nearLabel: "Cerca de Bangkok, Tailandia",
       whereCanWeTakeYouLabel: "¿A DÓNDE PODEMOS LLEVARTE?",
       findWhatMovesYouLabel: "Encuentra lo que te mueve",
 
@@ -216,13 +223,27 @@ export const SpanishTranslation: Story = {
       includeTaxesLabel: "Incluir impuestos y tasas",
 
       weekdayLabels: ["Lu", "Ma", "Mi", "Ju", "Vi", "Sá", "Do"],
-      monthLabels: ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+      monthLabels: [
+        "Ene",
+        "Feb",
+        "Mar",
+        "Abr",
+        "May",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dic",
+      ],
     },
   },
   parameters: {
     docs: {
       description: {
-        story: "Spanish translation demonstration showing custom labels and placeholders passed down through all multi-step workflows.",
+        story:
+          "Spanish translation demonstration showing custom labels and placeholders passed down through all multi-step workflows.",
       },
     },
   },

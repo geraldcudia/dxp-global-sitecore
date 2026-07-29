@@ -6,10 +6,12 @@
  *
  * OpenAPI spec version: 0.3.0
  */
+import type { PropertyListFilter } from './propertyListFilter';
 import type { PropertyListItem } from './propertyListItem';
 
 export interface PropertyListSearchData {
-  /** The total count of matching properties from Agent Search. */
+  filter: PropertyListFilter;
+  /** The total count of returned matching properties. */
   total: number;
   properties: PropertyListItem[];
 }

@@ -18,19 +18,14 @@ export interface HeaderProps {
   username?: string;
   /** Member tier letter (e.g., 'S' for Silver, 'G' for Gold, 'P' for Platinum, 'T' for Titanium) */
   memberTier?: string;
-  /** Current discovery dollar or member balance */
-  /** Current discovery dollar or member balance */
-  memberBalance?: string;
   /** Available languages */
   languages?: { label: React.ReactNode; value: string }[];
   /** Selected language value */
   currentLanguage?: string;
-  /** Available currencies */
-  currencies?: { label: React.ReactNode; value: string }[];
-  /** Selected currency value */
-  currentCurrency?: string;
-  /** Link configuration for support */
-  supportLink?: { label: string; href: string } | React.ReactNode;
+  /** Text for the global nav link */
+  globalText?: string;
+  /** URL for the global nav link */
+  globalNavLink?: string;
   /** Optional custom logo element */
   logo?: React.ReactNode;
   /** Navigation links for the secondary (sub-navigation) bar. Only shown if passed. */
@@ -42,8 +37,6 @@ export interface HeaderProps {
   }[];
   /** Callback when language changes */
   onLanguageChange?: (lang: string) => void;
-  /** Callback when currency changes */
-  onCurrencyChange?: (curr: string) => void;
   /** Callback when login is clicked */
   onLogin?: () => void;
   /** Callback when logout is clicked */
@@ -68,16 +61,13 @@ export function Header({
   isLoggedIn = false,
   username = "",
   memberTier = "",
-  memberBalance = "",
   languages = [],
   currentLanguage = "en",
-  currencies = [],
-  currentCurrency = "USD",
-  supportLink = { label: "Support", href: "#support" },
+  globalText = "Global",
+  globalNavLink,
   logo,
   navItems,
   onLanguageChange,
-  onCurrencyChange,
   onLogin,
   onLogout,
   onBookingsClick,
@@ -89,19 +79,14 @@ export function Header({
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isLanguageOpen, setIsLanguageOpen] = useState(false);
-  const [isCurrencyOpen, setIsCurrencyOpen] = useState(false);
 
   const langRef = useRef<HTMLDivElement>(null);
-  const currRef = useRef<HTMLDivElement>(null);
 
   // Close dropdowns on click outside
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
       if (langRef.current && !langRef.current.contains(event.target as Node)) {
         setIsLanguageOpen(false);
-      }
-      if (currRef.current && !currRef.current.contains(event.target as Node)) {
-        setIsCurrencyOpen(false);
       }
     }
     document.addEventListener("mousedown", handleClickOutside);
@@ -110,17 +95,10 @@ export function Header({
 
   const activeLang =
     languages.find((l) => l.value === currentLanguage) || languages[0];
-  const activeCurr =
-    currencies.find((c) => c.value === currentCurrency) || currencies[0];
 
   const handleLanguageSelect = (lang: string) => {
     if (onLanguageChange) onLanguageChange(lang);
     setIsLanguageOpen(false);
-  };
-
-  const handleCurrencySelect = (curr: string) => {
-    if (onCurrencyChange) onCurrencyChange(curr);
-    setIsCurrencyOpen(false);
   };
 
   // Lock scroll when mobile menu is open
@@ -141,7 +119,6 @@ export function Header({
   const textClass = isLight
     ? "text-[#0e1934] hover:text-[#0e1934]"
     : "text-white hover:text-white";
-  const separatorClass = isLight ? "bg-[#0e1934]/15" : "bg-white/15";
   const dropdownBgClass = isLight
     ? "bg-white text-[#0e1934] border border-[#0e1934]/10 shadow-lg"
     : "bg-[#0e1934] text-white border border-white/10 shadow-lg";
@@ -170,64 +147,115 @@ export function Header({
         {/* Mobile Top Row (Only visible on mobile/tablet below md breakpoint) */}
         <div
           className={cn(
-            "flex md:hidden items-center w-full py-2 px-4 relative",
-            mobileMenuOpen ? "justify-end" : "justify-between",
+            "md:hidden flex flex-col items-center justify-end px-4 w-full",
           )}
         >
-          {/* Mobile Logo */}
-          <Link
-            href="/"
-            className={cn("block select-none", mobileMenuOpen && "hidden")}
-            aria-label="Minor Hotels logo"
-            onClick={() => setMobileMenuOpen(false)}
-          >
-            {logo ? (
-              <div
+          {/* NavGlobal wrapper */}
+          <div className="flex flex-col items-center justify-center py-2 w-full">
+            {/* Content row */}
+            <div
+              className={cn(
+                "flex items-center justify-between w-full",
+              )}
+            >
+              {/* Hamburger / Close button — left */}
+              <button
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 className={cn(
-                  "h-12 w-28 transition-all duration-200",
-                  mobileMenuOpen
-                    ? "text-white"
-                    : isLight
-                      ? "text-[#0e1934]"
-                      : "text-white",
+                  "flex-1 flex items-start px-1 py-[11px] justify-start focus:outline-none relative group shrink-0 min-w-0",
+                  mobileMenuOpen && "bg-white p-[14px]",
                 )}
+                aria-label="Toggle menu"
               >
-                {logo}
-              </div>
-            ) : (
-              <DynamicIcon
-                name="minor-hotels-logo"
-                className={cn(
-                  "h-12 w-28 transition-all duration-200",
-                  mobileMenuOpen
-                    ? "text-white"
-                    : isLight
-                      ? "text-[#0e1934]"
-                      : "text-white",
+                {mobileMenuOpen ? (
+                  <DynamicIcon
+                    name="close"
+                    className="size-3 text-[#13213C] transition-all duration-200"
+                    aria-hidden
+                  />
+                ) : (
+                  <div className="flex flex-col gap-[7px] items-start h-[22px] w-[36px]">
+                    <div
+                      className={cn(
+                        "h-[2px] w-[36px] transition-all duration-300",
+                        isLight ? "bg-[#0e1934]" : "bg-white",
+                      )}
+                    />
+                    <div
+                      className={cn(
+                        "h-[2px] w-[22px] transition-all duration-300",
+                        isLight ? "bg-[#0e1934]" : "bg-white",
+                      )}
+                    />
+                    <div
+                      className={cn(
+                        "h-[2px] w-[28px] transition-all duration-300",
+                        isLight ? "bg-[#0e1934]" : "bg-white",
+                      )}
+                    />
+                  </div>
                 )}
-              />
-            )}
-          </Link>
+              </button>
 
-          {/* Hamburger Menu button */}
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className={cn(
-              "content-stretch flex flex-col gap-[7px] items-end p-1 focus:outline-none relative group",
-              mobileMenuOpen && "bg-white p-[14px]",
-            )}
-            aria-label="Toggle menu"
-          >
-            {mobileMenuOpen ? (
-              <DynamicIcon
-                name="close"
-                className="size-3 text-[#13213C] transition-all duration-200"
-                aria-hidden
-              />
-            ) : (
-              <DynamicIcon name="hamburger" className="size-[36px]" />
-            )}
-          </button>
+              {/* Mobile Logo — center */}
+              <Link
+                href="/"
+                className={cn(
+                  "flex-1 flex flex-col items-start justify-center min-w-0",
+                  mobileMenuOpen && "hidden",
+                )}
+                aria-label="Minor Hotels logo"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {logo ? (
+                  <div
+                    className={cn(
+                      "h-12 w-28 transition-all duration-200",
+                      isLight ? "text-[#0e1934]" : "text-white",
+                    )}
+                  >
+                    {logo}
+                  </div>
+                ) : (
+                  <DynamicIcon
+                    name="minor-hotels-logo"
+                    className={cn(
+                      "h-12 w-28 transition-all duration-200",
+                      isLight ? "text-[#0e1934]" : "text-white",
+                    )}
+                  />
+                )}
+              </Link>
+
+              {/* Right side — profile icon or member card (hidden when menu open) */}
+              {!mobileMenuOpen && (
+                <div className="flex gap-6 items-center justify-end w-[114px] shrink-0">
+                  {isLoggedIn ? (
+                    <div
+                      className="border border-white/60 border-solid flex items-center justify-center h-[24px] w-[37px] rounded-[4px] select-none shrink-0"
+                      style={{
+                        background:
+                          "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
+                        boxShadow: "inset 0 1px 1px rgba(255,255,255,0.4)",
+                      }}
+                    >
+                      <span className="text-[10px] font-bold text-white leading-none">
+                        {memberTier.charAt(0).toUpperCase()}
+                      </span>
+                    </div>
+                  ) : (
+                    <button
+                      onClick={onLogin}
+                      className="flex items-center justify-center"
+                      aria-label="Log in"
+                    >
+                      <DynamicIcon name="profile" className={cn("h-[24px] w-[24px]", textClass)} />
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+          </div>
         </div>
 
         {/* Desktop Top Row (Only visible on md breakpoint and up) */}
@@ -267,6 +295,28 @@ export function Header({
               />
             </button>
 
+            {/* Global Nav Text */}
+            {globalNavLink ? (
+              <a
+                href={globalNavLink}
+                className={cn(
+                  "hidden md:block font-semibold text-[16px] tracking-[1px] uppercase transition-colors",
+                  textClass,
+                )}
+              >
+                {globalText}
+              </a>
+            ) : (
+              <span
+                className={cn(
+                  "hidden md:block font-semibold text-[16px] tracking-[1px] uppercase",
+                  textClass,
+                )}
+              >
+                {globalText}
+              </span>
+            )}
+
             {/* Context selectors (Desktop only) */}
             <div className="hidden md:flex items-center gap-[24px] font-semibold tracking-[1px] text-[16px]">
               {/* Language Selector */}
@@ -275,7 +325,6 @@ export function Header({
                   type="button"
                   onClick={() => {
                     setIsLanguageOpen(!isLanguageOpen);
-                    setIsCurrencyOpen(false);
                   }}
                   className={cn(
                     "flex items-center justify-center p-[16px] uppercase transition-colors font-semibold text-[16px] tracking-[1px] cursor-pointer leading-[normal] font-sans",
@@ -303,46 +352,6 @@ export function Header({
                         )}
                       >
                         {lang.label}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
-
-              {/* Currency Selector */}
-              <div className="relative" ref={currRef}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setIsCurrencyOpen(!isCurrencyOpen);
-                    setIsLanguageOpen(false);
-                  }}
-                  className={cn(
-                    "flex items-center justify-center p-[16px] uppercase transition-colors font-semibold text-[16px] tracking-[1px] cursor-pointer leading-[normal] font-sans",
-                    textClass,
-                  )}
-                  aria-label="Select currency"
-                >
-                  <span>{activeCurr?.label}</span>
-                </button>
-                {isCurrencyOpen && (
-                  <div
-                    className={cn(
-                      "absolute left-0 top-full mt-2 min-w-[120px] rounded z-50 overflow-hidden",
-                      dropdownBgClass,
-                    )}
-                  >
-                    {currencies.map((curr) => (
-                      <button
-                        key={curr.value}
-                        type="button"
-                        onClick={() => handleCurrencySelect(curr.value)}
-                        className={cn(
-                          "block w-full px-4 py-2 text-left font-medium transition-colors uppercase tracking-[1px]",
-                          hoverBgClass,
-                        )}
-                      >
-                        {curr.label}
                       </button>
                     ))}
                   </div>
@@ -385,40 +394,26 @@ export function Header({
             </Link>
           </div>
 
-          {/* Right Actions Column: Account Meta, My Bookings, Support */}
+          {/* Right Actions Column: Account Meta, My Bookings */}
           <div className="flex-1 flex items-center justify-end gap-[16px] font-semibold tracking-[1.5px] font-sans">
             {isLoggedIn ? (
-              <div className="hidden lg:flex items-center gap-[16px]">
-                {/* Profile Icon + Username */}
-                <div className="flex items-center gap-[8px] p-[8px]">
-                  <DynamicIcon
-                    name="profile"
-                    className={cn("size-[24px] opacity-90 shrink-0", textClass)}
-                  />
-                  <span className="font-semibold text-[16px] normal-case">
-                    {username}
+              <div className="hidden lg:flex items-center gap-[8px] p-[8px]">
+                {/* Member card icon */}
+                <div
+                  className="border border-white/60 border-solid flex items-center justify-center h-[24px] w-[37px] rounded-[4px] select-none shrink-0"
+                  style={{
+                    background:
+                      "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
+                    boxShadow: "inset 0 1px 1px rgba(255,255,255,0.4)",
+                  }}
+                >
+                  <span className="text-[12px] font-bold text-white leading-none">
+                    {memberTier.charAt(0).toUpperCase()}
                   </span>
                 </div>
-
-                {/* Member tier badge + Balance */}
-                <div className="flex items-center gap-[8px] p-[8px]">
-                  {/* Metallic style radial gradient mini tier badge */}
-                  <div
-                    className="border border-white/60 border-solid flex items-center justify-center h-5 w-5 select-none shrink-0"
-                    style={{
-                      background:
-                        "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
-                      boxShadow: "inset 0 1px 1px rgba(255,255,255,0.4)",
-                    }}
-                  >
-                    <span className="text-[10px] font-bold text-white leading-none tracking-normal">
-                      {memberTier.charAt(0).toUpperCase()}
-                    </span>
-                  </div>
-                  <span className="font-bold whitespace-nowrap text-amber-500 md:text-inherit text-[16px]">
-                    {memberBalance}
-                  </span>
-                </div>
+                <span className={cn("font-semibold text-[16px] normal-case", textClass)}>
+                  Hi, {username}
+                </span>
               </div>
             ) : (
               <div className="hidden lg:flex items-center gap-[8px]">
@@ -439,7 +434,7 @@ export function Header({
                 <div className="flex items-center gap-[8px] p-[8px]">
                   <DynamicIcon
                     name="profile"
-                    className="size-[24px] opacity-90 shrink-0"
+                    className={cn("size-[24px] opacity-90 shrink-0", textClass)}
                   />
                   {loginLink ? (
                     loginLink
@@ -458,55 +453,6 @@ export function Header({
               </div>
             )}
 
-            {/* Separator Line */}
-            <div
-              className={cn("hidden lg:block h-[24px] w-[1px]", separatorClass)}
-            />
-
-            {/* Support */}
-            <div className="hidden lg:block p-[8px]">
-              {React.isValidElement(supportLink)
-                ? supportLink
-                : supportLink && (
-                    <a
-                      href={(supportLink as { href: string }).href}
-                      className={cn(
-                        "transition-colors font-semibold text-[16px] tracking-[1.5px] normal-case",
-                        textClass,
-                      )}
-                    >
-                      {(supportLink as { label: string }).label}
-                    </a>
-                  )}
-            </div>
-
-            {/* Mobile Right Login trigger (Only visible when logged out and on smaller screens) */}
-            {!isLoggedIn && (
-              <button
-                onClick={onLogin}
-                className="lg:hidden flex items-center justify-center p-1"
-                aria-label="Log in"
-              >
-                <DynamicIcon name="profile" className="h-[24px] w-[24px]" />
-              </button>
-            )}
-
-            {/* Mobile Right Logged in avatar (Only visible when logged in and on smaller screens) */}
-            {isLoggedIn && (
-              <div className="lg:hidden flex items-center space-x-2">
-                <div
-                  className="border border-white/60 border-solid flex items-center justify-center h-5 w-5 select-none rounded-sm shrink-0"
-                  style={{
-                    background:
-                      "radial-gradient(circle at 70% 30%, #eaf5fc 0%, #bde2f7 17%, #90cef1 35%, #538bae 45%, #15486b 56%, #2f77a6 100%)",
-                  }}
-                >
-                  <span className="text-[10px] font-bold text-white leading-none">
-                    {memberTier.charAt(0).toUpperCase()}
-                  </span>
-                </div>
-              </div>
-            )}
           </div>
         </div>
 
@@ -597,16 +543,6 @@ export function Header({
                       <span className="text-[10px] font-bold text-white leading-none">
                         {memberTier.charAt(0).toUpperCase()}
                       </span>
-                    </div>
-                    <div
-                      className="relative shrink-0"
-                      data-name="Balance-Display"
-                    >
-                      <div className="flex flex-col items-start relative size-full">
-                        <div className="[word-break:break-word] flex flex-col font-bold justify-center leading-[0] relative shrink-0 text-[14px] text-white whitespace-nowrap">
-                          <p className="leading-[20px]">{memberBalance}</p>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 )}
@@ -710,73 +646,6 @@ export function Header({
                   ))}
                 </select>
               </div>
-
-              {/* UtilityItem-Currency */}
-              <div className="relative flex gap-[8px] items-center px-[16px] py-[8px] rounded-[4px] shrink-0 w-full hover:bg-white/5 cursor-pointer">
-                <DynamicIcon
-                  name="currency"
-                  className="relative shrink-0 w-[20px] h-[15px]"
-                />
-                <div
-                  className="flex flex-col items-start relative shrink-0"
-                  data-name="Label-Wrapper"
-                >
-                  <div className="[word-break:break-word] flex flex-col font-normal justify-center leading-[0] relative shrink-0 text-white text-[16px] whitespace-nowrap">
-                    <p className="leading-[24px]">
-                      Currency ({activeCurr?.label})
-                    </p>
-                  </div>
-                </div>
-                {/* Overlay native select */}
-                <select
-                  value={currentCurrency}
-                  onChange={(e) => handleCurrencySelect(e.target.value)}
-                  className="absolute inset-0 opacity-0 cursor-pointer w-full h-full"
-                >
-                  {currencies.map((curr) => (
-                    <option
-                      key={curr.value}
-                      value={curr.value}
-                      className="text-[#0e1934] bg-white"
-                    >
-                      {typeof curr.label === "string" ||
-                      typeof curr.label === "number"
-                        ? curr.label
-                        : curr.value}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              {/* UtilityItem-Help */}
-              {supportLink && (
-                <div className="flex gap-[8px] items-center px-[16px] py-[8px] rounded-[4px] shrink-0 w-full hover:bg-white/5 cursor-pointer">
-                  <DynamicIcon
-                    name="help"
-                    className="relative shrink-0 size-[19px]"
-                  />
-                  <div
-                    className="flex flex-col items-start relative shrink-0"
-                    data-name="Label-Wrapper"
-                  >
-                    <div className="[word-break:break-word] flex flex-col font-normal justify-center leading-[0] relative shrink-0 text-white text-[16px] whitespace-nowrap">
-                      {React.isValidElement(supportLink) ? (
-                        <div onClick={() => setMobileMenuOpen(false)}>
-                          {supportLink}
-                        </div>
-                      ) : (
-                        <a
-                          href={(supportLink as { href: string }).href || "#"}
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="leading-[24px] text-white block w-full"
-                        >
-                          {(supportLink as { label: string }).label}
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              )}
             </div>
 
             {/* Auth-Actions (Buttons) */}

@@ -60,7 +60,7 @@ function main() {
 
   const indexContent = readFileSync("src/mh-web-core/index.ts", "utf8");
   const serverContent = readFileSync("src/mh-web-core/server.ts", "utf8");
-  const nextConfigContent = readFileSync("next.config.ts", "utf8");
+  const nextConfigContent = readFileSync("next.config.ts", "utf8").replaceAll('"', "'");
   const tsConfigContent = readFileSync("tsconfig.json", "utf8");
 
   expectIncludes(

@@ -15,9 +15,9 @@ function resolveValue(value: FieldLike<string> | undefined): string {
 
 function PaymentPill({ icon, label }: { icon: string; label: string }) {
   return (
-    <div className="flex w-full items-center gap-3 bg-white p-3">
+    <div className="flex w-full items-center gap-[12px] bg-white p-3">
       <DynamicIcon name={icon} className="size-6 shrink-0" aria-hidden />
-      <p className="font-body text-sm text-primary leading-5">{label}</p>
+      <p className="font-body text-sm text-text-on-light-strong leading-5">{label}</p>
     </div>
   );
 }
@@ -40,46 +40,48 @@ export function BookingConfirmationPaymentSummary({
   }
 
   return (
-    <div className={cn("flex w-full flex-col gap-4 py-6 md:py-10", className)}>
+    <div className={cn("bg-base-surface rounded-md py-[40px] flex w-full flex-col gap-[16px]", className)}>
       {title && (
-        <h2 className="font-display text-display-md font-bold text-primary leading-[64px]">
+        <h2 className="typography-h3 font-bold text-text-on-light-strong select-none">
           {title}
         </h2>
       )}
 
-      <div className="flex flex-col gap-4 md:flex-row md:items-stretch md:gap-3">
+      <div className="flex flex-col gap-stack-md md:flex-row md:items-stretch md:gap-inline-md w-full">
         {paidTodayLabel && (
-          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-3 rounded border border-[#e2daca] bg-[#faf6ef] p-4">
-            <p className="font-body text-[22px] font-medium uppercase leading-[30px] tracking-[2.2px] text-primary">
-              {paidTodayLabel}
-            </p>
+          <div className="flex min-w-0 w-full md:flex-1 flex-col rounded-md border border-outline-ghost bg-base-primary-lower overflow-clip">
+            <div className="flex flex-col gap-[12px] p-padding-lg">
+              <p className="typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong select-none leading-none">
+                {paidTodayLabel}
+              </p>
 
-            {data?.paidTodayAmount && (
-              <div className="flex items-baseline gap-1">
-                <p className="font-body text-[30px] font-bold leading-[42px] text-brand-700">
-                  {data.paidTodayAmount}
-                </p>
-                {data.paidTodayCurrency && (
-                  <p className="font-body text-[30px] font-bold leading-[42px] text-brand-700">
-                    {data.paidTodayCurrency}
+              {data?.paidTodayAmount && (
+                <div className="flex items-baseline gap-inline-xs text-text-on-light-strong select-none leading-none">
+                  <p className="font-subheading font-bold text-[30px] leading-[42px] text-text-on-light-strong">
+                    {data.paidTodayAmount}
                   </p>
-                )}
-              </div>
-            )}
+                  {data.paidTodayCurrency && (
+                    <p className="typography-body-sm font-semibold text-text-on-light-subtle ml-inline-xs leading-none">
+                      {data.paidTodayCurrency}
+                    </p>
+                  )}
+                </div>
+              )}
 
-            {infoLabel && (
-              <div className="flex items-start gap-2">
-                <DynamicIcon
-                  name="info"
-                  className="size-4 shrink-0 pt-0.5 text-primary"
-                  aria-hidden
-                />
-                <p
-                  className="min-w-0 flex-1 font-body text-sm leading-5 text-primary"
-                  dangerouslySetInnerHTML={{ __html: infoLabel }}
-                />
-              </div>
-            )}
+              {infoLabel && (
+                <div className="flex items-start gap-inline-md">
+                  <DynamicIcon
+                    name="info"
+                    className="size-4 shrink-0 pt-0.5 text-text-on-light-strong"
+                    aria-hidden
+                  />
+                  <p
+                    className="min-w-0 flex-1 typography-body-sm leading-normal text-text-on-light-strong"
+                    dangerouslySetInnerHTML={{ __html: infoLabel }}
+                  />
+                </div>
+              )}
+            </div>
 
             {data?.paymentMethod && (
               <PaymentPill
@@ -91,23 +93,23 @@ export function BookingConfirmationPaymentSummary({
         )}
 
         {payAtHotelLabel && (
-          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-3 self-stretch rounded border border-gray-light-300 bg-gray-light-100 p-4">
-            <p className="font-body text-[22px] font-medium uppercase leading-[30px] tracking-[2.2px] text-primary">
+          <div className="flex min-w-0 w-full md:flex-1 flex-col gap-[12px] self-stretch rounded-md border border-outline-ghost bg-base-secondary-lower p-padding-lg">
+            <p className="typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong select-none leading-none">
               {payAtHotelLabel}
             </p>
 
             {cityTaxLabel && (
-              <div className="flex h-6 items-center justify-between">
-                <p className="font-body text-sm font-bold uppercase leading-6 tracking-[1.6px] text-primary">
+              <div className="flex h-6 items-center justify-between select-none">
+                <p className="typography-body-sm font-bold uppercase leading-none tracking-[1.6px] text-text-on-light-strong">
                   {cityTaxLabel}
                 </p>
                 {data?.cityTaxAmount && (
-                  <div className="flex items-center gap-1">
-                    <p className="font-body text-sm font-semibold leading-5 text-brand-700">
+                  <div className="flex items-center gap-inline-xs text-text-on-light-strong">
+                    <p className="typography-body-sm font-semibold leading-none text-text-on-light-strong">
                       {data.cityTaxAmount}
                     </p>
                     {data.cityTaxCurrency && (
-                      <p className="font-body text-sm font-semibold leading-5 text-brand-700">
+                      <p className="typography-body-sm font-semibold leading-none text-text-on-light-strong ml-inline-xs">
                         {data.cityTaxCurrency}
                       </p>
                     )}
@@ -132,7 +134,7 @@ export function BookingConfirmationPaymentSummary({
                   }
                 : undefined
             }
-            className="flex md:hidden w-full items-center justify-center bg-transparent border border-primary text-primary font-body text-sm font-medium uppercase tracking-[0.1em] text-center cursor-pointer px-6 py-3 outline-none transition-colors duration-200 hover:bg-primary hover:text-white focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
+            className="flex md:hidden w-full items-center justify-center bg-action-on-light-primary-bg-enabled hover:bg-action-on-light-primary-bg-hover text-text-on-dark-strong font-subheading font-semibold text-sm uppercase tracking-[1.4px] px-padding-xl py-padding-md cursor-pointer border-0 outline-none rounded-md h-12 transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-action-ol-focus select-none mt-spacing-stack-md"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -140,7 +142,7 @@ export function BookingConfirmationPaymentSummary({
           </a>
 
           {/* Desktop — link with underline */}
-          <div className="hidden md:flex flex-col items-center gap-0 py-4 w-fit">
+          <div className="hidden md:flex flex-col items-start gap-y-0.5 mt-spacing-stack-md cursor-pointer select-none group w-fit">
             <a
               href={data.invoiceUrl}
               onClick={
@@ -151,13 +153,13 @@ export function BookingConfirmationPaymentSummary({
                     }
                   : undefined
               }
-              className="font-body text-sm font-medium uppercase tracking-[1.4px] text-primary text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
+              className="font-subheading text-sm font-semibold uppercase tracking-[1.4px] text-text-on-light-strong text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
               target="_blank"
               rel="noopener noreferrer"
             >
               {downloadInvoiceLabel}
             </a>
-            <div className="h-px w-full bg-primary" />
+            <div className="h-px w-full bg-base-brand" />
           </div>
         </>
       )}

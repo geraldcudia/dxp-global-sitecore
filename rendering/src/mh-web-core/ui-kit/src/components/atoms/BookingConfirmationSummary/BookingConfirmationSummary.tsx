@@ -22,20 +22,20 @@ function SummaryColumn({ item }: { item?: SummaryItem }) {
   if (!label && !value) return null;
 
   return (
-    <div className="flex flex-row md:flex-col items-start md:gap-2 gap-6 w-full md:flex-1">
+    <div className="flex flex-col items-start gap-stack-xs w-full md:flex-1 select-none">
       {label && (
-        <p className="font-body text-md font-medium uppercase tracking-[1.6px] text-primary leading-6 shrink-0 w-28 md:w-auto">
+        <p className="typography-subheading-sm font-semibold uppercase tracking-[1.6px] text-text-on-light-strong leading-none shrink-0">
           {label}
         </p>
       )}
-      <div className="flex flex-col gap-1 items-start text-left">
+      <div className="flex flex-col gap-stack-xxs items-start text-left">
         {value && (
-          <p className="font-body text-md font-bold text-primary leading-6">
+          <p className="typography-body-md font-bold text-text-on-light-strong leading-normal">
             {value}
           </p>
         )}
         {subtitle && (
-          <p className="font-body text-sm text-brand-700 leading-5">
+          <p className="typography-body-xs font-medium text-text-on-light-subtle leading-normal">
             {subtitle}
           </p>
         )}
@@ -60,29 +60,29 @@ export function BookingConfirmationSummary({
   }
 
   return (
-    <div className={cn("flex w-full flex-col gap-6 py-6 md:py-10", className)}>
-      <div className="flex gap-3">
-        <div className="flex flex-1 flex-col gap-3">
+    <div className={cn("bg-base-surface rounded-md p-padding-2xl flex w-full flex-col gap-[24px]", className)}>
+      <div className="flex gap-stack-md select-none">
+        <div className="flex flex-1 flex-col gap-[12px]">
           {sectionLabel && (
-            <p className="font-body text-lg font-medium uppercase tracking-[2.2px] text-primary leading-[30px]">
+            <p className="typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong leading-none">
               {sectionLabel}
             </p>
           )}
 
           {hotelName && (
-            <h3 className="font-display text-display-md font-bold text-primary leading-[64px]">
+            <h3 className="typography-h3 font-bold text-text-on-light-strong">
               {hotelName}
             </h3>
           )}
 
           {locationText && (
-            <div className="flex gap-2 items-start">
+            <div className="flex gap-inline-md items-center">
               <DynamicIcon
                 name="marker-pin-01"
-                className="size-6 shrink-0 text-primary"
+                className="size-6 shrink-0 text-text-on-light-strong"
                 aria-hidden
               />
-              <p className="font-body text-md underline decoration-solid text-primary leading-6">
+              <p className="typography-body-sm font-semibold underline decoration-solid text-text-on-light-strong leading-none">
                 {locationText}
               </p>
             </div>
@@ -90,21 +90,21 @@ export function BookingConfirmationSummary({
         </div>
       </div>
 
-      <div className="flex flex-col gap-6 md:flex-row md:gap-3">
+      <div className="flex flex-col gap-[24px] md:flex-row md:gap-[24px]">
         <SummaryColumn item={data?.checkIn} />
         <SummaryColumn item={data?.checkOut} />
         <SummaryColumn item={data?.rooms} />
       </div>
 
-      <div className="flex flex-col items-start gap-0 w-fit">
+      <div className="flex flex-col items-start gap-0 w-fit select-none">
         <button
           type="button"
           onClick={onModifyBooking}
-          className="font-body text-sm font-medium uppercase tracking-[1.4px] text-primary text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
+          className="font-subheading text-sm font-semibold uppercase tracking-[1.4px] text-text-on-light-strong text-center cursor-pointer border-0 bg-transparent p-0 w-fit"
         >
           {modifyBookingLabel}
         </button>
-        <div className="h-px w-full bg-primary" />
+        <div className="h-px w-full bg-base-brand" />
       </div>
     </div>
   );

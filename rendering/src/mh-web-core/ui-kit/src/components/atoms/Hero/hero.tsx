@@ -127,38 +127,38 @@ export function Hero({ items = [], className, children }: HeroProps) {
     }
 
     return (
-      <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-black/40 px-4 py-12 md:p-12 text-center text-white">
-        {hasTitle && (
-          <div
-            className={cn(
-              "max-w-4xl",
-              hasSubtitle
-                ? "mb-4"
-                : hasPrimaryCTA || hasSecondaryCTA
-                  ? "mb-10"
-                  : "",
+      <div
+        className="absolute inset-0 z-10 flex flex-col items-center justify-end px-4 pt-24 pb-20 md:px-12 md:pb-36 text-center text-white"
+        style={{
+          background:
+            "linear-gradient(0deg, rgba(19, 33, 60, 0.3) 0%, rgba(19, 33, 60, 0.3) 50%, rgba(19, 33, 60, 1) 100%)",
+        }}
+      >
+        <div className="flex flex-col items-center justify-center w-full max-w-[1118px] gap-8">
+          <div className="flex flex-col items-center justify-center w-full gap-4">
+            {hasTitle && (
+              <div className="w-full">
+                {item.title}
+              </div>
             )}
-          >
-            {item.title}
-          </div>
-        )}
-        {hasSubtitle && (
-          <div
-            className={cn(
-              "max-w-2xl",
-              hasPrimaryCTA || hasSecondaryCTA ? "mb-10" : "",
+            {hasSubtitle && (
+              <div className="w-full">
+                {item.subtitle}
+              </div>
             )}
-          >
-            {item.subtitle}
+            {(hasPrimaryCTA || hasSecondaryCTA) && (
+              <div className="flex flex-wrap items-center justify-center gap-4 mt-2">
+                {item.primaryCTA}
+                {item.secondaryCTA}
+              </div>
+            )}
           </div>
-        )}
-        {(hasPrimaryCTA || hasSecondaryCTA) && (
-          <div className="flex flex-wrap items-center justify-center gap-4">
-            {item.primaryCTA}
-            {item.secondaryCTA}
-          </div>
-        )}
-        {hasChildren && <>{children}</>}
+          {hasChildren && (
+            <div className="w-full z-20">
+              {children}
+            </div>
+          )}
+        </div>
       </div>
     );
   };

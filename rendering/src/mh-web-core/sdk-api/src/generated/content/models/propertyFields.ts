@@ -7,14 +7,12 @@
  * OpenAPI spec version: 0.3.0
  */
 import type { AccommodationSummary } from './accommodationSummary';
-import type { BrandIcon } from './brandIcon';
 import type { CodeLabelIcon } from './codeLabelIcon';
 import type { PropertyAmenities } from './propertyAmenities';
 import type { PropertyLocation } from './propertyLocation';
 import type { PropertyMedia } from './propertyMedia';
 import type { PropertyOverview } from './propertyOverview';
 import type { PropertyRoom } from './propertyRoom';
-import type { PropertyTag } from './propertyTag';
 
 /**
  * Canonical property field catalog. List search and property detail compose from this schema via allOf and declare their own required subsets.
@@ -33,10 +31,8 @@ export interface PropertyFields {
      * @maxLength 2
      */
   countryCode?: string;
-  tags?: PropertyTag[];
   tripadvisorReviewScore?: number;
   hotelStars?: number;
-  brandIcon?: BrandIcon;
   overview?: PropertyOverview;
   media?: PropertyMedia;
   accommodationSummary?: AccommodationSummary[];

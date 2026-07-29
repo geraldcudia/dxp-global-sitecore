@@ -7,12 +7,16 @@
  * OpenAPI spec version: 0.3.0
  */
 import type { DestinationSuggestionDestinationType } from './destinationSuggestionDestinationType';
+import type { DestinationSuggestionPlatform } from './destinationSuggestionPlatform';
 
 export interface DestinationSuggestion {
   id: string;
   title: string;
   destinationType: DestinationSuggestionDestinationType;
+  platform?: DestinationSuggestionPlatform;
   propertyCount?: number;
   countryName?: string;
   regionName?: string;
+  countryCode?: string;
+  cityCode?: string;
 }

@@ -7,16 +7,16 @@ const COMPAT_API_ROOT = "src/mh-web-core/ui-kit/src/api";
 const ALLOWED_COMPAT_API_FILES = new Set([
   "index.ts",
   "fetch-mutator.ts",
-  "generated/default/default.ts",
-  "generated/models/index.ts",
 ]);
 
 const REQUIRED_PRESENT = [
   "src/mh-web-core/index.ts",
   "src/mh-web-core/server.ts",
   "src/mh-web-core/globals.css",
-  "src/mh-web-core/sdk-api/src/specs/openapi.json",
-  "src/mh-web-core/sdk-api/src/specs/dab.openapi.json",
+  "src/mh-web-core/sdk-api/src/specs/content-service-openapi.yaml",
+  "src/mh-web-core/sdk-api/src/specs/member-service-openapi.yaml",
+  "src/mh-web-core/sdk-api/src/specs/payment-service-openapi.yaml",
+  "src/mh-web-core/sdk-api/src/specs/reservation-service-openapi.yaml",
   "src/mh-web-core/sdk-api/src/generated",
 ];
 

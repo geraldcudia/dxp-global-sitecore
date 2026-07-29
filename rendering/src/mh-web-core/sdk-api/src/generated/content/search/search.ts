@@ -9,10 +9,53 @@
 import type {
   DestinationSearchResponse,
   ErrorResponse,
-  GetDestinationSearchParams
+  GetDestinationSearchParams,
+  SearchExploreSectionsResponse
 } from '../models';
 
-import { customInstance } from '../../../fetch-mutator';
+import { contentInstance } from '../../../fetch-mutator';
+
+export type getSearchExploreSectionsResponse200 = {
+  data: SearchExploreSectionsResponse
+  status: 200
+}
+
+export type getSearchExploreSectionsResponse500 = {
+  data: ErrorResponse
+  status: 500
+}
+
+export type getSearchExploreSectionsResponseSuccess = (getSearchExploreSectionsResponse200) & {
+  headers: Headers;
+};
+export type getSearchExploreSectionsResponseError = (getSearchExploreSectionsResponse500) & {
+  headers: Headers;
+};
+
+export type getSearchExploreSectionsResponse = (getSearchExploreSectionsResponseSuccess | getSearchExploreSectionsResponseError)
+
+export const getGetSearchExploreSectionsUrl = () => {
+
+
+
+
+  return `/v1/search/explore-sections`
+}
+
+/**
+ * @summary Fetch destination and experience explore sections for the search screen
+ */
+export const getSearchExploreSections = async ( options?: RequestInit): Promise<getSearchExploreSectionsResponse> => {
+
+  return contentInstance<getSearchExploreSectionsResponse>(getGetSearchExploreSectionsUrl(),
+  {
+    ...options,
+    method: 'GET'
+
+
+  }
+);}
+
 
 export type getDestinationSearchResponse200 = {
   data: DestinationSearchResponse
@@ -50,7 +93,7 @@ export const getGetDestinationSearchUrl = (params: GetDestinationSearchParams,) 
 
   const stringifiedParams = normalizedParams.toString();
 
-  return stringifiedParams.length > 0 ? `/content/v1/destination-search?${stringifiedParams}` : `/content/v1/destination-search`
+  return stringifiedParams.length > 0 ? `/v1/destination-search?${stringifiedParams}` : `/v1/destination-search`
 }
 
 /**
@@ -58,7 +101,7 @@ export const getGetDestinationSearchUrl = (params: GetDestinationSearchParams,) 
  */
 export const getDestinationSearch = async (params: GetDestinationSearchParams, options?: RequestInit): Promise<getDestinationSearchResponse> => {
 
-  return customInstance<getDestinationSearchResponse>(getGetDestinationSearchUrl(params),
+  return contentInstance<getDestinationSearchResponse>(getGetDestinationSearchUrl(params),
   {
     ...options,
     method: 'GET'

@@ -9,41 +9,58 @@ const typographyVariants = cva(
     variants: {
       variant: {
         // Display styles (Manuka, display font)
-        hero: "font-display text-display-3xl leading-display-3xl font-bold tracking-normal",
-        h1: "font-display text-display-2xl leading-display-2xl font-bold tracking-normal",
-        h2: "font-display text-display-xl leading-display-xl font-bold tracking-normal",
-        h3: "font-display text-display-lg leading-display-lg font-bold tracking-normal",
-        "h3-responsive":
-          "font-display text-[clamp(54px,7vw,72px)] leading-[clamp(48px,6vw,64px)] font-bold tracking-normal",
-        h4: "font-display text-display-md leading-display-md font-bold tracking-normal",
-        h5: "font-display text-display-sm leading-display-sm font-bold tracking-normal",
+        hero: "typography-hero",
+        h1: "typography-h1",
+        h2: "typography-h2",
+        h3: "typography-h3",
+        h4: "typography-h4",
+        h5: "typography-h5",
 
-        // Subheading styles (Plus Jakarta Sans, uppercase, tracking-wider 20%)
-        sh1: "font-sans text-2xl font-medium tracking-wider uppercase",
-        sh2: "font-sans text-xl font-medium tracking-wider uppercase",
-        sh3: "font-sans text-lg font-medium tracking-wider uppercase",
-        sh4: "font-sans text-md font-medium tracking-wider uppercase",
-        "sh4-responsive":
-          "font-sans text-[clamp(10px,3vw,16px)] font-medium tracking-wider uppercase",
+        // Subheading styles (Plus Jakarta Sans, uppercase, tracking 20%, medium weight)
+        sh1: "typography-subheading-2xl uppercase tracking-[0.2em] font-medium",
+        sh2: "typography-subheading-xl uppercase tracking-[0.2em] font-medium",
+        sh3: "typography-subheading-lg uppercase tracking-[0.2em] font-medium",
+        sh4: "typography-subheading-md uppercase tracking-[0.2em] font-medium",
+        // Button styles (Plus Jakarta Sans, medium)
+        "button-l": "typography-button-lg",
+        "button-m": "typography-button-md",
+        "button-s": "typography-button-sm",
+
+        // Wide Button styles (Plus Jakarta Sans, medium, uppercase, tracking 10%)
+        "wide-button-l": "typography-button-wide-lg uppercase",
+        "wide-button-m": "typography-button-wide-md uppercase",
+        "wide-button-s": "typography-button-wide-sm uppercase",
 
         // Body styles (Plus Jakarta Sans, regular)
-        "body-l": "font-sans text-lg tracking-normal",
-        "body-m": "font-sans text-md tracking-normal",
-        "body-s": "font-sans text-sm tracking-normal",
-        caption: "font-sans text-xs tracking-normal",
+        "body-l": "typography-body-lg",
+        "body-m": "typography-body-md",
+        "body-s": "typography-body-sm",
+        caption: "typography-caption font-normal",
       },
       color: {
-        ink: "text-brand-1000",
-        slate: "text-brand-700",
-        misty: "text-brand-200",
-        linen: "text-gold-secondary-200",
-        brass: "text-gold-secondary-600",
-        white: "text-white",
-        primary: "text-text-primary",
-        secondary: "text-text-secondary",
-        tertiary: "text-text-tertiary",
+        // New Semantic Design System Tokens (Company B / Minor Hotels)
+        "on-light-strong": "text-text-on-light-strong",
+        "on-light-medium": "text-text-on-light-medium",
+        "on-light-subtle": "text-text-on-light-subtle",
+        "on-light-muted": "text-text-on-light-muted",
+
+        "on-dark-strong": "text-text-on-dark-strong",
+        "on-dark-medium": "text-text-on-dark-medium",
+        "on-dark-subtle": "text-text-on-dark-subtle",
+        "on-dark-muted": "text-text-on-dark-muted",
+
+        // Legacy mappings mapped to new semantic tokens for backward-compatibility
+        ink: "text-text-on-light-strong",
+        slate: "text-text-on-light-medium",
+        misty: "text-brand-minor-sky-blue-300",
+        linen: "text-text-on-dark-medium",
+        brass: "text-brand-minor-gold-700",
+        white: "text-text-on-dark-strong",
+        primary: "text-text-on-light-strong",
+        secondary: "text-text-on-light-medium",
+        tertiary: "text-text-on-light-subtle",
+        muted: "text-text-on-light-muted",
         inherit: "text-inherit",
-        muted: "text-gray-neutral-600",
       },
     },
     defaultVariants: {

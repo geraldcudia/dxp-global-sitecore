@@ -153,6 +153,18 @@
         "allowedPushOperations": "CreateOnly"
       },
       {
+        "name": "dataSearchInputPlaceholderFolderMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/SearchInputPlaceholder Folder",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "dictionaryMHBase",
+        "path": "/sitecore/content/mh/mh-base/Dictionary",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
         "name": "availableRenderingsMHBase",
         "path": "/sitecore/content/mh/mh-base/Presentation/Available Renderings",
         "scope": "ItemAndDescendants",

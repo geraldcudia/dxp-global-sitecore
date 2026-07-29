@@ -1,13 +1,26 @@
 import React from "react";
-import { render, screen, fireEvent } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import Link from "next/link";
 import { Header } from "./Header";
 
 jest.mock("next/link", () => {
-  const MockLink = React.forwardRef<HTMLAnchorElement, React.ComponentPropsWithoutRef<"a">>(
-    ({ href, children, className, "aria-label": ariaLabel, onClick, ...rest }, ref) => (
-      <a ref={ref} href={href} className={className} aria-label={ariaLabel} onClick={onClick} {...rest}>
+  const MockLink = React.forwardRef<
+    HTMLAnchorElement,
+    React.AnchorHTMLAttributes<HTMLAnchorElement>
+  >(
+    (
+      { href, children, className, "aria-label": ariaLabel, onClick, ...rest },
+      ref,
+    ) => (
+      <a
+        ref={ref}
+        href={href}
+        className={className}
+        aria-label={ariaLabel}
+        onClick={onClick}
+        {...rest}
+      >
         {children}
       </a>
     ),
@@ -26,7 +39,11 @@ jest.mock("../../assets/icons/DynamicIcon", () => ({
     className?: string;
     "aria-hidden"?: boolean;
   }) => (
-    <span data-testid={`icon-${name ?? "unknown"}`} className={className} aria-hidden={ariaHidden}>
+    <span
+      data-testid={`icon-${name ?? "unknown"}`}
+      className={className}
+      aria-hidden={ariaHidden}
+    >
       {name}
     </span>
   ),
@@ -36,19 +53,9 @@ const defaultLanguages = [
   { label: "EN", value: "en" },
   { label: "TH", value: "th" },
 ];
-const defaultCurrencies = [
-  { label: "USD", value: "USD" },
-  { label: "THB", value: "THB" },
-];
 
 function renderHeader(props: React.ComponentProps<typeof Header> = {}) {
-  return render(
-    <Header
-      languages={defaultLanguages}
-      currencies={defaultCurrencies}
-      {...props}
-    />,
-  );
+  return render(<Header languages={defaultLanguages} {...props} />);
 }
 
 async function openMobileMenu() {
@@ -79,23 +86,42 @@ describe("Header", () => {
 
     it("renders default DynamicIcon logo when no logo prop", () => {
       renderHeader();
-      expect(screen.getAllByTestId("icon-minor-hotels-logo").length).toBeGreaterThan(0);
+      expect(
+        screen.getAllByTestId("icon-minor-hotels-logo").length,
+      ).toBeGreaterThan(0);
     });
 
     it("renders custom logo when logo prop is provided", () => {
       renderHeader({ logo: <span data-testid="custom-logo">MyLogo</span> });
       expect(screen.getAllByTestId("custom-logo").length).toBeGreaterThan(0);
-      expect(screen.queryByTestId("icon-minor-hotels-logo")).not.toBeInTheDocument();
+      expect(
+        screen.queryByTestId("icon-minor-hotels-logo"),
+      ).not.toBeInTheDocument();
     });
 
     it("applies custom className", () => {
       const { container } = renderHeader({ className: "my-custom-class" });
-      expect(container.firstElementChild!.className).toContain("my-custom-class");
+      expect(container.firstElementChild!.className).toContain(
+        "my-custom-class",
+      );
     });
 
     it("renders the Toggle menu button", () => {
       renderHeader();
       expect(screen.getAllByLabelText("Toggle menu").length).toBeGreaterThan(0);
+    });
+
+    it("renders globalNavText on desktop", () => {
+      renderHeader({ globalText: "Global" });
+      expect(screen.getAllByText("Global").length).toBeGreaterThan(0);
+    });
+
+    it("renders globalNavText as a link when globalNavLink is provided", () => {
+      renderHeader({ globalText: "Global", globalNavLink: "/global" });
+      const links = screen.getAllByText("Global");
+      const anchor = links.find((el) => el.tagName === "A");
+      expect(anchor).toBeDefined();
+      expect(anchor).toHaveAttribute("href", "/global");
     });
   });
 
@@ -140,7 +166,11 @@ describe("Header", () => {
 
     it("renders custom myBookingLink instead of default button", () => {
       renderHeader({
-        myBookingLink: <Link href="/bookings" data-testid="custom-booking">Book Now</Link>,
+        myBookingLink: (
+          <Link href="/bookings" data-testid="custom-booking">
+            Book Now
+          </Link>
+        ),
       });
       expect(screen.getByTestId("custom-booking")).toBeInTheDocument();
       expect(screen.queryByText("My Bookings")).not.toBeInTheDocument();
@@ -148,7 +178,11 @@ describe("Header", () => {
 
     it("renders custom loginLink instead of default button", () => {
       renderHeader({
-        loginLink: <Link href="/signin" data-testid="custom-login">Sign In</Link>,
+        loginLink: (
+          <Link href="/signin" data-testid="custom-login">
+            Sign In
+          </Link>
+        ),
       });
       expect(screen.getByTestId("custom-login")).toBeInTheDocument();
       expect(screen.queryByText("Login")).not.toBeInTheDocument();
@@ -158,18 +192,13 @@ describe("Header", () => {
   describe("logged-in state", () => {
     it("shows username on desktop", () => {
       renderHeader({ isLoggedIn: true, username: "John Doe" });
-      expect(screen.getByText("John Doe")).toBeInTheDocument();
+      expect(screen.getByText(/John Doe/)).toBeInTheDocument();
     });
 
     it("shows member tier badge", () => {
       renderHeader({ isLoggedIn: true, memberTier: "G" });
       const badges = screen.getAllByText("G");
       expect(badges.length).toBeGreaterThan(0);
-    });
-
-    it("shows member balance on desktop", () => {
-      renderHeader({ isLoggedIn: true, memberBalance: "1,250 pts" });
-      expect(screen.getByText("1,250 pts")).toBeInTheDocument();
     });
 
     it("does not show Login or My Bookings buttons on desktop", () => {
@@ -186,27 +215,7 @@ describe("Header", () => {
     it("shows mobile greeting with username when logged in and menu open", async () => {
       renderHeader({ isLoggedIn: true, username: "Jane" });
       await openMobileMenu();
-      expect(screen.getByText("Hi, Jane")).toBeInTheDocument();
-    });
-  });
-
-  describe("support link", () => {
-    it("renders support link as an anchor with label and href", () => {
-      renderHeader({
-        supportLink: { label: "Help Center", href: "/help" },
-      });
-      const links = screen.getAllByText("Help Center");
-      expect(links.length).toBeGreaterThan(0);
-      links.forEach((link) => {
-        expect(link).toHaveAttribute("href", "/help");
-      });
-    });
-
-    it("renders custom ReactNode support link", () => {
-      renderHeader({
-        supportLink: <Link href="/support" data-testid="custom-support">Custom Help</Link>,
-      });
-      expect(screen.getByTestId("custom-support")).toBeInTheDocument();
+      expect(screen.getAllByText(/Hi, Jane/i).length).toBeGreaterThan(0);
     });
   });
 
@@ -242,41 +251,6 @@ describe("Header", () => {
       });
       await openMobileMenu();
       expect(screen.getByText("Language (EN)")).toBeInTheDocument();
-    });
-  });
-
-  describe("currency selector", () => {
-    it("displays the current currency label", () => {
-      renderHeader({ currentCurrency: "USD" });
-      expect(screen.getAllByText("USD").length).toBeGreaterThan(0);
-    });
-
-    it("opens currency dropdown on click", async () => {
-      const user = userEvent.setup();
-      renderHeader();
-      const buttons = screen.getAllByLabelText("Select currency");
-      await user.click(buttons[0]);
-      expect(screen.getByText("THB")).toBeInTheDocument();
-    });
-
-    it("calls onCurrencyChange when a currency is selected", async () => {
-      const user = userEvent.setup();
-      const onCurrencyChange = jest.fn();
-      renderHeader({ onCurrencyChange });
-      const currButtons = screen.getAllByLabelText("Select currency");
-      await user.click(currButtons[0]);
-      const thbOption = screen.getByText("THB");
-      await user.click(thbOption);
-      expect(onCurrencyChange).toHaveBeenCalledWith("THB");
-    });
-
-    it("shows currency label in mobile utilities section when menu is open", async () => {
-      renderHeader({
-        currencies: defaultCurrencies,
-        currentCurrency: "USD",
-      });
-      await openMobileMenu();
-      expect(screen.getByText("Currency (USD)")).toBeInTheDocument();
     });
   });
 
@@ -327,7 +301,9 @@ describe("Header", () => {
         ],
       });
       await openMobileMenu();
-      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(
+        1,
+      );
       expect(screen.getAllByText("Dining").length).toBeGreaterThanOrEqual(1);
     });
   });
@@ -340,7 +316,9 @@ describe("Header", () => {
           { label: "Dining", href: "/dining" },
         ],
       });
-      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Destinations").length).toBeGreaterThanOrEqual(
+        1,
+      );
       expect(screen.getAllByText("Dining").length).toBeGreaterThanOrEqual(1);
     });
 
@@ -382,7 +360,9 @@ describe("Header", () => {
 
     it("applies dark theme transparent background", () => {
       const { container } = renderHeader({ theme: "dark" });
-      expect(container.firstElementChild!.className).toContain("bg-transparent");
+      expect(container.firstElementChild!.className).toContain(
+        "bg-transparent",
+      );
     });
   });
 
@@ -443,32 +423,12 @@ describe("Header", () => {
       await user.click(document.body);
       expect(screen.queryByText("TH")).not.toBeInTheDocument();
     });
-
-    it("closes currency dropdown when clicking outside", async () => {
-      const user = userEvent.setup();
-      renderHeader();
-      const currButton = screen.getAllByLabelText("Select currency")[0];
-      await user.click(currButton);
-      expect(screen.getByText("THB")).toBeInTheDocument();
-      await user.click(document.body);
-      expect(screen.queryByText("THB")).not.toBeInTheDocument();
-    });
-
-    it("closes language dropdown when currency is opened", async () => {
-      const user = userEvent.setup();
-      renderHeader();
-      const langButton = screen.getAllByLabelText("Select language")[0];
-      await user.click(langButton);
-      expect(screen.getByText("TH")).toBeInTheDocument();
-      const currButton = screen.getAllByLabelText("Select currency")[0];
-      await user.click(currButton);
-      expect(screen.queryByText("TH")).not.toBeInTheDocument();
-    });
   });
 
   describe("DynamicIcon usage", () => {
-    it("renders profile icon for logged-in user", () => {
+    it("renders profile icon for logged-in user", async () => {
       renderHeader({ isLoggedIn: true, username: "Jane" });
+      await openMobileMenu();
       expect(screen.getAllByTestId("icon-profile").length).toBeGreaterThan(0);
     });
 
@@ -483,22 +443,10 @@ describe("Header", () => {
       expect(screen.getByTestId("icon-arrow-forward")).toBeInTheDocument();
     });
 
-    it("renders help icon in mobile utilities", async () => {
-      renderHeader();
-      await openMobileMenu();
-      expect(screen.getByTestId("icon-help")).toBeInTheDocument();
-    });
-
     it("renders language icon in mobile utilities", async () => {
       renderHeader();
       await openMobileMenu();
       expect(screen.getByTestId("icon-language")).toBeInTheDocument();
-    });
-
-    it("renders currency icon in mobile utilities", async () => {
-      renderHeader();
-      await openMobileMenu();
-      expect(screen.getByTestId("icon-currency")).toBeInTheDocument();
     });
   });
 });

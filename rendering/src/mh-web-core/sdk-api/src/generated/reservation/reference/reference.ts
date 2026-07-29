@@ -13,7 +13,7 @@ import type {
   GetRoomPreferenceSelectionResponse
 } from '../models';
 
-import { customInstance } from '../../../fetch-mutator';
+import { reservationInstance } from '../../../fetch-mutator';
 
 export type getReferenceNationalitiesResponse200 = {
   data: GetNationalitiesResponse
@@ -39,7 +39,7 @@ export const getGetReferenceNationalitiesUrl = () => {
 
 
 
-  return `/reservations/v1/reference/nationalities`
+  return `/v1/reference/nationalities`
 }
 
 /**
@@ -48,7 +48,7 @@ export const getGetReferenceNationalitiesUrl = () => {
  */
 export const getReferenceNationalities = async ( options?: RequestInit): Promise<getReferenceNationalitiesResponse> => {
 
-  return customInstance<getReferenceNationalitiesResponse>(getGetReferenceNationalitiesUrl(),
+  return reservationInstance<getReferenceNationalitiesResponse>(getGetReferenceNationalitiesUrl(),
   {
     ...options,
     method: 'GET'
@@ -82,7 +82,7 @@ export const getGetReferenceCountryCodesUrl = () => {
 
 
 
-  return `/reservations/v1/reference/country-codes`
+  return `/v1/reference/country-codes`
 }
 
 /**
@@ -91,7 +91,7 @@ export const getGetReferenceCountryCodesUrl = () => {
  */
 export const getReferenceCountryCodes = async ( options?: RequestInit): Promise<getReferenceCountryCodesResponse> => {
 
-  return customInstance<getReferenceCountryCodesResponse>(getGetReferenceCountryCodesUrl(),
+  return reservationInstance<getReferenceCountryCodesResponse>(getGetReferenceCountryCodesUrl(),
   {
     ...options,
     method: 'GET'
@@ -125,7 +125,7 @@ export const getGetReferenceRoomPreferencesUrl = () => {
 
 
 
-  return `/reservations/v1/reference/room-preferences`
+  return `/v1/reference/room-preferences`
 }
 
 /**
@@ -134,7 +134,7 @@ export const getGetReferenceRoomPreferencesUrl = () => {
  */
 export const getReferenceRoomPreferences = async ( options?: RequestInit): Promise<getReferenceRoomPreferencesResponse> => {
 
-  return customInstance<getReferenceRoomPreferencesResponse>(getGetReferenceRoomPreferencesUrl(),
+  return reservationInstance<getReferenceRoomPreferencesResponse>(getGetReferenceRoomPreferencesUrl(),
   {
     ...options,
     method: 'GET'

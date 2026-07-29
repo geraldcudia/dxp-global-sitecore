@@ -13,6 +13,7 @@ import {
 import { PropertyCard } from "../../atoms/PropertyCard/property-card";
 import { Maps } from "../../atoms/Maps/maps";
 import type { MarkerData } from "../../atoms/Maps/maps.types";
+import { useRouter } from "next/navigation";
 
 import type { PropertyListItem } from "./property-listing-container.types";
 
@@ -65,6 +66,17 @@ export interface PropertyListingContainerProps {
   googleMapId?: string;
   mapCenter?: { lat: number; lng: number };
 
+  // Maps labels
+  mapApiKeyRequiredLabel?: string;
+  mapInvalidCoordinatesLabel?: string;
+  newLabel?: string;
+  noImageAvailableLabel?: string;
+  previousImageLabel?: string;
+  nextImageLabel?: string;
+  mapZoomControlsLabel?: string;
+  zoomInLabel?: string;
+  zoomOutLabel?: string;
+
   // Internal component labels
   noPropertiesMatchedLabel?: string;
   noPropertiesMatchedDescription?: string;
@@ -74,20 +86,11 @@ export interface PropertyListingContainerProps {
   interactiveMapLabel?: string;
   interactiveMapDescription?: string;
   propertiesTrackedTemplate?: string;
-}
 
-const formatPrice = (amount: number, currency: string): string => {
-  try {
-    return new Intl.NumberFormat("en-US", {
-      style: "currency",
-      currency,
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 0,
-    }).format(amount);
-  } catch {
-    return `${currency} ${amount.toLocaleString("en-US")}`;
-  }
-};
+  // Controlled Filter State (optional)
+  filters?: PropertyListingFilterValues;
+  onFiltersChange?: (values: PropertyListingFilterValues) => void;
+}
 
 const defaultMapCenter = {
   lat: 13.7563,
@@ -139,13 +142,29 @@ export const PropertyListingContainer: React.FC<
   googleMapId,
   mapCenter = defaultMapCenter,
 
+  // Maps labels
+  mapApiKeyRequiredLabel,
+  mapInvalidCoordinatesLabel,
+  newLabel,
+  noImageAvailableLabel,
+  previousImageLabel,
+  nextImageLabel,
+  mapZoomControlsLabel,
+  zoomInLabel,
+  zoomOutLabel,
+
   // Internal/container labels
   noPropertiesMatchedLabel = "No Properties Matched Your Filters",
   noPropertiesMatchedDescription = "Try widening your price range, toggling ratings, or checking other hotel brands.",
   resetAllFiltersLabel = "Reset All Filters",
   noMatchingPropertiesLabel = "No Matching Properties",
   noMatchingPropertiesDescription = "Try widening your price range or other filter categories.",
+
+  // Controlled Filter State
+  filters,
+  onFiltersChange,
 }) => {
+  const router = useRouter();
   const [viewMode, setViewMode] = useState<"list" | "map">(defaultViewMode);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [mapMounted, setMapMounted] = useState(false);
@@ -154,23 +173,120 @@ export const PropertyListingContainer: React.FC<
     setMapMounted(true);
   }, []);
 
-  const [filters, setFilters] = useState<PropertyListingFilterValues>(() => ({
-    priceRange: [priceRangeLimit.min, priceRangeLimit.max],
-    starRatings: [],
-    brands: [],
-    amenities: [],
-    propertyTypes: [],
-  }));
-
-  // Sync state if priceRangeLimit prop changes
-  useEffect(() => {
-    setFilters((prev) => ({
-      ...prev,
+  const [localFilters, setLocalFilters] = useState<PropertyListingFilterValues>(
+    () => ({
       priceRange: [priceRangeLimit.min, priceRangeLimit.max],
-    }));
-  }, [priceRangeLimit.min, priceRangeLimit.max]);
+      starRatings: [],
+      brands: [],
+      amenities: [],
+      propertyTypes: [],
+    }),
+  );
 
-  const filteredProperties = properties;
+  const activeFilters = filters !== undefined ? filters : localFilters;
+  const handleFiltersChange =
+    onFiltersChange !== undefined ? onFiltersChange : setLocalFilters;
+
+  // Sync state if priceRangeLimit prop changes (only in uncontrolled mode)
+  useEffect(() => {
+    if (filters === undefined) {
+      setLocalFilters((prev) => ({
+        ...prev,
+        priceRange: [priceRangeLimit.min, priceRangeLimit.max],
+      }));
+    }
+  }, [priceRangeLimit.min, priceRangeLimit.max, filters]);
+
+  const filteredProperties = useMemo(() => {
+    return properties.filter((property) => {
+      // 1. Price Range filter
+      const price = property.pricePerNight;
+      if (price !== undefined) {
+        if (
+          price < activeFilters.priceRange[0] ||
+          price > activeFilters.priceRange[1]
+        ) {
+          return false;
+        }
+      }
+
+      // 2. Star Ratings filter
+      if (activeFilters.starRatings.length > 0) {
+        const stars = property.hotelStars;
+        if (stars === undefined || !activeFilters.starRatings.includes(stars)) {
+          return false;
+        }
+      }
+
+      // 3. Brands filter
+      if (activeFilters.brands.length > 0) {
+        const matchesBrand = activeFilters.brands.some(
+          (selectedBrandId: string) => {
+            const brandOption = brandOptions?.find(
+              (b) => b.id === selectedBrandId,
+            );
+            const brandName = brandOption?.name || selectedBrandId;
+            const brandNameLower = brandName.toLowerCase();
+
+            // Try matching propertyBrand.name first
+            const propBrandNameLower =
+              property.propertyBrand?.name?.toLowerCase() || "";
+            if (propBrandNameLower) {
+              return (
+                propBrandNameLower.includes(brandNameLower) ||
+                brandNameLower.includes(propBrandNameLower)
+              );
+            }
+
+            // Fallback to title matching if propertyBrand name is not available
+            const propertyTitleLower = property.title?.toLowerCase() || "";
+            return propertyTitleLower.includes(brandNameLower);
+          },
+        );
+        if (!matchesBrand) {
+          return false;
+        }
+      }
+
+      // 4. Amenities filter
+      if (activeFilters.amenities.length > 0) {
+        const propertyTags = property.tags || [];
+        const hasAllAmenities = activeFilters.amenities.every(
+          (selectedAmenityCode: string) => {
+            const selLower = selectedAmenityCode.toLowerCase();
+            return propertyTags.some(
+              (tag) =>
+                tag.value?.toLowerCase() === selLower ||
+                tag.label?.toLowerCase() === selLower,
+            );
+          },
+        );
+        if (!hasAllAmenities) {
+          return false;
+        }
+      }
+
+      // 5. Property Type filter
+      if (activeFilters.propertyTypes.length > 0) {
+        const propertyTags = property.tags || [];
+        const matchesType = activeFilters.propertyTypes.some(
+          (selectedTypeCode: string) => {
+            const selLower = selectedTypeCode.toLowerCase();
+            return propertyTags.some(
+              (tag) =>
+                tag.value?.toLowerCase() === selLower ||
+                tag.label?.toLowerCase() === selLower,
+            );
+          },
+        );
+        if (!matchesType) {
+          return false;
+        }
+      }
+
+      return true;
+    });
+  }, [properties, activeFilters, brandOptions]);
 
   const getBookingUrl = useCallback(
     (property: PropertyListItem) => {
@@ -211,8 +327,11 @@ export const PropertyListingContainer: React.FC<
           latitude: p.location!.coordinates!.latitude,
           longitude: p.location!.coordinates!.longitude,
           variant: "compact" as const,
-          rate: formatPrice(p.pricePerNight, p.currency),
+          rate: p.pricePerNight?.toLocaleString("en-US") || "",
+          price: p.pricePerNight?.toLocaleString("en-US") || "",
+          currencyCode: p.currency || "",
           currency: p.currency,
+          tripadvisorReviewScore: p.tripadvisorReviewScore,
           hotelName: p.title || "",
           images:
             p.media?.gallery?.map((img) => ({
@@ -225,8 +344,23 @@ export const PropertyListingContainer: React.FC<
     [filteredProperties, getBookingUrl],
   );
 
+  const resolvedMapCenter = useMemo(() => {
+    const firstWithCoords = filteredProperties.find(
+      (p) =>
+        typeof p.location?.coordinates?.latitude === "number" &&
+        typeof p.location?.coordinates?.longitude === "number",
+    );
+    if (firstWithCoords && firstWithCoords.location?.coordinates) {
+      return {
+        lat: firstWithCoords.location.coordinates.latitude,
+        lng: firstWithCoords.location.coordinates.longitude,
+      };
+    }
+    return mapCenter;
+  }, [filteredProperties, mapCenter]);
+
   const handleClearFilters = () => {
-    setFilters({
+    handleFiltersChange({
       priceRange: [priceRangeLimit.min, priceRangeLimit.max],
       starRatings: [],
       brands: [],
@@ -239,7 +373,7 @@ export const PropertyListingContainer: React.FC<
     <div className={className}>
       <div
         className={cn(
-          "w-full flex flex-col gap-6 py-10 px-4 md:py-8 md:px-12 bg-[#F5F5F5]",
+          "w-full flex flex-col gap-6 py-10 px-4 md:py-8 md:px-12 bg-base-secondary-lower",
         )}
       >
         <PropertyListingFilter
@@ -247,8 +381,8 @@ export const PropertyListingContainer: React.FC<
           onViewModeChange={setViewMode}
           isModalOpen={isModalOpen}
           onModalOpenChange={setIsModalOpen}
-          selectedValues={filters}
-          onSelectedValuesChange={setFilters}
+          selectedValues={activeFilters}
+          onSelectedValuesChange={handleFiltersChange}
           priceRangeLimit={priceRangeLimit}
           filtersLabel={filtersLabel}
           starRatingOptions={starRatingOptions}
@@ -288,7 +422,7 @@ export const PropertyListingContainer: React.FC<
                     rating={property.tripadvisorReviewScore || 4.5}
                     reviewCount={120}
                     stars={property.hotelStars || 5}
-                    brandIcon={property.brandIcon}
+                    propertyBrand={property.propertyBrand}
                     location={property.locationName || property.cityName || ""}
                     images={
                       property.media?.gallery?.map((img) => img.url) || []
@@ -310,7 +444,7 @@ export const PropertyListingContainer: React.FC<
               ) : (
                 <div className="w-full bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
                   <span className="text-5xl">🔍</span>
-                  <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+                  <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
                     {noMatchingPropertiesLabel}
                   </h3>
                   <p className="text-sm text-gray-500 mt-2">
@@ -326,11 +460,28 @@ export const PropertyListingContainer: React.FC<
                 <Maps
                   apiKey={googleMapsApiKey}
                   mapId={googleMapId}
-                  center={mapCenter}
+                  center={resolvedMapCenter}
                   zoom={12}
                   variant="light"
                   markers={markers}
                   className="h-full w-full"
+                  perNightLabel={perNightLabel}
+                  viewRoomRateLabel={bookingLabel}
+                  mapApiKeyRequiredLabel={mapApiKeyRequiredLabel}
+                  mapInvalidCoordinatesLabel={mapInvalidCoordinatesLabel}
+                  newLabel={newLabel}
+                  noImageAvailableLabel={noImageAvailableLabel}
+                  previousImageLabel={previousImageLabel}
+                  nextImageLabel={nextImageLabel}
+                  mapZoomControlsLabel={mapZoomControlsLabel}
+                  zoomInLabel={zoomInLabel}
+                  zoomOutLabel={zoomOutLabel}
+                  onViewRoomRate={(markerId) => {
+                    const marker = markers.find((m) => m.id === markerId);
+                    if (marker?.bookingUrl && marker.bookingUrl !== "#") {
+                      router.push(marker.bookingUrl);
+                    }
+                  }}
                 />
               )}
             </div>
@@ -349,7 +500,7 @@ export const PropertyListingContainer: React.FC<
                   rating={property.tripadvisorReviewScore || 4.5}
                   reviewCount={120}
                   stars={property.hotelStars || 5}
-                  brandIcon={property.brandIcon}
+                  propertyBrand={property.propertyBrand}
                   location={property.locationName || property.cityName || ""}
                   images={property.media?.gallery?.map((img) => img.url) || []}
                   currency={property.currency}
@@ -369,7 +520,7 @@ export const PropertyListingContainer: React.FC<
             ) : (
               <div className="w-full bg-white border border-gray-100 py-16 px-6 text-center shadow-sm select-none">
                 <span className="text-5xl">🔍</span>
-                <h3 className="text-lg font-bold text-[#13213c] mt-4 uppercase tracking-wide">
+                <h3 className="text-lg font-bold text-text-on-light-strong mt-4 uppercase tracking-wide">
                   {noPropertiesMatchedLabel}
                 </h3>
                 <p className="text-sm text-gray-500 mt-2 max-w-sm mx-auto">
@@ -377,7 +528,7 @@ export const PropertyListingContainer: React.FC<
                 </p>
                 <button
                   onClick={handleClearFilters}
-                  className="mt-6 bg-[#13213c] hover:bg-[#202b47] text-white text-[14px] font-sans font-medium uppercase tracking-[1.2px] py-2.5 px-6 transition-colors duration-200 cursor-pointer outline-none border-0"
+                  className="mt-6 bg-base-brand hover:bg-brand-minor-navy-800 text-white text-[14px] font-sans font-medium uppercase tracking-[1.2px] py-2.5 px-6 transition-colors duration-200 cursor-pointer outline-none border-0"
                 >
                   {resetAllFiltersLabel}
                 </button>

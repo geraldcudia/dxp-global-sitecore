@@ -14,12 +14,13 @@ SharedFields:
     {5C74E985-E055-43FF-B28C-DB6C6A6450A2}
     {44A022DB-56D3-419A-B43B-E27E4D8E9C41}
     {3DB3EB10-F8D0-4CC9-BE26-18CE7B139EC8}
+    {F9EE75C4-9762-4A52-A35E-334D5A65DF76}
 - ID: "9c6106ea-7a5a-48e2-8cad-f0f693b1e2d4"
   Hint: __Read Only
-  Value: 0
+  Value: 
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "fde68390-af04-4b10-93b1-0e71f5966897"
+  Value: "b697201a-1869-4817-9b3d-5fbc87f17e51"
 - ID: "f7d48a55-2158-4f02-9356-756654404f73"
   Hint: __Standard values
   Value: "{95D7DCB6-4E1C-4F82-987E-7C9864ED495D}"
@@ -57,6 +58,10 @@ Languages:
       Hint: __Updated
       Value: 20260710T045004Z
 - Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "7c0c169c-f6ad-4a4e-ab4d-089391bd32ea"
   Versions:
   - Version: 1
     Fields:
@@ -69,14 +74,14 @@ Languages:
         sitecore\JssImport
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "c1a65ab2-ac2e-416f-9664-5a5f49a7f0fe"
+      Value: "dc7a3e56-3a4b-4fdf-8948-308b74bef61e"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260713T022131Z
+      Value: 20260724T052222Z
 - Language: "ja-JP"
   Fields:
   - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"

@@ -8,7 +8,72 @@ info:
 servers:
   - url: http://localhost:8080
     description: Local development
+  - url: https://cdm-dev.minorhotelgroup.com/cch/content
+    description: Development CCH gateway
 paths:
+
+  /v1/price-calendar:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+      - $ref: '#/components/parameters/LegacyRequestId'
+    get:
+      summary: Retrieve Price Calendar
+      description: Returns aggregated prices for a given city or country.
+      operationId: getPriceCalendar
+      tags: [PriceCalendar]
+      parameters:
+        - name: cityCode
+          in: query
+          description: City code
+          schema:
+            type: string
+        - name: countryCode
+          in: query
+          description: Country code
+          schema:
+            type: string
+        - name: from
+          in: query
+          required: true
+          description: Start date (YYYY-MM-DD)
+          schema:
+            type: string
+            format: date
+        - name: to
+          in: query
+          required: true
+          description: End date (YYYY-MM-DD)
+          schema:
+            type: string
+            format: date
+      responses:
+        "200":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Price calendar list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PriceCalendarResponse"
+        "400":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Invalid request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "502":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Downstream provider unavailable
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
   /health/live:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
@@ -54,7 +119,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/layout/top-navigation:
+  /v1/layout/top-navigation:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -95,7 +160,36 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/layout/footer:
+  /v1/layout/bottom-navigation:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+      - $ref: '#/components/parameters/LegacyRequestId'
+    get:
+      operationId: getBottomNavigation
+      summary: Fetch bottom navigation bar items (home, explore, book, account)
+      tags: [Navigation]
+      parameters:
+        - $ref: "#/components/parameters/XLanguage"
+      responses:
+        "200":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Bottom navigation configuration
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BottomNavigationResponse"
+        "500":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+  /v1/layout/footer:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -124,7 +218,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/home/sections:
+  /v1/home/sections:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -144,6 +238,37 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HomeSectionsResponse"
+              examples:
+                heroBanner:
+                  summary: Home screen with HeroBanner (with nested search) and sections
+                  value:
+                    data:
+                      language: en
+                      heroBanner:
+                        background:
+                          type: image
+                          value: "https://cdn.example.com/hero-bg.jpg"
+                        data:
+                          title: "Every Journey Tells a Story"
+                          subtitle: "560+ properties worldwide"
+                          searchConfig:
+                            destinationLabel: "Destination"
+                            destinationPlaceholder: "Where to next?"
+                            checkInCheckOutLabel: "Dates"
+                            roomsGuestsLabel: "Rooms & Guests"
+                            promoCodeLabel: "Have a Promo Code?"
+                            findHotelsButtonLabel: "Find Hotels"
+                            propertyListingUrl: "/en/property-listing"
+                      sections:
+                        - sectionType: Carousel
+                          data:
+                            title: "Find Your Kind of Escape"
+                            items:
+                              - label: "Beach Escapes"
+                                imageUrl: "https://cdn.example.com/beach.jpg"
+                                action:
+                                  type: internal
+                                  url: "/en/destinations/beach-escapes"
         "500":
           headers:
             X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
@@ -153,99 +278,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/properties/search-config:
-    parameters:
-      - $ref: '#/components/parameters/CorrelationId'
-      - $ref: '#/components/parameters/LegacyRequestId'
-    get:
-      operationId: getSearchConfig
-      summary: Fetch property search configuration (fields, buttons)
-      tags: [Properties]
-      parameters:
-        - $ref: "#/components/parameters/XLanguage"
-      responses:
-        "200":
-          headers:
-            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
-            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
-          description: Search configuration
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/SearchConfigResponse"
-        "500":
-          headers:
-            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
-            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
-          description: Internal server error
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/properties/filters:
-    parameters:
-      - $ref: '#/components/parameters/CorrelationId'
-      - $ref: '#/components/parameters/LegacyRequestId'
-    get:
-      operationId: getPropertyFilters
-      summary: Fetch property search filters (sort options, filter categories)
-      tags: [Properties]
-      parameters:
-        - $ref: "#/components/parameters/XLanguage"
-        - name: destination_id
-          in: query
-          description: Destination identifier
-          schema:
-            type: string
-      responses:
-        "200":
-          headers:
-            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
-            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
-          description: Property filters
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/PropertyFiltersResponse"
-        "500":
-          headers:
-            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
-            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
-          description: Internal server error
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/properties/sort-options:
-    parameters:
-      - $ref: '#/components/parameters/CorrelationId'
-      - $ref: '#/components/parameters/LegacyRequestId'
-    get:
-      operationId: getPropertySortOptions
-      summary: Fetch property search sort options
-      tags: [Properties]
-      parameters:
-        - $ref: "#/components/parameters/XLanguage"
-      responses:
-        "200":
-          headers:
-            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
-            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
-          description: Property sort options
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/PropertySortOptionsResponse"
-        "500":
-          headers:
-            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
-            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
-          description: Internal server error
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/static-resources:
+  /v1/static-resources:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -257,7 +290,10 @@ paths:
         - $ref: "#/components/parameters/XLanguage"
         - name: page
           in: query
-          description: Optional page filter (e.g. home). Omit to return all pages.
+          required: true
+          description: >-
+            Comma-separated page names to fetch (e.g. `home,search`
+            or `home,search,property-list`). Required; unknown page names are ignored.
           schema:
             type: string
       responses:
@@ -270,6 +306,75 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/StaticResourcesResponse"
+              examples:
+                homeSearch:
+                  summary: Home + Search pages
+                  value:
+                    data:
+                      home:
+                        icon:
+                          search:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_search.png"
+                          chevronRight:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_chevron_right.png"
+                          discoveryCardSilver:
+                            iconUrl: "https://cdn.minorhotels.com/images/card_silver.png"
+                          minorDiscover:
+                            iconUrl: "https://cdn.minorhotels.com/images/logo_minor_discovery.png"
+                        label:
+                          titleWelcomeBack:
+                            text: "WELCOME BACK"
+                          placeholderSearch:
+                            text: "WHERE CAN WE TAKE YOU"
+                          titleMemberTier:
+                            text: "MEMBER TIER"
+                          titleYourBalance:
+                            text: "YOUR BALANCE"
+                      search:
+                        label:
+                          pageTitle:
+                            text: "Search"
+                          tabTitleByDestination:
+                            text: "By Destination"
+                          tabTitleByExperience:
+                            text: "By Experience"
+                          placeholderByDestinationSearchBox:
+                            text: "WHERE CAN WE TAKE YOU?"
+                          placeholderByExperienceSearchBox:
+                            text: "Find what moves you"
+                          useMyCurrentLocation:
+                            text: "Use my current location"
+                          titleRecentSearches:
+                            text: "RECENT SEARCHES"
+                          titleDestinations:
+                            text: "DESTINATIONS"
+                          titleProperties:
+                            text: "PROPERTIES"
+                        icon:
+                          myLocation:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_location.png"
+                          search:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_search.png"
+                          close:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_close.png"
+                          recentSearch:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_history.png"
+                          destinationPin:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_pin.png"
+                          airport:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_airport.png"
+                          propertyBuilding:
+                            iconUrl: "https://cdn.minorhotels.com/icons/ic_building.png"
+                    pagesCount: 2
+        "400":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Invalid request (missing page)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
         "500":
           headers:
             X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
@@ -279,7 +384,36 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/properties/property-list-search:
+  /v1/search/explore-sections:
+    parameters:
+      - $ref: '#/components/parameters/CorrelationId'
+      - $ref: '#/components/parameters/LegacyRequestId'
+    get:
+      operationId: getSearchExploreSections
+      summary: Fetch destination and experience explore sections for the search screen
+      tags: [Search]
+      parameters:
+        - $ref: "#/components/parameters/XLanguage"
+      responses:
+        "200":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Search explore sections
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SearchExploreSectionsResponse"
+        "500":
+          headers:
+            X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
+            X-Request-ID: { $ref: '#/components/headers/LegacyRequestId' }
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+  /v1/properties/property-list-search:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -314,6 +448,7 @@ paths:
           schema:
             type: integer
             minimum: 1
+            maximum: 10
         - name: adults
           in: query
           required: true
@@ -326,27 +461,25 @@ paths:
           schema:
             type: integer
             minimum: 0
-        - name: infants
+            maximum: 10
+        - name: childrenAges
           in: query
-          required: true
+          description: Comma-separated child ages. Required when children is greater than zero.
+          style: form
+          explode: false
           schema:
-            type: integer
-            minimum: 0
-        - name: tags
-          in: query
-          description: Comma-separated tag filters (OR semantics)
-          schema:
-            type: string
+            type: array
+            maxItems: 10
+            items:
+              type: integer
+              minimum: 0
+              maximum: 18
         - name: promoCode
           in: query
           schema:
             type: string
-        - name: sort
-          in: query
-          schema:
-            type: string
-            enum: [price-high-to-low, price-low-to-high, top-review-score]
         - $ref: "#/components/parameters/XLanguage"
+        - $ref: "#/components/parameters/XCurrencyRequired"
       responses:
         "200":
           headers:
@@ -360,7 +493,7 @@ paths:
               examples:
                 phuketResults:
                   summary: Phuket property list search
-                  value: {"data":{"total":1,"properties":[{"searchId":"property-AN-TH-004","propertyCode":"AN.TH-004","propertyId":"AN-TH-004","title":"Anantara Koh Yao Yai Resort & Villas","cityName":"Phuket","tags":[{"label":"WELLNESS","value":"wellness"},{"label":"FAMILY","value":"family"},{"label":"PET_FRIENDLY","value":"pet_friendly"}],"tripadvisorReviewScore":4.8,"hotelStars":5,"brandIcon":{"domain":"cdn.example.com","path":"/brands/anantara.svg"},"pricePerNight":12040,"currency":"USD","media":{"gallery":[{"id":"property-image-1","url":"https://cdn.example.com/properties/AN-TH-004/gallery-1.jpg","thumbnailUrl":"https://cdn.example.com/properties/AN-TH-004/gallery-1-thumb.jpg","altText":"Resort outdoor lounge","sortOrder":1}],"view360Url":"https://cdn.example.com/properties/AN-TH-004/360view.html"},"location":{"address":{"fullAddress":"101/2 Moo 7, Koh Yao Yai, Koh Yao, Phang Nga, 82160, Thailand"},"coordinates":{"latitude":8.012543,"longitude":98.591244}}}]}}
+                  value: {"data":{"filter":{"brands":[{"name":"Anantara Hotels & Resorts","logo":{"url":"https://cdn.example.com/brands/anantara.svg","altText":"Anantara Hotels & Resorts"}}],"amenities":[{"code":"pool","label":"Pool","icon":"pool"}],"propertyTypes":[{"code":"resort","label":"Resort"}],"priceMin":12040,"priceMax":12040},"total":1,"properties":[{"searchId":"property-AN-TH-004","propertyCode":"AN.TH-004","propertyId":"AN-TH-004","title":"Anantara Koh Yao Yai Resort & Villas","cityName":"Phuket","tripadvisorReviewScore":4.8,"hotelStars":5,"propertyBrand":{"name":"Anantara Hotels & Resorts","logo":{"url":"https://cdn.example.com/brands/anantara.svg","altText":"Anantara Hotels & Resorts"}},"isNew":true,"pricePerNight":12040,"currency":"USD","media":{"gallery":[{"id":"property-image-1","url":"https://cdn.example.com/properties/AN-TH-004/gallery-1.jpg","thumbnailUrl":"https://cdn.example.com/properties/AN-TH-004/gallery-1-thumb.jpg","altText":"Resort outdoor lounge","sortOrder":1}],"view360Url":"https://cdn.example.com/properties/AN-TH-004/360view.html"},"location":{"address":{"fullAddress":"101/2 Moo 7, Koh Yao Yai, Koh Yao, Phang Nga, 82160, Thailand"},"coordinates":{"latitude":8.012543,"longitude":98.591244}}}]}}
         "400":
           headers:
             X-Correlation-ID: { $ref: '#/components/headers/CorrelationId' }
@@ -379,7 +512,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/properties/{propertyId}:
+  /v1/properties/{propertyId}:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -438,7 +571,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
-  /content/v1/destination-search:
+  /v1/destination-search:
     parameters:
       - $ref: '#/components/parameters/CorrelationId'
       - $ref: '#/components/parameters/LegacyRequestId'
@@ -524,6 +657,16 @@ components:
         type: string
         enum: [en, th]
       example: en
+    XCurrencyRequired:
+      name: x-currency
+      in: header
+      required: true
+      description: Requested display currency for live nightly rates.
+      schema:
+        type: string
+        pattern: '^[A-Z]{3}$'
+        enum: [USD, THB, EUR, AUD, GBP, SGD, JPY, CNY, AED, IDR]
+      example: USD
     CorrelationId:
       name: X-Correlation-ID
       in: header
@@ -551,6 +694,31 @@ components:
         maxLength: 128
         pattern: '^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$'
   schemas:
+
+    PriceCalendarResponse:
+      type: object
+      required: [data]
+      properties:
+        data:
+          type: object
+          required: [items]
+          properties:
+            items:
+              type: array
+              items:
+                $ref: "#/components/schemas/PriceCalendarItem"
+    PriceCalendarItem:
+      type: object
+      required: [amount, currency, date]
+      properties:
+        amount:
+          type: number
+          format: double
+        currency:
+          type: string
+        date:
+          type: string
+          format: date
     HealthResponse:
       type: object
       required: [data]
@@ -786,38 +954,49 @@ components:
           $ref: "#/components/schemas/HomeData"
     HomeData:
       type: object
-      required: [language, containers]
+      required: [language, sections]
       properties:
         language:
           type: string
           example: en
-        containers:
+        heroBanner:
+          $ref: "#/components/schemas/HeroBanner"
+        sections:
           type: array
           items:
-            $ref: "#/components/schemas/Container"
-    Container:
+            $ref: "#/components/schemas/Section"
+    HeroBanner:
       type: object
-      required: [containerType, background, data]
+      required: [background, data]
+      description: >-
+        The hero banner section, promoted out of `sections` since it is
+        singular. Its `data.searchConfig` is sourced from the SearchPanel
+        component Sitecore authors nested inside the hero banner.
       properties:
-        containerType:
+        background:
+          $ref: "#/components/schemas/Background"
+        data:
+          $ref: "#/components/schemas/SectionData"
+    Section:
+      type: object
+      required: [sectionType, background, data]
+      properties:
+        sectionType:
           type: string
         background:
           $ref: "#/components/schemas/Background"
         data:
-          $ref: "#/components/schemas/ContainerData"
+          $ref: "#/components/schemas/SectionData"
     Background:
       type: object
-      required: [type, value, themeMode]
+      required: [type, value]
       properties:
         type:
           type: string
           example: image
         value:
           type: string
-        themeMode:
-          type: string
-          example: dark
-    ContainerData:
+    SectionData:
       type: object
       properties:
         title:
@@ -855,18 +1034,20 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/BenefitItem"
+        searchConfig:
+          $ref: "#/components/schemas/SearchConfig"
     Action:
       type: object
-      required: [type, target]
+      required: [type, url]
       properties:
         type:
           type: string
-        target:
+          description: >
+            Link type sourced from Sitecore (`internal`/`external`).
+          example: internal
+        url:
           type: string
-        params:
-          type: object
-          additionalProperties:
-            type: string
+          description: The target URL or path.
     ContainerItem:
       type: object
       properties:
@@ -934,96 +1115,43 @@ components:
           type: string
         description:
           type: string
-    SearchConfigResponse:
+    SearchConfig:
       type: object
-      required: [data]
       properties:
-        data:
-          $ref: "#/components/schemas/SearchConfigData"
-    SearchConfigData:
-      type: object
-      required: [title, searchFields, buttons]
-      properties:
-        title:
+        destinationLabel:
           type: string
-        searchFields:
-          $ref: "#/components/schemas/SearchFields"
-        buttons:
-          $ref: "#/components/schemas/SearchButtons"
-    SearchFields:
-      type: object
-      required: [destination, dates, rooms]
-      properties:
-        destination:
-          $ref: "#/components/schemas/FieldConfig"
-        dates:
-          $ref: "#/components/schemas/FieldConfig"
-        rooms:
-          $ref: "#/components/schemas/FieldConfig"
-    FieldConfig:
-      type: object
-      required: [id, label]
-      properties:
-        id:
+        destinationPlaceholder:
           type: string
-        label:
+        checkInCheckOutLabel:
           type: string
-        placeholder:
-          type: string
-        iconUrl:
-          type: string
-          format: uri
-    SearchButtons:
-      type: object
-      required: [submitLabel]
-      properties:
-        submitLabel:
+        roomsGuestsLabel:
           type: string
         promoCodeLabel:
           type: string
-    PropertyFiltersResponse:
-      type: object
-      required: [data]
-      properties:
-        data:
-          $ref: "#/components/schemas/PropertyFiltersData"
-    PropertyFiltersData:
-      type: object
-      required: [filterCategories]
-      properties:
-        filterCategories:
-          type: array
-          items:
-            $ref: "#/components/schemas/FilterCategoryDTO"
-    PropertySortOptionsResponse:
-      type: object
-      required: [data]
-      properties:
-        data:
-          $ref: "#/components/schemas/PropertySortOptionsData"
-    PropertySortOptionsData:
-      type: object
-      required: [sortOptions]
-      properties:
-        sortOptions:
-          type: array
-          items:
-            $ref: "#/components/schemas/SortOptionDTO"
+        findHotelsButtonLabel:
+          type: string
+        propertyListingUrl:
+          type: string
+          format: uri
     StaticResourcesResponse:
       type: object
-      required: [data]
+      required: [data, pagesCount]
       properties:
         data:
           $ref: "#/components/schemas/StaticResourcesData"
+        pagesCount:
+          type: integer
+          description: Number of pages included in `data`.
     StaticResourcesData:
       type: object
       additionalProperties:
         type: object
         additionalProperties:
-          $ref: "#/components/schemas/StaticResourceValue"
+          type: object
+          additionalProperties:
+            $ref: "#/components/schemas/StaticResourceValue"
     StaticResourceValue:
       type: object
-      required: [text]
       properties:
         text:
           type: string
@@ -1031,26 +1159,93 @@ components:
           type: string
           format: uri
           nullable: true
-    SortOptionDTO:
+    SearchExploreSectionsResponse:
       type: object
-      required: [code, label]
+      required: [status, data]
       properties:
-        code:
+        status:
+          type: string
+          enum: [success]
+        data:
+          $ref: "#/components/schemas/SearchExploreSectionsData"
+    SearchExploreSectionsData:
+      type: object
+      required: [byDestination, byExperience]
+      properties:
+        byDestination:
+          $ref: "#/components/schemas/SearchExploreSection"
+        byExperience:
+          $ref: "#/components/schemas/SearchExploreSection"
+    SearchExploreSection:
+      type: object
+      required: [sectionKey, title, items]
+      properties:
+        sectionKey:
+          type: string
+        title:
+          type: string
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/SearchExploreItem"
+    SearchExploreItem:
+      type: object
+      required: [id, title, imageUrl, action]
+      properties:
+        id:
+          type: string
+        subtitle:
+          type: string
+        title:
+          type: string
+        imageUrl:
+          type: string
+          format: uri
+        action:
+          $ref: "#/components/schemas/ActionObject"
+    ActionObject:
+      type: object
+      required: [type, url]
+      properties:
+        type:
           type: string
           description: >
-            Value to pass as `sort` on property-list-search.
-            Empty string = best match (omit or leave `sort` empty).
-          enum: ["", price-high-to-low, price-low-to-high, top-review-score]
-        label:
+            Action type identifier. Common values: `deeplink` for in-app navigation,
+            `url` for external links.
+          example: deeplink
+        url:
           type: string
-    FilterCategoryDTO:
+          description: The target URL or deeplink string.
+    BottomNavigationResponse:
       type: object
-      required: [code, label]
+      required: [status, data]
       properties:
-        code:
+        status:
           type: string
-        label:
+          enum: [success]
+        data:
+          $ref: "#/components/schemas/BottomNavigationData"
+    BottomNavigationData:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/BottomNavigationItem"
+    BottomNavigationItem:
+      type: object
+      required: [id, title, action]
+      properties:
+        id:
           type: string
+        title:
+          type: string
+        iconUrl:
+          type: string
+          format: uri
+        action:
+          $ref: "#/components/schemas/ActionObject"
     DestinationSearchResponse:
       type: object
       required: [data]
@@ -1080,6 +1275,9 @@ components:
         destinationType:
           type: string
           enum: [region, country, city]
+        platform:
+          type: string
+          enum: [OHIP, TMS]
         propertyCount:
           type: integer
           format: int32
@@ -1087,14 +1285,23 @@ components:
           type: string
         regionName:
           type: string
+        countryCode:
+          type: string
+        cityCode:
+          type: string
     PropertySuggestion:
       type: object
-      required: [id, title, cityName, countryName, iconDomain, iconPath]
+      required: [id, propertyId, title, cityName, countryName, iconDomain, iconPath, minimumNights]
       properties:
         id:
           type: string
+        propertyId:
+          type: string
         title:
           type: string
+        platform:
+          type: string
+          enum: [OHIP, TMS]
         cityName:
           type: string
         countryName:
@@ -1110,6 +1317,9 @@ components:
           format: float
           minimum: 0
           maximum: 5
+        minimumNights:
+          type: integer
+          format: int32
     PropertyListSearchResponse:
       type: object
       required: [data]
@@ -1118,16 +1328,57 @@ components:
           $ref: "#/components/schemas/PropertyListSearchData"
     PropertyListSearchData:
       type: object
-      required: [total, properties]
+      required: [filter, total, properties]
       properties:
+        filter:
+          $ref: "#/components/schemas/PropertyListFilter"
         total:
           type: integer
           format: int64
-          description: The total count of matching properties from Agent Search.
+          description: The total count of returned matching properties.
         properties:
           type: array
           items:
             $ref: "#/components/schemas/PropertyListItem"
+    PropertyListFilter:
+      type: object
+      required: [brands, amenities, propertyTypes, priceMin, priceMax]
+      properties:
+        brands:
+          type: array
+          description: Distinct property brands represented by the returned cards.
+          items:
+            $ref: "#/components/schemas/PropertyBrand"
+        amenities:
+          type: array
+          description: Distinct amenities represented by the returned cards.
+          items:
+            $ref: "#/components/schemas/CodeLabelIcon"
+        propertyTypes:
+          type: array
+          description: Distinct property types represented by the returned cards.
+          items:
+            $ref: "#/components/schemas/PropertyTypeFilter"
+        priceMin:
+          type: number
+          format: double
+          nullable: true
+          description: Lowest converted nightly price among returned cards, or null when no cards are returned.
+        priceMax:
+          type: number
+          format: double
+          nullable: true
+          description: Highest converted nightly price among returned cards, or null when no cards are returned.
+    PropertyTypeFilter:
+      type: object
+      required: [code, label]
+      properties:
+        code:
+          type: string
+          description: Sitecore property type id.
+        label:
+          type: string
+          description: Sitecore property type name.
     PropertyFields:
       type: object
       description: >
@@ -1152,17 +1403,11 @@ components:
           type: string
           minLength: 2
           maxLength: 2
-        tags:
-          type: array
-          items:
-            $ref: "#/components/schemas/PropertyTag"
         tripadvisorReviewScore:
           type: number
           format: float
         hotelStars:
           type: integer
-        brandIcon:
-          $ref: "#/components/schemas/BrandIcon"
         overview:
           $ref: "#/components/schemas/PropertyOverview"
         media:
@@ -1187,7 +1432,7 @@ components:
       allOf:
         - $ref: "#/components/schemas/PropertyFields"
         - type: object
-          required: [searchId, propertyCode, propertyId, title, cityName, brandIcon, media, pricePerNight, currency, location]
+          required: [searchId, propertyCode, propertyId, title, cityName, propertyBrand, media, pricePerNight, currency, location, isNew]
           properties:
             searchId:
               type: string
@@ -1195,10 +1440,15 @@ components:
             pricePerNight:
               type: number
               format: double
-              description: Nightly rate from Agent Search catalog index (USD implicit). List search only.
+              description: Live nightly rate converted to the required x-currency, or the Agent Search catalog price when no live rate is returned. List search only.
             currency:
               type: string
-              description: Three-letter currency code (e.g. USD). List search only.
+              description: Requested x-currency code. List search only.
+            isNew:
+              type: boolean
+              description: Whether Sitecore marks the property as new. List search only.
+            propertyBrand:
+              $ref: "#/components/schemas/PropertyBrand"
     PropertyDetailResponse:
       type: object
       required: [data]
@@ -1234,6 +1484,12 @@ components:
             - rooms
             - tripadvisorReviewCount
           properties:
+            brandIcon:
+              $ref: "#/components/schemas/BrandIcon"
+            tags:
+              type: array
+              items:
+                $ref: "#/components/schemas/PropertyTag"
             thumbnailUrl:
               type: string
               format: uri
@@ -1642,4 +1898,21 @@ components:
         domain:
           type: string
         path:
+          type: string
+    PropertyBrand:
+      type: object
+      required: [logo, name]
+      properties:
+        logo:
+          $ref: "#/components/schemas/PropertyBrandLogo"
+        name:
+          type: string
+    PropertyBrandLogo:
+      type: object
+      required: [url, altText]
+      properties:
+        url:
+          type: string
+          format: uri
+        altText:
           type: string

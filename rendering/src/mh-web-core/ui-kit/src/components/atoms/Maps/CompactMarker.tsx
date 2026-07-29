@@ -7,7 +7,8 @@ type CompactMarkerProps = {
   currencyCode: string;
   isNew?: boolean;
   hotelName?: string;
-  onClick?: () => void;
+  isSelected?: boolean;
+  newLabel?: string;
 };
 
 export const CompactMarker = React.memo(function CompactMarker({
@@ -15,39 +16,41 @@ export const CompactMarker = React.memo(function CompactMarker({
   currencyCode,
   isNew,
   hotelName,
-  onClick,
+  isSelected = false,
+  newLabel,
 }: CompactMarkerProps) {
+  const bgClass = isSelected ? "bg-base-marker-active" : "bg-base-brand";
+  const borderClass = isSelected
+    ? "border-t-base-marker-active"
+    : "border-t-base-brand";
+
   return (
     <button
       type="button"
-      onClick={onClick}
-      aria-label={`${hotelName ? hotelName + ", " : ""}${currencyCode} ${rate}${isNew ? " - New" : ""}`}
-      className="flex flex-col items-center drop-shadow-[0_8px_8px_rgba(0,0,0,0.25)] transition-all duration-200"
+      aria-label={`${hotelName ? hotelName + ", " : ""}${currencyCode} ${rate}${isNew ? ` - ${newLabel}` : ""}`}
+      className="flex flex-col items-center drop-shadow-[0_8px_16px_rgba(0,0,0,0.25)] transition-all duration-200 cursor-pointer outline-none border-none"
     >
       {isNew && (
-        <span className="relative z-10 mb-[-8px] rounded bg-brass px-2 py-0.5 text-[14px] font-semibold leading-[20px] text-black">
-          New
+        <span className="relative z-10 mb-[-8px] rounded-xs bg-base-marker-new px-2 py-0.5 typography-body-sm font-semibold text-black select-none">
+          {newLabel}
         </span>
       )}
 
-      <div className="flex flex-col rounded bg-ink px-3 py-2 whitespace-nowrap">
-        {hotelName && (
-          <span className="mb-1 max-w-[160px] truncate text-[20px] font-normal leading-[26px] text-white/80">
-            {hotelName}
-          </span>
-        )}
-        <div className="flex items-end gap-1">
-          <span className="text-[16px] font-semibold leading-[22px] text-white">
-            {rate}
-          </span>
-          <span className="text-[12px] font-normal leading-[18px] uppercase text-white">
-            {currencyCode}
-          </span>
-        </div>
+      <div
+        className={`flex items-end gap-inline-xs rounded-xs p-padding-xs whitespace-nowrap text-text-on-dark-strong transition-colors duration-200 ${bgClass}`}
+      >
+        <span className="typography-body-sm font-semibold leading-none">
+          {rate}
+        </span>
+        <span className="typography-caption uppercase font-normal">
+          {currencyCode}
+        </span>
       </div>
 
-      <div className="h-[10.5px] w-[24px]">
-        <div className="mx-auto h-0 w-0 border-l-[12px] border-r-[12px] border-t-[10.5px] border-l-transparent border-r-transparent border-t-ink" />
+      <div className="h-[10.5px] w-[24px] overflow-hidden">
+        <div
+          className={`mx-auto h-0 w-0 border-l-[12px] border-r-[12px] border-t-[10.5px] border-l-transparent border-r-transparent transition-colors duration-200 ${borderClass}`}
+        />
       </div>
     </button>
   );

@@ -11,7 +11,7 @@ import type {
   HealthResponse
 } from '../models';
 
-import { customInstance } from '../../../fetch-mutator';
+import { reservationInstance } from '../../../fetch-mutator';
 
 export type getHealthLiveResponse200 = {
   data: HealthResponse
@@ -38,7 +38,7 @@ export const getGetHealthLiveUrl = () => {
  */
 export const getHealthLive = async ( options?: RequestInit): Promise<getHealthLiveResponse> => {
 
-  return customInstance<getHealthLiveResponse>(getGetHealthLiveUrl(),
+  return reservationInstance<getHealthLiveResponse>(getGetHealthLiveUrl(),
   {
     ...options,
     method: 'GET'
@@ -80,7 +80,7 @@ export const getGetHealthReadyUrl = () => {
  */
 export const getHealthReady = async ( options?: RequestInit): Promise<getHealthReadyResponse> => {
 
-  return customInstance<getHealthReadyResponse>(getGetHealthReadyUrl(),
+  return reservationInstance<getHealthReadyResponse>(getGetHealthReadyUrl(),
   {
     ...options,
     method: 'GET'

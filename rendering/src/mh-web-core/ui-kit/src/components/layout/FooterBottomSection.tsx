@@ -11,7 +11,9 @@ import type {
 
 const SUPPORTED_LOCALES = ["en", "th-TH", "zh"] as const;
 
-function normalizeLocaleSegment(segment: string | undefined): string | undefined {
+function normalizeLocaleSegment(
+  segment: string | undefined,
+): string | undefined {
   const normalized = segment?.trim().toLowerCase();
   if (!normalized) {
     return undefined;
@@ -21,7 +23,9 @@ function normalizeLocaleSegment(segment: string | undefined): string | undefined
     return "th-TH";
   }
 
-  return SUPPORTED_LOCALES.find((locale) => locale.toLowerCase() === normalized);
+  return SUPPORTED_LOCALES.find(
+    (locale) => locale.toLowerCase() === normalized,
+  );
 }
 
 function getLocaleFromPath(path: string | undefined): string | undefined {
@@ -40,7 +44,7 @@ export function FooterBottomSection({
       className={cn(
         "border-t border-white/20 bg-[#333333]",
         "container mx-auto flex flex-col gap-4 px-4 py-6 md:flex-row md:items-center md:justify-between",
-        className
+        className,
       )}
     >
       {children}
@@ -150,11 +154,15 @@ export function FooterLanguageSelector({
         disabled={languageSelector.languages.length <= 1}
         className={cn(
           "w-fit min-w-0 bg-transparent text-white border border-white/20 rounded px-2 py-0.5 text-xs cursor-pointer focus:outline-none focus:ring-1 focus:ring-white/50",
-          "disabled:opacity-50 disabled:cursor-not-allowed"
+          "disabled:opacity-50 disabled:cursor-not-allowed",
         )}
       >
         {languageSelector.languages.map((lang) => (
-          <option key={lang.code} value={lang.code} className="text-[#0e1934] bg-white">
+          <option
+            key={lang.code}
+            value={lang.code}
+            className="text-text-on-light-strong bg-white"
+          >
             {lang.label}
           </option>
         ))}

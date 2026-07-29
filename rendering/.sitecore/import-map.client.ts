@@ -13,11 +13,12 @@ import React from 'react';
 import { CloudSDK } from '@sitecore-cloudsdk/core/browser';
 import { pageView } from '@sitecore-cloudsdk/events/browser';
 import { useSitecore, RichText, Text, Link, Image, NextImage, AppPlaceholder, CdpHelper, Placeholder } from '@sitecore-content-sdk/nextjs';
-import { useSearchParams, useRouter, usePathname, useParams } from 'next/navigation';
-import { SearchProperty, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
+import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { SearchProperty, DEFAULT_LABELS, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
 import dayjs from 'dayjs';
+import { useTranslations, useLocale } from 'next-intl';
 import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
-import { usePropertyListing } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
+import { usePropertyListing, usePropertyListingFilters } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
 import { PropertyListingRouteSync } from 'src/app/[site]/[locale]/property-listing/_components/PropertyListingRouteSync';
 import { NoDataFallback } from 'src/utils/NoDataFallback';
@@ -25,13 +26,14 @@ import { PropertyDetailsStateProvider } from 'src/app/[site]/[locale]/property-d
 import { PropertyDetailsRouteSync } from 'src/app/[site]/[locale]/property-details/_components/PropertyDetailsRouteSync';
 import { usePropertyDetails, usePropertySearchParams } from 'src/app/[site]/[locale]/property-details/_state/usePropertyDetailsState';
 import { createNewReservation } from 'src/mh-web-core/sdk-api/src/reservation-api';
-import { Button, Header, CarouselSpotlight } from '@mhadm/core';
+import { Button, Header, FooterAtom, CarouselSpotlight, CardKeyPoints } from '@mhadm/core';
 import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
 import { cn } from 'lib/utils';
 import { IconName } from 'src/enumerations/Icon.enum';
 import componentMap from '.sitecore/component-map';
-import { useLocale } from 'next-intl';
+import NextLink from 'next/link';
+import { DynamicIcon } from 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon';
 import client from 'src/lib/sitecore-client';
 import config from 'sitecore.config';
 import { useBookingConfirmation } from 'src/app/[site]/[locale]/confirmation/_state/useBookingConfirmationState';
@@ -83,13 +85,13 @@ const importMap = [
       { name: 'useSearchParams', value: useSearchParams },
       { name: 'useRouter', value: useRouter },
       { name: 'usePathname', value: usePathname },
-      { name: 'useParams', value: useParams },
     ]
   },
   {
     module: '@mhadm/ui-kit',
     exports: [
       { name: 'SearchProperty', value: SearchProperty },
+      { name: 'DEFAULT_LABELS', value: DEFAULT_LABELS },
       { name: 'Hero', value: Hero },
       { name: 'Typography', value: Typography },
       { name: 'Button', value: Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4 },
@@ -100,6 +102,13 @@ const importMap = [
     module: 'dayjs',
     exports: [
       { name: 'default', value: dayjs },
+    ]
+  },
+  {
+    module: 'next-intl',
+    exports: [
+      { name: 'useTranslations', value: useTranslations },
+      { name: 'useLocale', value: useLocale },
     ]
   },
   {
@@ -115,6 +124,7 @@ const importMap = [
     module: 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState',
     exports: [
       { name: 'usePropertyListing', value: usePropertyListing },
+      { name: 'usePropertyListingFilters', value: usePropertyListingFilters },
     ]
   },
   {
@@ -165,7 +175,9 @@ const importMap = [
     exports: [
       { name: 'Button', value: Button },
       { name: 'Header', value: Header },
+      { name: 'FooterAtom', value: FooterAtom },
       { name: 'CarouselSpotlight', value: CarouselSpotlight },
+      { name: 'CardKeyPoints', value: CardKeyPoints },
     ]
   },
   {
@@ -199,9 +211,15 @@ const importMap = [
     ]
   },
   {
-    module: 'next-intl',
+    module: 'next/link',
     exports: [
-      { name: 'useLocale', value: useLocale },
+      { name: 'default', value: NextLink },
+    ]
+  },
+  {
+    module: 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon',
+    exports: [
+      { name: 'DynamicIcon', value: DynamicIcon },
     ]
   },
   {

@@ -1,14 +1,14 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { resolveBffBaseUrl } from "src/lib/env/bff";
+import { resolveReservationBaseUrl } from "src/lib/env/bff";
 
 async function proxyReservationsRequest(
   request: NextRequest,
   { params }: { params: Promise<{ path: string[] }> },
   method: string,
 ) {
-  const bffTarget = resolveBffBaseUrl();
+  const bffTarget = resolveReservationBaseUrl();
   const { path } = await params;
-  const upstream = `${bffTarget}/reservations/${path.join("/")}${request.nextUrl.search}`;
+  const upstream = `${bffTarget}/${path.join("/")}${request.nextUrl.search}`;
 
   try {
     const forwardedAuthorization = request.headers.get("authorization");
@@ -17,14 +17,19 @@ async function proxyReservationsRequest(
       request.headers.get("Idempotency-Key");
     const hasBody = ["POST", "PUT", "PATCH", "DELETE"].includes(method);
     const requestBody = hasBody ? await request.text() : undefined;
+    const resolvedLanguage = request.headers.get("x-language") ?? "en";
 
     const headers: Record<string, string> = {
       accept: "application/json",
+      "x-language": resolvedLanguage,
       ...(request.headers.get("x-channel")
         ? { "x-channel": request.headers.get("x-channel")! }
         : {}),
       ...(request.headers.get("accept-language")
         ? { "accept-language": request.headers.get("accept-language")! }
+        : {}),
+      ...(request.headers.get("x-currency")
+        ? { "x-currency": request.headers.get("x-currency")! }
         : {}),
       ...(request.headers.get("content-type")
         ? { "content-type": request.headers.get("content-type")! }

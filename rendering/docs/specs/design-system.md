@@ -1,234 +1,125 @@
-# Brand Design System Specification
+# Minor Hotels — Design System Documentation
 
-This document serves as the absolute technical source of truth for the brand identity transition. It captures colors, typography, global effects, and mappings from the Figma Design Direction into the application codebase. Always get the color, size from variable. Never define inline random/other variables. 
+This document serves as the absolute source of truth for the Minor Hotels design system, defining developer constraints, styling rules, and semantic variable mappings.
 
----
-
-## 1. Brand Color System
-
-The brand color palette consists of Main/Primary Colors, Secondary/Accent Colors, full Tonal Scales, and Functional Colors. These are mapped directly to custom CSS properties (`--colors-*`) and Tailwind v4 themes (`--color-*`).
-
-### 1.1 Main Colors (Core Brand Identity)
-
-These primary brand colors establish the premium, high-contrast, and luxury tone of the visual design.
-
-| Brand Name | Concept Role | Figma Token | CSS Custom Property | Hex Value | Core Intent & Placement |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Ink** | Primary Dark | `Navy 1000` | `--colors-brand-1000` | `#0E1934` | Background of major brand sections, dark header blocks, high-contrast hero layouts. |
-| **Slate** | Primary Muted | `Navy 700` | `--colors-brand-700` | `#323D5E` | Subheadings, secondary buttons, outline borders, dark interactive elements. |
-| **Misty** | Primary Light | `Navy 200` | `--colors-brand-200` | `#CACFE0` | Decorative cards, subtle dividers, accent frames, soft brand backgrounds. |
-| **Linen** | Warm Neutral | `Gold 200` | `--colors-gold-secondary-200` | `#F2EBD9` | Core text background of light-mode sections, premium cards, container borders. |
-
-*Note: Swatch swatch values map exactly to `Navy 1000`, `Navy 700` (`#2F4061` in block Swatch, `#323D5E` in Tonal Scale), `Navy 200`, and `Gold 200` respectively.*
-
-### 1.2 Secondary & Highlight Accent Colors
-
-| Brand Name | Role | Figma Token | CSS Custom Property | Hex Value | Core Intent & Placement |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Sand** | Secondary Warm | `Gold 300` | `--colors-gold-secondary-300` | `#E8DCBC` | Subtle highlights, section borders, button hovers, gold-neutral grids. |
-| **Brass** | Accent Metallic | `Gold 600` | `--colors-gold-secondary-600` | `#B0A078` | Special call-to-actions, hero text highlights, active state rings, stars/achievements. |
-| **Lagoon** | Primary Highlight | `Sky Blue 400` | `--colors-sky-400` | `#90CEF1` | Brand highlights, special status pills, high-visibility UI components, user benefits indicators. |
+All future UI development and component refactoring must strictly adhere to this specification.
 
 ---
 
-### 1.3 Full Brand Tonal Scales
+## Core Developer & AI Rules
 
-Tonal scales enable consistent shading, interaction hover effects, and programmatic focus states.
+### Rule 1: Forbid Raw Primitives & Hex Codes
 
-#### Navy (Primary Brand / `--colors-brand-*`)
-Used as the foundational scaling for UI components (cards, text, buttons, frames).
-- `100` : `#E5E8F0`
-- `200` : `#CACFE0` (Misty)
-- `300` : `#A8B0C9`
-- `400` : `#838DAD`
-- `500` : `#626D90`
-- `600` : `#475377`
-- `700` : `#323D5E` (Slate)
-- `800` : `#202B47`
-- `900` : `#161F38`
-- `1000`: `#0E1934` (Ink)
+No raw Tailwind primitive color classes (e.g., `bg-blue-500`, `text-amber-300`) or hardcoded arbitrary hex values (e.g., `text-[#13213c]`, `bg-[#fbf8f1]`) are allowed in component files. Always use the specified **Semantic Design Tokens** to maintain theme consistency.
 
-#### Gold (Secondary / `--colors-gold-secondary-*`)
-Provides the luxury warm-neutral accent and background layering.
-- `100` : `#FBF8F1`
-- `200` : `#F2EBD9` (Linen)
-- `300` : `#E8DCBC` (Sand)
-- `400` : `#D8C89B`
-- `500` : `#C4B286`
-- `600` : `#B0A078` (Brass)
-- `700` : `#998B68`
-- `800` : `#7E7355`
-- `900` : `#5D5640`
-- `1000`: `#3E3A2C`
+### Rule 2: Spacing Boundaries
 
-#### Sky Blue (Accent / Highlight / `--colors-sky-*`)
-Used for refreshing highlight highlights and interactive triggers.
-- `100` : `#EAF5FC`
-- `200` : `#CFE8F7`
-- `300` : `#AEDAF2`
-- `400` : `#90CEF1` (Lagoon)
-- `500` : `#6BB4DE`
-- `600` : `#4A95C4`
-- `700` : `#2F77A6`
-- `800` : `#1F5E89`
-- `900` : `#15486B`
-- `1000`: `#0E3551`
+- **Standard Tailwind Spacing:** Standard spacing utilities (`p-1`, `m-2`, `gap-3`) are **ONLY** permitted for minor, layout-agnostic micro-adjustments inside tight component containers.
+- **Semantic Layout & Structure Spacing:** All major structural gaps, container paddings, block margins, and layout columns **MUST** use the new semantic variables (e.g., `p-padding-lg`, `gap-inline-md`, `my-margin-dsk-lg`). Redefining numeric spacing keys is strictly forbidden.
 
-#### Neutral / Gray Scale (`--colors-gray-neutral-*`)
-Used for generic borders, structural content copy, and standard dark background states.
-- `100` : `#F5F5F5`
-- `200` : `#E8E8E8`
-- `300` : `#D4D4D4`
-- `400` : `#B8B8B8`
-- `500` : `#9A9A9A`
-- `600` : `#7A7A7A`
-- `700` : `#5C5C5C`
-- `800` : `#404040`
-- `900` : `#2A2A2A`
-- `1000`: `#171717`
+### Rule 3: Component Generation Alignment
 
-#### Base Elements
-- **White** : `#FFFFFF`
-- **Black** : `#000000`
+All future component generations or styling refactoring must strictly bind elements to the Minor Hotels theme collections defined below.
+
+### Rule 4: Component Reuse & Iconography
+
+Always utilize existing standard UI components (e.g., `<Button/>`, `<Typography/>`) before attempting to construct custom DOM elements from scratch. For any iconography, you **MUST** use the `<DynamicIcon/>` component. If the exact requested icon is not available in the local library, you must fall back to the nearest semantic equivalent rather than omitting the icon, leaving a placeholder, or importing an external library.
 
 ---
 
-### 1.4 Functional / Alert Colors
+## Semantic Tailwind Classes Cheat Sheet
 
-Functional states map to system validation, inline messaging, banner notifications, and field errors.
+### 1. Typography (Responsive Utility Classes)
 
-#### Information (`--colors-blue-*`)
-- `100` : `#E5F0FF` | `500` : `#2E7EDE` | `1000`: `#08234A`
+These responsive utility classes automatically scale down for mobile viewports (`max-width: 992px`) to ensure flawless mobile readability:
 
-#### Success (`--colors-success-*`)
-- `100` : `#E5F8EF` | `500` : `#1FA56A` | `1000`: `#052C1D`
+| Utility Class               | Typeface              | Desktop Font Size (LH) | Mobile Font Size (LH) | Tracking          | Primary Usage                              |
+| :-------------------------- | :-------------------- | :--------------------- | :-------------------- | :---------------- | :----------------------------------------- |
+| `typography-hero`           | Manuka Bold           | `170px` (`154px`)      | `96px` (`86px`)       | `0`               | Hero banner headings, splash pages         |
+| `typography-h1`             | Manuka Bold           | `128px` (`116px`)      | `72px` (`64px`)       | `0`               | Primary page titles, major section headers |
+| `typography-h2`             | Manuka Bold           | `96px` (`86px`)        | `54px` (`48px`)       | `0`               | Section headers                            |
+| `typography-h3`             | Manuka Bold           | `72px` (`64px`)        | `40px` (`36px`)       | `0`               | Subsection headers, prominent callouts     |
+| `typography-h4`             | Manuka Bold           | `56px` (`48px`)        | `30px` (`28px`)       | `0`               | Card titles, group labels                  |
+| `typography-h5`             | Manuka Bold           | `40px` (`36px`)        | `30px` (`28px`)       | `0`               | Small card titles, widget headers          |
+| `typography-subheading-sm`  | Plus Jakarta Sans SB  | `14px` (`20px`)        | `14px` (`20px`)       | `1.4px`           | Tags, badges, small labels                 |
+| `typography-subheading-md`  | Plus Jakarta Sans SB  | `16px` (`24px`)        | `16px` (`24px`)       | `1.6px`           | Interactive labels, list headers           |
+| `typography-subheading-lg`  | Plus Jakarta Sans SB  | `22px` (`30px`)        | `16px` (`24px`)       | `2.2px` / `1.6px` | Section subheadings                        |
+| `typography-subheading-xl`  | Plus Jakarta Sans SB  | `30px` (`42px`)        | `22px` (`28px`)       | `3px` / `2.2px`   | Featured subheading blocks                 |
+| `typography-subheading-2xl` | Plus Jakarta Sans SB  | `40px` (`56px`)        | `30px` (`42px`)       | `4px` / `3px`     | Major section subheadings                  |
+| `typography-body-xs`        | Plus Jakarta Sans Reg | `12px` (`18px`)        | `12px` (`18px`)       | `0`               | Legal footers, fine print, timestamps      |
+| `typography-body-sm`        | Plus Jakarta Sans Reg | `14px` (`20px`)        | `14px` (`20px`)       | `0`               | Secondary descriptions, captions           |
+| `typography-body-md`        | Plus Jakarta Sans Reg | `16px` (`24px`)        | `16px` (`24px`)       | `0`               | Default body text                          |
+| `typography-body-lg`        | Plus Jakarta Sans Reg | `22px` (`30px`)        | `16px` (`24px`)       | `0`               | Feature highlight descriptions             |
+| `typography-body-xl`        | Plus Jakarta Sans Reg | `30px` (`42px`)        | `22px` (`36px`)       | `0`               | Intro paragraphs, pull quotes              |
+| `typography-body-2xl`       | Plus Jakarta Sans Reg | `40px` (`56px`)        | `30px` (`42px`)       | `0`               | Hero introductory text block               |
+| `typography-button-sm`      | Plus Jakarta Sans Med | `14px` (`20px`)        | `14px` (`20px`)       | `0`               | Small action triggers, minor links         |
+| `typography-button-md`      | Plus Jakarta Sans Med | `16px` (`24px`)        | `16px` (`24px`)       | `0`               | Default buttons                            |
+| `typography-button-lg`      | Plus Jakarta Sans Med | `22px` (`28px`)        | `22px` (`28px`)       | `0`               | Prominent call-to-actions, hero CTAs       |
+| `typography-button-wide-sm` | Plus Jakarta Sans Med | `14px` (`20px`)        | `14px` (`20px`)       | `1.4px`           | Spaced action buttons (compact)            |
+| `typography-button-wide-md` | Plus Jakarta Sans Med | `16px` (`24px`)        | `16px` (`24px`)       | `1.6px`           | Spaced action buttons (standard)           |
+| `typography-button-wide-lg` | Plus Jakarta Sans Med | `22px` (`28px`)        | `22px` (`28px`)       | `2.2px`           | Spaced action buttons (large)              |
+| `typography-caption`        | Plus Jakarta Sans Med | `12px` (`18px`)        | `12px` (`18px`)       | `0`               | Image captions, subtle metadata            |
 
-#### Warning (`--colors-yellow-*` or `--colors-warning-*`)
-- `100` : `#FFF3E5` | `500` : `#E4881A` | `1000`: `#3F2204`
+### 2. Semantic Color Mappings
 
-#### Error (`--colors-error-*`)
-- `100` : `#FDEAEA` | `500` : `#D43838` (RED) | `1000`: `#380B0B`
+Reference these collections to apply colors contextually:
 
----
+- **Surfaces & Backgrounds:**
+  - `bg-base-sunken` (White surface)
+  - `bg-base-surface` (White default background)
+  - `bg-base-raised` (White raised surface)
+  - `bg-base-brand` (Navy `#13213c` brand surface)
+  - `bg-base-primary-lower` (Light gold `#fbf8f1` background)
+  - `bg-base-secondary-lower` (Light neutral `#f5f5f5` background)
+  - `bg-base-highlight-lower` (Soft gold `#e6dfce` highlight)
+  - `bg-base-highlight-medium` (Sky Blue `#90cef1` highlight)
+  - `bg-base-scrim-x-light` / `bg-base-scrim-light` / `bg-base-scrim-medium` / `bg-base-scrim-dark` (Standard modal overlay transparency ranges)
 
-## 2. Typography System
+- **Semantic Text Mappings:**
+  - `text-text-on-light-strong` (Navy `#13213c` on light surface)
+  - `text-text-on-light-medium` (Navy `#323d5e` on light surface)
+  - `text-text-on-light-subtle` (Neutral `#7a7a7a` on light surface)
+  - `text-text-on-light-muted` (Neutral `#d4d4d4` on light surface)
+  - `text-text-on-dark-strong` (White on dark/navy surface)
+  - `text-text-on-dark-medium` (Gold `#f3eee2` on dark/navy surface)
+  - `text-text-on-dark-subtle` (Neutral `#d4d4d4` on dark/navy surface)
+  - `text-text-on-dark-muted` (Neutral `#5c5c5c` on dark/navy surface)
 
-Our typography system operates on a **1.333 / Perfect Fourth** scale with clear, distinct roles assigned to headers, subheaders, body text, and caption labels.
+- **Semantic UI Mappings:**
+  - `text-ui-brand-primary-dark` (Navy `#13213c`)
+  - `text-ui-brand-primary-medium` (Navy `#323d5e`)
+  - `text-ui-brand-primary-light` (Navy `#838dad`)
+  - `text-ui-brand-primary-x-light` (Navy `#cacfe0`)
+  - `text-ui-brand-primary-2x-light` (Navy `#e5e8f0`)
 
-### 2.1 Core Font Families
+### 3. Spacing Mappings (Major Structure)
 
-| Role | Font Name | Styling Intent | CSS Variable Mapping |
-| :--- | :--- | :--- | :--- |
-| **Display / Headlines** | `Manuka` | Condensed, confident, and unmistakable. Handled exclusively in **Bold**. Used to anchor hero moments and give our brand its signature premium voice. | `var(--font-family-display)` |
-| **Subheadings & UI** | `Plus Jakarta Sans` | Clean geometry with friendly curves. Workhorse of all main interfaces, subheadings, navigation components, copy body, and buttons. | `var(--font-family-body)` |
-| **Fallback Approach** | `Noto Sans` | Geometrically balanced curves, supporting global locales (Arabic, SC, TC, JP, KR, Thai). | `var(--font-family-secondary)` |
+- **Inline Horizontal Spacing (`gap-inline-*`, `px-inline-*`):**
+  - `gap-inline-xxs` (`2px`), `gap-inline-xs` (`4px`), `gap-inline-md` (`8px`), `gap-inline-lg` (`12px`), `gap-inline-xl` (`16px`), `gap-inline-2xl` (`20px`), `gap-inline-3xl` (`24px`), `gap-inline-4xl` (`32px`), `gap-inline-5xl` (`40px`), `gap-inline-6xl` (`56px`), `gap-inline-7xl` (`72px`)
 
----
+- **Stack Vertical Spacing (`gap-stack-*`, `py-stack-*`):**
+  - `gap-stack-xxs` (`2px`), `gap-stack-xs` (`4px`), `gap-stack-md` (`8px`), `gap-stack-lg` (`12px`), `gap-stack-xl` (`16px`), `gap-stack-2xl` (`20px`), `gap-stack-3xl` (`24px`), `gap-stack-4xl` (`32px`), `gap-stack-5xl` (`40px`), `gap-stack-6xl` (`48px`), `gap-stack-7xl` (`56px`), `gap-stack-8xl` (`64px`), `gap-stack-9xl` (`72px`)
 
-### 2.2 Complete Type Scale Specs
+- **Container Padding (`p-padding-*`):**
+  - `p-padding-none` (`0px`), `p-padding-3xs` (`2px`), `p-padding-2xs` (`4px`), `p-padding-xs` (`8px`), `p-padding-md` (`12px`), `p-padding-lg` (`16px`), `p-padding-xl` (`20px`), `p-padding-2xl` (`24px`), `p-padding-3xl` (`32px`), `p-padding-4xl` (`40px`), `p-padding-5xl` (`48px`), `p-padding-6xl` (`64px`), `p-padding-7xl` (`72px`)
 
-Sizes are specified in pixels with exact relative `rem` conversions (using `16px` baseline):
+- **Page-Level Layout Margins (`mx-margin-dsk-*`, `mx-margin-mob-*`):**
+  - Desktop: `mx-margin-dsk-none` (`0px`), `mx-margin-dsk-xs` (`12px`), `mx-margin-dsk-md` (`16px`), `mx-margin-dsk-lg` (`24px`), `mx-margin-dsk-xl` (`32px`), `mx-margin-dsk-2xl` (`40px`), `mx-margin-dsk-3xl` (`48px`)
+  - Mobile (Standard layout padding): `mx-margin-mob-none` (`0px`), `mx-margin-mob-xs` (`12px`), `mx-margin-mob-md-3xl` (`16px`)
 
-#### Hero & Page Headers (Manuka)
-- **Hero** : `170px` (10.625rem) / line-height: `154px` (9.625rem) | letter-spacing: `0%` | Weight: **Bold**
-- **Heading 1**: `128px` (8.0rem) / line-height: `116px` (7.25rem) | letter-spacing: `0%` | Weight: **Bold**
-- **Heading 2**: `96px` (6.0rem) / line-height: `86px` (5.375rem) | letter-spacing: `0%` | Weight: **Bold**
-- **Heading 3**: `72px` (4.5rem) / line-height: `64px` (4.0rem) | letter-spacing: `0%` | Weight: **Bold**
-- **Heading 4**: `54px` (3.375rem) / line-height: `48px` (3.0rem) | letter-spacing: `0%` | Weight: **Bold**
-- **Heading 5**: `40px` (2.5rem) / line-height: `36px` (2.25rem) | letter-spacing: `0%` | Weight: **Bold**
+### 4. Corner Radius (`rounded-*`):
 
-#### Subheadings (Plus Jakarta Sans — Uppercase)
-- **Subheading 1**: `40px` (2.5rem) / line-height: `56px` (3.5rem) | letter-spacing: `20%` (0.5rem) | Weight: **Medium**
-- **Subheading 2**: `30px` (1.875rem) / line-height: `42px` (2.625rem) | letter-spacing: `20%` (0.375rem) | Weight: **Medium**
-- **Subheading 3**: `22px` (1.375rem) / line-height: `30px` (1.875rem) | letter-spacing: `20%` (0.275rem) | Weight: **Medium**
-- **Subheading 4**: `16px` (1.0rem) / line-height: `24px` (1.5rem) | letter-spacing: `20%` (0.2rem) | Weight: **Medium**
+- `rounded-none` (`0px`)
+- `rounded-xs` (`4px`)
+- `rounded-sm` (`6px`)
+- `rounded-md` (`8px`)
+- `rounded-lg` (`16px`)
+- `rounded-xl` (`24px`)
+- `rounded-full` (`999px`)
 
-#### Body Text & General Copy (Plus Jakarta Sans)
-- **Body L** : `22px` (1.375rem) / line-height: `30px` (1.875rem) | letter-spacing: `0%` | Weight: **Regular**
-- **Body M** : `16px` (1.0rem) / line-height: `24px` (1.5rem) | letter-spacing: `0%` | Weight: **Regular**
-- **Body S** : `14px` (0.875rem) / line-height: `20px` (1.25rem) | letter-spacing: `0%` | Weight: **Regular**
-- **Caption**: `12px` (0.75rem) / line-height: `18px` (1.125rem) | letter-spacing: `0%` | Weight: **Regular**
+### 5. Border Widths (`border-*`):
 
----
-
-### 2.3 Interactive Element Scales (Buttons)
-
-Button scales ensure readable, clickable boundaries with proper tracking. All fonts leverage `Plus Jakarta Sans` with **Medium (500)** weights.
-
-#### Uppercase Buttons
-- **Button L (Uppercase)**: `22px` (1.375rem) / line-height: `28px` (1.75rem) | letter-spacing: `10%` (0.137rem)
-- **Button M (Uppercase)**: `16px` (1.0rem) / line-height: `24px` (1.5rem) | letter-spacing: `10%` (0.1rem)
-- **Button S (Uppercase)**: `14px` (0.875rem) / line-height: `20px` (1.25rem) | letter-spacing: `10%` (0.087rem)
-
-#### Standard Case Buttons
-- **Button L**: `22px` (1.375rem) / line-height: `28px` (1.75rem) | letter-spacing: `0%`
-- **Button M**: `16px` (1.0rem) / line-height: `24px` (1.5rem) | letter-spacing: `0%`
-- **Button S**: `14px` (0.875rem) / line-height: `20px` (1.25rem) | letter-spacing: `0%`
-
----
-
-## 3. Global Structural Styles & Effects
-
-Global effects establish consistent spatial depth, hierarchy, and focal blurs in modal layering, dropdown systems, headers, and container blocks.
-
-### 3.1 Depth & Elevation (Shadows)
-
-The bright visual layout establishes **three tiers** of spatial elevation depending on component scale and function.
-
-| Tier Name | Box Shadow Value | RGBA/Alpha Channel | CSS Value | Core Use Case |
-| :--- | :--- | :--- | :--- | :--- |
-| **High** | `0px 28px 40px 0px` | `rgba(0, 0, 0, 0.25)` | `0 28px 40px rgba(0,0,0,0.25)` | Modals, major popups, global overlays, floating premium frames. |
-| **Medium** | `0px 10px 30px 0px` | `rgba(0, 0, 0, 0.25)` | `0 10px 30px rgba(0,0,0,0.25)` | Large hover lists, megamenus, desktop sidebar overlays. |
-| **Low** | `0px 5px 10px 4px` | `rgba(0, 0, 0, 0.25)` | `0 5px 10px 4px rgba(0,0,0,0.25)`| Tooltips, button focus states, interactive small-card hover boundaries. |
-
-### 3.2 Acrylic & Translucency (Blurs)
-
-Used to build overlays, frosted-glass header banners, and drawer background blur systems.
-
-- **Heavy Backdrop Blur**: `20px` (utility: `backdrop-blur-xl`)
-- **Light Backdrop Blur**: `8px` (utility: `backdrop-blur-md`)
-
----
-
-## 4. Technical Integration Guide (How to Modify)
-
-This design system is programmatically powered by Next.js and Tailwind CSS v4 in the `rendering/` host.
-
-### 4.1 Modifying Theme Variables
-
-1. Go to `rendering/src/mh-web-core/ui-kit/src/themes/design-tokens.css`.
-2. Locate the color block you wish to update (e.g. `Brand Colors - Navy` or `Gold Secondary Colors`).
-3. Modify the hex value inside the `:root` pseudo-class:
-   ```css
-   /* Example: Updating Linen Primary Background Color */
-   --colors-gold-secondary-200: #F2EBD9; /* New Brand Linen Color */
-   ```
-
-### 4.2 Tailwind Utility Configuration
-
-Tailwind v4 theme values map directly using the `@theme` directive in `rendering/src/mh-web-core/ui-kit/src/themes/tailwind-theme.css`:
-```css
-@theme {
-  /* This wires CSS Custom Property into tailwind utility "bg-brand-1000" */
-  --color-brand-1000: var(--colors-brand-1000);
-}
-```
-Any changes made in `design-tokens.css` propagate automatically throughout the entire system via these bindings. No recompilation or build configuration edits are required.
-
-## Component Generation Rules
-
-When generating code:
-
-1. Never use icons directly from libraries.
-2. Always use `DynamicIcon`.
-3. Reuse existing design-system components before creating new ones.
-4. New design tokens must be added to the global token collection.
-5. Every new component must include:
-   - Component file
-   - Storybook story
-   - Documentation
-6. Components should follow Atomic Design:
-   - Atom
-   - Molecule
-   - Organism
-7. Avoid page-specific components unless reuse is impossible.
+- `border-xs` (`0.5px`)
+- `border-sm` (`1px`)
+- `border-md` (`2px`)
+- `border-lg` (`2px`)

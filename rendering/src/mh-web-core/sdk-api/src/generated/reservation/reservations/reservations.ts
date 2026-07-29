@@ -16,7 +16,7 @@ import type {
   GetReservationResponse
 } from '../models';
 
-import { customInstance } from '../../../fetch-mutator';
+import { reservationInstance } from '../../../fetch-mutator';
 
 export type getReservationResponse200 = {
   data: GetReservationResponse
@@ -52,7 +52,7 @@ export const getGetReservationUrl = (reservationId: string,) => {
 
 
 
-  return `/reservations/v1/reservations/${reservationId}`
+  return `/v1/reservations/${reservationId}`
 }
 
 /**
@@ -62,7 +62,7 @@ export const getGetReservationUrl = (reservationId: string,) => {
  */
 export const getReservation = async (reservationId: string, options?: RequestInit): Promise<getReservationResponse> => {
 
-  return customInstance<getReservationResponse>(getGetReservationUrl(reservationId),
+  return reservationInstance<getReservationResponse>(getGetReservationUrl(reservationId),
   {
     ...options,
     method: 'GET'
@@ -106,7 +106,7 @@ export const getCreateReservationUrl = () => {
 
 
 
-  return `/reservations/v1/reservations`
+  return `/v1/reservations`
 }
 
 /**
@@ -116,7 +116,7 @@ export const getCreateReservationUrl = () => {
  */
 export const createReservation = async (createReservationRequest: CreateReservationRequest, options?: RequestInit): Promise<createReservationResponse> => {
 
-  return customInstance<createReservationResponse>(getCreateReservationUrl(),
+  return reservationInstance<createReservationResponse>(getCreateReservationUrl(),
   {
     ...options,
     method: 'POST',
@@ -165,7 +165,7 @@ export const getConfirmReservationUrl = (reservationId: string,) => {
 
 
 
-  return `/reservations/v1/reservations/${reservationId}/confirm`
+  return `/v1/reservations/${reservationId}/confirm`
 }
 
 /**
@@ -176,7 +176,7 @@ export const getConfirmReservationUrl = (reservationId: string,) => {
 export const confirmReservation = async (reservationId: string,
     confirmReservationRequest: ConfirmReservationRequest, options?: RequestInit): Promise<confirmReservationResponse> => {
 
-  return customInstance<confirmReservationResponse>(getConfirmReservationUrl(reservationId),
+  return reservationInstance<confirmReservationResponse>(getConfirmReservationUrl(reservationId),
   {
     ...options,
     method: 'PATCH',
@@ -220,7 +220,7 @@ export const getCancelReservationUrl = (reservationId: string,) => {
 
 
 
-  return `/reservations/v1/reservations/${reservationId}/cancel`
+  return `/v1/reservations/${reservationId}/cancel`
 }
 
 /**
@@ -230,7 +230,7 @@ export const getCancelReservationUrl = (reservationId: string,) => {
  */
 export const cancelReservation = async (reservationId: string, options?: RequestInit): Promise<cancelReservationResponse> => {
 
-  return customInstance<cancelReservationResponse>(getCancelReservationUrl(reservationId),
+  return reservationInstance<cancelReservationResponse>(getCancelReservationUrl(reservationId),
   {
     ...options,
     method: 'POST'

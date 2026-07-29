@@ -130,10 +130,7 @@ export default function RootLayout({
 
   return (
     <footer className={cn("flex flex-col bg-[#333333] text-white", className)}>
-      <Footer
-        waveColor={waveColor}
-        waveBackgroundColor={waveBackgroundColor}
-      >
+      <Footer waveColor={waveColor} waveBackgroundColor={waveBackgroundColor}>
         <div data-slot="footer-main" className="container mx-auto px-8 py-12">
           {hasTop && (
             <FooterTopSection>

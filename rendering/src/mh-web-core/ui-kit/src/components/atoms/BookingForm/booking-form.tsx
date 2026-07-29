@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { DiscoveryModal } from "../DiscoveryModal/discovery-modal";
 import { DynamicIcon } from "../../../assets/icons/DynamicIcon";
+import { Button } from "../Button/button";
 import { isValidEmailAddress } from "../../../lib/email-validation";
 
 export interface GuestInfo {
@@ -215,18 +216,21 @@ export const BookingForm: React.FC<BookingFormProps> = ({
   const activeErrors = validateBookingFields(guests, phoneNumber);
 
   return (
-    <div className="flex flex-col gap-[12px] py-[24px] w-full font-sans text-[#13213c] select-none">
+    <div className="flex flex-col gap-stack-lg py-padding-2xl w-full text-text-on-light-strong select-none">
       {/* Cancellation Notice Alert Box */}
-      <div className="bg-[#e5f0ff] border border-solid border-[#1a66bf] flex gap-[8px] items-center p-[12px] w-full">
-        <DynamicIcon name="info" className="w-6 h-6 text-[#1a66bf] shrink-0" />
-        <div className="flex-1 flex flex-col items-start justify-center leading-[20px]">
-          <p className="font-normal text-[#1a66bf] text-[14px]">
+      <div className="bg-base-information border border-solid border-base-information flex gap-inline-md items-center p-padding-md w-full">
+        <DynamicIcon
+          name="info"
+          className="w-6 h-6 text-text-on-light-information shrink-0"
+        />
+        <div className="flex-1 flex flex-col items-start justify-center gap-stack-xxs">
+          <p className="text-text-on-light-information typography-body-sm">
             {freeCancellationNotice}
           </p>
           {cancellationPolicyLink || (
             <button
               type="button"
-              className="font-bold text-[#1a66bf] text-[14px] underline cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
+              className="text-text-on-light-information typography-body-sm font-bold cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
             >
               Cancellation Policy
             </button>
@@ -235,59 +239,60 @@ export const BookingForm: React.FC<BookingFormProps> = ({
       </div>
 
       {/* 1. ACCORDION: Guest Details */}
-      <div className="bg-white px-[16px] w-full flex flex-col items-start relative">
+      <div className="bg-base-surface px-padding-lg w-full flex flex-col items-start relative">
         <button
           type="button"
           onClick={() => setIsGuestOpen(!isGuestOpen)}
-          className="flex gap-[16px] items-center py-[20px] w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
+          className="flex gap-inline-xl items-center py-padding-xl w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <span className="font-bold text-[#141a32] text-[16px] tracking-[1.6px] uppercase">
+          <span className="typography-subheading-md font-bold text-text-on-light-strong uppercase">
             {guestDetailsHeading}
           </span>
           <DynamicIcon
             name="chevron-down-small"
-            className={`w-6 h-6 text-[#13213c] shrink-0 transition-transform duration-300 ${isGuestOpen ? "rotate-180" : ""}`}
+            className={`w-6 h-6 text-text-on-light-strong shrink-0 transition-transform duration-300 ${isGuestOpen ? "rotate-180" : ""}`}
           />
         </button>
 
         {isGuestOpen && (
-          <div className="flex flex-col gap-[16px] pb-[16px] w-full items-start">
+          <div className="flex flex-col gap-stack-xl pb-padding-lg w-full items-start">
             {/* Map over dynamic array of guests */}
             {guests.map((guest, idx) => (
               <div
                 key={idx}
-                className={`flex flex-col gap-[16px] w-full ${
+                className={`flex flex-col gap-stack-xl w-full ${
                   idx > 0
-                    ? "border-t border-solid border-[#e5e5e5] pt-[16px]"
+                    ? "border-t border-solid border-outline-ghost pt-padding-lg"
                     : ""
                 }`}
               >
                 {/* Guest Block Header */}
                 <div className="flex justify-between items-center w-full">
-                  <h4 className="text-[14px] font-bold uppercase tracking-[1.6px] text-[#13213c]">
+                  <h4 className="typography-subheading-sm font-bold uppercase text-text-on-light-strong">
                     {idx === 0
                       ? "Primary Guest (Contact Booker)"
                       : `Additional Guest ${idx + 1}`}
                   </h4>
                   {idx > 0 && (
-                    <button
-                      type="button"
+                    <Button
+                      type="tertiary"
+                      size="S"
                       onClick={() => onRemoveGuest(idx)}
-                      className="text-red-600 font-bold uppercase text-[12px] tracking-wider cursor-pointer border-0 bg-transparent p-0 hover:opacity-85"
+                      className="text-text-on-light-error font-bold uppercase"
                     >
                       Remove
-                    </button>
+                    </Button>
                   )}
                 </div>
 
                 {/* First Name */}
-                <div className="flex flex-col gap-[4px] w-full items-start">
+                <div className="flex flex-col gap-stack-xs w-full items-start">
                   <label
-                    className={`text-[14px] font-normal leading-[20px] ${
+                    className={`typography-body-sm font-normal ${
                       activeErrors[`guest-${idx}-firstName`] &&
                       (touched[`guest-${idx}-firstName`] || showAllErrors)
-                        ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        ? "text-text-on-light-error font-semibold"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {firstNameLabel}
@@ -299,31 +304,31 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       onGuestChange(idx, "firstName", e.target.value)
                     }
                     onBlur={() => handleBlur(`guest-${idx}-firstName`)}
-                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                    className={`w-full h-11 border border-solid px-padding-md outline-none text-text-on-light-strong typography-body-sm font-medium bg-base-surface focus:border-base-brand transition-colors ${
                       activeErrors[`guest-${idx}-firstName`] &&
                       (touched[`guest-${idx}-firstName`] || showAllErrors)
-                        ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                        : "border-[#b8b8b8]"
+                        ? "border-outline-error focus:border-outline-error bg-base-error/10"
+                        : "border-outline-subtle"
                     }`}
                     placeholder="First Name"
                     required
                   />
                   {activeErrors[`guest-${idx}-firstName`] &&
                     (touched[`guest-${idx}-firstName`] || showAllErrors) && (
-                      <span className="text-xs text-red-600 font-medium">
+                      <span className="typography-body-xs text-text-on-light-error font-medium">
                         {activeErrors[`guest-${idx}-firstName`]}
                       </span>
                     )}
                 </div>
 
                 {/* Last Name */}
-                <div className="flex flex-col gap-[4px] w-full items-start">
+                <div className="flex flex-col gap-stack-xs w-full items-start">
                   <label
-                    className={`text-[14px] font-normal leading-[20px] ${
+                    className={`typography-body-sm font-normal ${
                       activeErrors[`guest-${idx}-lastName`] &&
                       (touched[`guest-${idx}-lastName`] || showAllErrors)
-                        ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        ? "text-text-on-light-error font-semibold"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {lastNameLabel}
@@ -335,31 +340,31 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       onGuestChange(idx, "lastName", e.target.value)
                     }
                     onBlur={() => handleBlur(`guest-${idx}-lastName`)}
-                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                    className={`w-full h-11 border border-solid px-padding-md outline-none text-text-on-light-strong typography-body-sm font-medium bg-base-surface focus:border-base-brand transition-colors ${
                       activeErrors[`guest-${idx}-lastName`] &&
                       (touched[`guest-${idx}-lastName`] || showAllErrors)
-                        ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                        : "border-[#b8b8b8]"
+                        ? "border-outline-error focus:border-outline-error bg-base-error/10"
+                        : "border-outline-subtle"
                     }`}
                     placeholder="Last Name"
                     required
                   />
                   {activeErrors[`guest-${idx}-lastName`] &&
                     (touched[`guest-${idx}-lastName`] || showAllErrors) && (
-                      <span className="text-xs text-red-600 font-medium">
+                      <span className="typography-body-xs text-text-on-light-error font-medium">
                         {activeErrors[`guest-${idx}-lastName`]}
                       </span>
                     )}
                 </div>
 
                 {/* Email Address */}
-                <div className="flex flex-col gap-[4px] w-full items-start">
+                <div className="flex flex-col gap-stack-xs w-full items-start">
                   <label
-                    className={`text-[14px] font-normal leading-[20px] ${
+                    className={`typography-body-sm font-normal ${
                       activeErrors[`guest-${idx}-emailAddress`] &&
                       (touched[`guest-${idx}-emailAddress`] || showAllErrors)
-                        ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        ? "text-text-on-light-error font-semibold"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {emailLabel}
@@ -371,31 +376,31 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                       onGuestChange(idx, "emailAddress", e.target.value)
                     }
                     onBlur={() => handleBlur(`guest-${idx}-emailAddress`)}
-                    className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                    className={`w-full h-11 border border-solid px-padding-md outline-none text-text-on-light-strong typography-body-sm font-medium bg-base-surface focus:border-base-brand transition-colors ${
                       activeErrors[`guest-${idx}-emailAddress`] &&
                       (touched[`guest-${idx}-emailAddress`] || showAllErrors)
-                        ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                        : "border-[#b8b8b8]"
+                        ? "border-outline-error focus:border-outline-error bg-base-error/10"
+                        : "border-outline-subtle"
                     }`}
                     placeholder="Email Address"
                     required
                   />
                   {activeErrors[`guest-${idx}-emailAddress`] &&
                     (touched[`guest-${idx}-emailAddress`] || showAllErrors) && (
-                      <span className="text-xs text-red-600 font-medium">
+                      <span className="typography-body-xs text-text-on-light-error font-medium">
                         {activeErrors[`guest-${idx}-emailAddress`]}
                       </span>
                     )}
                 </div>
 
                 {/* Nationality Dropdown */}
-                <div className="flex flex-col gap-[4px] w-full items-start">
+                <div className="flex flex-col gap-stack-xs w-full items-start">
                   <label
-                    className={`text-[14px] font-normal leading-[20px] ${
+                    className={`typography-body-sm font-normal ${
                       activeErrors[`guest-${idx}-nationality`] &&
                       (touched[`guest-${idx}-nationality`] || showAllErrors)
-                        ? "text-red-600 font-semibold"
-                        : "text-[#13213c]"
+                        ? "text-text-on-light-error font-semibold"
+                        : "text-text-on-light-strong"
                     }`}
                   >
                     {nationalityLabel}
@@ -407,11 +412,11 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                         onGuestChange(idx, "nationality", e.target.value)
                       }
                       onBlur={() => handleBlur(`guest-${idx}-nationality`)}
-                      className={`w-full h-[44px] border border-solid px-[12px] bg-white outline-none text-[#13213c] text-[14px] font-sans font-medium focus:border-[#13213c] transition-colors cursor-pointer appearance-none ${
+                      className={`w-full h-11 border border-solid px-padding-md bg-base-surface outline-none text-text-on-light-strong typography-body-sm font-medium focus:border-base-brand transition-colors cursor-pointer appearance-none ${
                         activeErrors[`guest-${idx}-nationality`] &&
                         (touched[`guest-${idx}-nationality`] || showAllErrors)
-                          ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                          : "border-[#b8b8b8]"
+                          ? "border-outline-error focus:border-outline-error bg-base-error/10"
+                          : "border-outline-subtle"
                       }`}
                     >
                       {nationalities && nationalities.length > 0 ? (
@@ -431,12 +436,12 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                     </select>
                     <DynamicIcon
                       name="chevron-down-small"
-                      className="w-5 h-5 text-[#13213c] shrink-0 pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
+                      className="w-5 h-5 text-text-on-light-strong shrink-0 pointer-events-none absolute right-padding-md top-1/2 -translate-y-1/2"
                     />
                   </div>
                   {activeErrors[`guest-${idx}-nationality`] &&
                     (touched[`guest-${idx}-nationality`] || showAllErrors) && (
-                      <span className="text-xs text-red-600 font-medium mt-1">
+                      <span className="typography-body-xs text-text-on-light-error font-medium mt-1">
                         {activeErrors[`guest-${idx}-nationality`]}
                       </span>
                     )}
@@ -444,16 +449,16 @@ export const BookingForm: React.FC<BookingFormProps> = ({
 
                 {/* Contact Phone (Only for primary contact/Guest 1) */}
                 {idx === 0 && (
-                  <div className="flex gap-[16px] w-full items-start">
-                    <div className="flex-1 flex flex-col gap-[4px] items-start">
-                      <label className="text-[14px] font-normal text-[#13213c] leading-[20px] truncate w-full">
+                  <div className="flex gap-inline-xl w-full items-start">
+                    <div className="flex-1 flex flex-col gap-stack-xs items-start">
+                      <label className="typography-body-sm font-normal text-text-on-light-strong leading-[20px] truncate w-full">
                         {countryCodeLabel}
                       </label>
                       <div className="relative w-full">
                         <select
                           value={countryCode}
                           onChange={(e) => onCountryCodeChange(e.target.value)}
-                          className="w-full h-[44px] border border-solid border-[#b8b8b8] px-[12px] bg-white outline-none text-[#13213c] text-[14px] font-sans font-medium focus:border-[#13213c] transition-colors cursor-pointer appearance-none"
+                          className="w-full h-11 border border-solid border-outline-subtle px-padding-md bg-base-surface outline-none text-text-on-light-strong typography-body-sm font-medium focus:border-base-brand transition-colors cursor-pointer appearance-none"
                         >
                           {countryCodes && countryCodes.length > 0 ? (
                             countryCodes.map((cc) => (
@@ -472,17 +477,17 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                         </select>
                         <DynamicIcon
                           name="chevron-down-small"
-                          className="w-5 h-5 text-[#13213c] shrink-0 pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
+                          className="w-5 h-5 text-text-on-light-strong shrink-0 pointer-events-none absolute right-padding-md top-1/2 -translate-y-1/2"
                         />
                       </div>
                     </div>
-                    <div className="flex-1 flex flex-col gap-[4px] items-start">
+                    <div className="flex-1 flex flex-col gap-stack-xs items-start">
                       <label
-                        className={`text-[14px] font-normal leading-[20px] ${
+                        className={`typography-body-sm font-normal ${
                           activeErrors["phoneNumber"] &&
                           (touched["phoneNumber"] || showAllErrors)
-                            ? "text-red-600 font-semibold"
-                            : "text-[#13213c]"
+                            ? "text-text-on-light-error font-semibold"
+                            : "text-text-on-light-strong"
                         }`}
                       >
                         {phoneNumberLabel}
@@ -492,17 +497,17 @@ export const BookingForm: React.FC<BookingFormProps> = ({
                         value={phoneNumber}
                         onChange={(e) => onPhoneNumberChange(e.target.value)}
                         onBlur={() => handleBlur("phoneNumber")}
-                        className={`w-full h-[44px] border border-solid px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium bg-white focus:border-[#13213c] transition-colors ${
+                        className={`w-full h-11 border border-solid px-padding-md outline-none text-text-on-light-strong typography-body-sm font-medium bg-base-surface focus:border-base-brand transition-colors ${
                           activeErrors["phoneNumber"] &&
                           (touched["phoneNumber"] || showAllErrors)
-                            ? "border-red-600 focus:border-red-600 bg-red-50/10"
-                            : "border-[#b8b8b8]"
+                            ? "border-outline-error focus:border-outline-error bg-base-error/10"
+                            : "border-outline-subtle"
                         }`}
                         placeholder="06-666-6666"
                       />
                       {activeErrors["phoneNumber"] &&
                         (touched["phoneNumber"] || showAllErrors) && (
-                          <span className="text-xs text-red-600 font-medium">
+                          <span className="typography-body-xs text-text-on-light-error font-medium">
                             {activeErrors["phoneNumber"]}
                           </span>
                         )}
@@ -513,88 +518,87 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             ))}
 
             {/* ADD MORE GUESTS Button */}
-            <button
-              type="button"
+            <Button
+              type="tertiary"
               onClick={onAddMoreGuests}
-              className="flex h-[40px] items-center justify-center cursor-pointer border-0 bg-transparent p-0 hover:opacity-85 focus:outline-none"
+              className="typography-subheading-sm font-semibold text-text-on-light-strong uppercase px-0"
             >
-              <span className="font-semibold text-[#13213c] text-[14px] tracking-[1.4px] uppercase underline">
-                {addGuestsLabel}
-              </span>
-            </button>
+              {addGuestsLabel}
+            </Button>
           </div>
         )}
       </div>
 
       {/* 3. ACCORDION: Promo Code */}
-      <div className="bg-white px-[16px] w-full flex flex-col items-start relative">
+      <div className="bg-base-surface px-padding-lg w-full flex flex-col items-start relative">
         <button
           type="button"
           onClick={() => setIsPromoOpen(!isPromoOpen)}
-          className="flex gap-[16px] items-center py-[20px] w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
+          className="flex gap-inline-xl items-center py-padding-xl w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <span className="font-bold text-[#141a32] text-[16px] tracking-[1.6px] uppercase">
+          <span className="typography-subheading-md font-bold text-text-on-light-strong uppercase">
             {promoCodeHeading}
           </span>
           <DynamicIcon
             name="chevron-down-small"
-            className={`w-6 h-6 text-[#13213c] shrink-0 transition-transform duration-300 ${isPromoOpen ? "rotate-180" : ""}`}
+            className={`w-6 h-6 text-text-on-light-strong shrink-0 transition-transform duration-300 ${isPromoOpen ? "rotate-180" : ""}`}
           />
         </button>
 
         {isPromoOpen && (
-          <div className="flex flex-col gap-[16px] pb-[16px] w-full items-start">
-            <p className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px]">
+          <div className="flex flex-col gap-stack-xl pb-padding-lg w-full items-start">
+            <p className="text-text-on-light-strong typography-body-md">
               {promoCodeDesc}
             </p>
-            <div className="flex flex-col gap-[4px] w-full items-start">
-              <label className="text-[14px] font-normal text-[#13213c] leading-[20px]">
+            <div className="flex flex-col gap-stack-xs w-full items-start">
+              <label className="typography-body-sm font-normal text-text-on-light-strong">
                 {promoCodeLabel}
               </label>
               <input
                 type="text"
                 value={promoCode}
                 onChange={(e) => onPromoCodeChange(e.target.value)}
-                className="w-full h-[44px] border border-solid border-[#b8b8b8] px-[12px] outline-none text-[#13213c] text-[14px] font-sans font-medium uppercase bg-white focus:border-[#13213c] transition-colors"
+                className="w-full h-11 border border-solid border-outline-subtle px-padding-md outline-none text-text-on-light-strong typography-body-sm font-medium uppercase bg-base-surface focus:border-base-brand transition-colors"
                 placeholder="Promo Code"
                 disabled={isPromoCodeApplied}
               />
             </div>
             {promoCodeError && (
-              <p className="text-xs text-red-600 font-medium">
+              <p className="typography-body-xs text-text-on-light-error font-medium">
                 {promoCodeError}
               </p>
             )}
             {isPromoCodeApplied && (
-              <p className="text-xs text-green-700 font-semibold">
+              <p className="typography-body-xs text-text-on-light-success font-semibold">
                 Promo code successfully applied!
               </p>
             )}
-            <button
-              type="button"
+            <Button
+              type="primary"
+              size="M"
               onClick={onApplyPromoCode}
-              className="bg-[#13213c] hover:opacity-90 font-medium font-sans text-white text-[16px] leading-[24px] tracking-[1.6px] uppercase py-[12px] px-[20px] border-0 transition-all cursor-pointer focus:outline-none"
+              className="w-fit"
             >
               {isPromoCodeApplied ? "Remove" : promoCodeApplyLabel}
-            </button>
+            </Button>
           </div>
         )}
       </div>
 
       {/* 4. SECTION: Use Discovery Dollars */}
-      <div className="bg-white px-[16px] py-[16px] w-full flex flex-col gap-[16px] items-start relative">
-        <span className="font-bold text-[#13213c] text-[16px] tracking-[1.6px] uppercase">
+      <div className="bg-base-surface px-padding-lg py-padding-lg w-full flex flex-col gap-stack-xl items-start relative">
+        <span className="typography-subheading-md font-bold text-text-on-light-strong uppercase">
           {useDiscoveryDollarsHeading}
         </span>
-        <div className="flex justify-between items-center w-full gap-[16px]">
+        <div className="flex justify-between items-center w-full gap-inline-xl">
           <div className="flex flex-col justify-center">
-            <p className="font-bold text-[#998b68] text-[30px] leading-[42px]">
+            <p className="font-bold text-brand-minor-gold-700 typography-subheading-xl">
               D${" "}
               {useDiscoveryDollars
                 ? redeemedDiscoveryDollars
                 : discoveryDollarsBalance}
             </p>
-            <p className="font-medium text-gray-neutral-600 text-[14px] leading-[20px]">
+            <p className="text-text-on-light-subtle typography-body-sm font-medium">
               (
               {(
                 (useDiscoveryDollars
@@ -608,80 +612,81 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           <button
             type="button"
             onClick={() => onToggleDiscoveryDollars(!useDiscoveryDollars)}
-            className={`w-[56px] h-[24px] rounded-full p-[2px] transition-colors duration-300 focus:outline-none cursor-pointer relative border-0 ${
-              useDiscoveryDollars ? "bg-[#998b68]" : "bg-[#cacfe0]"
+            className={`w-14 h-6 rounded-full p-0.5 transition-colors duration-300 focus:outline-none cursor-pointer relative border-0 ${
+              useDiscoveryDollars
+                ? "bg-brand-minor-gold-700"
+                : "bg-ui-brand-primary-x-light"
             }`}
           >
             <div
-              className={`w-5 h-5 rounded-full bg-white shadow-md transform transition-all duration-300 absolute top-[2px] ${
+              className={`w-5 h-5 rounded-full bg-base-surface shadow-md transform transition-all duration-300 absolute top-0.5 ${
                 useDiscoveryDollars ? "translate-x-8" : "translate-x-0"
               }`}
             />
           </button>
         </div>
         {useDiscoveryDollars && (
-          <button
-            type="button"
+          <Button
+            type="tertiary"
+            size="S"
             onClick={onOpenDiscoveryModal}
-            className="flex flex-col gap-[2px] items-start cursor-pointer border-0 bg-transparent p-0 focus:outline-none hover:opacity-85"
+            className="typography-subheading-sm font-medium text-text-on-light-strong uppercase px-0"
           >
-            <span className="font-medium text-[#13213c] text-[14px] tracking-[1.4px] uppercase underline">
-              {selectAmountLabel}
-            </span>
-          </button>
+            {selectAmountLabel}
+          </Button>
         )}
       </div>
 
       {/* 5. ACCORDION: Payment Options */}
-      <div className="bg-white px-[16px] w-full flex flex-col items-start relative">
+      <div className="bg-base-surface px-padding-lg w-full flex flex-col items-start relative">
         <button
           type="button"
           onClick={() => setIsPaymentOpen(!isPaymentOpen)}
-          className="flex gap-[16px] items-center py-[20px] w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
+          className="flex gap-inline-xl items-center py-padding-xl w-full justify-between cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <span className="font-bold text-[#141a32] text-[16px] tracking-[1.6px] uppercase">
+          <span className="typography-subheading-md font-bold text-text-on-light-strong uppercase">
             {paymentOptionsHeading}
           </span>
           <DynamicIcon
             name="chevron-down-small"
-            className={`w-6 h-6 text-[#13213c] shrink-0 transition-transform duration-300 ${isPaymentOpen ? "rotate-180" : ""}`}
+            className={`w-6 h-6 text-text-on-light-strong shrink-0 transition-transform duration-300 ${isPaymentOpen ? "rotate-180" : ""}`}
           />
         </button>
 
         {isPaymentOpen && (
-          <div className="flex flex-col gap-[16px] pb-[16px] w-full items-start">
-            <p className="font-sans font-normal text-[#13213c] text-[16px] leading-[24px]">
+          <div className="flex flex-col gap-stack-xl pb-padding-lg w-full items-start">
+            <p className="text-text-on-light-strong typography-body-md">
               {paymentRedirectNotice}
             </p>
-            <div className="flex flex-col gap-[8px] items-start w-full">
+            <div className="flex flex-col gap-stack-md items-start w-full">
               {/* Option 1: Visa */}
               <div
                 onClick={() => onSelectPaymentMethod("visa")}
-                className="flex items-center justify-between py-[12px] w-full cursor-pointer hover:opacity-90 select-none border-b border-solid border-[#e5e5e5]"
+                className="flex items-center justify-between py-padding-md w-full cursor-pointer hover:opacity-90 select-none border-b border-solid border-outline-ghost"
               >
-                <div className="flex items-center gap-[12px]">
+                <div className="flex items-center gap-inline-lg">
                   <DynamicIcon
                     name="visa"
-                    className="w-6 h-6 select-none shrink-0 text-[#1A1F71]"
+                    className="w-6 h-6 select-none shrink-0 text-ui-brand-primary-dark"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="typography-body-md font-semibold text-text-on-light-strong">
                       Visa
                     </span>
-                    <span className="font-sans font-normal text-[#5c5c5c] text-[14px] leading-[20px]">
+                    <span className="typography-body-sm font-normal text-ui-medium">
                       **** **** **** 4444
                     </span>
                   </div>
                 </div>
                 <div
-                  className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
+                  className={`w-6 h-6 rounded-full border border-sm transition-all flex items-center justify-center shrink-0 bg-base-surface ${
                     selectedPaymentMethod === "visa"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "visa" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>
@@ -689,28 +694,28 @@ export const BookingForm: React.FC<BookingFormProps> = ({
               {/* Option 2: Credit card */}
               <div
                 onClick={() => onSelectPaymentMethod("credit-card")}
-                className="flex items-center justify-between py-[12px] w-full cursor-pointer hover:opacity-90 select-none"
+                className="flex items-center justify-between py-padding-md w-full cursor-pointer hover:opacity-90 select-none"
               >
-                <div className="flex items-center gap-[12px]">
+                <div className="flex items-center gap-inline-lg">
                   <DynamicIcon
                     name="credit-card"
-                    className="w-6 h-6 text-[#13213c] select-none shrink-0"
+                    className="w-6 h-6 text-text-on-light-strong select-none shrink-0"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="typography-body-md font-semibold text-text-on-light-strong">
                       Credit card
                     </span>
                   </div>
                 </div>
                 <div
-                  className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
+                  className={`w-6 h-6 rounded-full border border-sm transition-all flex items-center justify-center shrink-0 bg-base-surface ${
                     selectedPaymentMethod === "credit-card"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "credit-card" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>
@@ -718,28 +723,28 @@ export const BookingForm: React.FC<BookingFormProps> = ({
               {/* Option 3: Apple Pay */}
               <div
                 onClick={() => onSelectPaymentMethod("apple-pay")}
-                className="flex items-center justify-between py-[12px] w-full cursor-pointer hover:opacity-90 select-none"
+                className="flex items-center justify-between py-padding-md w-full cursor-pointer hover:opacity-90 select-none"
               >
-                <div className="flex items-center gap-[12px]">
+                <div className="flex items-center gap-inline-lg">
                   <DynamicIcon
                     name="apple-pay"
-                    className="w-6 h-6 text-black select-none shrink-0"
+                    className="w-6 h-6 text-ui-strong select-none shrink-0"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="typography-body-md font-semibold text-text-on-light-strong">
                       Apple Pay
                     </span>
                   </div>
                 </div>
                 <div
-                  className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
+                  className={`w-6 h-6 rounded-full border border-sm transition-all flex items-center justify-center shrink-0 bg-base-surface ${
                     selectedPaymentMethod === "apple-pay"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "apple-pay" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>
@@ -747,28 +752,28 @@ export const BookingForm: React.FC<BookingFormProps> = ({
               {/* Option 4: Google Pay */}
               <div
                 onClick={() => onSelectPaymentMethod("google-pay")}
-                className="flex items-center justify-between py-[12px] w-full cursor-pointer hover:opacity-90 select-none"
+                className="flex items-center justify-between py-padding-md w-full cursor-pointer hover:opacity-90 select-none"
               >
-                <div className="flex items-center gap-[12px]">
+                <div className="flex items-center gap-inline-lg">
                   <DynamicIcon
                     name="google-pay"
                     className="w-6 h-6 select-none shrink-0"
                   />
                   <div className="flex flex-col">
-                    <span className="font-sans font-semibold text-[#13213c] text-[16px] leading-[24px]">
+                    <span className="typography-body-md font-semibold text-text-on-light-strong">
                       Google Pay
                     </span>
                   </div>
                 </div>
                 <div
-                  className={`w-6 h-6 rounded-full border border-solid transition-all flex items-center justify-center shrink-0 bg-white ${
+                  className={`w-6 h-6 rounded-full border border-sm transition-all flex items-center justify-center shrink-0 bg-base-surface ${
                     selectedPaymentMethod === "google-pay"
-                      ? "border-[#13213c]"
-                      : "border-[#b8b8b8]"
+                      ? "border-base-brand"
+                      : "border-outline-subtle"
                   }`}
                 >
                   {selectedPaymentMethod === "google-pay" && (
-                    <div className="w-3 h-3 rounded-full bg-[#13213c]" />
+                    <div className="w-3 h-3 rounded-full bg-base-brand" />
                   )}
                 </div>
               </div>

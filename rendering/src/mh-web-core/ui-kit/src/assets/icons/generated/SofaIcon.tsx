@@ -9,13 +9,13 @@ const SofaIcon = (props: SVGProps<SVGSVGElement>, ref: Ref<SVGSVGElement>) => (
     width="1em"
     height="1em"
     fill="none"
-    viewBox="0 0 18 11"
+    viewBox="0 0 24 24"
     ref={ref}
     {...props}
   >
     <path
       fill="currentColor"
-      d="M1.77 11h-.54L.85 9H0V4h2V0h14v4h2v5h-.85l-.38 2h-.54l-.38-2H2.15zM9.5 4H15V1H9.5zM3 4h5.5V1H3zM1 8h16V5H1z"
+      d="M4.539 19.347v-1.5H2v-9h2V5.23h16v3.615h2v9h-2.538v1.5H18.5v-1.5H5.539v1.5zM3 16.847h18v-7h-2v4.5H5v-4.5H3zm3-3.5h12v-4.5h1V6.23H5v2.615h1z"
     />
   </svg>
 );

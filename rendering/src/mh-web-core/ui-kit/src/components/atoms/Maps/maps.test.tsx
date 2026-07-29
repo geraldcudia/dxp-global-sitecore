@@ -53,6 +53,20 @@ jest.mock("../../../assets/icons/DynamicIcon", () => ({
 }));
 
 describe("Maps Component Suite", () => {
+  const defaultLabels = {
+    perNightLabel: "/ night",
+    viewRoomRateLabel: "View room rate",
+    mapApiKeyRequiredLabel: "Google Maps API key is required.",
+    mapInvalidCoordinatesLabel: "Map center coordinates are invalid.",
+    newLabel: "New",
+    noImageAvailableLabel: "No image available",
+    previousImageLabel: "Previous image",
+    nextImageLabel: "Next image",
+    mapZoomControlsLabel: "Map zoom controls",
+    zoomInLabel: "Zoom in",
+    zoomOutLabel: "Zoom out",
+  };
+
   const defaultProps = {
     apiKey: "MOCK_API_KEY",
     center: { lat: 13.7563, lng: 100.5018 },
@@ -105,8 +119,21 @@ describe("Maps Component Suite", () => {
     });
 
     it("displays error when center coordinates are invalid", () => {
-      render(<Maps {...defaultProps} center={{ lat: NaN, lng: NaN }} />);
+      render(<Maps {...defaultProps} center={{ lat: NaN, lng: NaN }} {...defaultLabels} />);
       expect(screen.getByText("Map center coordinates are invalid.")).toBeInTheDocument();
+    });
+
+    it("shows ExpandedMarker details overlay directly above the compact marker when clicked", async () => {
+      const user = userEvent.setup();
+      render(<Maps {...defaultProps} />);
+
+      const markerBtn = screen.getByRole("button", { name: /Anantara Siam/i });
+      await user.click(markerBtn);
+
+      expect(screen.getAllByText("Anantara Siam").length).toBe(2);
+      expect(screen.getAllByText("5,000").length).toBe(3);
+      expect(screen.getAllByText("THB").length).toBe(4);
+      expect(screen.getAllByText("4.8/5").length).toBe(2);
     });
   });
 
@@ -134,12 +161,13 @@ describe("Maps Component Suite", () => {
           currencyCode="THB"
           isNew={true}
           hotelName="Anantara"
+          newLabel={defaultLabels.newLabel}
         />
       );
       expect(screen.getByText("4,500")).toBeInTheDocument();
       expect(screen.getByText("THB")).toBeInTheDocument();
       expect(screen.getByText("New")).toBeInTheDocument();
-      expect(screen.getByText("Anantara")).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Anantara/i })).toBeInTheDocument();
     });
   });
 
@@ -154,15 +182,23 @@ describe("Maps Component Suite", () => {
       expect(onClick).toHaveBeenCalledWith("1");
     });
 
-    it("renders ExpandedMarker when isActive is true", () => {
+    it("renders CompactMarker inside MapMarker as selected when isActive is true", () => {
       render(<MapMarker marker={defaultProps.markers[0]} isActive={true} />);
+      expect(screen.getByRole("button", { name: /Anantara Siam/i }).querySelector(".bg-base-marker-active")).toBeInTheDocument();
+      expect(screen.getAllByText("5,000").length).toBe(2);
+      expect(screen.getAllByText("THB").length).toBe(2);
+    });
+
+    it("renders ExpandedMarker component directly with details", () => {
+      render(<ExpandedMarker marker={defaultProps.markers[0]} />);
       expect(screen.getByText("Anantara Siam")).toBeInTheDocument();
-      expect(screen.getByText("5,000 THB")).toBeInTheDocument();
+      expect(screen.getByText("5,000")).toBeInTheDocument();
+      expect(screen.getByText("THB")).toBeInTheDocument();
       expect(screen.getByText("4.8/5")).toBeInTheDocument();
     });
 
-    it("renders expanded marker empty state when no images are provided", () => {
-      render(<MapMarker marker={defaultProps.markers[1]} isActive={true} />);
+    it("renders ExpandedMarker empty state when no images are provided", () => {
+      render(<ExpandedMarker marker={defaultProps.markers[1]} {...defaultLabels} />);
       expect(screen.getByText("No image available")).toBeInTheDocument();
     });
 
@@ -184,7 +220,7 @@ describe("Maps Component Suite", () => {
     it("shows next and previous images on button click", async () => {
       const user = userEvent.setup();
       const images = defaultProps.markers[0].images;
-      render(<MarkerImageCarousel images={images} hotelName="Anantara" />);
+      render(<MarkerImageCarousel images={images} hotelName="Anantara" previousImageLabel={defaultLabels.previousImageLabel} nextImageLabel={defaultLabels.nextImageLabel} />);
 
       const img = screen.getByRole("img");
       expect(img).toHaveAttribute("src", "/hotel1.jpg");

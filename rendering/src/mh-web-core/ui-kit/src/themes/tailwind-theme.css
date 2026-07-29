@@ -1,555 +1,507 @@
+@import "tailwindcss";
+@import "./design-tokens.css";
+
 /**
- * Tailwind Theme Mapping
- * Maps design tokens to Tailwind CSS utilities
+ * Tailwind Theme Mapping — Minor Hotels (Company B)
+ * Maps Semantic Design System Tokens to Tailwind CSS v4 namespaces
+ * Filename: tailwind-theme.css
  */
 
 @theme {
-  /* Color mappings - Base colors */
-  --color-base-black: var(--colors-base-black);
-  --color-base-white: var(--colors-base-white);
-  --color-base-transparent: var(--colors-base-transparent);
+  /* Font Family Mappings */
+  --font-heading: var(--font-heading);
+  --font-subheading: var(--font-subheading);
+  --font-body: var(--font-body);
+  --font-button: var(--font-button);
+  --font-fallback: var(--font-fallback);
 
-  /* Color mappings - Brand colors */
-  --color-brand-100: var(--colors-brand-100);
-  --color-brand-200: var(--colors-brand-200);
-  --color-brand-300: var(--colors-brand-300);
-  --color-brand-400: var(--colors-brand-400);
-  --color-brand-500: var(--colors-brand-500);
-  --color-brand-600: var(--colors-brand-600);
-  --color-brand-700: var(--colors-brand-700);
-  --color-brand-800: var(--colors-brand-800);
-  --color-brand-900: var(--colors-brand-900);
-  --color-brand-1000: var(--colors-brand-1000);
+  /* Color Mappings — Base & Surfaces */
+  --color-base-sunken: var(--color-base-sunken);
+  --color-base-surface: var(--color-base-surface);
+  --color-base-raised: var(--color-base-raised);
+  --color-base-brand: var(--color-base-brand);
+  --color-brand-minor-navy-800: var(--color-brand-minor-navy-800);
+  --color-brand-minor-gold-700: var(--color-brand-minor-gold-700);
+  --colors-ink: var(--color-base-brand);
+  --colors-slate: var(--colors-brand-minor-navy-700);
+  --colors-misty: var(--colors-brand-minor-navy-200);
 
-  /* Color mappings - Brand aliases */
-  --color-ink: var(--colors-ink);
-  --color-slate: var(--colors-slate);
-  --color-misty: var(--colors-misty);
+  --color-base-primary-lower: var(--color-base-primary-lower);
+  --color-base-secondary-lower: var(--color-base-secondary-lower);
+  --color-base-highlight-lower: var(--color-base-highlight-lower);
+  --color-base-highlight-medium: var(--color-base-highlight-medium);
+  --color-base-marker-active: var(--color-functional-info-600);
+  --color-base-marker-new: var(--color-brand-minor-gold-600);
 
-  /* Color mappings - Sky colors */
-  --color-sky-100: var(--colors-sky-100);
-  --color-sky-200: var(--colors-sky-200);
-  --color-sky-300: var(--colors-sky-300);
-  --color-sky-400: var(--colors-sky-400);
-  --color-sky-500: var(--colors-sky-500);
-  --color-sky-600: var(--colors-sky-600);
-  --color-sky-700: var(--colors-sky-700);
-  --color-sky-800: var(--colors-sky-800);
-  --color-sky-900: var(--colors-sky-900);
-  --color-sky-1000: var(--colors-sky-1000);
+  /* Scrim Colors */
+  --color-base-scrim-x-light: var(--color-base-scrim-x-light);
+  --color-base-scrim-light: var(--color-base-scrim-light);
+  --color-base-scrim-medium: var(--color-base-scrim-medium);
+  --color-base-scrim-dark: var(--color-base-scrim-dark);
 
-  /* Color mappings - Sky aliases */
-  --color-lagoon: var(--colors-lagoon);
+  /* Functional Colors */
+  --color-base-information: var(--color-base-information);
+  --color-ui-information-medium: var(--color-ui-information-medium);
+  --color-text-information: var(--color-text-information);
+  --color-functional-info-500: var(--color-functional-info-500);
+  --color-base-success: var(--color-base-success);
+  --color-base-warning: var(--color-base-warning);
+  --color-base-error: var(--color-base-error);
 
-  /* Color mappings - Blue colors */
-  --color-blue-100: var(--colors-blue-100);
-  --color-blue-200: var(--colors-blue-200);
-  --color-blue-300: var(--colors-blue-300);
-  --color-blue-400: var(--colors-blue-400);
-  --color-blue-500: var(--colors-blue-500);
-  --color-blue-600: var(--colors-blue-600);
-  --color-blue-700: var(--colors-blue-700);
-  --color-blue-800: var(--colors-blue-800);
-  --color-blue-900: var(--colors-blue-900);
-  --color-blue-1000: var(--colors-blue-1000);
+  /* Outline Borders */
+  --color-outline-brand: var(--color-outline-brand);
+  --color-outline-strong: var(--color-outline-strong);
+  --color-outline-medium: var(--color-outline-medium);
+  --color-outline-subtle: var(--color-outline-subtle);
+  --color-outline-muted: var(--color-outline-muted);
+  --color-outline-ghost: var(--color-outline-ghost);
+  --color-outline-error: var(--color-outline-error);
+  --color-outline-information: var(--color-outline-information);
 
-  /* Color mappings - Blue Dark colors */
-  --color-blue-dark-100: var(--colors-blue-dark-100);
-  --color-blue-dark-200: var(--colors-blue-dark-200);
-  --color-blue-dark-300: var(--colors-blue-dark-300);
-  --color-blue-dark-400: var(--colors-blue-dark-400);
-  --color-blue-dark-500: var(--colors-blue-dark-500);
-  --color-blue-dark-600: var(--colors-blue-dark-600);
-  --color-blue-dark-700: var(--colors-blue-dark-700);
-  --color-blue-dark-800: var(--colors-blue-dark-800);
-  --color-blue-dark-900: var(--colors-blue-dark-900);
-  --color-blue-dark-1000: var(--colors-blue-dark-1000);
+  /* UI Collection Colors */
+  --color-ui-brand-primary-dark: var(--color-ui-brand-primary-dark);
+  --color-ui-brand-primary-medium: var(--color-ui-brand-primary-medium);
+  --color-ui-brand-primary-light: var(--color-ui-brand-primary-light);
+  --color-ui-brand-primary-x-light: var(--color-ui-brand-primary-x-light);
+  --color-ui-brand-primary-2x-light: var(--color-ui-brand-primary-2x-light);
 
-  /* Color mappings - Blue Light colors */
-  --color-blue-light-100: var(--colors-blue-light-100);
-  --color-blue-light-200: var(--colors-blue-light-200);
-  --color-blue-light-300: var(--colors-blue-light-300);
-  --color-blue-light-400: var(--colors-blue-light-400);
-  --color-blue-light-500: var(--colors-blue-light-500);
-  --color-blue-light-600: var(--colors-blue-light-600);
-  --color-blue-light-700: var(--colors-blue-light-700);
-  --color-blue-light-800: var(--colors-blue-light-800);
-  --color-blue-light-900: var(--colors-blue-light-900);
-  --color-blue-light-1000: var(--colors-blue-light-1000);
+  --color-ui-strong: var(--color-ui-strong);
+  --color-ui-medium: var(--color-ui-medium);
+  --color-ui-subtle: var(--color-ui-subtle);
+  --color-ui-muted: var(--color-ui-muted);
+  --color-ui-ghost: var(--color-ui-ghost);
 
-  /* Color mappings - Cyan colors */
-  --color-cyan-100: var(--colors-cyan-100);
-  --color-cyan-200: var(--colors-cyan-200);
-  --color-cyan-300: var(--colors-cyan-300);
-  --color-cyan-400: var(--colors-cyan-400);
-  --color-cyan-500: var(--colors-cyan-500);
-  --color-cyan-600: var(--colors-cyan-600);
-  --color-cyan-700: var(--colors-cyan-700);
-  --color-cyan-800: var(--colors-cyan-800);
-  --color-cyan-900: var(--colors-cyan-900);
-  --color-cyan-1000: var(--colors-cyan-1000);
+  /* Text Collection Colors */
+  --color-text-on-light-strong: var(--color-text-on-light-strong);
+  --color-text-on-light-medium: var(--color-text-on-light-medium);
+  --color-text-on-light-subtle: var(--color-text-on-light-subtle);
+  --color-text-on-light-muted: var(--color-text-on-light-muted);
+  --color-text-on-light-information: var(--color-text-on-light-information);
+  --color-text-on-light-tag-fg: var(--color-text-on-light-tag-fg);
+  --color-text-on-light-error: var(--color-text-on-light-error);
+  --color-text-on-light-success: var(--color-text-on-light-success);
+  --color-text-on-light-accent: var(--color-text-on-light-accent);
+  --color-badge-gold-bg: var(--color-badge-gold-bg);
 
-  /* Color mappings - Error colors */
-  --color-error-100: var(--colors-error-100);
-  --color-error-200: var(--colors-error-200);
-  --color-error-300: var(--colors-error-300);
-  --color-error-400: var(--colors-error-400);
-  --color-error-500: var(--colors-error-500);
-  --color-error-600: var(--colors-error-600);
-  --color-error-700: var(--colors-error-700);
-  --color-error-800: var(--colors-error-800);
-  --color-error-900: var(--colors-error-900);
-  --color-error-1000: var(--colors-error-1000);
+  --color-text-on-dark-strong: var(--color-text-on-dark-strong);
+  --color-text-on-dark-medium: var(--color-text-on-dark-medium);
+  --color-text-on-dark-subtle: var(--color-text-on-dark-subtle);
+  --color-text-on-dark-muted: var(--color-text-on-dark-muted);
 
-  /* Color mappings - Fuchsia colors */
-  --color-fuchsia-100: var(--colors-fuchsia-100);
-  --color-fuchsia-200: var(--colors-fuchsia-200);
-  --color-fuchsia-300: var(--colors-fuchsia-300);
-  --color-fuchsia-400: var(--colors-fuchsia-400);
-  --color-fuchsia-500: var(--colors-fuchsia-500);
-  --color-fuchsia-600: var(--colors-fuchsia-600);
-  --color-fuchsia-700: var(--colors-fuchsia-700);
-  --color-fuchsia-800: var(--colors-fuchsia-800);
-  --color-fuchsia-900: var(--colors-fuchsia-900);
-  --color-fuchsia-1000: var(--colors-fuchsia-1000);
+  /* Custom Semantic Spacing Properties (Strict layout and structure) */
+  --spacing-inline-xxs: var(--spacing-inline-xxs);
+  --spacing-inline-xs: var(--spacing-inline-xs);
+  --spacing-inline-md: var(--spacing-inline-md);
+  --spacing-inline-lg: var(--spacing-inline-lg);
+  --spacing-inline-xl: var(--spacing-inline-xl);
+  --spacing-inline-2xl: var(--spacing-inline-2xl);
+  --spacing-inline-3xl: var(--spacing-inline-3xl);
+  --spacing-inline-4xl: var(--spacing-inline-4xl);
+  --spacing-inline-5xl: var(--spacing-inline-5xl);
+  --spacing-inline-6xl: var(--spacing-inline-6xl);
+  --spacing-inline-7xl: var(--spacing-inline-7xl);
+  --spacing-inline-spotlight-gap: var(--spacing-inline-spotlight-gap);
 
-  /* Color mappings - Green colors */
-  --color-green-100: var(--colors-green-100);
-  --color-green-200: var(--colors-green-200);
-  --color-green-300: var(--colors-green-300);
-  --color-green-400: var(--colors-green-400);
-  --color-green-500: var(--colors-green-500);
-  --color-green-600: var(--colors-green-600);
-  --color-green-700: var(--colors-green-700);
-  --color-green-800: var(--colors-green-800);
-  --color-green-900: var(--colors-green-900);
-  --color-green-1000: var(--colors-green-1000);
+  --spacing-stack-xxs: var(--spacing-stack-xxs);
+  --spacing-stack-xs: var(--spacing-stack-xs);
+  --spacing-stack-md: var(--spacing-stack-md);
+  --spacing-stack-lg: var(--spacing-stack-lg);
+  --spacing-stack-xl: var(--spacing-stack-xl);
+  --spacing-stack-2xl: var(--spacing-stack-2xl);
+  --spacing-stack-3xl: var(--spacing-stack-3xl);
+  --spacing-stack-4xl: var(--spacing-stack-4xl);
+  --spacing-stack-5xl: var(--spacing-stack-5xl);
+  --spacing-stack-6xl: var(--spacing-stack-6xl);
+  --spacing-stack-7xl: var(--spacing-stack-7xl);
+  --spacing-stack-8xl: var(--spacing-stack-8xl);
+  --spacing-stack-9xl: var(--spacing-stack-9xl);
 
-  /* Color mappings - Green Light colors */
-  --color-green-light-100: var(--colors-green-light-100);
-  --color-green-light-200: var(--colors-green-light-200);
-  --color-green-light-300: var(--colors-green-light-300);
-  --color-green-light-400: var(--colors-green-light-400);
-  --color-green-light-500: var(--colors-green-light-500);
-  --color-green-light-600: var(--colors-green-light-600);
-  --color-green-light-700: var(--colors-green-light-700);
-  --color-green-light-800: var(--colors-green-light-800);
-  --color-green-light-900: var(--colors-green-light-900);
-  --color-green-light-1000: var(--colors-green-light-1000);
+  --spacing-padding-none: var(--spacing-padding-none);
+  --spacing-padding-3xs: var(--spacing-padding-3xs);
+  --spacing-padding-2xs: var(--spacing-padding-2xs);
+  --spacing-padding-xs: var(--spacing-padding-xs);
+  --spacing-padding-md: var(--spacing-padding-md);
+  --spacing-padding-lg: var(--spacing-padding-lg);
+  --spacing-padding-xl: var(--spacing-padding-xl);
+  --spacing-padding-2xl: var(--spacing-padding-2xl);
+  --spacing-padding-3xl: var(--spacing-padding-3xl);
+  --spacing-padding-4xl: var(--spacing-padding-4xl);
+  --spacing-padding-5xl: var(--spacing-padding-5xl);
+  --spacing-padding-6xl: var(--spacing-padding-6xl);
+  --spacing-padding-7xl: var(--spacing-padding-7xl);
 
-  /* Color mappings - Indigo colors */
-  --color-indigo-100: var(--colors-indigo-100);
-  --color-indigo-200: var(--colors-indigo-200);
-  --color-indigo-300: var(--colors-indigo-300);
-  --color-indigo-400: var(--colors-indigo-400);
-  --color-indigo-500: var(--colors-indigo-500);
-  --color-indigo-600: var(--colors-indigo-600);
-  --color-indigo-700: var(--colors-indigo-700);
-  --color-indigo-800: var(--colors-indigo-800);
-  --color-indigo-900: var(--colors-indigo-900);
-  --color-indigo-1000: var(--colors-indigo-1000);
+  --spacing-margin-dsk-none: var(--margin-dsk-none);
+  --spacing-margin-dsk-xs: var(--margin-dsk-xs);
+  --spacing-margin-dsk-md: var(--margin-dsk-md);
+  --spacing-margin-dsk-lg: var(--margin-dsk-lg);
+  --spacing-margin-dsk-xl: var(--margin-dsk-xl);
+  --spacing-margin-dsk-2xl: var(--margin-dsk-2xl);
+  --spacing-margin-dsk-3xl: var(--margin-dsk-3xl);
+  --spacing-margin-mob-none: var(--margin-mob-none);
+  --spacing-margin-mob-xs: var(--margin-mob-xs);
+  --spacing-margin-mob-md-3xl: var(--margin-mob-md-3xl);
 
-  /* Color mappings - Moss colors */
-  --color-moss-100: var(--colors-moss-100);
-  --color-moss-200: var(--colors-moss-200);
-  --color-moss-300: var(--colors-moss-300);
-  --color-moss-400: var(--colors-moss-400);
-  --color-moss-500: var(--colors-moss-500);
-  --color-moss-600: var(--colors-moss-600);
-  --color-moss-700: var(--colors-moss-700);
-  --color-moss-800: var(--colors-moss-800);
-  --color-moss-900: var(--colors-moss-900);
-  --color-moss-1000: var(--colors-moss-1000);
-
-  /* Color mappings - Orange colors */
-  --color-orange-100: var(--colors-orange-100);
-  --color-orange-200: var(--colors-orange-200);
-  --color-orange-300: var(--colors-orange-300);
-  --color-orange-400: var(--colors-orange-400);
-  --color-orange-500: var(--colors-orange-500);
-  --color-orange-600: var(--colors-orange-600);
-  --color-orange-700: var(--colors-orange-700);
-  --color-orange-800: var(--colors-orange-800);
-  --color-orange-900: var(--colors-orange-900);
-  --color-orange-1000: var(--colors-orange-1000);
-
-  /* Color mappings - Orange Dark colors */
-  --color-orange-dark-100: var(--colors-orange-dark-100);
-  --color-orange-dark-200: var(--colors-orange-dark-200);
-  --color-orange-dark-300: var(--colors-orange-dark-300);
-  --color-orange-dark-400: var(--colors-orange-dark-400);
-  --color-orange-dark-500: var(--colors-orange-dark-500);
-  --color-orange-dark-600: var(--colors-orange-dark-600);
-  --color-orange-dark-700: var(--colors-orange-dark-700);
-  --color-orange-dark-800: var(--colors-orange-dark-800);
-  --color-orange-dark-900: var(--colors-orange-dark-900);
-  --color-orange-dark-1000: var(--colors-orange-dark-1000);
-
-  /* Color mappings - Pink colors */
-  --color-pink-100: var(--colors-pink-100);
-  --color-pink-200: var(--colors-pink-200);
-  --color-pink-300: var(--colors-pink-300);
-  --color-pink-400: var(--colors-pink-400);
-  --color-pink-500: var(--colors-pink-500);
-  --color-pink-600: var(--colors-pink-600);
-  --color-pink-700: var(--colors-pink-700);
-  --color-pink-800: var(--colors-pink-800);
-  --color-pink-900: var(--colors-pink-900);
-  --color-pink-1000: var(--colors-pink-1000);
-
-  /* Color mappings - Purple colors */
-  --color-purple-100: var(--colors-purple-100);
-  --color-purple-200: var(--colors-purple-200);
-  --color-purple-300: var(--colors-purple-300);
-  --color-purple-400: var(--colors-purple-400);
-  --color-purple-500: var(--colors-purple-500);
-  --color-purple-600: var(--colors-purple-600);
-  --color-purple-700: var(--colors-purple-700);
-  --color-purple-800: var(--colors-purple-800);
-  --color-purple-900: var(--colors-purple-900);
-  --color-purple-1000: var(--colors-purple-1000);
-
-  /* Color mappings - Rosé colors */
-  --color-rose-100: var(--colors-rose-100);
-  --color-rose-200: var(--colors-rose-200);
-  --color-rose-300: var(--colors-rose-300);
-  --color-rose-400: var(--colors-rose-400);
-  --color-rose-500: var(--colors-rose-500);
-  --color-rose-600: var(--colors-rose-600);
-  --color-rose-700: var(--colors-rose-700);
-  --color-rose-800: var(--colors-rose-800);
-  --color-rose-900: var(--colors-rose-900);
-  --color-rose-1000: var(--colors-rose-1000);
-
-  /* Color mappings - Success colors */
-  --color-success-100: var(--colors-success-100);
-  --color-success-200: var(--colors-success-200);
-  --color-success-300: var(--colors-success-300);
-  --color-success-400: var(--colors-success-400);
-  --color-success-500: var(--colors-success-500);
-  --color-success-600: var(--colors-success-600);
-  --color-success-700: var(--colors-success-700);
-  --color-success-800: var(--colors-success-800);
-  --color-success-900: var(--colors-success-900);
-  --color-success-1000: var(--colors-success-1000);
-
-  /* Color mappings - Warning colors */
-  --color-warning-100: var(--colors-warning-100);
-  --color-warning-200: var(--colors-warning-200);
-  --color-warning-300: var(--colors-warning-300);
-  --color-warning-400: var(--colors-warning-400);
-  --color-warning-500: var(--colors-warning-500);
-  --color-warning-600: var(--colors-warning-600);
-  --color-warning-700: var(--colors-warning-700);
-  --color-warning-800: var(--colors-warning-800);
-  --color-warning-900: var(--colors-warning-900);
-  --color-warning-1000: var(--colors-warning-1000);
-
-  /* Color mappings - Gray (Light Mode) colors */
-  --color-gray-light-100: var(--colors-gray-light-100);
-  --color-gray-light-200: var(--colors-gray-light-200);
-  --color-gray-light-300: var(--colors-gray-light-300);
-  --color-gray-light-400: var(--colors-gray-light-400);
-  --color-gray-light-500: var(--colors-gray-light-500);
-  --color-gray-light-600: var(--colors-gray-light-600);
-  --color-gray-light-700: var(--colors-gray-light-700);
-  --color-gray-light-800: var(--colors-gray-light-800);
-  --color-gray-light-900: var(--colors-gray-light-900);
-  --color-gray-light-1000: var(--colors-gray-light-1000);
-
-  /* Color mappings - Gray (Dark Mode) colors */
-  --color-gray-dark-100: var(--colors-gray-dark-100);
-  --color-gray-dark-200: var(--colors-gray-dark-200);
-  --color-gray-dark-300: var(--colors-gray-dark-300);
-  --color-gray-dark-400: var(--colors-gray-dark-400);
-  --color-gray-dark-500: var(--colors-gray-dark-500);
-  --color-gray-dark-600: var(--colors-gray-dark-600);
-  --color-gray-dark-700: var(--colors-gray-dark-700);
-  --color-gray-dark-800: var(--colors-gray-dark-800);
-  --color-gray-dark-900: var(--colors-gray-dark-900);
-  --color-gray-dark-1000: var(--colors-gray-dark-1000);
-
-  /* Color mappings - Gray Blue colors */
-  --color-gray-blue-100: var(--colors-gray-blue-100);
-  --color-gray-blue-200: var(--colors-gray-blue-200);
-  --color-gray-blue-300: var(--colors-gray-blue-300);
-  --color-gray-blue-400: var(--colors-gray-blue-400);
-  --color-gray-blue-500: var(--colors-gray-blue-500);
-  --color-gray-blue-600: var(--colors-gray-blue-600);
-  --color-gray-blue-700: var(--colors-gray-blue-700);
-  --color-gray-blue-800: var(--colors-gray-blue-800);
-  --color-gray-blue-900: var(--colors-gray-blue-900);
-  --color-gray-blue-1000: var(--colors-gray-blue-1000);
-
-  /* Color mappings - Gray Cool colors */
-  --color-gray-cool-100: var(--colors-gray-cool-100);
-  --color-gray-cool-200: var(--colors-gray-cool-200);
-  --color-gray-cool-300: var(--colors-gray-cool-300);
-  --color-gray-cool-400: var(--colors-gray-cool-400);
-  --color-gray-cool-500: var(--colors-gray-cool-500);
-  --color-gray-cool-600: var(--colors-gray-cool-600);
-  --color-gray-cool-700: var(--colors-gray-cool-700);
-  --color-gray-cool-800: var(--colors-gray-cool-800);
-  --color-gray-cool-900: var(--colors-gray-cool-900);
-  --color-gray-cool-1000: var(--colors-gray-cool-1000);
-
-  /* Color mappings - Gray Iron colors */
-  --color-gray-iron-100: var(--colors-gray-iron-100);
-  --color-gray-iron-200: var(--colors-gray-iron-200);
-  --color-gray-iron-300: var(--colors-gray-iron-300);
-  --color-gray-iron-400: var(--colors-gray-iron-400);
-  --color-gray-iron-500: var(--colors-gray-iron-500);
-  --color-gray-iron-600: var(--colors-gray-iron-600);
-  --color-gray-iron-700: var(--colors-gray-iron-700);
-  --color-gray-iron-800: var(--colors-gray-iron-800);
-  --color-gray-iron-900: var(--colors-gray-iron-900);
-  --color-gray-iron-1000: var(--colors-gray-iron-1000);
-
-  /* Color mappings - Gray Modern colors */
-  --color-gray-modern-100: var(--colors-gray-modern-100);
-  --color-gray-modern-200: var(--colors-gray-modern-200);
-  --color-gray-modern-300: var(--colors-gray-modern-300);
-  --color-gray-modern-400: var(--colors-gray-modern-400);
-  --color-gray-modern-500: var(--colors-gray-modern-500);
-  --color-gray-modern-600: var(--colors-gray-modern-600);
-  --color-gray-modern-700: var(--colors-gray-modern-700);
-  --color-gray-modern-800: var(--colors-gray-modern-800);
-  --color-gray-modern-900: var(--colors-gray-modern-900);
-  --color-gray-modern-1000: var(--colors-gray-modern-1000);
-
-  /* Color mappings - Gray Neutral colors */
-  --color-gray-neutral-100: var(--colors-gray-neutral-100);
-  --color-gray-neutral-200: var(--colors-gray-neutral-200);
-  --color-gray-neutral-300: var(--colors-gray-neutral-300);
-  --color-gray-neutral-400: var(--colors-gray-neutral-400);
-  --color-gray-neutral-500: var(--colors-gray-neutral-500);
-  --color-gray-neutral-600: var(--colors-gray-neutral-600);
-  --color-gray-neutral-700: var(--colors-gray-neutral-700);
-  --color-gray-neutral-800: var(--colors-gray-neutral-800);
-  --color-gray-neutral-900: var(--colors-gray-neutral-900);
-  --color-gray-neutral-1000: var(--colors-gray-neutral-1000);
-
-  /* Color mappings - Gray True colors */
-  --color-gray-true-100: var(--colors-gray-true-100);
-  --color-gray-true-200: var(--colors-gray-true-200);
-  --color-gray-true-300: var(--colors-gray-true-300);
-  --color-gray-true-400: var(--colors-gray-true-400);
-  --color-gray-true-500: var(--colors-gray-true-500);
-  --color-gray-true-600: var(--colors-gray-true-600);
-  --color-gray-true-700: var(--colors-gray-true-700);
-  --color-gray-true-800: var(--colors-gray-true-800);
-  --color-gray-true-900: var(--colors-gray-true-900);
-  --color-gray-true-1000: var(--colors-gray-true-1000);
-
-  /* Color mappings - Gray Warm colors */
-  --color-gray-warm-100: var(--colors-gray-warm-100);
-  --color-gray-warm-200: var(--colors-gray-warm-200);
-  --color-gray-warm-300: var(--colors-gray-warm-300);
-  --color-gray-warm-400: var(--colors-gray-warm-400);
-  --color-gray-warm-500: var(--colors-gray-warm-500);
-  --color-gray-warm-600: var(--colors-gray-warm-600);
-  --color-gray-warm-700: var(--colors-gray-warm-700);
-  --color-gray-warm-800: var(--colors-gray-warm-800);
-  --color-gray-warm-900: var(--colors-gray-warm-900);
-  --color-gray-warm-1000: var(--colors-gray-warm-1000);
-
-  /* Color mappings - Teal colors */
-  --color-teal-100: var(--colors-teal-100);
-  --color-teal-200: var(--colors-teal-200);
-  --color-teal-300: var(--colors-teal-300);
-  --color-teal-400: var(--colors-teal-400);
-  --color-teal-500: var(--colors-teal-500);
-  --color-teal-600: var(--colors-teal-600);
-  --color-teal-700: var(--colors-teal-700);
-  --color-teal-800: var(--colors-teal-800);
-  --color-teal-900: var(--colors-teal-900);
-  --color-teal-1000: var(--colors-teal-1000);
-
-  /* Color mappings - Violet colors */
-  --color-violet-100: var(--colors-violet-100);
-  --color-violet-200: var(--colors-violet-200);
-  --color-violet-300: var(--colors-violet-300);
-  --color-violet-400: var(--colors-violet-400);
-  --color-violet-500: var(--colors-violet-500);
-  --color-violet-600: var(--colors-violet-600);
-  --color-violet-700: var(--colors-violet-700);
-  --color-violet-800: var(--colors-violet-800);
-  --color-violet-900: var(--colors-violet-900);
-  --color-violet-1000: var(--colors-violet-1000);
-
-  /* Color mappings - Yellow colors */
-  --color-yellow-100: var(--colors-yellow-100);
-  --color-yellow-200: var(--colors-yellow-200);
-  --color-yellow-300: var(--colors-yellow-300);
-  --color-yellow-400: var(--colors-yellow-400);
-  --color-yellow-500: var(--colors-yellow-500);
-  --color-yellow-600: var(--colors-yellow-600);
-  --color-yellow-700: var(--colors-yellow-700);
-  --color-yellow-800: var(--colors-yellow-800);
-  --color-yellow-900: var(--colors-yellow-900);
-  --color-yellow-1000: var(--colors-yellow-1000);
-
-  /* Color mappings - Gold Secondary colors */
-  --color-gold-secondary-100: var(--colors-gold-secondary-100);
-  --color-gold-secondary-200: var(--colors-gold-secondary-200);
-  --color-gold-secondary-300: var(--colors-gold-secondary-300);
-  --color-gold-secondary-400: var(--colors-gold-secondary-400);
-  --color-gold-secondary-500: var(--colors-gold-secondary-500);
-  --color-gold-secondary-600: var(--colors-gold-secondary-600);
-  --color-gold-secondary-700: var(--colors-gold-secondary-700);
-  --color-gold-secondary-800: var(--colors-gold-secondary-800);
-  --color-gold-secondary-900: var(--colors-gold-secondary-900);
-  --color-gold-secondary-1000: var(--colors-gold-secondary-1000);
-
-  /* Color mappings - Gold Secondary aliases */
-  --color-linen: var(--colors-linen);
-  --color-sand: var(--colors-sand);
-  --color-brass: var(--colors-brass);
-
-  /* Semantic Background Colors */
-  --color-bg-active: var(--bg-active);
-  --color-bg-brand-primary: var(--bg-brand-primary);
-  --color-bg-brand-secondary: var(--bg-brand-secondary);
-  --color-bg-brand-solid: var(--bg-brand-solid);
-  --color-bg-brand-solid-hover: var(--bg-brand-solid-hover);
-  --color-bg-disabled: var(--bg-disabled);
-  --color-bg-error-primary: var(--bg-error-primary);
-  --color-bg-error-secondary: var(--bg-error-secondary);
-  --color-bg-error-solid: var(--bg-error-solid);
-  --color-bg-error-solid-hover: var(--bg-error-solid-hover);
-  --color-bg-primary: var(--bg-primary);
-  --color-bg-secondary: var(--bg-secondary);
-  --color-bg-success-primary: var(--bg-success-primary);
-  --color-bg-success-secondary: var(--bg-success-secondary);
-  --color-bg-tertiary: var(--bg-tertiary);
-  --color-bg-warning-primary: var(--bg-warning-primary);
-  --color-bg-warning-secondary: var(--bg-warning-secondary);
-
-  /* Semantic Text Colors */
-  --color-text-brand-primary: var(--text-brand-primary);
-  --color-text-brand-secondary: var(--text-brand-secondary);
-  --color-text-brand-secondary-hover: var(--text-brand-secondary-hover);
-  --color-text-disabled: var(--text-disabled);
-  --color-text-error-primary: var(--text-error-primary);
-  --color-text-error-primary-hover: var(--text-error-primary-hover);
-  --color-text-primary: var(--text-primary);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-success-primary: var(--text-success-primary);
-  --color-text-tertiary: var(--text-tertiary);
-  --color-text-warning-primary: var(--text-warning-primary);
-  --color-text-white: var(--text-white);
-
-  /* Semantic Border Colors */
-  --color-border-brand: var(--border-brand);
-  --color-border-disabled: var(--border-disabled);
-  --color-border-error: var(--border-error);
-  --color-border-error-subtle: var(--border-error-subtle);
-  --color-border-primary: var(--border-primary);
-  --color-border-secondary: var(--border-secondary);
-
-  /* Spacing */
-  --spacing-0: var(--spacing-0);
-  --spacing-0-5: var(--spacing-0-5);
-  --spacing-1: var(--spacing-1);
-  --spacing-1-5: var(--spacing-1-5);
-  --spacing-2: var(--spacing-2);
-  --spacing-3: var(--spacing-3);
-  --spacing-4: var(--spacing-4);
-  --spacing-5: var(--spacing-5);
-  --spacing-6: var(--spacing-6);
-  --spacing-8: var(--spacing-8);
-  --spacing-10: var(--spacing-10);
-  --spacing-12: var(--spacing-12);
-  --spacing-16: var(--spacing-16);
-  --spacing-20: var(--spacing-20);
-  --spacing-24: var(--spacing-24);
-  --spacing-32: var(--spacing-32);
-  --spacing-40: var(--spacing-40);
-  --spacing-48: var(--spacing-48);
-  --spacing-56: var(--spacing-56);
-  --spacing-64: var(--spacing-64);
-  --spacing-80: var(--spacing-80);
-  --spacing-96: var(--spacing-96);
-  --spacing-120: var(--spacing-120);
-  --spacing-140: var(--spacing-140);
-  --spacing-160: var(--spacing-160);
-  --spacing-180: var(--spacing-180);
-  --spacing-192: var(--spacing-192);
-  --spacing-256: var(--spacing-256);
-  --spacing-320: var(--spacing-320);
-  --spacing-360: var(--spacing-360);
-  --spacing-400: var(--spacing-400);
-  --spacing-480: var(--spacing-480);
-
-  /* Border Radius */
+  /* Corner Radius Mappings */
   --radius-none: var(--radius-none);
-  --radius-xxs: var(--radius-xxs);
   --radius-xs: var(--radius-xs);
   --radius-sm: var(--radius-sm);
   --radius-md: var(--radius-md);
   --radius-lg: var(--radius-lg);
   --radius-xl: var(--radius-xl);
-  --radius-2xl: var(--radius-2xl);
-  --radius-3xl: var(--radius-3xl);
-  --radius-4xl: var(--radius-4xl);
   --radius-full: var(--radius-full);
 
-  /* Font Families */
-  --font-family-body: var(--font-family-body);
-  --font-family-display: var(--font-family-display);
-  --font-family-secondary: var(--font-family-secondary);
+  /* Border Width Mappings */
+  --border-width-xs: var(--outline-xs);
+  --border-width-sm: var(--outline-sm);
+  --border-width-md: var(--outline-md);
+  --border-width-lg: var(--outline-lg);
 
-  --text-xs: var(--font-size-text-xs);
-  --text-xs--line-height: var(--line-height-text-xs);
+  /* Button & Action Colors */
+  --color-action-on-light-primary-bg-enabled: var(
+    --color-action-on-light-primary-bg-enabled
+  );
+  --color-action-on-light-primary-bg-hover: var(
+    --color-action-on-light-primary-bg-hover
+  );
+  --color-action-on-light-primary-bg-disabled: var(
+    --color-action-on-light-primary-bg-disabled
+  );
+  --color-action-on-light-primary-fg-enabled: var(
+    --color-action-on-light-primary-fg-enabled
+  );
+  --color-action-on-light-primary-fg-disabled: var(
+    --color-action-on-light-primary-fg-disabled
+  );
 
-  --text-sm: var(--font-size-text-sm);
-  --text-sm--line-height: var(--line-height-text-sm);
+  --color-action-on-light-secondary-ol-enabled: var(
+    --color-action-on-light-secondary-ol-enabled
+  );
+  --color-action-on-light-secondary-ol-hover: var(
+    --color-action-on-light-secondary-ol-hover
+  );
+  --color-action-on-light-secondary-ol-disabled: var(
+    --color-action-on-light-secondary-ol-disabled
+  );
+  --color-action-on-light-secondary-bg-hover: var(
+    --color-action-on-light-secondary-bg-hover
+  );
+  --color-action-on-light-secondary-fg-enabled: var(
+    --color-action-on-light-secondary-fg-enabled
+  );
+  --color-action-on-light-secondary-fg-hover: var(
+    --color-action-on-light-secondary-fg-hover
+  );
+  --color-action-on-light-secondary-fg-disabled: var(
+    --color-action-on-light-secondary-fg-disabled
+  );
 
-  --text-md: var(--font-size-text-md);
-  --text-md--line-height: var(--line-height-text-md);
+  --color-action-on-light-tertiary-fg-enabled: var(
+    --color-action-on-light-tertiary-fg-enabled
+  );
+  --color-action-on-light-tertiary-fg-hover: var(
+    --color-action-on-light-tertiary-fg-hover
+  );
+  --color-action-on-light-tertiary-fg-disabled: var(
+    --color-action-on-light-tertiary-fg-disabled
+  );
 
-  --text-lg: var(--font-size-text-lg);
-  --text-lg--line-height: var(--line-height-text-lg);
+  --color-action-on-dark-primary-bg-enabled: var(
+    --color-action-on-dark-primary-bg-enabled
+  );
+  --color-action-on-dark-primary-bg-hover: var(
+    --color-action-on-dark-primary-bg-hover
+  );
+  --color-action-on-dark-primary-bg-disabled: var(
+    --color-action-on-dark-primary-bg-disabled
+  );
+  --color-action-on-dark-primary-fg-enabled: var(
+    --color-action-on-dark-primary-fg-enabled
+  );
+  --color-action-on-dark-primary-fg-hover: var(
+    --color-action-on-dark-primary-fg-hover
+  );
+  --color-action-on-dark-primary-fg-disabled: var(
+    --color-action-on-dark-primary-fg-disabled
+  );
 
-  --text-xl: var(--font-size-text-xl);
-  --text-xl--line-height: var(--line-height-text-xl);
+  --color-action-on-dark-secondary-ol-enabled: var(
+    --color-action-on-dark-secondary-ol-enabled
+  );
+  --color-action-on-dark-secondary-ol-hover: var(
+    --color-action-on-dark-secondary-ol-hover
+  );
+  --color-action-on-dark-secondary-ol-disabled: var(
+    --color-action-on-dark-secondary-ol-disabled
+  );
+  --color-action-on-dark-secondary-bg-hover: var(
+    --color-action-on-dark-secondary-bg-hover
+  );
+  --color-action-on-dark-secondary-fg-enabled: var(
+    --color-action-on-dark-secondary-fg-enabled
+  );
+  --color-action-on-dark-secondary-fg-hover: var(
+    --color-action-on-dark-secondary-fg-hover
+  );
+  --color-action-on-dark-secondary-fg-disabled: var(
+    --color-action-on-dark-secondary-fg-disabled
+  );
 
-  --text-2xl: var(--font-size-text-2xl);
-  --text-2xl--line-height: var(--line-height-text-2xl);
+  --color-action-on-dark-tertiary-fg-enabled: var(
+    --color-action-on-dark-tertiary-fg-enabled
+  );
+  --color-action-on-dark-tertiary-fg-hover: var(
+    --color-action-on-dark-tertiary-fg-hover
+  );
+  --color-action-on-dark-tertiary-fg-disabled: var(
+    --color-action-on-dark-tertiary-fg-disabled
+  );
 
-  --text-display-xs: var(--font-size-display-xs);
-  --text-display-xs--line-height: var(--line-height-display-xs);
+  --color-action-ol-focus: var(--color-action-ol-focus);
+}
 
-  --text-display-sm: var(--font-size-display-sm);
-  --text-display-sm--line-height: var(--line-height-display-sm);
+@layer utilities {
+  /* ==========================================================================
+   3. SEMANTIC RESPONSIVE TYPOGRAPHY UTILITIES
+   ========================================================================== */
 
-  --text-display-md: var(--font-size-display-md);
-  --text-display-md--line-height: var(--line-height-display-md);
+  /* Headings Collection (Manuka Bold) */
+  .typography-hero {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 10.625rem; /* 170px */
+    line-height: 9.625rem; /* 154px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 6rem; /* 96px */
+      line-height: 5.375rem; /* 86px */
+    }
+  }
 
-  --text-display-lg: var(--font-size-display-lg);
-  --text-display-lg--line-height: var(--line-height-display-lg);
+  .typography-h1 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 8rem; /* 128px */
+    line-height: 7.25rem; /* 116px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 4.5rem; /* 72px */
+      line-height: 4rem; /* 64px */
+    }
+  }
 
-  --text-display-xl: var(--font-size-display-xl);
-  --text-display-xl--line-height: var(--line-height-display-xl);
+  .typography-h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 6rem; /* 96px */
+    line-height: 5.375rem; /* 86px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 3.375rem; /* 54px */
+      line-height: 3rem; /* 48px */
+    }
+  }
 
-  --text-display-2xl: var(--font-size-display-2xl);
-  --text-display-2xl--line-height: var(--line-height-display-2xl);
+  .typography-h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 4.5rem; /* 72px */
+    line-height: 4rem; /* 64px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 2.5rem; /* 40px */
+      line-height: 2.25rem; /* 36px */
+    }
+  }
 
-  --text-display-3xl: var(--font-size-display-3xl);
-  --text-display-3xl--line-height: var(--line-height-display-3xl);
+  .typography-h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 3.5rem; /* 56px */
+    line-height: 3rem; /* 48px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 1.75rem; /* 28px */
+    }
+  }
 
+  .typography-h5 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 2.5rem; /* 40px */
+    line-height: 2.25rem; /* 36px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 1.75rem; /* 28px */
+    }
+  }
 
-  /* Font Weights */
-  --font-weight-regular: var(--font-weight-regular);
-  --font-weight-medium: var(--font-weight-medium);
-  --font-weight-semibold: var(--font-weight-semibold);
-  --font-weight-bold: var(--font-weight-bold);
+  /* Subheadings Collection (Plus Jakarta Sans Semibold) */
+  .typography-subheading-sm {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 1.4px;
+  }
 
-  /* Letter Spacing */
+  .typography-subheading-md {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 1.6px;
+  }
 
-  --tracking-wide: var(--letter-spacing-wide);
-  --tracking-wider: var(--letter-spacing-wider);
+  .typography-subheading-lg {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.875rem; /* 30px */
+    letter-spacing: 2.2px;
+    @media (max-width: 768px) {
+      font-size: 1rem; /* 16px */
+      line-height: 1.5rem; /* 24px */
+      letter-spacing: 1.6px;
+    }
+  }
 
+  .typography-subheading-xl {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 1.875rem; /* 30px */
+    line-height: 2.625rem; /* 42px */
+    letter-spacing: 3px;
+    @media (max-width: 768px) {
+      font-size: 1.375rem; /* 22px */
+      line-height: 1.75rem; /* 28px */
+      letter-spacing: 2.2px;
+    }
+  }
 
+  .typography-subheading-2xl {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 2.5rem; /* 40px */
+    line-height: 3.5rem; /* 56px */
+    letter-spacing: 4px;
+    @media (max-width: 768px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 2.625rem; /* 42px */
+      letter-spacing: 3px;
+    }
+  }
 
+  /* Body Collection (Plus Jakarta Sans Regular/Medium) */
+  .typography-body-xs {
+    font-family: var(--font-body);
+    font-size: 0.75rem; /* 12px */
+    line-height: 1.125rem; /* 18px */
+    letter-spacing: 0;
+  }
+
+  .typography-body-sm {
+    font-family: var(--font-body);
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 0;
+  }
+
+  .typography-body-md {
+    font-family: var(--font-body);
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 0;
+  }
+
+  .typography-body-lg {
+    font-family: var(--font-body);
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.875rem; /* 30px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 1rem; /* 16px */
+      line-height: 1.5rem; /* 24px */
+    }
+  }
+
+  .typography-body-xl {
+    font-family: var(--font-body);
+    font-size: 1.875rem; /* 30px */
+    line-height: 2.625rem; /* 42px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 1.375rem; /* 22px */
+      line-height: 2.25rem; /* 36px */
+    }
+  }
+
+  .typography-body-2xl {
+    font-family: var(--font-body);
+    font-size: 2.5rem; /* 40px */
+    line-height: 3.5rem; /* 56px */
+    letter-spacing: 0;
+    @media (max-width: 768px) {
+      font-size: 1.875rem; /* 30px */
+      line-height: 2.625rem; /* 42px */
+    }
+  }
+
+  /* Specialized Interactive & Metadata Collection (Plus Jakarta Sans Medium) */
+  .typography-button-sm {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 0;
+  }
+
+  .typography-button-md {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 0;
+  }
+
+  .typography-button-lg {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.75rem; /* 28px */
+    letter-spacing: 0;
+  }
+
+  .typography-button-wide-sm {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    letter-spacing: 1.4px;
+  }
+
+  .typography-button-wide-md {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5rem; /* 24px */
+    letter-spacing: 1.6px;
+  }
+
+  .typography-button-wide-lg {
+    font-family: var(--font-button);
+    font-weight: 500;
+    font-size: 1.375rem; /* 22px */
+    line-height: 1.75rem; /* 28px */
+    letter-spacing: 2.2px;
+  }
+
+  .typography-caption {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 0.75rem; /* 12px */
+    line-height: 1.125rem; /* 18px */
+    letter-spacing: 0;
+  }
 }

@@ -8,149 +8,12 @@
  */
 import type {
   ErrorResponse,
-  GetPropertyFiltersParams,
   GetPropertyListSearchParams,
   PropertyDetailResponse,
-  PropertyFiltersResponse,
-  PropertyListSearchResponse,
-  PropertySortOptionsResponse,
-  SearchConfigResponse
+  PropertyListSearchResponse
 } from '../models';
 
-import { customInstance } from '../../../fetch-mutator';
-
-export type getSearchConfigResponse200 = {
-  data: SearchConfigResponse
-  status: 200
-}
-
-export type getSearchConfigResponse500 = {
-  data: ErrorResponse
-  status: 500
-}
-
-export type getSearchConfigResponseSuccess = (getSearchConfigResponse200) & {
-  headers: Headers;
-};
-export type getSearchConfigResponseError = (getSearchConfigResponse500) & {
-  headers: Headers;
-};
-
-export type getSearchConfigResponse = (getSearchConfigResponseSuccess | getSearchConfigResponseError)
-
-export const getGetSearchConfigUrl = () => {
-
-
-
-
-  return `/content/v1/properties/search-config`
-}
-
-/**
- * @summary Fetch property search configuration (fields, buttons)
- */
-export const getSearchConfig = async ( options?: RequestInit): Promise<getSearchConfigResponse> => {
-
-  return customInstance<getSearchConfigResponse>(getGetSearchConfigUrl(),
-  {
-    ...options,
-    method: 'GET'
-
-
-  }
-);}
-
-
-export type getPropertyFiltersResponse200 = {
-  data: PropertyFiltersResponse
-  status: 200
-}
-
-export type getPropertyFiltersResponse500 = {
-  data: ErrorResponse
-  status: 500
-}
-
-export type getPropertyFiltersResponseSuccess = (getPropertyFiltersResponse200) & {
-  headers: Headers;
-};
-export type getPropertyFiltersResponseError = (getPropertyFiltersResponse500) & {
-  headers: Headers;
-};
-
-export type getPropertyFiltersResponse = (getPropertyFiltersResponseSuccess | getPropertyFiltersResponseError)
-
-export const getGetPropertyFiltersUrl = (params?: GetPropertyFiltersParams,) => {
-  const normalizedParams = new URLSearchParams();
-
-  Object.entries(params || {}).forEach(([key, value]) => {
-
-    if (value !== undefined) {
-      normalizedParams.append(key, value === null ? 'null' : String(value))
-    }
-  });
-
-  const stringifiedParams = normalizedParams.toString();
-
-  return stringifiedParams.length > 0 ? `/content/v1/properties/filters?${stringifiedParams}` : `/content/v1/properties/filters`
-}
-
-/**
- * @summary Fetch property search filters (sort options, filter categories)
- */
-export const getPropertyFilters = async (params?: GetPropertyFiltersParams, options?: RequestInit): Promise<getPropertyFiltersResponse> => {
-
-  return customInstance<getPropertyFiltersResponse>(getGetPropertyFiltersUrl(params),
-  {
-    ...options,
-    method: 'GET'
-
-
-  }
-);}
-
-
-export type getPropertySortOptionsResponse200 = {
-  data: PropertySortOptionsResponse
-  status: 200
-}
-
-export type getPropertySortOptionsResponse500 = {
-  data: ErrorResponse
-  status: 500
-}
-
-export type getPropertySortOptionsResponseSuccess = (getPropertySortOptionsResponse200) & {
-  headers: Headers;
-};
-export type getPropertySortOptionsResponseError = (getPropertySortOptionsResponse500) & {
-  headers: Headers;
-};
-
-export type getPropertySortOptionsResponse = (getPropertySortOptionsResponseSuccess | getPropertySortOptionsResponseError)
-
-export const getGetPropertySortOptionsUrl = () => {
-
-
-
-
-  return `/content/v1/properties/sort-options`
-}
-
-/**
- * @summary Fetch property search sort options
- */
-export const getPropertySortOptions = async ( options?: RequestInit): Promise<getPropertySortOptionsResponse> => {
-
-  return customInstance<getPropertySortOptionsResponse>(getGetPropertySortOptionsUrl(),
-  {
-    ...options,
-    method: 'GET'
-
-
-  }
-);}
-
+import { contentInstance } from '../../../fetch-mutator';
 
 export type getPropertyListSearchResponse200 = {
   data: PropertyListSearchResponse
@@ -188,7 +51,7 @@ export const getGetPropertyListSearchUrl = (params: GetPropertyListSearchParams,
 
   const stringifiedParams = normalizedParams.toString();
 
-  return stringifiedParams.length > 0 ? `/content/v1/properties/property-list-search?${stringifiedParams}` : `/content/v1/properties/property-list-search`
+  return stringifiedParams.length > 0 ? `/v1/properties/property-list-search?${stringifiedParams}` : `/v1/properties/property-list-search`
 }
 
 /**
@@ -196,7 +59,7 @@ export const getGetPropertyListSearchUrl = (params: GetPropertyListSearchParams,
  */
 export const getPropertyListSearch = async (params: GetPropertyListSearchParams, options?: RequestInit): Promise<getPropertyListSearchResponse> => {
 
-  return customInstance<getPropertyListSearchResponse>(getGetPropertyListSearchUrl(params),
+  return contentInstance<getPropertyListSearchResponse>(getGetPropertyListSearchUrl(params),
   {
     ...options,
     method: 'GET'
@@ -240,7 +103,7 @@ export const getGetPropertyByIdUrl = (propertyId: string,) => {
 
 
 
-  return `/content/v1/properties/${propertyId}`
+  return `/v1/properties/${propertyId}`
 }
 
 /**
@@ -248,7 +111,7 @@ export const getGetPropertyByIdUrl = (propertyId: string,) => {
  */
 export const getPropertyById = async (propertyId: string, options?: RequestInit): Promise<getPropertyByIdResponse> => {
 
-  return customInstance<getPropertyByIdResponse>(getGetPropertyByIdUrl(propertyId),
+  return contentInstance<getPropertyByIdResponse>(getGetPropertyByIdUrl(propertyId),
   {
     ...options,
     method: 'GET'

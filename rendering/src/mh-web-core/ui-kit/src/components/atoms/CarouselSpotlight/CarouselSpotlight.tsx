@@ -29,7 +29,7 @@ function SplitVisual({
 
   return (
     <div
-      className="relative overflow-hidden"
+      className="relative overflow-hidden rounded-md border border-outline-ghost"
       style={{ width: w, maxWidth: "100%", aspectRatio: `${w} / ${h}` }}
     >
       <img
@@ -66,11 +66,11 @@ function Navigation({
   showCounter?: boolean;
 }) {
   const textColor = textWhite
-    ? "text-white"
-    : "text-brand-1000 dark:text-white";
+    ? "text-text-on-dark-strong"
+    : "text-text-on-light-strong dark:text-text-on-dark-strong";
   return (
     <div
-      className="flex items-center gap-3"
+      className="flex items-center gap-inline-md"
       role="group"
       aria-label="Carousel navigation"
     >
@@ -79,7 +79,7 @@ function Navigation({
         onClick={onPrev}
         disabled={isFirst}
         aria-label={previousLabel}
-        className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-2 disabled:cursor-default disabled:opacity-30"
+        className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-padding-2xs disabled:cursor-default disabled:opacity-30 border-0 outline-none"
       >
         <DynamicIcon
           name="arrow-left"
@@ -89,19 +89,23 @@ function Navigation({
       </button>
       {showCounter && (
         <div
-          className="flex items-center gap-1"
+          className="flex items-center gap-inline-xs select-none"
           aria-live="polite"
           aria-atomic="true"
         >
-          <span className={`font-sans text-[16px] font-normal ${textColor}`}>
+          <span
+            className={`font-subheading typography-body-sm font-medium ${textColor}`}
+          >
             {currentIndex + 1}
           </span>
           <span
-            className={`flex h-[15px] w-[6px] items-center justify-center ${textColor} opacity-50`}
+            className={`flex h-[15px] w-[6px] items-center justify-center ${textColor} opacity-40`}
           >
             /
           </span>
-          <span className={`font-sans text-[16px] font-normal ${textColor}`}>
+          <span
+            className={`font-subheading typography-body-sm font-medium ${textColor}`}
+          >
             {total}
           </span>
         </div>
@@ -111,7 +115,7 @@ function Navigation({
         onClick={onNext}
         disabled={isLast}
         aria-label={nextLabel}
-        className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-2 disabled:cursor-default disabled:opacity-30"
+        className="flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center p-padding-2xs disabled:cursor-default disabled:opacity-30 border-0 outline-none"
       >
         <DynamicIcon
           name="arrow-right"
@@ -164,12 +168,12 @@ function PrimaryLayout({
   }, [nav.currentIndex, onSlideChange]);
 
   const textColor = hasBackground
-    ? "text-white"
-    : "text-brand-1000 dark:text-white";
+    ? "text-text-on-dark-strong"
+    : "text-text-on-light-strong dark:text-text-on-dark-strong";
 
   const sectionContent = (
     <div
-      className="flex w-full flex-col gap-6 min-h-auto sm:flex-row sm:gap-3 sm:min-h-[440px]"
+      className="flex w-full flex-col gap-stack-lg min-h-auto sm:flex-row sm:gap-inline-md sm:min-h-[440px]"
       role="region"
       aria-roledescription="carousel"
       aria-label={primaryAriaLabel}
@@ -188,24 +192,27 @@ function PrimaryLayout({
           <SplitVisual item={current} defaultWidth={660} defaultHeight={440} />
         </div>
       </div>
-      <div className="flex px-4 sm:px-10" style={{ width: undefined }}>
+      <div
+        className="flex px-padding-lg sm:px-padding-xl"
+        style={{ width: undefined }}
+      >
         <div className="flex w-full flex-col mx-auto h-full sm:max-w-[571px]">
           {current.subtitle && (
             <p
               className={cn(
-                "text-center font-sans text-[14px] font-semibold uppercase tracking-[1.4px] sm:text-[16px] sm:tracking-[1.6px]",
+                "text-center typography-subheading-sm font-semibold uppercase tracking-wide",
                 textColor,
               )}
             >
               {current.subtitle}
             </p>
           )}
-          <div className="flex flex-1 items-center justify-center">
-            <div className="flex flex-col items-center gap-4 sm:gap-8">
+          <div className="flex flex-1 items-center justify-center py-padding-md">
+            <div className="flex flex-col items-center gap-stack-lg sm:gap-stack-xl">
               {current.descriptionHeading && (
                 <p
                   className={cn(
-                    "text-center font-sans text-[22px] font-bold uppercase tracking-[2.2px] sm:text-[30px] sm:tracking-[3px]",
+                    "text-center typography-subheading-lg font-bold uppercase tracking-wide",
                     textColor,
                   )}
                 >
@@ -215,7 +222,7 @@ function PrimaryLayout({
               {current.descriptionSubtext && (
                 <p
                   className={cn(
-                    "text-center font-sans text-[14px] font-normal leading-5 sm:text-[16px] sm:leading-6",
+                    "text-center typography-body-sm leading-relaxed",
                     textColor,
                   )}
                 >
@@ -227,7 +234,7 @@ function PrimaryLayout({
                   href={current.href}
                   onClick={() => onItemClick?.(current, nav.currentIndex)}
                   className={cn(
-                    "flex flex-col items-center gap-0.5 text-center font-sans text-[14px] font-medium uppercase tracking-[1.4px] underline underline-offset-2 hover:underline",
+                    "flex flex-col items-center gap-stack-xxs text-center typography-button-wide-sm font-semibold uppercase tracking-wider underline underline-offset-4 hover:text-text-on-light-accent",
                     textColor,
                   )}
                 >
@@ -236,7 +243,7 @@ function PrimaryLayout({
               )}
             </div>
           </div>
-          <div className="flex flex-col items-center gap-4 py-4">
+          <div className="flex flex-col items-center gap-stack-lg py-padding-md">
             <Navigation
               currentIndex={nav.currentIndex}
               total={nav.total}
@@ -253,7 +260,7 @@ function PrimaryLayout({
               <a
                 href={viewAllOffersHref}
                 className={cn(
-                  "inline-flex items-center justify-center w-[180px] min-w-[150px] h-12 rounded-md border border-current px-3 py-2 font-sans text-[14px] font-medium uppercase tracking-[1.4px] transition-colors hover:bg-white/10",
+                  "inline-flex items-center justify-center w-[180px] min-w-[150px] h-12 rounded-md border border-outline-muted px-padding-md py-padding-xs font-subheading text-sm typography-button-wide-sm transition-colors hover:bg-base-scrim-light",
                   textColor,
                 )}
               >
@@ -275,9 +282,9 @@ function PrimaryLayout({
             src={backgroundImage}
             className="size-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/50" />
+          <div className="absolute inset-0 bg-base-scrim-medium" />
         </div>
-        <div className="relative flex flex-col gap-6 px-4 py-10 sm:gap-10 sm:px-[48px] sm:py-16 max-w-full sm:max-w-[1344px] mx-auto w-full">
+        <div className="relative flex flex-col gap-stack-lg px-padding-lg py-padding-4xl sm:gap-stack-xl sm:px-padding-6xl sm:py-padding-7xl max-w-full sm:max-w-[1344px] mx-auto w-full">
           {sectionContent}
         </div>
       </div>
@@ -285,7 +292,7 @@ function PrimaryLayout({
   }
 
   return (
-    <div className="flex flex-col gap-6 px-4 py-10 sm:gap-10 sm:px-[48px] sm:py-16 max-w-full sm:max-w-[1344px] mx-auto w-full">
+    <div className="flex flex-col gap-stack-lg px-padding-lg py-padding-4xl sm:gap-stack-xl sm:px-padding-6xl sm:py-padding-7xl max-w-full sm:max-w-[1344px] mx-auto w-full">
       {sectionContent}
     </div>
   );
@@ -311,7 +318,12 @@ function SecondaryCard({
 
   return (
     <div
-      className="group relative flex shrink-0 flex-col w-[280px] sm:w-[440px]"
+      className={cn(
+        "group relative flex shrink-0 flex-col w-[280px] bg-transparent transition-all duration-500 ease-in-out",
+        isActive
+          ? "sm:w-[660px] gap-stack-md sm:gap-stack-4xl"
+          : "sm:w-[440px] gap-stack-md sm:gap-stack-lg"
+      )}
       data-secondary-card={item.id}
       role="group"
       aria-roledescription="slide"
@@ -331,7 +343,7 @@ function SecondaryCard({
     >
       {item.imageUrl && (
         <div
-          className="secondary-outer w-full shrink-0 overflow-hidden transition-[height] ease-in-out"
+          className="secondary-outer w-full shrink-0 overflow-hidden rounded-md border border-outline-ghost bg-base-secondary-lower transition-[height] ease-in-out"
           style={{
             height: imageHeight,
             transitionDuration: prefersReducedMotion ? "0ms" : "400ms",
@@ -357,34 +369,37 @@ function SecondaryCard({
           </div>
         </div>
       )}
-      <div className="flex w-full flex-col items-center gap-2 px-4 pt-3 sm:items-center sm:gap-3 sm:px-10">
-        <div className="flex w-full flex-col items-center gap-1 sm:gap-2">
+      <div className="flex w-full flex-col items-center gap-stack-lg select-none">
+        <div className="flex w-full flex-col items-center gap-stack-lg">
           <Typography
-            variant="h4"
+            as="h4"
+            variant={isActive ? "h3" : "h4"}
             color="primary"
-            className="w-full text-center sm:text-center text-[36px] leading-[32px] sm:text-[72px] sm:leading-[64px] dark:text-white"
+            className="w-full text-center dark:text-text-on-dark-strong font-heading font-bold"
           >
             {item.title}
           </Typography>
           {item.subtitle && (
-            <p className="w-full text-center sm:text-center font-sans text-[16px] font-semibold uppercase tracking-[1.6px] text-brand-1000 dark:text-white sm:text-[22px] sm:tracking-[2.2px]">
+            <p className="w-full text-center typography-subheading-md font-semibold uppercase tracking-[2.2px] text-text-on-light-strong dark:text-text-on-dark-strong">
               {item.subtitle}
             </p>
           )}
         </div>
         {isActive && item.description && (
-          <p className="w-full text-center sm:text-center font-sans text-[14px] font-normal leading-5 text-brand-1000 dark:text-white sm:text-[16px] sm:leading-6">
-            {item.description}
-          </p>
+          <div className="flex flex-col items-center justify-center self-stretch w-full max-w-[360px] h-[72px] max-h-[72px] overflow-hidden mx-auto gap-[10px]">
+            <p className="w-full text-center typography-body-sm sm:typography-body-md text-text-on-light-medium dark:text-text-on-dark-subtle leading-relaxed line-clamp-3">
+              {item.description}
+            </p>
+          </div>
         )}
         {isActive && item.href && (
-          <div className="flex flex-col items-center gap-2 self-center">
-            <p className="font-sans text-[14px] font-medium uppercase tracking-[1.4px] text-brand-1000 underline underline-offset-2 cursor-pointer dark:text-white">
+          <div className="flex flex-col items-center gap-stack-3xl self-center mt-stack-4xl cursor-pointer select-none">
+            <span className="typography-button-wide-sm font-semibold uppercase tracking-wider text-text-on-light-strong dark:text-text-on-dark-strong underline underline-offset-4">
               {exploreMoreLabel}
-            </p>
+            </span>
             <DynamicIcon
               name="chevron-right"
-              className="size-4 rotate-90 text-brand-1000 dark:text-white"
+              className="size-4 rotate-270 text-text-on-light-strong dark:text-text-on-dark-strong"
               aria-hidden="true"
             />
           </div>
@@ -451,51 +466,54 @@ function SecondaryLayout({
 
   return (
     <div
-      className="flex flex-col items-center gap-6 px-4 py-10 sm:gap-10 sm:px-[48px] sm:py-16"
+      className="w-full bg-base-primary-lower"
       role="region"
       aria-roledescription="carousel"
       aria-label={secondaryAriaLabel ?? sectionTitle ?? "Image carousel"}
       onKeyDown={handleKeyDown}
     >
-      {(eyebrow || sectionTitle || sectionLink) && (
-        <div className="flex w-full max-w-full flex-col items-center gap-4 py-4 sm:max-w-[1344px] sm:gap-8 sm:py-6">
-          <div className="flex w-full max-w-[320px] flex-col items-center gap-4 sm:max-w-[664px] sm:gap-8">
-            <div className="flex w-full flex-col items-center sm:items-start gap-1 sm:gap-2">
-              {eyebrow && (
-                <Typography
-                  variant="sh4"
-                  color="primary"
-                  className="w-full text-center sm:text-center text-[14px] font-medium uppercase tracking-[1.4px] sm:text-[22px] sm:tracking-[2.2px] dark:text-white"
+      <div className="flex flex-col items-center justify-center py-padding-6xl px-padding-lg sm:px-padding-5xl w-full max-w-[1440px] mx-auto">
+        {(eyebrow || sectionTitle || sectionLink) && (
+          <div className="flex w-full max-w-full flex-col items-center gap-stack-md sm:max-w-[1344px] sm:gap-stack-lg select-none">
+            <div className="flex w-full max-w-[320px] flex-col items-center gap-stack-lg sm:max-w-[664px] sm:gap-stack-4xl">
+              <div className="flex w-full flex-col items-center gap-stack-md">
+                {eyebrow && (
+                  <Typography
+                    variant="sh2"
+                    color="primary"
+                    className="w-full text-center dark:text-text-on-dark-strong"
+                  >
+                    {eyebrow}
+                  </Typography>
+                )}
+                {sectionTitle && (
+                  <Typography
+                    variant="h2"
+                    color="primary"
+                    className="w-full text-center dark:text-text-on-dark-strong"
+                  >
+                    {sectionTitle}
+                  </Typography>
+                )}
+              </div>
+              {sectionLink && (
+                <a
+                  href={sectionLink.href}
+                  className="flex flex-col items-center gap-stack-xxs text-center typography-button-wide-sm font-semibold uppercase tracking-wider text-text-on-light-strong dark:text-text-on-dark-strong underline underline-offset-4 cursor-pointer hover:text-text-on-light-accent"
                 >
-                  {eyebrow}
-                </Typography>
-              )}
-              {sectionTitle && (
-                <Typography
-                  variant="h3"
-                  color="primary"
-                  className="w-full text-center sm:text-center text-[40px] leading-[36px] sm:text-[96px] sm:leading-[86px] dark:text-white"
-                >
-                  {sectionTitle}
-                </Typography>
+                  {sectionLink.label}
+                </a>
               )}
             </div>
-            {sectionLink && (
-              <a
-                href={sectionLink.href}
-                className="flex flex-col items-center sm:items-start gap-0.5 text-center sm:text-left font-sans text-[14px] font-medium uppercase tracking-[1.4px] text-brand-1000 dark:text-white underline-offset-2 cursor-pointer"
-              >
-                {sectionLink.label}
-              </a>
-            )}
           </div>
-        </div>
-      )}
+        )}
 
-      <div className="scrollbar-hide w-full overflow-hidden sm:w-[940px] sm:max-w-full">
         <div
           key={nav.currentIndex}
-          className="flex justify-center gap-4 transition-transform ease-in-out sm:gap-6"
+          className={cn(
+            "flex justify-center items-start self-stretch gap-inline-md sm:gap-inline-spotlight-gap transition-transform ease-in-out w-full overflow-hidden",
+            (eyebrow || sectionTitle || sectionLink) ? "mt-stack-5xl" : ""
+          )}
           style={{
             transform: "translateX(0px)",
             transitionDuration: "400ms",
@@ -513,19 +531,19 @@ function SecondaryLayout({
             />
           ))}
         </div>
-      </div>
 
-      <div className="flex items-center justify-center">
-        <Navigation
-          currentIndex={nav.currentIndex}
-          total={items.length}
-          onPrev={nav.goToPrev}
-          onNext={nav.goToNext}
-          isFirst={false}
-          isLast={false}
-          previousLabel={previousLabel}
-          nextLabel={nextLabel}
-        />
+        <div className="flex items-center justify-center mt-stack-3xl">
+          <Navigation
+            currentIndex={nav.currentIndex}
+            total={items.length}
+            onPrev={nav.goToPrev}
+            onNext={nav.goToNext}
+            isFirst={false}
+            isLast={false}
+            previousLabel={previousLabel}
+            nextLabel={nextLabel}
+          />
+        </div>
       </div>
     </div>
   );
@@ -556,7 +574,7 @@ export function CarouselSpotlight({
   if (!items.length) {
     return (
       <div className={className}>
-        <div className="flex min-h-[200px] items-center justify-center rounded-lg bg-gray-neutral-100 px-6 text-center text-sm text-gray-neutral-500 dark:bg-gray-neutral-800 dark:text-gray-neutral-400">
+        <div className="flex min-h-[200px] items-center justify-center rounded-md bg-base-secondary-lower px-padding-lg text-center typography-body-sm text-text-on-light-subtle">
           {emptyStateText}
         </div>
       </div>
@@ -597,3 +615,4 @@ export function CarouselSpotlight({
     />
   );
 }
+export default CarouselSpotlight;

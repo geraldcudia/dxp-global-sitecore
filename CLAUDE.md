@@ -5,12 +5,14 @@
 This is the **XM Cloud Front End Application Starter Kits** repository containing multiple Next.js starter applications and SPA examples for Sitecore XM Cloud development.
 
 **Repository Structure:**
+
 - `/examples/` - Contains starter front-end applications (Next.js and SPA)
-- `/authoring/` - Sitecore content items, templates, and deployment configurations  
+- `/authoring/` - Sitecore content items, templates, and deployment configurations
 - `/local-containers/` - Docker setup for local development environments
 - `xmcloud.build.json` - Primary configuration for XM Cloud deployment
 
 **Available Examples:**
+
 - `basic-nextjs` - Simple Next.js starter with basic XM Cloud integration
 - `kit-nextjs-article-starter` - **Solterra & Co.** - Editorial-style template for lifestyle brands
 - `kit-nextjs-location-finder` - **Alaris** - Car brand template with location finder functionality
@@ -19,6 +21,7 @@ This is the **XM Cloud Front End Application Starter Kits** repository containin
 - `basic-spa` - SPA starter kit with Angular and Node proxy
 
 Each starter demonstrates:
+
 - Tailwind-based styling with Shadcn/ui components
 - Personalized homepage via URL parameters
 - Modular component architecture with variants
@@ -27,6 +30,7 @@ Each starter demonstrates:
 ### Technology Stack
 
 **Core Technologies:**
+
 - **Next.js 14+** - React framework with App Router and Pages Router support
 - **TypeScript** - Strict type safety throughout all components
 - **Sitecore XM Cloud** - Headless content management and delivery
@@ -35,12 +39,14 @@ Each starter demonstrates:
 - **Shadcn/ui** - Modern component library with accessibility features
 
 **Additional Libraries:**
+
 - **Framer Motion** - Animation library for interactive components
-- **Lucide React** - Icon library for consistent iconography  
+- **Lucide React** - Icon library for consistent iconography
 - **next-localization** - Internationalization with dictionary support
 - **change-case** - String case transformation utilities
 
 **Development Tools:**
+
 - **Docker** - Containerized local development with Sitecore CM
 - **Node.js LTS** - JavaScript runtime environment
 - **npm** - Package management across all starter applications
@@ -48,12 +54,14 @@ Each starter demonstrates:
 ### Development Principles
 
 **Multi-Starter Architecture:**
+
 - Each example is a standalone application
 - Shared patterns and conventions across all starters
 - Independent deployment and development workflows
 - Common XM Cloud integration patterns
 
 **Content-First Development:**
+
 - Components are designed around Sitecore data structures
 - Field-driven rendering with proper fallbacks
 - Support for both connected and disconnected development modes
@@ -62,6 +70,7 @@ Each starter demonstrates:
 ### Constraints and Guidelines
 
 **File Organization:**
+
 - Each starter maintains its own `src/` directory structure
 - Shared utilities should be copied, not shared (no monorepo linking)
 - Configuration files specific to each starter application
@@ -74,11 +83,11 @@ Below is an outline of the planned workflow and processes that will be followed:
 
 - Has a shared main repo (`upstream repository`) with two key branches: `main` and `dmz`
 - Each contributor uses their own fork as their workspace
-- Feature branches are sourced from `main` but Pull Requests (PRs) with changes are merged to `dmz` branch 
+- Feature branches are sourced from `main` but Pull Requests (PRs) with changes are merged to `dmz` branch
 - `main` branch in the `upstream repository` is always clean (deployable, branchable and reliable). It does not accept PRs created by developers.
-- Developers should push changes to feature branches in their own fork and then create PRs to `dmz` branch in the `upstream repository`.  
-- PRs are merged by reviewers to the `dmz` branch after review and validation. Conflicts should be resolved by rebasing onto main. 
-- Once a PR has been merged into `dmz` branch the code changes are validated through an automated full build of the `dmz` branch `HEAD` in the Continous Integration server.  
+- Developers should push changes to feature branches in their own fork and then create PRs to `dmz` branch in the `upstream repository`.
+- PRs are merged by reviewers to the `dmz` branch after review and validation. Conflicts should be resolved by rebasing onto main.
+- Once a PR has been merged into `dmz` branch the code changes are validated through an automated full build of the `dmz` branch `HEAD` in the Continous Integration server.
 - The `dmz` branch acts as a staging/integration branch and once sevearl chnages are integrated and tested in the `dmz` branch they can be manually merged to the `main` branch using merge commits (usually at the end of 1 or 2 weeks)
 - If the build fails, the changes are or issues are found in the `dmz` branch during integration, the problamatic commits can be reverted
 
@@ -103,6 +112,7 @@ npm run dev
 ```
 
 **Deployment:**
+
 - Uses `xmcloud.build.json` for rendering host configuration
 - Each starter can be enabled/disabled for deployment via `enabled` flag
 - Supports multiple rendering hosts in single repository
@@ -114,6 +124,7 @@ npm run dev
 ### Vibe-Coding Principles
 
 **Core Philosophy:**
+
 - Write clean, modular, and idiomatic code
 - Prefer declarative over imperative patterns
 - Make code readable and self-documenting
@@ -121,6 +132,7 @@ npm run dev
 - Component-driven architecture with XM Cloud integration
 
 **Code Organization:**
+
 - Use modern JavaScript/TypeScript features
 - Export public types at module boundaries
 - Prefer pure functions and thin wrappers
@@ -130,6 +142,7 @@ npm run dev
 ### Code Quality Standards
 
 **TypeScript Usage:**
+
 - Enable strict mode in all projects
 - Prefer explicit types over `any`
 - Use discriminated unions for complex state
@@ -137,6 +150,7 @@ npm run dev
 - Define proper interfaces for XM Cloud data structures
 
 **Functional Programming:**
+
 - Prefer pure functions where possible
 - Use immutable data patterns
 - Avoid side effects in business logic
@@ -144,6 +158,7 @@ npm run dev
 - Use React hooks appropriately
 
 **Readability:**
+
 - Use descriptive variable and function names
 - Keep functions small and focused (single responsibility)
 - Add JSDoc comments for complex business logic
@@ -153,6 +168,7 @@ npm run dev
 ### Component Development
 
 **React Best Practices:**
+
 - Use functional components with hooks
 - Implement proper prop validation with TypeScript
 - Handle loading and error states explicitly
@@ -160,6 +176,7 @@ npm run dev
 - Follow React 18+ patterns and concurrent features
 
 **XM Cloud Component Patterns:**
+
 - Always validate field existence before rendering
 - Provide meaningful fallbacks for missing content
 - Use Sitecore field components for proper rendering
@@ -224,13 +241,14 @@ field={fields.data?.datasource?.title?.jsonValue}
 // ❌ Unsafe - can throw destructuring errors
 const { title } = fields.data.datasource; // Error if fields.data is null
 
-// ❌ Unsafe - can throw undefined errors  
+// ❌ Unsafe - can throw undefined errors
 field={fields.data.datasource.title.jsonValue} // Error if any part is null/undefined
 ```
 
 ### Error Handling
 
 **Error Strategy:**
+
 - Fail fast with clear, actionable messages
 - Provide context in error messages
 - Use custom error classes for domain-specific errors
@@ -238,12 +256,14 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 - Log errors appropriately for debugging
 
 **XM Cloud Error Patterns:**
+
 - Handle missing datasource gracefully
 - Provide fallback content for failed API calls
 - Implement proper error boundaries for component failures
 - Handle both connected and disconnected mode errors
 
 **Security:**
+
 - Sanitize user inputs and XM Cloud content
 - Validate data at boundaries
 - Never log sensitive information
@@ -253,6 +273,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Development Workflow
 
 **Styling:**
+
 - Use Tailwind CSS for consistent styling across starters
 - Follow utility-first CSS principles
 - Use Shadcn/ui components for common UI elements
@@ -260,6 +281,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 - Maintain consistent design tokens
 
 **Testing:**
+
 - Write tests for component behavior, not implementation
 - Mock XM Cloud services in unit tests
 - Test error scenarios and edge cases
@@ -267,6 +289,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 - Implement integration tests for critical paths
 
 **Imports:**
+
 - Use relative imports for local modules
 - Group imports logically (external, internal, relative)
 - Use barrel exports (index.ts) for clean APIs
@@ -274,6 +297,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 - Use consistent import ordering
 
 **Lint and Format:**
+
 - Keep ESLint + Prettier passing at all times
 - Follow configured style rules consistently
 - Use automated formatting on save
@@ -283,6 +307,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Performance Considerations
 
 **Next.js Optimization:**
+
 - Use Next.js Image component for optimized images
 - Implement proper ISR patterns for XM Cloud content
 - Use dynamic imports for code splitting
@@ -290,6 +315,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 - Implement proper caching strategies
 
 **React Performance:**
+
 - Use useCallback and useMemo appropriately
 - Implement proper key props for list rendering
 - Avoid unnecessary re-renders
@@ -297,6 +323,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 - Profile performance in development mode
 
 **XM Cloud Performance:**
+
 - Cache XM Cloud API responses appropriately
 - Use proper loading states for content fetching
 - Implement error boundaries to prevent cascade failures
@@ -308,17 +335,20 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Universal Standards
 
 **DRY Principle:**
+
 - Don't Repeat Yourself - extract common functionality
 - Create reusable utilities and helper functions
 - Use composition over inheritance
 - Share types and interfaces across components
 
 **SOLID Principles:**
+
 - Single Responsibility: each function/component has one purpose
 - Open/Closed: extend functionality through composition
 - Dependency Inversion: depend on abstractions, not implementations
 
 **Code Clarity:**
+
 - Write self-documenting code with clear intent
 - Use meaningful names that express business concepts
 - Prefer explicit over implicit behavior
@@ -327,18 +357,21 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Architecture Patterns
 
 **Modular Design:**
+
 - Organize code into focused, cohesive components
 - Minimize coupling between modules
 - Use clear interfaces between layers
 - Follow established Next.js and XM Cloud patterns consistently
 
 **Data Flow:**
+
 - Prefer unidirectional data flow
 - Validate inputs at component boundaries
 - Transform data at appropriate layers
 - Handle errors close to their source
 
 **Testing:**
+
 - Write testable code with minimal dependencies
 - Use dependency injection for better testability
 - Mock external services and XM Cloud APIs
@@ -347,18 +380,21 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Development Standards
 
 **Version Control:**
+
 - Write descriptive commit messages
 - Keep commits focused and atomic
 - Use branching strategies appropriate to team size
 - Review code before merging to dev branch
 
 **Documentation:**
+
 - Document public APIs and component interfaces
 - Include usage examples for complex functionality
 - Keep documentation close to code
 - Update documentation with code changes
 
 **Performance:**
+
 - Optimize for readability first, performance second
 - Profile before optimizing
 - Cache expensive operations appropriately
@@ -367,12 +403,14 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Quality Assurance
 
 **Code Review:**
+
 - Review for logic, readability, and maintainability
 - Check error handling and edge cases
 - Verify tests cover new functionality
 - Ensure documentation is updated
 
 **Continuous Integration:**
+
 - All tests must pass before merging
 - Linting and formatting checks must pass
 - Build process must complete successfully
@@ -383,26 +421,31 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Naming Conventions
 
 **Variables and Functions:**
+
 - Use camelCase: `handleClick()`, `isActive`, `prefersReducedMotion`
 - Boolean variables: prefix with `is`, `has`, `can`, `should`
 - Event handlers: prefix with `handle` or `on`: `handleClick`, `handleKeyDown`
 - State variables: descriptive names like `activeIndex`, `isExpanding`
 
 **Components (React):**
+
 - Use PascalCase: `ArticleHeader`, `ProductListing`, `VerticalImageAccordion`
 - Main component files: `Hero.tsx`, `ProductListing.tsx`
 - Component directories: kebab-case like `article-header/`, `product-listing/`
 
 **Constants and Variables:**
+
 - Use UPPER_SNAKE_CASE: `USER_ZIPCODE`, `DEFAULT_TIMEOUT`
 - Environment variables: `SITECORE_EDGE_CONTEXT_ID`, `NEXT_PUBLIC_DEFAULT_SITE_NAME`
 - Dictionary keys: `dictionaryKeys.HERO_SubmitCTALabel`
 
 **File Naming Patterns:**
+
 - Utilities: `NoDataFallback.tsx`, `date-utils.ts`
 - Main components: `ComponentName.tsx`
 
 **Types and Interfaces:**
+
 - Component props: `HeroProps`, `ArticleHeaderProps`, `ProductListingProps`
 - Field interfaces: `ArticleHeaderFields`, `HeroFields`
 - Parameter interfaces: `ArticleHeaderParams`, `VerticalImageAccordionParams`
@@ -411,6 +454,7 @@ field={fields.data.datasource.title.jsonValue} // Error if any part is null/unde
 ### Code Layout and Organization
 
 **Directory Structure:**
+
 ```
 src/
   components/          # React components organized by feature
@@ -434,6 +478,7 @@ src/
 ```
 
 **File Organization:**
+
 - Component directories contain main file, variants, and props
 - Main component file should contain variants and props following the Locality of Behavior pattern
 - Using `.dev.tsx` files for variant implementations is discouraged unless maintainability becomes dificult for the componenent and seperation can not be avoided
@@ -443,6 +488,7 @@ src/
 ### Error Handling
 
 **API Calls:**
+
 - Always wrap XM Cloud API calls in try/catch blocks
 - Throw custom errors with context: `XMCloudFetchError`, `ComponentRenderError`
 - Handle edge cases with guard clauses
@@ -450,14 +496,17 @@ src/
 ```typescript
 async function fetchLayoutData(path: string): Promise<LayoutData> {
   if (!path) {
-    throw new Error('Path is required for layout data fetch');
+    throw new Error("Path is required for layout data fetch");
   }
-  
+
   try {
     const response = await sitecoreLayoutService.getRouteData(path);
     return response.sitecore.route;
   } catch (error) {
-    throw new XMCloudFetchError(`Failed to fetch layout data for path: ${path}`, error);
+    throw new XMCloudFetchError(
+      `Failed to fetch layout data for path: ${path}`,
+      error,
+    );
   }
 }
 ```
@@ -465,12 +514,14 @@ async function fetchLayoutData(path: string): Promise<LayoutData> {
 ### Security
 
 **Input Validation:**
+
 - Sanitize user inputs before processing
 - Validate data at application boundaries
 - Use type guards for runtime type checking
 - Escape content when rendering to prevent XSS
 
 **Environment Variables:**
+
 - Never hardcode sensitive values in source code
 - Use environment variables for all configuration
 - Validate environment variables at application startup
@@ -479,12 +530,12 @@ async function fetchLayoutData(path: string): Promise<LayoutData> {
 ```typescript
 // Environment validation example
 const requiredEnvVars = [
-  'SITECORE_EDGE_CONTEXT_ID',
-  'NEXT_PUBLIC_DEFAULT_SITE_NAME',
-  'SITECORE_EDITING_SECRET'
+  "SITECORE_EDGE_CONTEXT_ID",
+  "NEXT_PUBLIC_DEFAULT_SITE_NAME",
+  "SITECORE_EDITING_SECRET",
 ];
 
-requiredEnvVars.forEach(envVar => {
+requiredEnvVars.forEach((envVar) => {
   if (!process.env[envVar]) {
     throw new Error(`Missing required environment variable: ${envVar}`);
   }
@@ -494,6 +545,7 @@ requiredEnvVars.forEach(envVar => {
 ### Performance
 
 **Optimization Patterns:**
+
 - Cache XM Cloud API responses using React Query or similar caching solutions
 - Use React.memo for expensive components
 - Lazy-load non-critical modules: `const Component = lazy(() => import('./Component'))`
@@ -501,12 +553,14 @@ requiredEnvVars.forEach(envVar => {
 - Implement proper loading states for data fetching
 
 **Next.js Specific:**
+
 - Use Next.js Image component for optimized images
 - Implement proper ISR (Incremental Static Regeneration) patterns
 - Use dynamic imports for code splitting
 - Optimize bundle size with proper imports
 
 **TypeScript:**
+
 - Enable strict mode in tsconfig.json
 - Prefer type assertions over any: `value as LayoutData`
 - Use discriminated unions for complex state management
@@ -515,12 +569,14 @@ requiredEnvVars.forEach(envVar => {
 ### Documentation
 
 **JSDoc Comments:**
+
 - All new functions, interfaces, classes must have JSDoc style comments
 - Include @param tags for all parameters with types and descriptions
 - Include @returns tag for return values with type and description
 - Use descriptive comments that explain the purpose and behavior
 
 **Import Patterns:**
+
 - Use `type` imports for TypeScript types: `import type React from 'react'`
 - Import Sitecore components: `import { Text, RichText, Image, useSitecore } from '@sitecore-content-sdk/nextjs'`
 - Import utilities: `import { cn } from '@/lib/utils'`
@@ -547,11 +603,11 @@ import { ButtonBase } from '@/components/button-component/ButtonComponent';
  */
 export const HeroDefault: React.FC<HeroProps> = (props) => {
   const { fields, isPageEditing } = props;
-  
+
   if (!fields?.data?.datasource) {
     return <NoDataFallback componentName="Hero" />;
   }
-  
+
   // Component implementation
 };
 ```
@@ -561,6 +617,7 @@ export const HeroDefault: React.FC<HeroProps> = (props) => {
 ### XM Cloud Integration
 
 **Environment Configuration:**
+
 - Always use environment variables for XM Cloud endpoints and keys
 - Required variables: `SITECORE_EDGE_CONTEXT_ID`, `NEXT_PUBLIC_DEFAULT_SITE_NAME`, `NEXT_PUBLIC_SITECORE_EDGE_CONTEXT_ID`, `SITECORE_EDITING_SECRET`
 - Use `.env.remote.example` as template for environment files
@@ -568,20 +625,22 @@ export const HeroDefault: React.FC<HeroProps> = (props) => {
 
 ```typescript
 // Standard environment variables for XM Cloud starters
-SITECORE_EDGE_CONTEXT_ID=your-context-id
-NEXT_PUBLIC_DEFAULT_SITE_NAME=your-site-name  
-NEXT_PUBLIC_SITECORE_EDGE_CONTEXT_ID=your-public-context-id
-SITECORE_EDITING_SECRET=your-editing-secret
+SITECORE_EDGE_CONTEXT_ID = your - context - id;
+NEXT_PUBLIC_DEFAULT_SITE_NAME = your - site - name;
+NEXT_PUBLIC_SITECORE_EDGE_CONTEXT_ID = your - public - context - id;
+SITECORE_EDITING_SECRET = your - editing - secret;
 ```
 
 ### Component Architecture Patterns
 
 **Component Structure:**
+
 - Follow Locality of Behavior pattern
 - Create a tsx `ComponentName.tsx` with all varaiants of the component as well as the props
 - Export named variants: `Default`, `ThreeUp`, `Slider`, `ImageBottom`, etc. from the componenet file
 
 **Prop and Interface Structure:**
+
 - Extend from `ComponentProps` from `@/lib/component-props`
 - Use specific interface for component parameters
 - Structure fields with `data.datasource` pattern
@@ -629,6 +688,7 @@ export const ImageBottom: React.FC<HeroProps> = (props) => {
 ### Data Source Validation
 
 **Standard Validation Pattern:**
+
 - Always check `fields?.data?.datasource` existence
 - Use `NoDataFallback` component for missing datasources
 - Handle both editing and preview modes
@@ -639,13 +699,13 @@ import { NoDataFallback } from '@/utils/NoDataFallback';
 
 export const HeroDefault: React.FC<HeroProps> = (props) => {
   const { fields, isPageEditing } = props;
-  
+
   if (!fields?.data?.datasource) {
     return <NoDataFallback componentName="Hero" />;
   }
-  
+
   const { title, description, image } = fields.data.datasource;
-  
+
   // Component implementation
 };
 ```
@@ -653,6 +713,7 @@ export const HeroDefault: React.FC<HeroProps> = (props) => {
 ### Field Handling Patterns
 
 **Sitecore Field Components:**
+
 - Use `@sitecore-content-sdk/nextjs` field components
 - Access field values through `jsonValue` property
 - Handle optional fields with conditional rendering
@@ -686,23 +747,24 @@ import { Text, RichText, Image } from '@sitecore-content-sdk/nextjs';
 ### Editing Mode Handling
 
 **Page Editing Support:**
+
 - Use `useSitecore` hook to access page mode
 - Check `page.mode.isEditing` for editing state
 - Pass `isPageEditing` prop to variant components
 - Provide different rendering for editing vs. preview
 
 ```typescript
-import { useSitecore } from '@sitecore-content-sdk/nextjs';
+import { useSitecore } from "@sitecore-content-sdk/nextjs";
 
 export const Default: React.FC<ComponentProps> = (props) => {
   const { page } = useSitecore();
   const { isEditing } = page.mode;
   const isEditMode = props.isPageEditing || isEditing;
-  
+
   if (isEditMode) {
     // Simplified rendering for editing mode
   }
-  
+
   // Normal rendering
 };
 ```
@@ -710,6 +772,7 @@ export const Default: React.FC<ComponentProps> = (props) => {
 ### Styling and UI Patterns
 
 **Tailwind and Shadcn/ui:**
+
 - Use Tailwind CSS utility classes throughout
 - Import UI components from `@/components/ui/`
 - Use `cn()` utility for conditional classes
@@ -720,7 +783,7 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 
 <div className={cn(
-  '@container bg-primary rounded-default',
+  '@container bg-base-brand rounded-default',
   'relative mx-auto my-6 max-w-7xl px-4 py-16',
   isActive && '@md:w-full'
 )}>
@@ -729,41 +792,43 @@ import { Button } from '@/components/ui/button';
 ### Utility Integration
 
 **Common Utilities:**
+
 - Use `NoDataFallback` for missing datasources
 - Import image wrapper: `Default as ImageWrapper` from `@/components/image/ImageWrapper.dev`
 - Use button components: `ButtonBase` from `@/components/button-component/ButtonComponent`
 - Implement localization with `useI18n` and `dictionaryKeys`
 
 ```typescript
-import { NoDataFallback } from '@/utils/NoDataFallback';
-import { Default as ImageWrapper } from '@/components/image/ImageWrapper.dev';
-import { ButtonBase } from '@/components/button-component/ButtonComponent';
-import { useI18n } from 'next-localization';
-import { dictionaryKeys } from '@/variables/dictionary';
+import { NoDataFallback } from "@/utils/NoDataFallback";
+import { Default as ImageWrapper } from "@/components/image/ImageWrapper.dev";
+import { ButtonBase } from "@/components/button-component/ButtonComponent";
+import { useI18n } from "next-localization";
+import { dictionaryKeys } from "@/variables/dictionary";
 ```
 
 ### Performance Patterns
 
 **Accessibility and Performance:**
+
 - Use `'use client'` directive for client-side interactivity
 - Implement proper ARIA attributes for interactive components
 - Use React hooks like `useState`, `useEffect`, `useRef` appropriately
 - Check for `prefers-reduced-motion` when using animations
 
 ```typescript
-'use client';
+"use client";
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from "react";
 
 export const InteractiveComponent: React.FC<Props> = (props) => {
   const [activeIndex, setActiveIndex] = useState<number>(0);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  
+
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     setPrefersReducedMotion(mediaQuery.matches);
   }, []);
-  
+
   // Component implementation
 };
 ```
@@ -771,6 +836,7 @@ export const InteractiveComponent: React.FC<Props> = (props) => {
 ### Content SDK Import Guidelines
 
 **SDK Submodule Usage:**
+
 - **Main package**: Use for components and client-side functionality
 - **Submodules**: Only use appropriate submodules for specific contexts
 - **Server-only**: Never import `/config-cli` or `/tools` in client components
@@ -779,24 +845,24 @@ export const InteractiveComponent: React.FC<Props> = (props) => {
 
 ```typescript
 // ✅ SAFE - Client-side component usage
-import { 
-  Text, 
-  RichText, 
-  Image, 
+import {
+  Text,
+  RichText,
+  Image,
   Link,
-  Field, 
-  LinkField, 
+  Field,
+  LinkField,
   ImageField,
   useSitecore,
   SitecoreProvider,
-  Placeholder 
-} from '@sitecore-content-sdk/nextjs';
+  Placeholder,
+} from "@sitecore-content-sdk/nextjs";
 
 // ✅ SAFE - Middleware usage (edge runtime)
-import { 
+import {
   LocalizationMiddleware,
-  RedirectsMiddleware 
-} from '@sitecore-content-sdk/nextjs/middleware';
+  RedirectsMiddleware,
+} from "@sitecore-content-sdk/nextjs/middleware";
 ```
 
 **Server-Only Imports (Configuration & Build):**
@@ -804,68 +870,87 @@ import {
 ```typescript
 // ❌ NEVER in client components
 // ✅ ONLY in server-side contexts (sitecore.config.ts, sitecore.cli.config.ts)
-import { defineConfig } from '@sitecore-content-sdk/nextjs/config';
-import { defineCliConfig } from '@sitecore-content-sdk/nextjs/config-cli';
-import { generateSites, generateMetadata, extractFiles } from '@sitecore-content-sdk/nextjs/tools';
+import { defineConfig } from "@sitecore-content-sdk/nextjs/config";
+import { defineCliConfig } from "@sitecore-content-sdk/nextjs/config-cli";
+import {
+  generateSites,
+  generateMetadata,
+  extractFiles,
+} from "@sitecore-content-sdk/nextjs/tools";
 
 // ✅ ONLY in lib/sitecore-client.ts or server utilities
-import { SitecoreClient, GraphQLRequestClient } from '@sitecore-content-sdk/nextjs/client';
+import {
+  SitecoreClient,
+  GraphQLRequestClient,
+} from "@sitecore-content-sdk/nextjs/client";
 ```
 
 **API Route Imports (Next.js API routes):**
 
 ```typescript
 // ✅ SAFE - API routes only (/pages/api/ or /app/api/)
-import { SitemapMiddleware, RobotsMiddleware } from '@sitecore-content-sdk/nextjs/middleware';
-import { HealthcheckMiddleware } from '@sitecore-content-sdk/nextjs/monitoring';
-import { 
-  EditingRenderMiddleware, 
-  EditingConfigMiddleware, 
+import {
+  SitemapMiddleware,
+  RobotsMiddleware,
+} from "@sitecore-content-sdk/nextjs/middleware";
+import { HealthcheckMiddleware } from "@sitecore-content-sdk/nextjs/monitoring";
+import {
+  EditingRenderMiddleware,
+  EditingConfigMiddleware,
   FEAASRenderMiddleware,
-  isDesignLibraryPreviewData 
-} from '@sitecore-content-sdk/nextjs/editing';
+  isDesignLibraryPreviewData,
+} from "@sitecore-content-sdk/nextjs/editing";
 
 // ✅ SAFE - Utility functions for page routes
-import { extractPath, handleEditorFastRefresh } from '@sitecore-content-sdk/nextjs/utils';
+import {
+  extractPath,
+  handleEditorFastRefresh,
+} from "@sitecore-content-sdk/nextjs/utils";
 ```
 
 **Import Context Rules:**
 
 **Configuration Files:**
+
 - `sitecore.config.ts`: Use `/config` submodule
 - `sitecore.cli.config.ts`: Use `/config-cli` and `/tools` submodules
 - `next.config.js`: Do not import Content SDK directly
 
 **Component Files:**
+
 - React components: Main package only (`@sitecore-content-sdk/nextjs`)
 - Never import `/config-cli`, `/tools`, or `/client` in components
 
 **Server Utilities:**
+
 - `lib/sitecore-client.ts`: Use `/client` submodule for SitecoreClient
 - Utility files: Use appropriate submodules based on context
 
 **Page Files:**
+
 - Page components: Main package + `/utils` for path utilities
 - API routes: Use `/middleware`, `/editing`, `/monitoring` as needed
 
 ```typescript
 // Example: Component file structure
 // ✅ CORRECT
-import { Text, useSitecore } from '@sitecore-content-sdk/nextjs';
+import { Text, useSitecore } from "@sitecore-content-sdk/nextjs";
 
 // ❌ WRONG - will cause build errors
-import { defineConfig } from '@sitecore-content-sdk/nextjs/config';
-import { SitecoreClient } from '@sitecore-content-sdk/nextjs/client';
+import { defineConfig } from "@sitecore-content-sdk/nextjs/config";
+import { SitecoreClient } from "@sitecore-content-sdk/nextjs/client";
 ```
 
 ### Development Patterns
 
 **Component Development Workflow:**
+
 - Follow Locality of Behavior pattern
 - Create a tsx `ComponentName.tsx` with all varaiants of the component as well as the props
 - Use kebab-case for component directories: `product-listing/`, `article-header/`
 
 **Testing and Validation:**
+
 - Test components with and without datasources
 - Verify editing mode behavior
 - Test all component variants
@@ -876,6 +961,7 @@ import { SitecoreClient } from '@sitecore-content-sdk/nextjs/client';
 ### Configuration
 
 **Next.js Config:**
+
 - Configure i18n for multi-language XM Cloud sites
 - Set up proper image domains for XM Cloud media
 - Implement rewrites for XM Cloud API routes
@@ -886,30 +972,30 @@ import { SitecoreClient } from '@sitecore-content-sdk/nextjs/client';
 // next.config.js pattern
 const nextConfig = {
   i18n: {
-    locales: ['en', 'en-CA'],
-    defaultLocale: process.env.DEFAULT_LANGUAGE || 'en',
+    locales: ["en", "en-CA"],
+    defaultLocale: process.env.DEFAULT_LANGUAGE || "en",
   },
   images: {
     remotePatterns: [
       {
-        protocol: 'https',
-        hostname: 'edge*.**',
+        protocol: "https",
+        hostname: "edge*.**",
       },
       {
-        protocol: 'https',
-        hostname: 'xmc-*.**',
+        protocol: "https",
+        hostname: "xmc-*.**",
       },
     ],
   },
   async rewrites() {
     return [
       {
-        source: '/robots.txt',
-        destination: '/api/robots',
+        source: "/robots.txt",
+        destination: "/api/robots",
       },
       {
-        source: '/sitemap.xml',
-        destination: '/api/sitemap',
+        source: "/sitemap.xml",
+        destination: "/api/sitemap",
       },
     ];
   },
@@ -917,7 +1003,8 @@ const nextConfig = {
 ```
 
 **Environment Variables:**
-- Use NEXT_PUBLIC_ prefix for client-side variables
+
+- Use NEXT*PUBLIC* prefix for client-side variables
 - Validate required environment variables at build time
 - Use different .env files for different environments
 - Never commit sensitive environment variables
@@ -925,6 +1012,7 @@ const nextConfig = {
 ### Pages and Routing
 
 **Catch-All Routes:**
+
 - Use `[...path].tsx` for XM Cloud page routing
 - Handle both single and multi-segment paths
 - Implement proper 404 handling for non-existent items
@@ -933,24 +1021,24 @@ const nextConfig = {
 ```typescript
 // [...path].tsx pattern
 export async function getServerSideProps(context: GetServerSidePropsContext) {
-  const path = Array.isArray(context.params?.path) 
-    ? context.params.path.join('/')
-    : context.params?.path || '/';
-    
-  const locale = context.locale || 'en';
-  
+  const path = Array.isArray(context.params?.path)
+    ? context.params.path.join("/")
+    : context.params?.path || "/";
+
+  const locale = context.locale || "en";
+
   try {
     const layoutData = await layoutService.getRouteData(path, locale);
-    
+
     if (!layoutData.sitecore.route) {
       return { notFound: true };
     }
-    
-    return { 
-      props: { 
+
+    return {
+      props: {
         layoutData,
-        notFound: false 
-      } 
+        notFound: false,
+      },
     };
   } catch (error) {
     console.error(`Error fetching route data for ${path}:`, error);
@@ -960,6 +1048,7 @@ export async function getServerSideProps(context: GetServerSidePropsContext) {
 ```
 
 **Static Generation:**
+
 - Use ISR (Incremental Static Regeneration) for XM Cloud content
 - Implement proper revalidation strategies
 - Handle dynamic paths with getStaticPaths
@@ -968,6 +1057,7 @@ export async function getServerSideProps(context: GetServerSidePropsContext) {
 ### API Routes
 
 **XM Cloud Integration:**
+
 - Create API routes for XM Cloud services
 - Handle authentication and authorization properly
 - Implement proper error handling and logging
@@ -977,16 +1067,16 @@ export async function getServerSideProps(context: GetServerSidePropsContext) {
 // api/robots.ts pattern
 export default async function handler(
   req: NextApiRequest,
-  res: NextApiResponse
+  res: NextApiResponse,
 ) {
   try {
     const robotsContent = await robotsService.getRobots();
-    
-    res.setHeader('Content-Type', 'text/plain');
+
+    res.setHeader("Content-Type", "text/plain");
     res.status(200).send(robotsContent);
   } catch (error) {
-    console.error('Error generating robots.txt:', error);
-    res.status(500).send('Error generating robots.txt');
+    console.error("Error generating robots.txt:", error);
+    res.status(500).send("Error generating robots.txt");
   }
 }
 ```
@@ -994,6 +1084,7 @@ export default async function handler(
 ### Middleware
 
 **XM Cloud Editing:**
+
 - Handle editing mode detection
 - Implement proper cookie handling for XM Cloud
 - Set up redirects for content authors
@@ -1003,14 +1094,14 @@ export default async function handler(
 // middleware.ts pattern
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  
+
   // Handle XM Cloud editing mode
-  if (request.cookies.get('sc_mode')?.value === 'edit') {
+  if (request.cookies.get("sc_mode")?.value === "edit") {
     // Redirect to editing host
     const editingUrl = new URL(pathname, process.env.EDITING_HOST_URL);
     return NextResponse.redirect(editingUrl);
   }
-  
+
   return NextResponse.next();
 }
 ```
@@ -1018,18 +1109,21 @@ export function middleware(request: NextRequest) {
 ### Performance Optimization
 
 **Image Optimization:**
+
 - Always use NextImage component from ContentSDK for XM Cloud media as it supports inline editing in editor mode and uses Image component from next internally
 - Configure proper image domains and sizes
 - Implement lazy loading for below-fold images
 - Use proper alt text from XM Cloud fields
 
 **Code Splitting:**
+
 - Use dynamic imports for large components
 - Implement route-based code splitting
 - Lazy load non-critical functionality
 - Optimize bundle size with proper imports
 
 **Caching:**
+
 - Implement proper caching headers for XM Cloud content
 - Use ISR for frequently updated content
 - Cache API responses appropriately
@@ -1038,18 +1132,21 @@ export function middleware(request: NextRequest) {
 ### Development Patterns
 
 **TypeScript Integration:**
+
 - Use proper TypeScript configuration
 - Define types for XM Cloud data structures
 - Implement proper type guards for runtime validation
 - Use strict mode for better type safety
 
 **Error Handling:**
+
 - Implement proper error boundaries
 - Handle XM Cloud API errors gracefully
 - Provide meaningful error messages to users
 - Log errors appropriately for debugging
 
 **Testing:**
+
 - Write tests for page components and API routes
 - Mock XM Cloud services in tests
 - Test error scenarios and edge cases
@@ -1058,12 +1155,14 @@ export function middleware(request: NextRequest) {
 ### App Router (Next.js 13+)
 
 **Server Components:**
+
 - Use Server Components for XM Cloud data fetching
 - Implement proper loading and error handling
 - Handle streaming for better user experience
 - Use Client Components only when necessary
 
 **Layout Files:**
+
 - Create proper layout hierarchy
 - Handle XM Cloud navigation and footer
 - Implement proper SEO meta tags
@@ -1072,12 +1171,14 @@ export function middleware(request: NextRequest) {
 ### Deployment
 
 **Build Optimization:**
+
 - Optimize for XM Cloud deployment environment
 - Handle environment-specific configurations
 - Implement proper health checks
 - Monitor build performance and size
 
 **XM Cloud Integration:**
+
 - Configure proper rendering host settings
 - Handle XM Cloud deployment pipelines
 - Implement proper monitoring and logging
@@ -1088,6 +1189,7 @@ export function middleware(request: NextRequest) {
 ### Testing Strategy
 
 **Component Testing:**
+
 - Test component rendering with various XM Cloud field configurations
 - Mock XM Cloud services and API calls
 - Test error scenarios (missing fields, API failures)
@@ -1095,6 +1197,7 @@ export function middleware(request: NextRequest) {
 - Test responsive behavior and accessibility
 
 **Integration Testing:**
+
 - Test complete page rendering with XM Cloud data
 - Verify API route functionality
 - Test middleware behavior for XM Cloud integration
@@ -1104,6 +1207,7 @@ export function middleware(request: NextRequest) {
 ### Testing Tools
 
 **Recommended Stack:**
+
 - **Jest** or **Vitest** for unit testing
 - **React Testing Library** for component testing
 - **MSW (Mock Service Worker)** for API mocking
@@ -1111,6 +1215,7 @@ export function middleware(request: NextRequest) {
 - **Storybook** for component documentation and testing
 
 **XM Cloud Mocking:**
+
 - Create mock data that matches XM Cloud field structures
 - Mock layout service responses
 - Simulate both connected and disconnected modes
@@ -1119,12 +1224,12 @@ export function middleware(request: NextRequest) {
 ```typescript
 // Mock XM Cloud field data
 const mockHeroFields = {
-  title: { value: 'Test Hero Title', editable: false },
-  subtitle: { value: 'Test Hero Subtitle', editable: false },
+  title: { value: "Test Hero Title", editable: false },
+  subtitle: { value: "Test Hero Subtitle", editable: false },
   backgroundImage: {
     value: {
-      src: '/test-image.jpg',
-      alt: 'Test Image',
+      src: "/test-image.jpg",
+      alt: "Test Image",
       width: 1200,
       height: 600,
     },
@@ -1136,6 +1241,7 @@ const mockHeroFields = {
 ### Component Testing Patterns
 
 **Field Validation Testing:**
+
 - Test components with missing fields
 - Test components with empty field values
 - Test components with various field types
@@ -1146,15 +1252,15 @@ const mockHeroFields = {
 describe('Hero Component', () => {
   it('renders with all fields present', () => {
     render(<Hero fields={mockHeroFields} />);
-    
+
     expect(screen.getByText('Test Hero Title')).toBeInTheDocument();
     expect(screen.getByText('Test Hero Subtitle')).toBeInTheDocument();
     expect(screen.getByRole('img')).toHaveAttribute('alt', 'Test Image');
   });
-  
+
   it('handles missing fields gracefully', () => {
     render(<Hero fields={{}} />);
-    
+
     expect(screen.getByText(/content not configured/i)).toBeInTheDocument();
   });
 });
@@ -1163,6 +1269,7 @@ describe('Hero Component', () => {
 ### API Testing
 
 **XM Cloud API Mocking:**
+
 - Mock layout service responses
 - Test error handling for API failures
 - Verify proper caching behavior
@@ -1170,19 +1277,19 @@ describe('Hero Component', () => {
 
 ```typescript
 // API route test example
-import { createMocks } from 'node-mocks-http';
-import handler from '../pages/api/robots';
+import { createMocks } from "node-mocks-http";
+import handler from "../pages/api/robots";
 
-describe('/api/robots', () => {
-  it('returns robots.txt content', async () => {
+describe("/api/robots", () => {
+  it("returns robots.txt content", async () => {
     const { req, res } = createMocks({
-      method: 'GET',
+      method: "GET",
     });
-    
+
     await handler(req, res);
-    
+
     expect(res._getStatusCode()).toBe(200);
-    expect(res._getHeaders()['content-type']).toBe('text/plain');
+    expect(res._getHeaders()["content-type"]).toBe("text/plain");
   });
 });
 ```
@@ -1190,6 +1297,7 @@ describe('/api/robots', () => {
 ### E2E Testing
 
 **Page Testing:**
+
 - Test complete user journeys
 - Verify XM Cloud content rendering
 - Test navigation and routing
@@ -1197,6 +1305,7 @@ describe('/api/robots', () => {
 - Test accessibility compliance
 
 **Performance Testing:**
+
 - Test page load times
 - Verify image optimization
 - Test bundle size impact
@@ -1204,21 +1313,22 @@ describe('/api/robots', () => {
 
 ```typescript
 // Playwright E2E test example
-test('homepage loads and displays content', async ({ page }) => {
-  await page.goto('/');
-  
+test("homepage loads and displays content", async ({ page }) => {
+  await page.goto("/");
+
   // Wait for XM Cloud content to load
   await page.waitForSelector('[data-testid="hero-component"]');
-  
+
   // Verify content is displayed
-  await expect(page.locator('h1')).toBeVisible();
-  await expect(page.locator('nav')).toBeVisible();
+  await expect(page.locator("h1")).toBeVisible();
+  await expect(page.locator("nav")).toBeVisible();
 });
 ```
 
 ### Test Data Management
 
 **XM Cloud Test Data:**
+
 - Create realistic test data that matches XM Cloud structures
 - Use factories for generating test data
 - Maintain test data consistency across tests
@@ -1230,12 +1340,12 @@ export const createMockLayoutData = (overrides = {}) => ({
   sitecore: {
     context: {
       pageEditing: false,
-      language: 'en',
-      site: { name: 'test-site' },
+      language: "en",
+      site: { name: "test-site" },
     },
     route: {
-      name: 'Test Page',
-      displayName: 'Test Page',
+      name: "Test Page",
+      displayName: "Test Page",
       fields: {},
       placeholders: {},
       ...overrides,
@@ -1247,6 +1357,7 @@ export const createMockLayoutData = (overrides = {}) => ({
 ### Testing Commands
 
 **Package Scripts:**
+
 - `npm test` - Run unit tests
 - `npm run test:watch` - Run tests in watch mode
 - `npm run test:coverage` - Run tests with coverage report
@@ -1254,14 +1365,16 @@ export const createMockLayoutData = (overrides = {}) => ({
 - `npm run test:ci` - Run all tests in CI mode
 
 **Coverage Requirements:**
+
 - Tests should be comprehensive enough to cover business logic and to validate that sites and componenets are working as intended
-- Ensure different rendering options and  scenarios are considered such as Design Library, Page Editor, Preview mode, Hosted Vercel Sites and Local Deployments
+- Ensure different rendering options and scenarios are considered such as Design Library, Page Editor, Preview mode, Hosted Vercel Sites and Local Deployments
 - Test error scenarios and edge cases
 - Maintain test quality over quantity
 
 ### Continuous Integration
 
 **CI/CD Testing:**
+
 - Run all tests on pull requests
 - Generate coverage reports
 - Test against multiple Node.js versions
@@ -1269,6 +1382,7 @@ export const createMockLayoutData = (overrides = {}) => ({
 - Check for accessibility violations
 
 **Quality Gates:**
+
 - All tests must pass before merging
 - Coverage thresholds must be met
 - No linting errors allowed
@@ -1280,6 +1394,7 @@ export const createMockLayoutData = (overrides = {}) => ({
 ### Do Not Edit Compiled Artifacts
 
 Never edit compiled or generated files:
+
 - **Node modules**: `node_modules/` contains installed packages
 - **Build outputs**: `.next/`, `dist/`, `out/`, `build/` are generated during build
 - **Cache directories**: `.cache/`, `.sitecore/` (except component-map.ts)
@@ -1289,6 +1404,7 @@ Never edit compiled or generated files:
 ### Do Not Edit Configuration Files
 
 Avoid modifying sensitive configuration:
+
 - **Sitecore configs**: `scjssconfig.json`, `.sitecore/user.json`
 - **Docker files**: `Dockerfile`, `docker-compose*.yml`
 - **CI/CD configs**: `.github/workflows/`, deployment configurations
@@ -1296,6 +1412,7 @@ Avoid modifying sensitive configuration:
 ### Do Not Edit Package Files
 
 Never modify package artifacts:
+
 - **Sitecore packages**: `*.itempackage`, `*.sicpackage`
 - **Archive files**: `*.tgz`, `*.tar.gz`, `*.zip`
 - **Binary files**: `*.exe`, `*.dll`, `*.obj`
@@ -1303,6 +1420,7 @@ Never modify package artifacts:
 ### Do Not Edit Environment Files
 
 Never commit or edit sensitive environment files:
+
 - **Local environment**: `.env.local`, `.env.*.local`
 - **Secret files**: `*.deploysecret.config`
 - **User-specific configs**: `.sitecore/user.json`
@@ -1310,6 +1428,7 @@ Never commit or edit sensitive environment files:
 ### Source Files Only
 
 Focus editing on:
+
 - **Source code**: `.ts`, `.tsx`, `.js`, `.jsx` files in `src/`
 - **Configuration**: `next.config.js`, `tsconfig.json`, `package.json`
 - **Documentation**: `README.md`, `CONTRIBUTING.md`
@@ -1319,6 +1438,7 @@ Focus editing on:
 ### When in Doubt
 
 If unsure whether to edit a file:
+
 1. Check if it's in `node_modules/` - never edit
 2. Check if it's generated during build - never edit
 3. Check if it contains secrets - never edit

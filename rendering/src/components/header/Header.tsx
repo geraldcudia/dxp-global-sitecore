@@ -59,6 +59,8 @@ const HeaderContent = (props: HeaderProps) => {
   const globalNavText =
     headerFields?.globalNavLink?.jsonValue?.value?.text ||
     FALLBACKS.globalNavText;
+  const globalNavLinkUrl =
+    headerFields?.globalNavLink?.jsonValue?.value?.href || "";
 
   const languages = headerFields?.languageSelector?.targetItems?.length
     ? headerFields.languageSelector.targetItems
@@ -130,7 +132,7 @@ const HeaderContent = (props: HeaderProps) => {
       <Image
         field={companyLogoField}
         className="h-full w-full object-contain"
-        fallbackTarget={{ alt: FALLBACKS.logoAlt }}
+        alt={FALLBACKS.logoAlt}
       />
     ) : (
       <span className="text-xl font-bold tracking-widest text-white">
@@ -178,6 +180,8 @@ const HeaderContent = (props: HeaderProps) => {
         loginText={loginText}
         myBookingLink={myBookingLinkNode}
         loginLink={loginLinkNode}
+        globalText={globalNavText}
+        globalNavLink={globalNavLinkUrl}
       />
     </div>
   );

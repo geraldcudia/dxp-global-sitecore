@@ -6,13 +6,17 @@
  *
  * OpenAPI spec version: 0.3.0
  */
+import type { PropertyBrand } from './propertyBrand';
 import type { PropertyFields } from './propertyFields';
 
 export type PropertyListItem = PropertyFields & {
   /** Agent Search property document id. */
   searchId: string;
-  /** Nightly rate from Agent Search catalog index (USD implicit). List search only. */
+  /** Live nightly rate converted to the required x-currency, or the Agent Search catalog price when no live rate is returned. List search only. */
   pricePerNight: number;
-  /** Three-letter currency code (e.g. USD). List search only. */
+  /** Requested x-currency code. List search only. */
   currency: string;
+  /** Whether Sitecore marks the property as new. List search only. */
+  isNew: boolean;
+  propertyBrand: PropertyBrand;
 };

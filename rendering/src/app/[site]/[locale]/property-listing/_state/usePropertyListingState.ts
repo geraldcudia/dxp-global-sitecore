@@ -1,12 +1,14 @@
 "use client";
 
-import { useAtomValue, useSetAtom } from "jotai";
+import { useAtom, useAtomValue, useSetAtom } from "jotai";
 import {
   loadPropertyListingAtom,
   propertyListingDataAtom,
   propertyListingErrorAtom,
   propertyListingStatusAtom,
   resetPropertyListingAtom,
+  propertyListingFilterDataAtom,
+  propertyListingFilterValuesAtom,
 } from "./property-listing-state";
 
 /**
@@ -17,6 +19,18 @@ export function usePropertyListing() {
     data: useAtomValue(propertyListingDataAtom),
     status: useAtomValue(propertyListingStatusAtom),
     error: useAtomValue(propertyListingErrorAtom),
+    filterData: useAtomValue(propertyListingFilterDataAtom),
+  };
+}
+
+/**
+ * Returns the active filter values and the setter function.
+ */
+export function usePropertyListingFilters() {
+  const [filters, setFilters] = useAtom(propertyListingFilterValuesAtom);
+  return {
+    filters,
+    setFilters,
   };
 }
 

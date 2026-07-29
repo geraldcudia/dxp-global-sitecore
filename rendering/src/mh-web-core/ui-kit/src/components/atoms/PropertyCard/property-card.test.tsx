@@ -3,6 +3,13 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { PropertyCard } from "./property-card";
 
+const mockPush = jest.fn();
+jest.mock("next/navigation", () => ({
+  useRouter: () => ({
+    push: mockPush,
+  }),
+}));
+
 const defaultProps = {
   title: "Anantara Resort",
   rating: 4.8,
@@ -65,6 +72,19 @@ describe("PropertyCard", () => {
     expect(screen.getByText("Recommended for you")).toBeInTheDocument();
   });
 
+  it("renders custom recommended label and no image label", () => {
+    render(
+      <PropertyCard
+        {...defaultProps}
+        recommendedLabel="Top Pick"
+        images={[]}
+        noImageLabel="No Photos"
+      />
+    );
+    expect(screen.getByText("Top Pick")).toBeInTheDocument();
+    expect(screen.getByText("No Photos")).toBeInTheDocument();
+  });
+
   it("hides recommended tag when isRecommended is false", () => {
     render(<PropertyCard {...defaultProps} isRecommended={false} />);
     expect(screen.queryByText("Recommended for you")).not.toBeInTheDocument();
@@ -120,5 +140,35 @@ describe("PropertyCard", () => {
     const bookingBtn = screen.getByRole("button", { name: "View Room Rate" });
     await user.click(bookingBtn);
     expect(onClick).not.toHaveBeenCalled();
+  });
+
+  it("navigates to bookingUrl on mobile when card is clicked and onClick is not provided", async () => {
+    const user = userEvent.setup();
+    const originalInnerWidth = window.innerWidth;
+    
+    // Set viewport width to mobile (< 768px)
+    Object.defineProperty(window, "innerWidth", {
+      writable: true,
+      configurable: true,
+      value: 500,
+    });
+
+    render(
+      <PropertyCard
+        {...defaultProps}
+        bookingUrl="/book/resort-1"
+      />
+    );
+
+    mockPush.mockClear();
+    await user.click(screen.getByText("Anantara Resort"));
+    expect(mockPush).toHaveBeenCalledWith("/book/resort-1");
+
+    // Restore original window.innerWidth
+    Object.defineProperty(window, "innerWidth", {
+      writable: true,
+      configurable: true,
+      value: originalInnerWidth,
+    });
   });
 });

@@ -40,7 +40,7 @@ export function BookingConfirmationBanner({
   return (
     <div
       className={cn(
-        "relative flex w-full flex-col items-center overflow-hidden bg-sand aspect-[375/428] md:h-[400px] md:aspect-auto",
+        "relative flex w-full flex-col items-center gap-[20px] overflow-hidden bg-sand px-[32px] py-[40px] min-h-[428px] md:h-[400px] md:min-h-0 md:px-[48px] md:gap-[24px]",
         className,
       )}
     >
@@ -55,25 +55,25 @@ export function BookingConfirmationBanner({
         </div>
       )}
 
-      <div className="relative z-10 pt-6 md:pt-[40px] text-center">
+      <div className="relative z-10 text-center">
         {eyebrow && (
-          <p className="font-body text-lg font-medium uppercase tracking-[2.2px] text-center text-white leading-[30px]">
+          <p className="font-body text-[16px] font-medium uppercase tracking-[1.6px] text-center text-white leading-[24px] md:text-[22px] md:tracking-[2.2px] md:leading-[30px]">
             {eyebrow}
           </p>
         )}
       </div>
 
-      <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-4 md:px-[48px]">
-        <div className="flex flex-col items-center gap-[12px]">
+      <div className="relative z-10 flex flex-1 flex-col items-center justify-center py-[24px] max-w-full">
+        <div className="flex flex-col items-center gap-[16px]">
           {title && (
-            <h2 className="font-display text-[54px] md:text-display-xl font-bold text-white text-center leading-[60px] md:leading-[86px]">
+            <h2 className="typography-h2 font-bold text-white text-center">
               {title}
             </h2>
           )}
 
           {hasBookingRef && (
-            <div className="flex shrink-0 items-center justify-center rounded-xs border border-gray-neutral-300 bg-white/10 px-1 py-1">
-              <p className="whitespace-nowrap font-body text-md font-semibold text-center text-white leading-6">
+            <div className="flex max-w-full shrink-0 items-center justify-center rounded-xs border border-gray-neutral-300 bg-white/10 px-1 py-1">
+              <p className="font-subheading text-md font-semibold text-center text-white leading-6">
                 {`${bookingRefLabel}${data?.bookingRefNo}`}
               </p>
             </div>

@@ -20,6 +20,12 @@ const meta: Meta<typeof Typography> = {
         "sh2",
         "sh3",
         "sh4",
+        "button-l",
+        "button-m",
+        "button-s",
+        "wide-button-l",
+        "wide-button-m",
+        "wide-button-s",
         "body-l",
         "body-m",
         "body-s",
@@ -29,6 +35,14 @@ const meta: Meta<typeof Typography> = {
     color: {
       control: "select",
       options: [
+        "on-light-strong",
+        "on-light-medium",
+        "on-light-subtle",
+        "on-light-muted",
+        "on-dark-strong",
+        "on-dark-medium",
+        "on-dark-subtle",
+        "on-dark-muted",
         "ink",
         "slate",
         "misty",
@@ -38,6 +52,7 @@ const meta: Meta<typeof Typography> = {
         "primary",
         "secondary",
         "tertiary",
+        "muted",
         "inherit",
       ],
     },
@@ -158,6 +173,53 @@ export const ScaleGallery = () => {
     },
   ];
 
+  const buttonVariants: {
+    label: string;
+    variant: TypographyVariant;
+    details: string;
+    sampleText: string;
+  }[] = [
+    {
+      label: "Button Large",
+      variant: "button-l",
+      details: "22px (1.375rem) / Line-height: 28px (1.75rem) | Tracking: 0%",
+      sampleText: "Large Action Button",
+    },
+    {
+      label: "Button Medium",
+      variant: "button-m",
+      details: "16px (1.0rem) / Line-height: 24px (1.5rem) | Tracking: 0%",
+      sampleText: "Medium Action Button",
+    },
+    {
+      label: "Button Small",
+      variant: "button-s",
+      details: "14px (0.875rem) / Line-height: 20px (1.25rem) | Tracking: 0%",
+      sampleText: "Small Action Button",
+    },
+    {
+      label: "Wide Button Large",
+      variant: "wide-button-l",
+      details:
+        "22px (1.375rem) / Line-height: 28px (1.75rem) | Tracking: 2.2px (Uppercase)",
+      sampleText: "Wide Large Action Button",
+    },
+    {
+      label: "Wide Button Medium",
+      variant: "wide-button-m",
+      details:
+        "16px (1.0rem) / Line-height: 24px (1.5rem) | Tracking: 1.6px (Uppercase)",
+      sampleText: "Wide Medium Action Button",
+    },
+    {
+      label: "Wide Button Small",
+      variant: "wide-button-s",
+      details:
+        "14px (0.875rem) / Line-height: 20px (1.25rem) | Tracking: 1.4px (Uppercase)",
+      sampleText: "Wide Small Action Button",
+    },
+  ];
+
   const bodyVariants: {
     label: string;
     variant: TypographyVariant;
@@ -188,10 +250,10 @@ export const ScaleGallery = () => {
   return (
     <div className="flex flex-col gap-12 bg-neutral-50 p-8 min-h-screen">
       <div>
-        <h1 className="text-display-sm font-display font-bold text-brand-1000 mb-2">
+        <h1 className="typography-h5 font-bold text-text-on-light-strong mb-2">
           Typography Scale
         </h1>
-        <p className="text-md text-brand-700 font-sans">
+        <p className="typography-body-md text-text-on-light-medium font-sans">
           Visual presentation of all system-designed typography roles and token
           definitions.
         </p>
@@ -199,7 +261,7 @@ export const ScaleGallery = () => {
 
       {/* Display Section */}
       <div className="bg-white rounded-xl shadow-sm border border-neutral-100 p-8 flex flex-col gap-6">
-        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-brand-1000">
+        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-base-brand">
           Hero & Page Headers (Manuka)
         </h2>
         <div className="flex flex-col gap-8">
@@ -231,7 +293,7 @@ export const ScaleGallery = () => {
 
       {/* Subheadings Section */}
       <div className="bg-white rounded-xl shadow-sm border border-neutral-100 p-8 flex flex-col gap-6">
-        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-brand-1000">
+        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-base-brand">
           Subheadings (Plus Jakarta Sans Uppercase)
         </h2>
         <div className="flex flex-col gap-8">
@@ -261,9 +323,41 @@ export const ScaleGallery = () => {
         </div>
       </div>
 
+      {/* Button Styles Section */}
+      <div className="bg-white rounded-xl shadow-sm border border-neutral-100 p-8 flex flex-col gap-6">
+        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-base-brand">
+          Buttons & Interactive Typography (Plus Jakarta Sans Medium)
+        </h2>
+        <div className="flex flex-col gap-8">
+          {buttonVariants.map((item) => (
+            <div
+              key={item.variant}
+              className="flex flex-col md:flex-row md:items-baseline gap-4 justify-between border-b border-neutral-50 pb-6 last:border-0 last:pb-0"
+            >
+              <div className="flex flex-col gap-1 shrink-0 w-64 font-sans">
+                <span className="text-sm font-semibold text-brand-700">
+                  {item.label}
+                </span>
+                <span className="text-xs font-mono text-neutral-500">
+                  {item.details}
+                </span>
+              </div>
+              <div className="flex-1 min-w-0">
+                <Typography variant={item.variant} color="ink">
+                  {item.sampleText}
+                </Typography>
+                <CodeSnippet
+                  code={`<Typography variant="${item.variant}" color="ink">${item.sampleText}</Typography>`}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
       {/* Body & Copy Section */}
       <div className="bg-white rounded-xl shadow-sm border border-neutral-100 p-8 flex flex-col gap-6">
-        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-brand-1000">
+        <h2 className="text-lg font-sans font-semibold border-b border-neutral-100 pb-3 text-base-brand">
           Body & Copy (Plus Jakarta Sans Regular)
         </h2>
         <div className="flex flex-col gap-8">
