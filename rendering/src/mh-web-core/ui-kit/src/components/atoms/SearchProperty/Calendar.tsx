@@ -1,9 +1,10 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import dayjs from "dayjs";
 import { getDaysInMonth, isOutOfRange } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import { Typography } from "../Typography/typography";
 import { SearchPropertyLabels } from "./types";
+import { getPriceCalendar } from "../../../../../sdk-api/src";
 
 interface CalendarProps {
   checkIn: string;
@@ -11,6 +12,8 @@ interface CalendarProps {
   onChange: (checkIn: string, checkOut: string) => void;
   maxMonth?: number;
   labels: Required<SearchPropertyLabels>;
+  cityCode?: string;
+  countryCode?: string;
 }
 
 export const Calendar: React.FC<CalendarProps> = ({
@@ -19,10 +22,86 @@ export const Calendar: React.FC<CalendarProps> = ({
   onChange,
   maxMonth = 18,
   labels,
+  cityCode,
+  countryCode,
 }) => {
   const currentMonth = dayjs().startOf("month");
   const [baseMonth, setBaseMonth] = useState(dayjs().startOf("month"));
   const [hoverDate, setHoverDate] = useState<string | null>(null);
+
+  const [pricing, setPricing] = useState<Record<string, { price: string; isLowest: boolean }>>({});
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+
+    const fetchPrices = async () => {
+      setLoading(true);
+      try {
+        const today = dayjs().startOf("day");
+        const startOfMonth = baseMonth.startOf("month");
+        const fromDate = startOfMonth.isBefore(today) ? today : startOfMonth;
+
+        const fromStr = fromDate.format("YYYY-MM-DD");
+        const toStr = baseMonth.endOf("month").format("YYYY-MM-DD");
+
+        const response = await getPriceCalendar({
+          cityCode,
+          countryCode,
+          from: fromStr,
+          to: toStr,
+        });
+
+        if (!active) return;
+
+        if (response.status === 200 && response.data?.data?.items) {
+          const items = response.data.data.items;
+          const validItems = items.filter(
+            (item) => typeof item.amount === "number" && item.amount > 0,
+          );
+          const minAmount =
+            validItems.length > 0
+              ? Math.min(...validItems.map((item) => item.amount))
+              : null;
+
+          const newPricing: Record<string, { price: string; isLowest: boolean }> = {};
+
+          items.forEach((item) => {
+            if (item.date && typeof item.amount === "number") {
+              let formattedPrice = "";
+              if (item.amount >= 1000) {
+                formattedPrice = `${(item.amount / 1000).toFixed(1)}K`;
+              } else {
+                formattedPrice = `${item.amount}`;
+              }
+
+              newPricing[item.date] = {
+                price: formattedPrice,
+                isLowest: minAmount !== null && item.amount === minAmount,
+              };
+            }
+          });
+
+          setPricing(newPricing);
+        } else {
+          setPricing({});
+        }
+      } catch (err) {
+        console.error("Error fetching price calendar:", err);
+        setPricing({});
+      } finally {
+        if (active) {
+          setLoading(false);
+        }
+      }
+    };
+
+    fetchPrices();
+
+    return () => {
+      active = false;
+    };
+  }, [baseMonth, cityCode, countryCode]);
 
   const activeYear = baseMonth.year();
   const activeMonthIndex = baseMonth.month();
@@ -82,15 +161,6 @@ export const Calendar: React.FC<CalendarProps> = ({
     if (checkOut && dateStr === checkOut) return false;
 
     return true;
-  };
-
-  // Procedural mock fare pricing like Figma (e.g. 12.5K, with occasional lower fare gold highlight)
-  const getMockFare = (dateStr: string) => {
-    const d = dayjs(dateStr).date();
-    if (d === 7 || d === 8) {
-      return { price: "10.3K", isLowest: true };
-    }
-    return { price: "12.5K", isLowest: false };
   };
 
   const days = getDaysInMonth(activeYear, activeMonthIndex);
@@ -192,7 +262,7 @@ export const Calendar: React.FC<CalendarProps> = ({
           const range = isInRange(dateStr);
           const isStart = dateStr === checkIn;
           const isEnd = dateStr === checkOut;
-          const fare = getMockFare(dateStr);
+          const fare = pricing[dateStr];
 
           let cellClass =
             "flex h-full flex-col justify-center relative cursor-pointer select-none transition-all py-[8px] px-[4px]";
@@ -223,7 +293,7 @@ export const Calendar: React.FC<CalendarProps> = ({
             >
               <span className="font-semibold">{dayjs(dateStr).date()}</span>
 
-              {!disabled && shouldShowPrice(dateStr) && (
+              {!disabled && shouldShowPrice(dateStr) && fare && (
                 <span
                   className={`text-xs px-[4px] uppercase self-center ${
                     selected

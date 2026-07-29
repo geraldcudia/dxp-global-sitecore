@@ -49,27 +49,18 @@ export type PropertyCardProps = {
   variant?: "horizontal" | "vertical";
   /** Custom class names to inject */
   className?: string;
-  /** Brand icon object containing domain and path */
-  brandIcon?: {
-    domain?: string;
-    path?: string;
+  /** Property brand object containing name and logo url */
+  propertyBrand?: {
+    name: string;
+    logo?: {
+      url: string;
+      altText?: string;
+    };
   };
   /** If the property is recommended */
   isRecommended?: boolean;
   /** Interactive callback when card is clicked */
   onClick?: () => void;
-};
-
-const getBrandIconUrl = (brandIcon?: { domain?: string; path?: string }) => {
-  if (!brandIcon?.path) return null;
-  const domain = brandIcon.domain || "";
-  const path = brandIcon.path;
-  if (path.startsWith("http://") || path.startsWith("https://")) {
-    return path;
-  }
-  if (!domain) return path;
-  const cleanDomain = domain.replace(/^(https?:\/\/)?/, "https://");
-  return `${cleanDomain}${path.startsWith("/") ? "" : "/"}${path}`;
 };
 
 export function PropertyCard({
@@ -93,7 +84,7 @@ export function PropertyCard({
   brandLogoAlt = "Brand logo",
   variant = "horizontal",
   className,
-  brandIcon,
+  propertyBrand,
   isRecommended = true,
   onClick,
 }: PropertyCardProps) {
@@ -186,10 +177,10 @@ export function PropertyCard({
                   : "h-[50px] md:h-[60px]",
               )}
             >
-              {getBrandIconUrl(brandIcon) ? (
+              {propertyBrand?.logo?.url ? (
                 <img
-                  src={getBrandIconUrl(brandIcon)!}
-                  alt={brandLogoAlt}
+                  src={propertyBrand.logo.url}
+                  alt={propertyBrand.logo.altText || propertyBrand.name || brandLogoAlt}
                   className="h-10 w-auto object-contain brightness-0 invert filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]"
                   loading="lazy"
                 />

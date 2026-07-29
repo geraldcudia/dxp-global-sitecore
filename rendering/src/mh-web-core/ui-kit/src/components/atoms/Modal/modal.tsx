@@ -56,9 +56,9 @@ export interface ModalFooterProps {
 }
 
 const widthClasses: Record<string, string> = {
-  small: "md:w-4/12", // 4 columns
-  medium: "md:w-6/12", // 6 columns
-  large: "md:w-8/12", // 8 columns
+  small: "md:w-4/12 md:min-w-[408px]", // 4 columns
+  medium: "md:w-6/12 md:min-w-[666px]", // 6 columns
+  large: "md:w-8/12 md:min-w-[828px]", // 8 columns
 };
 
 export const Modal: React.FC<ModalProps> & {

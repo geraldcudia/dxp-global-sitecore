@@ -86,6 +86,10 @@ export interface PropertyListingContainerProps {
   interactiveMapLabel?: string;
   interactiveMapDescription?: string;
   propertiesTrackedTemplate?: string;
+
+  // Controlled Filter State (optional)
+  filters?: PropertyListingFilterValues;
+  onFiltersChange?: (values: PropertyListingFilterValues) => void;
 }
 
 const defaultMapCenter = {
@@ -155,6 +159,10 @@ export const PropertyListingContainer: React.FC<
   resetAllFiltersLabel = "Reset All Filters",
   noMatchingPropertiesLabel = "No Matching Properties",
   noMatchingPropertiesDescription = "Try widening your price range or other filter categories.",
+
+  // Controlled Filter State
+  filters,
+  onFiltersChange,
 }) => {
   const router = useRouter();
   const [viewMode, setViewMode] = useState<"list" | "map">(defaultViewMode);
@@ -165,23 +173,120 @@ export const PropertyListingContainer: React.FC<
     setMapMounted(true);
   }, []);
 
-  const [filters, setFilters] = useState<PropertyListingFilterValues>(() => ({
-    priceRange: [priceRangeLimit.min, priceRangeLimit.max],
-    starRatings: [],
-    brands: [],
-    amenities: [],
-    propertyTypes: [],
-  }));
-
-  // Sync state if priceRangeLimit prop changes
-  useEffect(() => {
-    setFilters((prev) => ({
-      ...prev,
+  const [localFilters, setLocalFilters] = useState<PropertyListingFilterValues>(
+    () => ({
       priceRange: [priceRangeLimit.min, priceRangeLimit.max],
-    }));
-  }, [priceRangeLimit.min, priceRangeLimit.max]);
+      starRatings: [],
+      brands: [],
+      amenities: [],
+      propertyTypes: [],
+    }),
+  );
 
-  const filteredProperties = properties;
+  const activeFilters = filters !== undefined ? filters : localFilters;
+  const handleFiltersChange =
+    onFiltersChange !== undefined ? onFiltersChange : setLocalFilters;
+
+  // Sync state if priceRangeLimit prop changes (only in uncontrolled mode)
+  useEffect(() => {
+    if (filters === undefined) {
+      setLocalFilters((prev) => ({
+        ...prev,
+        priceRange: [priceRangeLimit.min, priceRangeLimit.max],
+      }));
+    }
+  }, [priceRangeLimit.min, priceRangeLimit.max, filters]);
+
+  const filteredProperties = useMemo(() => {
+    return properties.filter((property) => {
+      // 1. Price Range filter
+      const price = property.pricePerNight;
+      if (price !== undefined) {
+        if (
+          price < activeFilters.priceRange[0] ||
+          price > activeFilters.priceRange[1]
+        ) {
+          return false;
+        }
+      }
+
+      // 2. Star Ratings filter
+      if (activeFilters.starRatings.length > 0) {
+        const stars = property.hotelStars;
+        if (stars === undefined || !activeFilters.starRatings.includes(stars)) {
+          return false;
+        }
+      }
+
+      // 3. Brands filter
+      if (activeFilters.brands.length > 0) {
+        const matchesBrand = activeFilters.brands.some(
+          (selectedBrandId: string) => {
+            const brandOption = brandOptions?.find(
+              (b) => b.id === selectedBrandId,
+            );
+            const brandName = brandOption?.name || selectedBrandId;
+            const brandNameLower = brandName.toLowerCase();
+
+            // Try matching propertyBrand.name first
+            const propBrandNameLower =
+              property.propertyBrand?.name?.toLowerCase() || "";
+            if (propBrandNameLower) {
+              return (
+                propBrandNameLower.includes(brandNameLower) ||
+                brandNameLower.includes(propBrandNameLower)
+              );
+            }
+
+            // Fallback to title matching if propertyBrand name is not available
+            const propertyTitleLower = property.title?.toLowerCase() || "";
+            return propertyTitleLower.includes(brandNameLower);
+          },
+        );
+        if (!matchesBrand) {
+          return false;
+        }
+      }
+
+      // 4. Amenities filter
+      if (activeFilters.amenities.length > 0) {
+        const propertyTags = property.tags || [];
+        const hasAllAmenities = activeFilters.amenities.every(
+          (selectedAmenityCode: string) => {
+            const selLower = selectedAmenityCode.toLowerCase();
+            return propertyTags.some(
+              (tag) =>
+                tag.value?.toLowerCase() === selLower ||
+                tag.label?.toLowerCase() === selLower,
+            );
+          },
+        );
+        if (!hasAllAmenities) {
+          return false;
+        }
+      }
+
+      // 5. Property Type filter
+      if (activeFilters.propertyTypes.length > 0) {
+        const propertyTags = property.tags || [];
+        const matchesType = activeFilters.propertyTypes.some(
+          (selectedTypeCode: string) => {
+            const selLower = selectedTypeCode.toLowerCase();
+            return propertyTags.some(
+              (tag) =>
+                tag.value?.toLowerCase() === selLower ||
+                tag.label?.toLowerCase() === selLower,
+            );
+          },
+        );
+        if (!matchesType) {
+          return false;
+        }
+      }
+
+      return true;
+    });
+  }, [properties, activeFilters, brandOptions]);
 
   const getBookingUrl = useCallback(
     (property: PropertyListItem) => {
@@ -239,8 +344,23 @@ export const PropertyListingContainer: React.FC<
     [filteredProperties, getBookingUrl],
   );
 
+  const resolvedMapCenter = useMemo(() => {
+    const firstWithCoords = filteredProperties.find(
+      (p) =>
+        typeof p.location?.coordinates?.latitude === "number" &&
+        typeof p.location?.coordinates?.longitude === "number",
+    );
+    if (firstWithCoords && firstWithCoords.location?.coordinates) {
+      return {
+        lat: firstWithCoords.location.coordinates.latitude,
+        lng: firstWithCoords.location.coordinates.longitude,
+      };
+    }
+    return mapCenter;
+  }, [filteredProperties, mapCenter]);
+
   const handleClearFilters = () => {
-    setFilters({
+    handleFiltersChange({
       priceRange: [priceRangeLimit.min, priceRangeLimit.max],
       starRatings: [],
       brands: [],
@@ -261,8 +381,8 @@ export const PropertyListingContainer: React.FC<
           onViewModeChange={setViewMode}
           isModalOpen={isModalOpen}
           onModalOpenChange={setIsModalOpen}
-          selectedValues={filters}
-          onSelectedValuesChange={setFilters}
+          selectedValues={activeFilters}
+          onSelectedValuesChange={handleFiltersChange}
           priceRangeLimit={priceRangeLimit}
           filtersLabel={filtersLabel}
           starRatingOptions={starRatingOptions}
@@ -302,7 +422,7 @@ export const PropertyListingContainer: React.FC<
                     rating={property.tripadvisorReviewScore || 4.5}
                     reviewCount={120}
                     stars={property.hotelStars || 5}
-                    brandIcon={property.brandIcon}
+                    propertyBrand={property.propertyBrand}
                     location={property.locationName || property.cityName || ""}
                     images={
                       property.media?.gallery?.map((img) => img.url) || []
@@ -340,7 +460,7 @@ export const PropertyListingContainer: React.FC<
                 <Maps
                   apiKey={googleMapsApiKey}
                   mapId={googleMapId}
-                  center={mapCenter}
+                  center={resolvedMapCenter}
                   zoom={12}
                   variant="light"
                   markers={markers}
@@ -380,7 +500,7 @@ export const PropertyListingContainer: React.FC<
                   rating={property.tripadvisorReviewScore || 4.5}
                   reviewCount={120}
                   stars={property.hotelStars || 5}
-                  brandIcon={property.brandIcon}
+                  propertyBrand={property.propertyBrand}
                   location={property.locationName || property.cityName || ""}
                   images={property.media?.gallery?.map((img) => img.url) || []}
                   currency={property.currency}

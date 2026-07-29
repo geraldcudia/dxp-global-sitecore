@@ -3,9 +3,14 @@ export type PropertyTag = {
   value: string;
 };
 
-export type BrandIcon = {
-  domain?: string;
-  path?: string;
+export type PropertyBrandLogo = {
+  url: string;
+  altText?: string;
+};
+
+export type PropertyBrand = {
+  name: string;
+  logo?: PropertyBrandLogo;
 };
 
 export type GalleryImage = {
@@ -37,7 +42,7 @@ export type PropertyListItem = {
   tags?: PropertyTag[];
   tripadvisorReviewScore?: number;
   hotelStars?: number;
-  brandIcon?: BrandIcon;
+  propertyBrand?: PropertyBrand;
   media?: PropertyMedia;
   location?: {
     address: { fullAddress: string };
