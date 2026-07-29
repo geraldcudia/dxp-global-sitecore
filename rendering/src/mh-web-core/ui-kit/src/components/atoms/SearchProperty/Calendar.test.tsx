@@ -11,6 +11,15 @@ jest.mock("@mhadm/ui-kit/assets/icons", () => ({
 describe("Calendar shouldShowPrice logic", () => {
   const onChangeMock = jest.fn();
 
+  beforeAll(() => {
+    jest.useFakeTimers();
+    jest.setSystemTime(new Date("2026-07-15T00:00:00Z"));
+  });
+
+  afterAll(() => {
+    jest.useRealTimers();
+  });
+
   it("should show prices on active dates but exclude checkout and past dates", () => {
     // Generate dates dynamically relative to today
     const tomorrowStr = dayjs().add(1, "day").format("YYYY-MM-DD");
