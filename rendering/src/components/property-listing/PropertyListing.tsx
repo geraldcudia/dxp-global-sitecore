@@ -141,9 +141,11 @@ export interface PropertyListingFields {
   ShowStarRating: Field<boolean>;
 
   //Sorting
-  SortByLabel: Field<string>;
-  SortValues: SortValueItem[];
-
+  PropertySortByLabel: Field<string>;
+  PropertySortOptions: SortValueItem[];
+  RoomSortByLabel: Field<string>;
+  RoomSortOptions: SortValueItem[];
+  
   PropertyDetailUrl: LinkField;
 }
 
