@@ -1,0 +1,1064 @@
+﻿---
+ID: "f4fa98bf-7214-41bb-86b1-84c9df6aaa04"
+Parent: "4f0f4e8a-731e-4298-b2a9-8c50c190028e"
+Template: "147451ba-3f34-44b2-8f52-c3cb8ccc2bd2"
+Path: "/sitecore/content/mh/mh-base/Home-Old-Do-Not-Use/Column Control"
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{AF08FB7C-E398-42ED-90E2-F52C4ECFFFBC}" />
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "08052e14-2f7e-4ca9-9bcd-4086eda7f966"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092553Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7080fe17-bc13-4ba5-922a-c92ee299d82b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092654Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "76455802-4c34-4848-99f0-beeb83de0413"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260629T031612Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "352d81fc-2927-4f90-87c0-9faa9a8eee3d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092807Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c303d92e-2cc6-47e7-8eea-6114a8d8f5ea"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092910Z
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "218fd071-7cf4-4846-8066-68b36db0ee07"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093119Z
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "23d5be19-4683-499d-a6be-2b79c119b80d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093222Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7e8c2773-2508-4efe-ac76-ff2178179bd7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093336Z
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "601d4eab-4731-4aef-8f3c-ae6280226057"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093523Z
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5a8d60e8-4ed1-4e54-bebb-060995c98e36"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093632Z
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "78285856-95f3-44d3-b9cb-c656c8cfcf3b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093801Z
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "727aa9f8-953d-4a26-b3bb-2438780768e6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093913Z
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7b2e7ea6-29b0-4fed-a3e4-ae1294cf94ab"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094047Z
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{09BDE136-CCE0-4211-A472-8A89DB0FD190}"
+              p:before="*"
+              s:ds="local:/Data/Column Control 1"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Default&amp;Padding-Value=25%20Percent&amp;Margin-Value=25%20Percent&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{7E9F451C-7F61-4AE4-8E49-909351AD306A}"
+              p:after="r[@uid='{09BDE136-CCE0-4211-A472-8A89DB0FD190}']"
+              s:ds="local:/Data/Text 1"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/column-1-0-1" />
+            <r
+              uid="{41F8B0FF-8E66-4765-A92E-40166E81D367}"
+              p:after="r[@uid='{7E9F451C-7F61-4AE4-8E49-909351AD306A}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/column-2-0-1" />
+            <r
+              uid="{488C7969-3960-4F45-B44F-919CB8DD605D}"
+              p:after="r[@uid='{41F8B0FF-8E66-4765-A92E-40166E81D367}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/column-3-0-1" />
+            <r
+              uid="{178A1B8A-29B8-4989-BC5D-ACB0E789D1C4}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Text 4"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/column-4-0-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T034118Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Column Control
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Column Control
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3699b7a4-9942-41e1-900b-2f5509f89793"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094212Z

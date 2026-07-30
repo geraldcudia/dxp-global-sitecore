@@ -1,0 +1,558 @@
+﻿---
+ID: "ea9d3822-6b9e-4a7e-8c51-bcc6ccbad2f5"
+Parent: "8d65d122-7996-4d2c-9b9a-590788201961"
+Template: "5971b809-332e-4824-a2b4-e2c334b629a4"
+Path: "/sitecore/content/mh/mh-base/Home-Old-Do-Not-Use/HeroBanner/Data/HeroBanner 1"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ea8aaedc-e211-457b-b3da-8a4b9662224c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092557Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "20c8fc6c-1038-4b98-b5ac-82abcbf5437b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092658Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "84b24a26-3f56-4666-a3cb-60bd293d7b25"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260629T083046Z
+    - ID: "e14ff6e3-c62c-4b4f-bcdd-d517e51396f8"
+      Hint: Title
+      Value: 
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d8ed160c-5d99-49b7-b087-896ed9cf420e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092811Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d8da1eb8-e2ea-4210-9500-2a4fe1e11014"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092914Z
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6091d9bc-568f-4b87-8747-ae47c67ed972"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093123Z
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8e2a2043-cc89-4771-8016-11cae8c13419"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093227Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "341f1b57-60fd-4eda-bed5-552b3e718c00"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093341Z
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7b4516e7-18cb-425d-bdf6-222815cb8d96"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093528Z
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "62dbc7be-2db0-4cb5-9fb9-188b1cdd3b22"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093639Z
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2e39eeff-2dfd-4844-bc04-e4ab2dcaee10"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093807Z
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a50fb230-f6c7-4b0a-a302-7be39b6ed6d7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093919Z
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d0fec7f3-7c1c-4d35-a283-b61b25fd81d4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094053Z
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260623T052532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5fc4a706-38a4-43f8-b4ed-32f602904241"
+      Hint: MediaType
+      Value: Video
+    - ID: "6461e80a-da6c-4bfd-b492-bf86d9c475e5"
+      Hint: ShowControls
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d5d86bd7-f5c6-4c15-a7f5-5e98bbc75efc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "c0329235-7d99-43c3-983c-52292f6563ca"
+      Hint: HeroImage
+      Value: |
+        <image mediaid="ead138c2-9be4-4739-b81b-5515682093fc" />
+    - ID: "cce9e858-2d16-4bb3-af73-403cf3ad4bba"
+      Hint: HeroVideo
+      Value: |
+        <file mediaid="{B185D067-07A1-4F70-B0FA-5B0D7642B1F4}" src="-/media/B185D06707A14F70B0FA5B0D7642B1F4.ashx" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094218Z

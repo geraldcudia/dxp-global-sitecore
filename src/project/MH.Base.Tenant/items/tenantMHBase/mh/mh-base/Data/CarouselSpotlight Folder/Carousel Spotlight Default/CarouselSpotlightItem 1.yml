@@ -1,0 +1,56 @@
+﻿---
+ID: "8ba9c291-ca12-4fd7-938d-bb04ec02f87d"
+Parent: "6127c906-137c-4a32-820d-5c586198f724"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/CarouselSpotlight Folder/Carousel Spotlight Default/CarouselSpotlightItem 1"
+BranchID: "ef9cd4ec-18bb-4fa9-b405-1a2fc23e4298"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{B40D9C5E-3264-457B-BEFB-11B6648CBF9F}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260708T114219Z
+    - ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+      Hint: Title
+      Value: Anantara hotel and resort
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+      Hint: Description
+      Value: Guests enjoy the ultimate luxury retreat experience, meticulously designed to provide serene escapes from the stresses of everyday life.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a8ba6de5-65dd-4d5f-a845-8a76a8b16ce0"
+    - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+      Hint: CTALink
+      Value: |
+        <link linktype="internal" id="de774711-cec1-4bdf-859c-57e578d2cb03" anchor="" querystring="" target="" class="" text="Button Text" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+      Hint: Image
+      Value: |
+        <image mediaid="5189fe01-49a3-4334-8d75-feb85010f162" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260716T101400Z
+    - ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
+      Hint: SubTitle
+      Value: 

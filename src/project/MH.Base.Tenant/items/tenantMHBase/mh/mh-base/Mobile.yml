@@ -1,0 +1,114 @@
+﻿---
+ID: "37c8a27b-26c1-4103-8c60-d47dcbe64097"
+Parent: "db9eac77-7463-4412-99ab-9ddf463c889b"
+Template: "452660e0-6a00-49ad-ae86-1e365034c98d"
+Path: "/sitecore/content/mh/mh-base/Mobile"
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{AA344F58-B78B-4C77-AE5E-5187844F9D98}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{A0ECD832-5950-4607-A6BB-25B1184C38D1}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Find Your Kind of Escape"
+              s:id="{930FB7EB-446D-4500-A783-09980D47526F}"
+              s:par="ComponentID&amp;PropertyID&amp;ExperienceID&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;Variant=autoplay-overlay&amp;AutoplayInterval=4000&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{A0ECD832-5950-4607-A6BB-25B1184C38D1}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{A052AEBE-73E6-475D-9DA2-C18D99233069}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Anantara Hotel and Resort"
+              s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;Ratio=50&amp;FieldNames=%7B3D0F4F65-3087-4898-933C-1C717B1FF4A4%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;leftRatio=70"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{1FED78C1-6020-44B8-BC59-A960F1D30397}"
+              p:after="r[@uid='{A052AEBE-73E6-475D-9DA2-C18D99233069}']"
+              s:ds="local:/Data/Stay Somewhere Extraordinary"
+              s:id="{930FB7EB-446D-4500-A783-09980D47526F}"
+              s:par="ComponentID&amp;PropertyID&amp;ExperienceID&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;Variant=variable-width&amp;AutoplayInterval=4000&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{6A73ABB4-5852-4160-A4F6-FABAA04FE829}"
+              p:after="r[@uid='{1FED78C1-6020-44B8-BC59-A960F1D30397}']"
+              s:ds="b969f277-640e-41a4-9d7b-9920e305b35a"
+              s:id="{8685BB71-BA66-4B01-8968-0E5CE5F26D54}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+            <r
+              uid="{9BC782B2-6D62-4F8D-BC1D-4BA36A1A0B15}"
+              p:after="r[@uid='{6A73ABB4-5852-4160-A4F6-FABAA04FE829}']"
+              s:ds="local:/Data/Maldive Summer Escape"
+              s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;leftRatio&amp;FieldNames=%7B3D0F4F65-3087-4898-933C-1C717B1FF4A4%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-5-3" />
+            <r
+              uid="{5A0CA84F-FA4E-4D10-BEB5-3EC23EB98451}"
+              p:after="*[1=2]"
+              s:ds="d4e16ae0-833a-4645-9108-33e159c47297"
+              s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;leftRatio&amp;FieldNames=%7BC3B4105F-7652-4612-ACF5-EF1683259D00%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-6-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260715T034434Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Mobile
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Mobile
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3551b6fa-bc72-41d8-a023-ee1fce3abc39"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260720T030302Z

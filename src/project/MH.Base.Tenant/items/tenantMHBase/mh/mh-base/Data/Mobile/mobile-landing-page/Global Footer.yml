@@ -1,0 +1,603 @@
+﻿---
+ID: "86ee2bbc-d73a-475f-aeab-1f2d2543653a"
+Parent: "b09c2f14-a0a2-4a68-aaa9-944acf13ca33"
+Template: "f85f91a1-0b1d-4967-bf53-b5d9bcd51f4b"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Global Footer"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "71f77ab4-8ac0-4fd2-aadb-24069dbf4feb"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092605Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9cb1d39c-c74a-411b-b498-fb91dfc3ecc2"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092706Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "1de69b32-1cbe-44db-b723-e33627a013a8"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="f7ad89b0-1e96-4104-b9c3-bd9cd425b831" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "27b638d0-b5cf-4ff9-ad79-c15d640ce82b"
+      Hint: LegalNotice
+      Value: |
+        <link linktype="external" url="www.legalnotice.com" target="" text="LEGAL NOTICE" title="" class=""/>
+    - ID: "3c422df0-5858-49b5-8777-5549b45e3bb3"
+      Hint: CookiePolicy
+      Value: |
+        <link linktype="external" url="www.cookie.com" target="" text="COOKIE POLICY" title="" class=""/>
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "873e16df-cf3c-4e98-aadd-1cef6c2b2ca3"
+      Hint: BottomBrandLogo
+      Value: |
+        <image mediaid="3cc1c42c-c55e-49e2-83df-dffb55910928" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "bcf1cd24-ed9b-4527-b699-940a52f10e83"
+    - ID: "8d756383-f32d-45a3-9a9b-493d319d3e1b"
+      Hint: ExploreLinks
+      Value: |
+        {A35F45DF-11E9-47FE-A8AF-E960995584C2}
+        {29F01E79-0276-489F-A083-A307B9445CB1}
+        {44164950-1AC2-4ED7-9BDA-2AF36A4C769C}
+        {0EB8B41A-986E-4EF4-861A-8F3266F7440E}
+        {5A0DCDA6-9D71-4DA1-A1F6-AEF49C65CFD0}
+        {BAA01730-7E07-47EC-AF5A-1B5DFE06C06E}
+    - ID: "8fcac08d-2a8b-4240-ace5-98ba7008e9a1"
+      Hint: ConnectTitle
+      Value: CONNECT
+    - ID: "902ab428-420c-4763-a95a-368229797661"
+      Hint: ConnectLinks
+      Value: |
+        {72A7FB85-5E9D-44DF-B039-B877BE64786C}
+        {1CDA0469-FB50-467A-B69A-9AC51BB8CB3D}
+        {72550530-D620-471A-B81B-6962C0823E92}
+        {1E42C642-483B-4455-A7E3-A6FCF0CC247A}
+        {7559AF61-5160-4160-8E2D-C30DF7C26D88}
+    - ID: "963a7770-5f88-42a7-9d3b-d1bab35efda8"
+      Hint: AppDownloadText
+      Value: Discover a whole new world of travel with the Minor Hotels App.
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 MINOR HOTELS. ALL RIGHTS RESERVED.
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "a86e2f5e-9182-41fd-baba-ff7cea8a4190"
+      Hint: ExploreTitle
+      Value: EXPLORE
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T043727Z
+    - ID: "e9202c0c-9451-482d-b85c-4af66bcab9c5"
+      Hint: AppDownloadTitle
+      Value: DOWNLOAD OUR APP
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0260ba2b-c3e4-482b-95ec-c2361eba76d5"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092818Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a4e82dac-41bc-450b-8304-f9e6f7995fe8"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092922Z
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1f8682c6-1ed7-4dae-be72-39369ce89ec2"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093131Z
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d5a73630-06e5-440a-94ff-922d1dd30041"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093234Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fcde50a2-686f-4f0a-bcdf-fb8a71de64ca"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093348Z
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "572aa9de-73e3-4206-a679-6e18943ce22f"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093536Z
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4ca822ae-9cb9-4691-9ec6-3ac464d5b0da"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093649Z
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0786f6f9-d7e8-481d-a2cb-b857c525e6a0"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093817Z
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "226901e5-3652-4890-8e12-454f68ad2f83"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093929Z
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "775d14de-1d5b-4eaa-a7ca-e84aab1d5288"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094103Z
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "167ebecc-c3ca-4c72-b7e7-6a427fcbb9e9"
+      Hint: PrivacyPolicy
+      Value: |
+        <link linktype="external" url="www.privacypolicy.com" target="" text="Privacy Policy" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T055420Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "584a7e5d-4aeb-4700-9d6e-165baa97f458"
+      Hint: TermsAndCondition
+      Value: |
+        <link linktype="external" url="www.termsandcondition.com" target="" text="Terms and Condition" title="" class=""/>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "49dadbe9-0548-40c4-b33a-c5baca63f32a"
+    - ID: "9cd4b1f9-8044-4e42-96aa-0a251842a03b"
+      Hint: Copyright
+      Value: © 2026 Minor Hotel
+    - ID: "a3f2b23b-850b-4663-9e68-5325ec031875"
+      Hint: FooterImage
+      Value: |
+        <image mediaid="b8ca7e96-0c4f-4052-941f-3b277a425c50" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094228Z

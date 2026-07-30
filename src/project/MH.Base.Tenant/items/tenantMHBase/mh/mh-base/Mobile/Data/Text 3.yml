@@ -1,0 +1,261 @@
+﻿---
+ID: "e5228a52-509d-49eb-82b4-19f286695b3a"
+Parent: "4b54b9d7-9be3-406d-82aa-05992b0fb718"
+Template: "0a7aa373-5ed1-4e9b-9678-22d3c5faf6df"
+Path: "/sitecore/content/mh/mh-base/Mobile/Data/Text 3"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">قصتنا</h3><p style="text-align:center;">تأسست شركة ماينور للفنادق في تايلاند على يد رجل الأعمال الأمريكي ويليام إي. هاينيك. افتتحنا أول فندق لنا في تايلاند في عام 1979 وأطلقنا علامتنا التجارية الفاخرة الرئيسية – فنادق ومنتجعات أنانتارا – في عام 2001. منذ ذلك الحين، نمونا لنصبح واحدة من أكبر شركات الضيافة في العالم مع مئات الفنادق والمنتجعات عبر ست قارات.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "879a444f-40ed-4856-98b2-81802a66793f"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040956Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">Unsere Geschichte</h3><p style="text-align:center;">Minor Hotels wurde in Thailand von dem in Amerika geborenen Geschäftsmann und Unternehmer William E. Heinecke gegründet. Wir eröffneten unser erstes Hotel in Thailand im Jahr 1979 und führten 2001 unsere Luxus-Flaggschiffmarke – Anantara Hotels &amp; Resorts – ein. Seitdem sind wir zu einem der größten Gastgewerbeunternehmen der Welt mit Hunderten von Hotels und Resorts auf sechs Kontinenten gewachsen.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6eeef173-e027-4ff1-906e-80f9ac52f952"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040954Z
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">Unsere Geschichte</h3><p style="text-align:center;">Minor Hotels wurde in Thailand von dem in den USA geborenen Geschäftsmann und Unternehmer William E. Heinecke gegründet. Wir eröffneten unser erstes Hotel in Thailand im Jahr 1979 und führten 2001 unsere Luxus-Flaggschiffmarke – Anantara Hotels &amp; Resorts – ein. Seitdem sind wir zu einem der größten Hotelunternehmen der Welt mit Hunderten von Hotels und Resorts auf sechs Kontinenten gewachsen.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "156d085c-1710-4593-abb0-ae6a97151592"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T045451Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">Our Story</h3><p style="text-align:center;">Minor Hotels was founded in Thailand by American-born businessman and entrepreneur William E. Heinecke. We opened our first hotel in Thailand in 1979 and launched our luxury flagship brand – Anantara Hotels &amp; Resorts – in 2001. Since then we have grown into one of the largest hospitality companies in the world with hundreds of hotels and resorts across six continents.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5500a892-3684-4088-a8ab-72187346a138"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T035759Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">Nuestra Historia</h3><p style="text-align:center;">Minor Hotels fue fundada en Tailandia por el empresario y emprendedor estadounidense William E. Heinecke. Abrimos nuestro primer hotel en Tailandia en 1979 y lanzamos nuestra marca insignia de lujo – Anantara Hotels &amp; Resorts – en 2001. Desde entonces, hemos crecido hasta convertirnos en una de las compañías de hospitalidad más grandes del mundo con cientos de hoteles y resorts en seis continentes.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "32ba32af-5622-4130-9033-afdaab8ef7a7"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T053334Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">Notre Histoire</h3><p style="text-align:center;">Minor Hotels a été fondé en Thaïlande par l'homme d'affaires et entrepreneur américain William E. Heinecke. Nous avons ouvert notre premier hôtel en Thaïlande en 1979 et lancé notre marque phare de luxe – Anantara Hotels &amp; Resorts – en 2001. Depuis, nous sommes devenus l'une des plus grandes entreprises hôtelières au monde avec des centaines d'hôtels et de complexes répartis sur six continents.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1061cb80-dd13-4806-8881-e685f494ed3c"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T095532Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">私たちのストーリー</h3><p style="text-align:center;">Minor Hotelsは、アメリカ生まれの実業家で起業家であるWilliam E. Heineckeによってタイで設立されました。1979年にタイで最初のホテルをオープンし、2001年にはラグジュアリーフラッグシップブランドであるAnantara Hotels &amp; Resortsを立ち上げました。それ以来、私たちは世界6大陸にわたる数百のホテルとリゾートを擁する、世界最大級のホスピタリティ企業へと成長しました。</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2af60e37-1ca4-4d69-84b1-fa57c1ea4635"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040956Z
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030738Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16 pb-4"><h3 style="text-align:center;">私たちのストーリー</h3><p style="text-align:center;">Minor Hotelsは、アメリカ生まれの実業家で起業家のウィリアム・E・ハイネッケによってタイで設立されました。1979年にタイで最初のホテルをオープンし、2001年にはラグジュアリーフラッグシップブランド「Anantara Hotels &amp; Resorts」を立ち上げました。それ以来、私たちは6大陸にわたる数百のホテルとリゾートを擁する、世界最大級のホスピタリティ企業へと成長しました。</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4e73c9ef-399e-4903-83e6-ee3be0b25023"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T043550Z

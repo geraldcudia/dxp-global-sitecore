@@ -1,0 +1,31 @@
+﻿---
+ID: "f9e4f5fc-8173-4331-9c7a-689f353f8332"
+Parent: "877b3bc3-b6c3-483d-a039-0430205ba44c"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: "/sitecore/content/mh/mh-base/Mobile/Landing Page/Data/Anantara Hotel and Resort"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T045404Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f968287b-067a-47b5-b198-30f0bccda40e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T075452Z

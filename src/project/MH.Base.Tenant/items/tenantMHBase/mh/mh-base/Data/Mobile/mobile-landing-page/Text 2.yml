@@ -1,0 +1,261 @@
+﻿---
+ID: "550535d9-84b2-4d3f-94df-a7ab72a61a32"
+Parent: "b09c2f14-a0a2-4a68-aaa9-944acf13ca33"
+Template: "0a7aa373-5ed1-4e9b-9678-22d3c5faf6df"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Text 2"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">اكتشف العالم مع فنادق ماينور</h2><p style="text-align:center;">فنادق ماينور تقع في قلب أكثر المدن إثارة في العالم، وتحتضن أجمل الشواطئ في العالم، ومخبأة داخل أكثر الملاذات الغابية النائية. دعنا نأخذك في جولة حول العالم، من إقامات المدن السلسة إلى نُزُل السفاري الحصرية والمنتجعات الفاخرة على الجزر الخاصة.</p><p style="text-align:center;">استمتع بتجربة تناول طعام عالمية المستوى في مجموعة مطاعم وولسي، أو ارتشف الكوكتيلات مع الشخصيات الاجتماعية العصرية في SEEN. تبنَّ العافية الشاملة من خلال العلاجات المجددة، أو انطلق في رحلة العمر عبر القطار أو الرحلات البحرية الفاخرة أو الطائرات الخاصة.</p><p style="text-align:center;">أينما تأخذك مغامرتك، نحن هناك. اكتشف العالم مع فنادق ماينور.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3aeabab5-1ceb-44b6-87e6-5349d37bd871"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040945Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">Entdecken Sie die Welt mit Minor Hotels</h2><p style="text-align:center;">Minor Hotels befindet sich im Herzen der aufregendsten Städte der Welt, an den schönsten Stränden der Welt und versteckt in den entlegensten Dschungel-Retreats. Lassen Sie uns Ihnen die Welt zeigen, von nahtlosen Stadtaufenthalten bis hin zu exklusiven Safari-Lodges und Luxusresorts auf privaten Inseln.</p><p style="text-align:center;">Genießen Sie erstklassige Küche in unserer Sammlung von Wolseley-Restaurants oder schlürfen Sie Cocktails mit trendigen Socialites im SEEN. Erleben Sie ganzheitliches Wohlbefinden durch revitalisierende Therapien oder begeben Sie sich auf die Reise Ihres Lebens mit dem Zug, einer Luxus-Kreuzfahrt oder einem Privatjet.</p><p style="text-align:center;">Wohin auch immer Ihr Abenteuer Sie führt, wir sind da. Entdecken Sie die Welt mit Minor Hotels.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5eb4316c-5ca5-49c5-9b08-d55b1d143063"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040946Z
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">Entdecken Sie die Welt mit Minor Hotels</h2><p style="text-align:center;">Minor Hotels befindet sich im Herzen der aufregendsten Städte der Welt, an den schönsten Stränden und versteckt in den entlegensten Dschungel-Retreats. Lassen Sie uns Ihnen die Welt zeigen, von nahtlosen Stadtaufenthalten bis hin zu exklusiven Safari-Lodges und Luxusresorts auf privaten Inseln.</p><p style="text-align:center;">Genießen Sie erstklassige Küche in unserer Sammlung von Wolseley-Restaurants oder schlürfen Sie Cocktails mit trendigen Socialites im SEEN. Erleben Sie ganzheitliches Wohlbefinden durch revitalisierende Therapien oder begeben Sie sich auf die Reise Ihres Lebens mit dem Zug, einer Luxus-Kreuzfahrt oder einem Privatjet.</p><p style="text-align:center;">Wohin auch immer Ihr Abenteuer Sie führt, wir sind da. Entdecken Sie die Welt mit Minor Hotels.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0e3f183f-8735-4854-b535-bc74c350fdc5"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T045450Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><p style="text-align:center;">OUR PROPERTIES</p><h1 style="text-align:center;">Explore the World with Minor Hotels</h1><p style="text-align:center;">Discover a world distinctive hotels and resorts, from barefoot luxury to vibrant city&nbsp;<br />stays, thoughtfully curated for the way you travel.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7c1b0b93-029b-4deb-861f-d18c6922516a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T045229Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">Explora el mundo con Minor Hotels</h2><p style="text-align:center;">Minor Hotels está en el corazón de las ciudades más emocionantes del mundo, ubicado en las playas más hermosas del planeta y escondido en los retiros de jungla más remotos. Permítenos mostrarte el mundo, desde estancias urbanas sin complicaciones hasta exclusivos lodges de safari y resorts de lujo en islas privadas.</p><p style="text-align:center;">Disfruta de la gastronomía de clase mundial en nuestra colección de restaurantes Wolseley, o saborea cócteles con socialités de moda en SEEN. Abraza el bienestar holístico a través de terapias revitalizantes, o emprende el viaje de tu vida en tren, crucero de lujo o jet privado.</p><p style="text-align:center;">Donde sea que te lleve tu aventura, estamos allí. Descubre el mundo con Minor Hotels.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5f98cf70-da27-4897-9814-1a06718a37aa"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T053334Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">Explorez le monde avec Minor Hotels</h2><p style="text-align:center;">Minor Hotels se trouve au cœur des villes les plus passionnantes du monde, niché sur les plages les plus belles du monde et caché dans les retraites de jungle les plus reculées. Laissez-nous vous montrer le monde, des séjours urbains sans faille aux lodges de safari exclusifs et aux complexes de luxe sur des îles privées.</p><p style="text-align:center;">Savourez une cuisine de classe mondiale dans notre collection de restaurants Wolseley, ou sirotez des cocktails avec des socialites branchés chez SEEN. Adoptez le bien-être holistique grâce à des thérapies revitalisantes, ou embarquez pour le voyage d'une vie en train, en croisière de luxe ou en jet privé.</p><p style="text-align:center;">Où que votre aventure vous mène, nous sommes là. Découvrez le monde avec Minor Hotels.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b0f30f53-f091-4679-969d-430ba5492b16"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T095532Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">マイナーホテルズで世界を探検</h2><p style="text-align:center;">マイナーホテルズは、世界で最もエキサイティングな都市の中心、美しいビーチ、そして人里離れたジャングルの隠れ家に位置しています。シームレスな都市滞在から、独占的なサファリロッジ、プライベートアイランドの高級リゾートまで、私たちが世界をご案内します。</p><p style="text-align:center;">ウォルズリーのレストランコレクションで世界クラスのダイニングを味わったり、SEENでトレンディな社交家とカクテルを楽しんだりしてください。活力を取り戻すセラピーでホリスティックなウェルネスを体験したり、列車、豪華クルーズ、またはプライベートジェットで一生に一度の旅に出かけましょう。</p><p style="text-align:center;">どこへ冒険があなたを連れて行っても、私たちはそこにいます。マイナーホテルズで世界を発見してください。</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cf796e8b-2123-40c0-817a-f5b675f60fad"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040949Z
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T030025Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="p-16"><h2 style="text-align:center;">マイナー ホテルズで世界を探検</h2><p style="text-align:center;">マイナー ホテルズは、世界で最もエキサイティングな都市の中心部、美しいビーチ、そして人里離れたジャングルの隠れ家に位置しています。シームレスな都市滞在から、独占的なサファリロッジやプライベートアイランドの高級リゾートまで、私たちが世界をご案内します。</p><p style="text-align:center;">ウォルズリー レストランのコレクションで世界クラスのダイニングを味わったり、SEENでトレンディな社交家とカクテルを楽しんだりしてください。活力を取り戻すセラピーを通じてホリスティックなウェルネスを体験したり、列車、豪華クルーズ、またはプライベートジェットで一生に一度の旅に出かけたりしましょう。</p><p style="text-align:center;">どこへ冒険があなたを連れて行っても、私たちはそこにいます。マイナー ホテルズで世界を発見してください。</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a9f17f32-1134-452a-bd5d-8a962dc57549"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T043550Z

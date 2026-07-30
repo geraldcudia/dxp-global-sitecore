@@ -1,0 +1,26 @@
+﻿---
+ID: "7e247837-a272-47c2-a8cb-dbc5cc252fc7"
+Parent: "416b944a-0de4-4a19-a3ea-0b87e2f325c3"
+Template: "2b17baf5-7c6c-4371-aee7-720550ac187a"
+Path: "/sitecore/content/mh/mh-base/Home/empty-page/Data/HeroSlider"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260715T052947Z
+    - ID: "43378c38-584d-4978-b084-1a91173e47f6"
+      Hint: Headline
+      Value: Hero Slider
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7a2a34e4-9ed0-4f57-8464-22c0163e73af"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T062135Z

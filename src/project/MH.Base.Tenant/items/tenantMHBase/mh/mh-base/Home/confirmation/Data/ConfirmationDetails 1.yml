@@ -1,0 +1,23 @@
+﻿---
+ID: "358070e8-8787-409b-afcd-d821606f1397"
+Parent: "ba39f3d6-9cb7-4217-98e6-79a281d8b480"
+Template: "0f2f1ec0-d02c-4dae-94c7-6748e7025343"
+Path: "/sitecore/content/mh/mh-base/Home/confirmation/Data/ConfirmationDetails 1"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260713T015454Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9f0c4b39-2b6b-4341-92fc-8a910c845133"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260713T015454Z

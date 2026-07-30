@@ -1,0 +1,44 @@
+﻿---
+ID: "959a9bc4-ae12-4aff-a26e-f84b3857497f"
+Parent: "1f4b2e85-782f-4128-a902-e77a29f69fca"
+Template: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Stay Somewhere Extraordinary/Anantara Koh Yao Yai"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "071e20bc-97a7-4402-926b-8b384b384281"
+      Hint: Image
+      Value: |
+        <image mediaid="04f8d236-5e0a-4a5b-94ff-c9aa093168ad" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T075743Z
+    - ID: "3adb7c2e-1ef5-406f-a766-ea1781d66717"
+      Hint: Title
+      Value: Anantara Koh Yao Yai Resort & Villas
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "6207d79a-6db9-4f03-8d13-bb6c3e2d7239"
+      Hint: Price
+      Value: 12500
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6c9b3c4d-b9b0-45d7-981f-cf6ceb709080"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d7f50bbe-9e87-41f1-bee7-0ada5dc5caa9"
+      Hint: Eyebrow
+      Value: Recently Viewed
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T081520Z
