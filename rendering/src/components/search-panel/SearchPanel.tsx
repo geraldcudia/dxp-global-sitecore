@@ -144,10 +144,21 @@ const SearchPanelInner = ({
     const cityName = searchParams.get("cityName") || undefined;
     const searchType = searchParams.get("searchType") || undefined;
 
-    const roomList: RoomSelection[] = Array.from({ length: rooms }, (_, i) => {
-      if (i === 0) return { adults, children: child };
-      return { adults: 2, children: 0 };
-    });
+    const roomListStr = searchParams.get("roomList");
+    let roomList: RoomSelection[] = [];
+    if (roomListStr) {
+      try {
+        roomList = JSON.parse(roomListStr);
+      } catch (e) {
+        console.error("Failed to parse roomList from query params:", e);
+      }
+    }
+    if (roomList.length === 0) {
+      roomList = Array.from({ length: rooms }, (_, i) => {
+        if (i === 0) return { adults, children: child };
+        return { adults: 2, children: 0 };
+      });
+    }
 
     return {
       destination,
@@ -258,6 +269,7 @@ const SearchPanelInner = ({
     if (data.countryName) params.set("countryName", data.countryName);
     if (data.cityName) params.set("cityName", data.cityName);
     if (data.searchType) params.set("searchType", data.searchType);
+    if (data.roomList) params.set("roomList", JSON.stringify(data.roomList));
     return params.toString();
   };
 

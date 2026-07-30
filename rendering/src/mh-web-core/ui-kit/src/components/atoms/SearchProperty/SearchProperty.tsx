@@ -19,6 +19,9 @@ export interface SearchPropertyProps {
   maxMonth?: number;
   labels?: SearchPropertyLabels;
   propertyDetailUrl?: string;
+  guestMax?: number;
+  roomMax?: number;
+  childrenAgesMax?: number;
 }
 
 const DEFAULT_SEARCH_DATA: SearchData = {
@@ -38,20 +41,41 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
   maxMonth = 18,
   labels,
   propertyDetailUrl,
+  guestMax,
+  roomMax,
+  childrenAgesMax,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [currentStep, setCurrentStep] = useState<SearchStep>("destination");
   
   // This holds the confirmed search data rendered on the page's SearchInput presentation bar
-  const [confirmedSearchData, setConfirmedSearchData] = useState<SearchData>({
-    ...DEFAULT_SEARCH_DATA,
-    ...initialSearchData,
+  const [confirmedSearchData, setConfirmedSearchData] = useState<SearchData>(() => {
+    const data = {
+      ...DEFAULT_SEARCH_DATA,
+      ...initialSearchData,
+    };
+    if (!data.roomList || data.roomList.length === 0) {
+      data.roomList = Array.from({ length: data.rooms }, (_, i) => {
+        if (i === 0) return { adults: data.adults, children: data.children };
+        return { adults: 2, children: 0 };
+      });
+    }
+    return data;
   });
 
   // This holds the active draft search data manipulated inside the modal wizard
-  const [searchData, setSearchData] = useState<SearchData>({
-    ...DEFAULT_SEARCH_DATA,
-    ...initialSearchData,
+  const [searchData, setSearchData] = useState<SearchData>(() => {
+    const data = {
+      ...DEFAULT_SEARCH_DATA,
+      ...initialSearchData,
+    };
+    if (!data.roomList || data.roomList.length === 0) {
+      data.roomList = Array.from({ length: data.rooms }, (_, i) => {
+        if (i === 0) return { adults: data.adults, children: data.children };
+        return { adults: 2, children: 0 };
+      });
+    }
+    return data;
   });
 
   const mergedLabels = { ...DEFAULT_LABELS, ...labels };
@@ -100,6 +124,9 @@ export const SearchProperty: React.FC<SearchPropertyProps> = ({
         maxMonth={maxMonth}
         labels={mergedLabels}
         propertyDetailUrl={propertyDetailUrl}
+        guestMax={guestMax}
+        roomMax={roomMax}
+        childrenAgesMax={childrenAgesMax}
       />
     </div>
   );

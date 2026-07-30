@@ -109,6 +109,7 @@ export const DateStep: React.FC<DateStepProps> = ({
           labels={labels}
           cityCode={searchData.cityCode}
           countryCode={searchData.countryCode}
+          destinationType={searchData.destinationType}
         />
       </div>
     </div>

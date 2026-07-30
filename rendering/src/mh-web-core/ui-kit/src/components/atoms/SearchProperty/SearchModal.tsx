@@ -25,6 +25,9 @@ interface SearchModalProps {
   maxMonth?: number;
   labels: Required<SearchPropertyLabels>;
   propertyDetailUrl?: string;
+  guestMax?: number;
+  roomMax?: number;
+  childrenAgesMax?: number;
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({
@@ -38,6 +41,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   maxMonth,
   labels,
   propertyDetailUrl,
+  guestMax,
+  roomMax,
+  childrenAgesMax,
 }) => {
   const [mounted, setMounted] = useState(false);
   const [isCustomGuestActive, setIsCustomGuestActive] = useState(false);
@@ -181,6 +187,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                 onClose={onClose}
                 onContinue={() => setCurrentStep("summary")}
                 labels={labels}
+                guestMax={guestMax}
+                roomMax={roomMax}
+                childrenAgesMax={childrenAgesMax}
               />
             )}
           </Modal.Content>

@@ -1,6 +1,7 @@
 export interface RoomSelection {
   adults: number;
   children: number;
+  childrenAges?: number[];
 }
 
 export interface SearchData {

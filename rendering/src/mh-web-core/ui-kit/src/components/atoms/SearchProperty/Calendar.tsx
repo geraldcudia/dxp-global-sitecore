@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 import dayjs from "dayjs";
 import { getDaysInMonth, isOutOfRange } from "./utils";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
@@ -14,6 +14,7 @@ interface CalendarProps {
   labels: Required<SearchPropertyLabels>;
   cityCode?: string;
   countryCode?: string;
+  destinationType?: string;
 }
 
 export const Calendar: React.FC<CalendarProps> = ({
@@ -24,6 +25,7 @@ export const Calendar: React.FC<CalendarProps> = ({
   labels,
   cityCode,
   countryCode,
+  destinationType,
 }) => {
   const currentMonth = dayjs().startOf("month");
   const [baseMonth, setBaseMonth] = useState(() => {
@@ -36,36 +38,59 @@ export const Calendar: React.FC<CalendarProps> = ({
     return dayjs().startOf("month");
   });
   const [hoverDate, setHoverDate] = useState<string | null>(null);
+  const lastFetchRef = useRef<{
+    monthStr: string;
+    cityCode?: string;
+    countryCode?: string;
+  }>({ monthStr: "" });
 
   useEffect(() => {
     if (checkIn) {
       const checkInDate = dayjs(checkIn);
-      if (checkInDate.isValid()) {
+      if (checkInDate.isValid() && !checkInDate.isSame(baseMonth, "month")) {
         setBaseMonth(checkInDate.startOf("month"));
       }
     }
-  }, [checkIn]);
+  }, [checkIn, baseMonth]);
 
   const [pricing, setPricing] = useState<
     Record<string, { price: string; isLowest: boolean }>
   >({});
-  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     let active = true;
 
+    const today = dayjs().startOf("day");
+    const startOfMonth = baseMonth.startOf("month");
+    const fromDate = startOfMonth.isBefore(today) ? today : startOfMonth;
+
+    const fromStr = fromDate.format("YYYY-MM-DD");
+    const toStr = baseMonth.endOf("month").format("YYYY-MM-DD");
+    const monthStr = baseMonth.format("YYYY-MM");
+
+    const currentCityCode = destinationType === "city" ? cityCode : undefined;
+    const currentCountryCode =
+      destinationType === "country" ? countryCode : undefined;
+
+    // Skip price fetching if no destination is selected or loaded yet
+    if (!currentCityCode && !currentCountryCode) {
+      return;
+    }
+
+    // Guard against fetching the exact same month and code configuration repeatedly
+    if (
+      lastFetchRef.current.monthStr === monthStr &&
+      lastFetchRef.current.cityCode === currentCityCode &&
+      lastFetchRef.current.countryCode === currentCountryCode
+    ) {
+      return;
+    }
+
     const fetchPrices = async () => {
       try {
-        const today = dayjs().startOf("day");
-        const startOfMonth = baseMonth.startOf("month");
-        const fromDate = startOfMonth.isBefore(today) ? today : startOfMonth;
-
-        const fromStr = fromDate.format("YYYY-MM-DD");
-        const toStr = baseMonth.endOf("month").format("YYYY-MM-DD");
-
         const response = await getPriceCalendar({
-          cityCode,
-          countryCode,
+          cityCode: currentCityCode,
+          countryCode: currentCountryCode,
           from: fromStr,
           to: toStr,
         });
@@ -103,6 +128,11 @@ export const Calendar: React.FC<CalendarProps> = ({
             }
           });
 
+          lastFetchRef.current = {
+            monthStr,
+            cityCode: currentCityCode,
+            countryCode: currentCountryCode,
+          };
           setPricing(newPricing);
         } else {
           setPricing({});
@@ -118,7 +148,7 @@ export const Calendar: React.FC<CalendarProps> = ({
     return () => {
       active = false;
     };
-  }, [baseMonth, cityCode, countryCode]);
+  }, [baseMonth, cityCode, countryCode, destinationType]);
 
   const activeYear = baseMonth.year();
   const activeMonthIndex = baseMonth.month();
@@ -196,7 +226,7 @@ export const Calendar: React.FC<CalendarProps> = ({
     <div className="w-full select-none flex flex-col gap-[8px]">
       <div className="relative flex items-center justify-center">
         {/* Year - fixed on the left */}
-        <span className="absolute left-2 font-bold text-sm text-text-on-light-strong uppercase">
+        <span className="absolute left-2 font-bold text-sm text-text-on-light-strong uppercase pb-3">
           {activeYear}
         </span>
 

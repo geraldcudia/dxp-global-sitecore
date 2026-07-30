@@ -423,6 +423,8 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       params.set("countryName", updatedSearchData.countryName);
     if (updatedSearchData.searchType)
       params.set("searchType", updatedSearchData.searchType);
+    if (updatedSearchData.roomList)
+      params.set("roomList", JSON.stringify(updatedSearchData.roomList));
 
     let baseUrl = "";
     const detailUrl = propertyDetailUrl || "/property-details";
