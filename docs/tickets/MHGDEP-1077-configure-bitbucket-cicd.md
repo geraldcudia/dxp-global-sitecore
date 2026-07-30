@@ -26,6 +26,7 @@ To ensure the Sitecore C# .NET Framework (C# 4.8 / legacy MSBuild) projects comp
 
 ### Workspace Verification & Optimization
 
+- **XM Cloud Build Package Manager Alignment:** Added `"packageManager": "pnpm"` to the rendering hosts in `xmcloud.build.json`. When Sitecore XM Cloud is deploying, it looks at `xmcloud.build.json` to configure the build step. Specifying `pnpm` ensures that the cloud platform builds with the exact lockfile and package resolution mechanics used locally, rather than defaulting to `npm`, ensuring reliable and identical build outputs in the cloud environment.
 - **Type-Checking Exclusions:** Standard test suites (`*.test.tsx`, `*.test.ts`), mocks (`__mocks__`), and Jest configuration files are explicitly excluded from compilation scopes in `rendering/tsconfig.json`. This speeds up standard production build checks in CI while avoiding compile-time dependency conflicts with test mocks.
 - **IntersectionObserver Mocking:** Patched the `IntersectionObserver` global mock in `Carousel.test.tsx` to include `unobserve` and `takeRecords` stubs, preventing test failures during headless CI test suite execution.
 - **Doc Link Validation Guard:** Prevented potential verify-agent script failures by guarding the existence of relative documentation paths before evaluating markdown references in `verify-agent-docs.mjs`.
@@ -43,6 +44,7 @@ To ensure the Sitecore C# .NET Framework (C# 4.8 / legacy MSBuild) projects comp
 ### 📂 Modified Workspace Files
 
 - **Root Environment & DevOps Pipeline Configurations**
+  - `xmcloud.build.json` (Modified): Configures Sitecore XM Cloud build and deployment behavior. Added `"packageManager": "pnpm"` to the `"mhnextjs"` and `"mhnextjs-sitecore"` rendering hosts configurations. This instructs the Sitecore XM Cloud hosting platform to build the frontend application using `pnpm` instead of the default `npm`, ensuring consistent package resolutions and faster builds that match our local pnpm workspace setup.
   - `bitbucket-pipelines.yml` (Modified): Configures automated pipelines for pull request validations, Azure DevOps mirroring, and automated deployments of XM Cloud modules and Next.js editing hosts.
     - **Caches:** Caches `pnpm` (`rendering/node_modules`) and `dotnet` (`$HOME/.nuget/packages`) to optimize build performance and decrease feedback loops.
     - **Lint & Validation Anchors:** Configures dry-run validator scripts including `validate-branch-name`, `validate-commit-messages`, `validate-sitecore-backend`, `validate-sitecoreai-modules`, `validate-rendering`, and `validate-storybook`.
