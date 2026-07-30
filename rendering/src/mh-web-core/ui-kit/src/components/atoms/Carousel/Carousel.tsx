@@ -81,10 +81,42 @@ function BadgeCard({ item }: { item: CarouselItem }) {
 }
 
 function VariableCard({ item }: { item: CarouselItem }) {
+  let w = item.imageWidth;
+  let h = item.imageHeight;
+
+  if (!w || !h) {
+    try {
+      const url = new URL(item.imageUrl);
+      const wQuery = url.searchParams.get("w") || url.searchParams.get("width") || url.searchParams.get("mw");
+      const hQuery = url.searchParams.get("h") || url.searchParams.get("height") || url.searchParams.get("mh");
+      if (wQuery) {
+        const parsedW = parseInt(wQuery, 10);
+        if (!isNaN(parsedW)) w = parsedW;
+      }
+      if (hQuery) {
+        const parsedH = parseInt(hQuery, 10);
+        if (!isNaN(parsedH)) h = parsedH;
+      }
+    } catch {
+      // Ignore URL parsing errors
+    }
+  }
+
+  // Fallbacks to standard aspect ratio of portrait cards if not found
+  const aspect = w && h ? w / h : 440 / 587;
+
+  // Calculate dynamic widths based on standard heights
+  const mobileWidth = Math.round(400 * aspect);
+  const desktopWidth = Math.round(587 * aspect);
+
   return (
     <a
       href={item.href ?? "#"}
-      className="group relative block h-[400px] w-[280px] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[440px] rounded-md"
+      className="group relative block h-[400px] w-[var(--card-width-mobile)] shrink-0 overflow-hidden bg-base-brand sm:h-[587px] sm:w-[var(--card-width-desktop)] rounded-md"
+      style={{
+        "--card-width-mobile": `${mobileWidth}px`,
+        "--card-width-desktop": `${desktopWidth}px`,
+      } as React.CSSProperties}
     >
       <img
         alt={item.title}

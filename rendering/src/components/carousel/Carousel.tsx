@@ -247,6 +247,8 @@ export const Default = (props: CarouselSitecoreProps): JSX.Element => {
       imageUrl:
         item.image?.jsonValue?.value?.src ||
         "https://placehold.co/440x587/c9bfb4/7a6e65?text=Image",
+      imageWidth: item.image?.jsonValue?.value?.width ? parseInt(String(item.image.jsonValue.value.width), 10) : undefined,
+      imageHeight: item.image?.jsonValue?.value?.height ? parseInt(String(item.image.jsonValue.value.height), 10) : undefined,
       href: item.link?.jsonValue?.value?.href || "#",
       eyebrow: item.eyebrow?.jsonValue?.value || undefined,
       badgeLabel: item.badgeLabel?.jsonValue?.value || undefined,
