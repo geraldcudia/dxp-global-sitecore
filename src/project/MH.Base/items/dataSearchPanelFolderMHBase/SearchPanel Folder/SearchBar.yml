@@ -346,11 +346,24 @@ Languages:
     - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
       Hint: __Lock
       Value: <r />
+    - ID: "0c2b0c5c-7e1d-4043-9937-2f2d22b4c4f7"
+      Hint: propertyDetailUrl
+      Value: |
+        <link linktype="internal" id="ea4da943-b891-439d-be34-262d06b5eb69" anchor="" querystring="" target="" class="" text="" title=""/>
+    - ID: "0d6a440f-4511-4abc-add4-67e9c45f66f7"
+      Hint: nearLabel
+      Value: 
+    - ID: "136bdbb4-fd50-483d-99a0-77111bd4448d"
+      Hint: headerSearchTitle
+      Value: 
     - ID: "13884eaa-24db-4819-a37c-677aa3ee1d10"
       Hint: InfantLabel
       Value: 
     - ID: "16a97186-06db-43c8-962b-e6507c40eac2"
       Hint: ChildLabel
+      Value: 
+    - ID: "193d5d3f-4aac-49ff-86c3-77d4aeafc59f"
+      Hint: recentSearchesSectionTitle
       Value: 
     - ID: "1fb32572-e92d-4938-900a-9cdbbc31fe7d"
       Hint: MaxRooms
@@ -358,8 +371,20 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260630T095456Z
+    - ID: "27d68626-0f48-4078-a085-9579535922d8"
+      Hint: pointsOfInterestSectionTitle
+      Value: 
+    - ID: "3123b39b-2098-4e20-b523-6cd661ff5449"
+      Hint: curatedExperiencesSectionTitle
+      Value: 
+    - ID: "313c8388-3fec-4ec7-8f21-5c52b989be65"
+      Hint: noMatchingDestinationsLabel
+      Value: 
     - ID: "3cd12648-c01a-4a13-8a79-ade1d48b0787"
       Hint: ChildHelpText
+      Value: 
+    - ID: "415177fb-9859-476a-afbc-9fb3a0a730b3"
+      Hint: byExperienceLabel
       Value: 
     - ID: "4c642dc5-ac6c-44cc-9a16-617486203c54"
       Hint: AdultLabel
@@ -372,12 +397,21 @@ Languages:
       Hint: __Created by
       Value: |
         sitecore\lumali@deloitte.com
+    - ID: "60c7253a-a848-4498-b04d-a53445f463ed"
+      Hint: propertiesSectionTitle
+      Value: 
     - ID: "7ff34f1a-eeb5-4600-831c-bd5178a89d86"
       Hint: AdultHelpText
       Value: 
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "9466afe3-07e0-4d4f-a594-de54c625304f"
+      Value: "498a2737-2ae6-4561-88ad-23bb36515e33"
+    - ID: "9ebc5313-d02a-494a-866d-7453dce06b64"
+      Hint: destinationsSectionTitle
+      Value: 
+    - ID: "ad0376e0-5e40-4de1-aaf8-a7817e253311"
+      Hint: useCurrentLocationLabel
+      Value: 
     - ID: "b44eecda-a728-456d-86df-0bbe5dc5c483"
       Hint: searchInputPlaceholders
       Value: |
@@ -392,9 +426,24 @@ Languages:
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
+    - ID: "c89e5873-adcb-4a48-869e-220be3491ac3"
+      Hint: byDestinationLabel
+      Value: 
+    - ID: "c8ca9790-f86f-4257-bdef-e6041e82aec2"
+      Hint: findWhatMovesYouLabel
+      Value: 
+    - ID: "cf411848-6c16-4a39-be64-eddeb3c3ddb2"
+      Hint: editLabel
+      Value: 
+    - ID: "d86e51e9-530c-4fb9-9ce0-7115441f3a19"
+      Hint: exploreTheWorldSectionTitle
+      Value: 
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260724T092756Z
+      Value: 20260729T044031Z
+    - ID: "dac2ac1d-9ee8-4306-ac1c-293fae06ee59"
+      Hint: whereCanWeTakeYouLabel
+      Value: 
 - Language: es
   Versions:
   - Version: 1
