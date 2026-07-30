@@ -249,7 +249,7 @@ export function Header({
                       className="flex items-center justify-center"
                       aria-label="Log in"
                     >
-                      <DynamicIcon name="profile" className="h-[24px] w-[24px]" />
+                      <DynamicIcon name="profile" className={cn("h-[24px] w-[24px]", textClass)} />
                     </button>
                   )}
                 </div>
@@ -434,7 +434,7 @@ export function Header({
                 <div className="flex items-center gap-[8px] p-[8px]">
                   <DynamicIcon
                     name="profile"
-                    className="size-[24px] opacity-90 shrink-0"
+                    className={cn("size-[24px] opacity-90 shrink-0", textClass)}
                   />
                   {loginLink ? (
                     loginLink

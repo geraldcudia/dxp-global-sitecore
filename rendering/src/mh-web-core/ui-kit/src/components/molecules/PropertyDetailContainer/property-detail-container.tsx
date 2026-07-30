@@ -39,6 +39,7 @@ type RoomDetailData = {
 
 type RoomItem = {
   roomId: string;
+  roomCategoryCode?: string;
   roomName: string;
   images: string[];
   highlights?: Array<{ icon: string; label: string }>;
@@ -253,9 +254,7 @@ export const PropertyDetailContainer: React.FC<
     return rooms.filter((room) => {
       if (
         filters.roomTypes.length > 0 &&
-        !filters.roomTypes.includes(
-          room.roomName.toLowerCase().replace(/\s+/g, "-"),
-        )
+        !filters.roomTypes.includes(room.roomCategoryCode ?? room.roomId)
       ) {
         return false;
       }

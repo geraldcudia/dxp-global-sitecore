@@ -13,9 +13,11 @@ const defaultProps = {
       currentPrice: 15000,
       currency: "THB",
       badges: ["FREE_CANCELLATION"],
+      selectLabel: "Select",
     },
   ],
   memberTierName: "Gold",
+  closeAriaLabel: "Close rate details",
 };
 
 describe("RoomRate", () => {

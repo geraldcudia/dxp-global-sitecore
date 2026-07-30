@@ -404,16 +404,6 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     router.push(finalUrl);
   };
 
-  const handleOptionSelect = (name: string, isExperience = false) => {
-    setInputValue(name);
-    if (isExperience) {
-      onChange("", name);
-    } else {
-      onChange(name, undefined);
-    }
-    setTimeout(onContinue, 150);
-  };
-
   const renderHighlightedText = (text: string, query: string) => {
     if (!query.trim()) return text;
     const regex = new RegExp(`(${query})`, "gi");

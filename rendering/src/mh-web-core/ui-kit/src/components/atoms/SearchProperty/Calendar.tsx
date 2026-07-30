@@ -55,7 +55,6 @@ export const Calendar: React.FC<CalendarProps> = ({
     let active = true;
 
     const fetchPrices = async () => {
-      setLoading(true);
       try {
         const today = dayjs().startOf("day");
         const startOfMonth = baseMonth.startOf("month");
@@ -111,10 +110,6 @@ export const Calendar: React.FC<CalendarProps> = ({
       } catch (err) {
         console.error("Error fetching price calendar:", err);
         setPricing({});
-      } finally {
-        if (active) {
-          setLoading(false);
-        }
       }
     };
 

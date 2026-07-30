@@ -441,7 +441,7 @@ export const PropertyListingContainer: React.FC<
         {viewMode === "map" ? (
           <div className="w-full flex flex-col lg:flex-row gap-4 items-start justify-between">
             {/* Left Column: Stack of Vertical Property Cards (440px wide on desktop) */}
-            <div className="hidden md:block md:w-[440px] flex flex-col gap-4 shrink-0">
+            <div className="hidden md:flex md:w-[440px] flex-col gap-4 shrink-0">
               {filteredProperties.length > 0 ? (
                 filteredProperties.map((property) => (
                   <PropertyCard

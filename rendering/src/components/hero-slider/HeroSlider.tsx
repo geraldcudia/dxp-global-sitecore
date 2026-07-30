@@ -97,13 +97,13 @@ function mapHeroSliderItemToHeroItem(item?: HeroSliderItem): HeroItem {
   const subtitleText = toPlainText(asString(item.subTitle?.jsonValue?.value));
   const titleValue = asString(item.title?.jsonValue?.value);
   const titleNode = titleValue ? (
-    <Typography variant="hero" color="white">
+    <Typography variant="h1" color="white">
       {titleValue}
     </Typography>
   ) : undefined;
 
   const subtitleNode = subtitleText ? (
-    <Typography variant="sh4" color="white">
+    <Typography variant="body-l" color="white">
       {subtitleText}
     </Typography>
   ) : undefined;

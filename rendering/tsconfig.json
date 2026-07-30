@@ -22,7 +22,7 @@
       "next/*": ["node_modules/next/*"]
     },
     "target": "ES2017",
-    "types": ["node"],
+    "types": ["node", "jest", "@testing-library/jest-dom"],
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
@@ -47,6 +47,8 @@
   "exclude": [
     "node_modules",
     "src/mh-web-core/**/*.stories.tsx",
-    "src/mh-web-core/**/*.stories.ts"
+    "src/mh-web-core/**/*.stories.ts",
+    "jest.config.ts",
+    "jest.setup.ts"
   ]
 }

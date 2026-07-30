@@ -45,7 +45,7 @@ export type PropertyListItem = {
   propertyBrand?: PropertyBrand;
   media?: PropertyMedia;
   location?: {
-    address: { fullAddress: string };
+    address: { fullAddress?: string };
     coordinates: Coordinates;
     travelInformation?: string[];
     directionUrl?: string;

@@ -1,18 +1,15 @@
 # GitHub Copilot Instructions for XM Cloud Starter Applications
 
 ## Project Overview
-
 This repository contains **XM Cloud Front End Application Starter Kits** - multiple Next.js starter applications and SPA examples for Sitecore XM Cloud development. Each starter demonstrates modern headless CMS patterns with Sitecore XM Cloud integration.
 
 ### Repository Structure:
-
 - `/examples/` - Contains starter front-end applications (Next.js and SPA)
 - `/authoring/` - Sitecore content items, templates, and deployment configurations
 - `/local-containers/` - Docker setup for local development environments
 - `xmcloud.build.json` - Primary configuration for XM Cloud deployment
 
 ### Available Starter Applications
-
 - **basic-nextjs** - Simple Next.js starter with basic XM Cloud integration
 - **kit-nextjs-article-starter** - **Solterra & Co.** - Editorial-style template for lifestyle brands
 - **kit-nextjs-location-finder** - **Alaris** - Car brand template with location finder functionality
@@ -21,7 +18,6 @@ This repository contains **XM Cloud Front End Application Starter Kits** - multi
 - **basic-spa** - SPA starter kit with Angular and Node proxy
 
 ### Each starter demonstrates:
-
 - Tailwind-based styling with Shadcn/ui components
 - Personalized homepage via URL parameters
 - Modular component architecture with variants
@@ -357,7 +353,6 @@ export const InteractiveComponent: React.FC<Props> = (props) => {
 ```
 
 #### SEO and Meta Tags
-
 - Use Next.js `Metadata` API for proper SEO
 - Implement structured data for rich snippets
 - Use semantic HTML elements for better accessibility
@@ -365,7 +360,6 @@ export const InteractiveComponent: React.FC<Props> = (props) => {
 ## Development Environment
 
 ### Local Development Setup
-
 ```bash
 # Navigate to any starter
 cd examples/kit-nextjs-article-starter
@@ -380,7 +374,6 @@ npm run dev
 ```
 
 ### Required Environment Variables
-
 ```env
 SITECORE_EDGE_CONTEXT_ID=your-context-id
 NEXT_PUBLIC_DEFAULT_SITE_NAME=your-site-name
@@ -391,7 +384,6 @@ SITECORE_EDITING_SECRET=your-editing-secret
 ## Safety Guidelines
 
 ### Never Edit These Files
-
 - `node_modules/` - Installed packages
 - `.next/`, `dist/`, `out/`, `build/` - Build outputs
 - `package-lock.json`, `yarn.lock` - Lock files
@@ -400,7 +392,6 @@ SITECORE_EDITING_SECRET=your-editing-secret
 - `.sitecore/user.json` - User-specific configs
 
 ### Focus on Source Files
-
 - `.ts`, `.tsx`, `.js`, `.jsx` files in `src/`
 - `next.config.js`, `tsconfig.json`, `package.json`
 - `.css`, `.scss` files

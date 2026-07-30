@@ -1,22 +1,282 @@
-image: atlassian/default-image:4
+# Bitbucket Pipelines configuration for Sitecore AI + Next.js Rendering Host
+# Integrates with Azure DevOps mirroring, Vercel deployments, and Sitecore Deploy Editing Host configurations.
+#
+# REQUIRED BITBUCKET REPOSITORY VARIABLES:
+# ----------------------------------------
+# AZURE_DEVOPS_USER:           Azure DevOps Username
+# AZURE_DEVOPS_PAT:            Azure DevOps Personal Access Token (PAT)
+# VERCEL_TOKEN:                Vercel Personal Access Token
+# VERCEL_ORG_ID:               Vercel Organization/Team ID
+# VERCEL_PROJECT_ID:           Vercel Project ID
+# SITECOREAI_CLIENT_ID:           Sitecore AI Automation Client ID
+# SITECOREAI_CLIENT_SECRET:       Sitecore AI Automation Client Secret (Secured)
+# SITECOREAI_PROJECT_ID:         Sitecore AI Project GUID
+# SITECOREAI_ENVIRONMENT_ID_DEV:  Sitecore AI Environment ID for Development
+# SITECOREAI_ENVIRONMENT_ID_STG:  Sitecore AI Environment ID for Staging
+# SITECOREAI_ENVIRONMENT_ID_PROD: Sitecore AI Environment ID for Production
+# SITECOREAI_EDITING_HOST_ID_DEV:  Sitecore Deploy Editing Host ID for Development
+# SITECOREAI_EDITING_HOST_ID_STG:  Sitecore Deploy Editing Host ID for Staging
+# SITECOREAI_EDITING_HOST_ID_PROD: Sitecore Deploy Editing Host ID for Production
+# ----------------------------------------
+
+image: mcr.microsoft.com/dotnet/sdk:8.0
+
+definitions:
+  caches:
+    pnpm: rendering/node_modules
+    dotnet: $HOME/.nuget/packages
+
+  steps:
+    - step: &mirror-to-azure
+        name: Mirror to Azure DevOps
+        clone:
+          depth: full
+        script:
+          - git remote add azure https://${AZURE_DEVOPS_USER}:${AZURE_DEVOPS_PAT}@dev.azure.com/minorhotels-digital/Sitecore%20AI%20Implementation/_git/Sitecore%20AI%20Implementation
+          - git push azure --all
+          - git push azure --tags
+
+    - step: &mirror-tags-to-azure
+        name: Mirror Tags to Azure DevOps
+        clone:
+          depth: full
+        script:
+          - git remote add azure https://${AZURE_DEVOPS_USER}:${AZURE_DEVOPS_PAT}@dev.azure.com/minorhotels-digital/Sitecore%20AI%20Implementation/_git/Sitecore%20AI%20Implementation
+          - git push azure --tags
+
+    - step: &validate-branch-name
+        name: Validate Branch Name
+        script:
+          - |
+            BRANCH_NAME=$BITBUCKET_BRANCH
+            REGEX="^(feat|feature|fix|bugfix|hotfix|docs|style|refactor|perf|test|build|ci|chore|revert|release)\/.*$|^(main|develop|staging)$"
+            if [[ ! $BRANCH_NAME =~ $REGEX ]]; then
+              echo "Error: Branch name '$BRANCH_NAME' does not match the required format."
+              echo "Allowed prefixes: feat/, feature/, bugfix/, fix/, hotfix/, style/, refactor/, chore/, docs/, test/, ci/, perf/, build/, revert/, release/"
+              echo "Or literal: main, develop, staging, dmz"
+              exit 1
+            fi
+
+    - step: &validate-commit-messages
+        name: Validate Commit Messages
+        script:
+          - |
+            COMMIT_MSG=$(git log -1 --pretty=%B)
+            # Regex for type(scope): subject (scope is optional)
+            REGEX="^(feat|feature|fix|bugfix|hotfix|docs|style|refactor|perf|test|build|ci|chore|revert|release)(\(.+\))?: .{1,100}$"
+            if [[ ! $COMMIT_MSG =~ $REGEX ]]; then
+              echo "Error: Commit message '$COMMIT_MSG' does not match the required format 'type(scope): subject'."
+              echo "Allowed types: feat, feature, fix, bugfix, hotfix, docs, style, refactor, perf, test, build, ci, chore, revert, release"
+              echo "Example: feat(auth): add login functionality"
+              exit 1
+            fi
+
+    - step: &validate-sitecore-backend
+        name: Validate Sitecore Backend
+        caches:
+          - dotnet
+        script:
+          - dotnet restore authoring/XmCloudAuthoring.sln
+          - dotnet build authoring/XmCloudAuthoring.sln --configuration Release --no-restore
+          - |
+            TEST_PROJECTS=$(find . -maxdepth 4 -name "*.Tests.csproj")
+            if [ -z "$TEST_PROJECTS" ]; then
+              echo "No test projects found. Skipping tests."
+            else
+              echo "Test projects found. Running tests."
+              dotnet test authoring/XmCloudAuthoring.sln --configuration Release --no-build
+            fi
+
+    - step: &validate-sitecoreai-modules
+        name: Validate Sitecore AI Modules
+        script:
+          - dotnet tool restore
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud environment connect --environment-id $SITECOREAI_ENVIRONMENT_ID_DEV --allow-write true
+          - dotnet sitecore ser push -n dev -w
+
+    - step: &validate-rendering
+        name: Validate Rendering (Next.js)
+        image: node:22
+        caches:
+          - pnpm
+        script:
+          - corepack enable
+          - corepack pnpm install --dir rendering
+          - cd rendering
+          - pnpm run lint
+          - pnpm run type-check
+          - pnpm run agent:verify
+          - pnpm run next:build
+
+    - step: &validate-storybook
+        name: Validate Storybook
+        image: node:22
+        caches:
+          - pnpm
+        script:
+          - corepack enable
+          - corepack pnpm install --dir rendering
+          - cd rendering
+          - pnpm run storybook:build:ci
+
+    - step: &deploy-sitecoreai-dev
+        name: Deploy to Sitecore AI Dev
+        script:
+          - dotnet tool restore
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud deployment create --environment-id $SITECOREAI_ENVIRONMENT_ID_DEV --upload --waitForPostActions --verbose
+          # Cleanup and Publish logic
+          - |
+            if [ -f "sitecore_itemres.json" ]; then
+              dotnet sitecore itemres cleanup -n dev -p "/sitecore" -f -r -v
+            fi
+            if [ -f "sitecore_publish.json" ]; then
+              dotnet sitecore publish item -n dev -p "/sitecore" -v
+            fi
+
+    - step: &promote-sitecoreai
+        name: Promote Sitecore AI Deployment
+        script:
+          - dotnet tool restore
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - |
+            ENV_JSON=$(dotnet sitecore cloud environment list --project-id $SITECOREAI_PROJECT_ID --json)
+            SOURCE_DEPLOY_ID=$(echo $ENV_JSON | jq -r ".[] | select(.name == \"$PROMOTE_SOURCE_NAME\") | .lastSuccessfulDeploymentId")
+
+            if [ -z "$SOURCE_DEPLOY_ID" ] || [ "$SOURCE_DEPLOY_ID" == "null" ]; then
+              echo "Error: No successful deployment found for $PROMOTE_SOURCE_NAME"
+              exit 1
+            fi
+
+            echo "Promoting deployment $SOURCE_DEPLOY_ID to environment $SITECOREAI_ENVIRONMENT_ID"
+            dotnet sitecore cloud environment promote --environment-id $SITECOREAI_ENVIRONMENT_ID --source-id $SOURCE_DEPLOY_ID
+
+    #    - step: &deploy-vercel-dev
+    #        name: Deploy Next.js to Vercel (Dev Preview)
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - npm install --global vercel
+    #          - vercel pull --yes --environment=preview --token=$VERCEL_TOKEN
+    #          - vercel build --token=$VERCEL_TOKEN
+    #          - vercel deploy --prebuilt --token=$VERCEL_TOKEN
+    #
+    #    - step: &deploy-vercel-stg
+    #        name: Deploy Next.js to Vercel (Staging Preview)
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - npm install --global vercel
+    #          - vercel pull --yes --environment=preview --token=$VERCEL_TOKEN
+    #          - vercel build --token=$VERCEL_TOKEN
+    #          - vercel deploy --prebuilt --token=$VERCEL_TOKEN
+    #
+    #    - step: &deploy-vercel-prod
+    #        name: Deploy Next.js to Vercel (Production)
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - npm install --global vercel
+    #          - vercel pull --yes --environment=production --token=$VERCEL_TOKEN
+    #          - vercel build --prod --token=$VERCEL_TOKEN
+    #          - vercel deploy --prebuilt --prod --token=$VERCEL_TOKEN
+    #
+    #    - step: &deploy-storybook-vercel
+    #        name: Deploy Storybook to Vercel
+    #        image: node:22
+    #        caches:
+    #          - pnpm
+    #        script:
+    #          - corepack enable
+    #          - corepack pnpm install --dir rendering
+    #          - cd rendering
+    #          - pnpm run storybook:build:ci
+    #          - npm install --global vercel
+    #          - vercel deploy storybook-static --token=$VERCEL_TOKEN --yes
+
+    - step: &deploy-editing-host-dev
+        name: Deploy Next.js to Sitecore Deploy Editing Host (Dev)
+        script:
+          - dotnet tool restore
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_DEV --upload
+
+    - step: &deploy-editing-host-stg
+        name: Deploy Next.js to Sitecore Deploy Editing Host (Staging)
+        script:
+          - dotnet tool restore
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_STG --upload
+
+    - step: &deploy-editing-host-prod
+        name: Deploy Next.js to Sitecore Deploy Editing Host (Production)
+        script:
+          - dotnet tool restore
+          - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
+          - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_PROD --upload
 
 pipelines:
+  pull-requests:
+    "**":
+      - step: *validate-branch-name
+      - step: *validate-commit-messages
+      - parallel:
+          - step: *validate-sitecore-backend
+          # - step: *validate-sitecoreai-modules
+          - step: *validate-rendering
+          - step: *validate-storybook
+
   branches:
-    '**':
+    develop:
+      - step: *mirror-to-azure
+      - step: *deploy-sitecoreai-dev
+      - parallel:
+          # - step: *deploy-vercel-dev
+          # - step: *deploy-storybook-vercel
+          - step: *deploy-editing-host-dev
+
+    staging:
+      - step: *mirror-to-azure
       - step:
-          name: Mirror to Azure DevOps
-          clone:
-            depth: full
-          script:
-            - git remote add azure https://${AZURE_DEVOPS_USER}:${AZURE_DEVOPS_PAT}@dev.azure.com/minorhotels-digital/Sitecore%20AI%20Implementation/_git/Sitecore%20AI%20Implementation
-            - git push azure --all
-            - git push azure --tags
+          <<: *promote-sitecoreai
+          deployment: Staging
+          variables:
+            SITECOREAI_ENVIRONMENT_ID: $SITECOREAI_ENVIRONMENT_ID_STG
+            PROMOTE_SOURCE_NAME: "DEV"
+      - parallel:
+          # - step: *deploy-vercel-stg
+          # - step: *deploy-storybook-vercel
+          - step: *deploy-editing-host-stg
+
+    main:
+      - step: *mirror-to-azure
+      - step:
+          <<: *promote-sitecoreai
+          deployment: Production
+          variables:
+            SITECOREAI_ENVIRONMENT_ID: $SITECOREAI_ENVIRONMENT_ID_PROD
+            PROMOTE_SOURCE_NAME: "STG"
+      - parallel:
+          # - step: *deploy-vercel-prod
+          # - step: *deploy-storybook-vercel
+          - step: *deploy-editing-host-prod
+
+    "**":
+      - step: *mirror-to-azure
+
   tags:
-    '**':
-      - step:
-          name: Mirror tags to Azure DevOps
-          clone:
-            depth: full
-          script:
-            - git remote add azure https://${AZURE_DEVOPS_USER}:${AZURE_DEVOPS_PAT}@dev.azure.com/minorhotels-digital/Sitecore%20AI%20Implementation/_git/Sitecore%20AI%20Implementation
-            - git push azure --tags
+    "**":
+      - step: *mirror-tags-to-azure
