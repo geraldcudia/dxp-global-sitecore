@@ -19,6 +19,7 @@ const defaultProps = {
   images: ["/hotel1.jpg", "/hotel2.jpg"],
   currency: "THB",
   pricePerNight: 5000,
+  isRecommended: true,
 };
 
 describe("PropertyCard", () => {

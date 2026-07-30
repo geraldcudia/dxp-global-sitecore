@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React, { useState, useEffect, useRef } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, useParams } from "next/navigation";
 import { SearchData, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 import {
@@ -8,7 +8,11 @@ import {
   type DestinationSearchData,
 } from "../../../../../sdk-api/src";
 import { useAtomValue, useSetAtom } from "jotai";
-import { searchExploreAtom, loadSearchExploreAtom } from "./search-state";
+import {
+  searchExploreAtom,
+  loadSearchExploreAtom,
+  resolveLocale,
+} from "./search-state";
 
 interface DestinationStepProps {
   searchData: SearchData;
@@ -18,6 +22,9 @@ interface DestinationStepProps {
     cityCode?: string,
     countryCode?: string,
     destinationType?: string,
+    countryName?: string,
+    cityName?: string,
+    searchType?: string,
   ) => void;
   onContinue: () => void;
   labels: Required<SearchPropertyLabels>;
@@ -55,6 +62,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       cityCode?: string;
       countryCode?: string;
       countryName?: string;
+      cityName?: string;
       propertyCount?: number;
     }>
   >([]);
@@ -71,9 +79,12 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     return () => clearTimeout(timer);
   }, []);
 
+  const params = useParams();
+  const locale = (params?.locale as string) || "";
+
   useEffect(() => {
-    loadSearchExplore();
-  }, [loadSearchExplore]);
+    loadSearchExplore(locale);
+  }, [loadSearchExplore, locale]);
 
   useEffect(() => {
     try {
@@ -240,7 +251,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     setIsSearching(true);
     const delayDebounceFn = setTimeout(async () => {
       try {
-        const response = await getDestinationSearch({ q: inputValue });
+        const resolvedLocale = resolveLocale(locale);
+        const response = await getDestinationSearch(
+          { q: inputValue },
+          {
+            headers: {
+              "x-language": resolvedLocale,
+            },
+          },
+        );
         if (response.status === 200 && response.data) {
           setApiSearchResults(response.data.data);
         }
@@ -252,7 +271,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     }, 1000);
 
     return () => clearTimeout(delayDebounceFn);
-  }, [inputValue]);
+  }, [inputValue, locale]);
 
   const handleTabChange = (tab: "destination" | "experience") => {
     setActiveTab(tab);
@@ -292,8 +311,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     cityCode?: string;
     countryCode?: string;
     countryName?: string;
+    cityName?: string;
     propertyCount?: number;
   }) => {
+    const countryName =
+      dest.countryName ||
+      (dest.destinationType === "country" ? dest.title : undefined);
+    const cityName =
+      dest.destinationType === "city" ? dest.title : dest.cityName;
+
     try {
       const stored = localStorage.getItem("recent_searches");
       let recent: Array<{
@@ -302,6 +328,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
         cityCode?: string;
         countryCode?: string;
         countryName?: string;
+        cityName?: string;
         propertyCount?: number;
       }> = stored ? JSON.parse(stored) : [];
 
@@ -310,7 +337,8 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
         destinationType: dest.destinationType,
         cityCode: dest.cityCode,
         countryCode: dest.countryCode,
-        countryName: dest.countryName,
+        countryName,
+        cityName,
         propertyCount: dest.propertyCount,
       };
 
@@ -328,17 +356,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
 
     setInputValue(dest.title);
 
-    const cityCode =
-      dest.destinationType === "city" ? dest.cityCode : undefined;
-    const countryCode =
-      dest.destinationType === "country" ? dest.countryCode : undefined;
-
     onChange(
       dest.title,
       undefined,
-      cityCode,
-      countryCode,
+      dest.cityCode,
+      dest.countryCode,
       dest.destinationType,
+      countryName,
+      cityName,
+      "destinations",
     );
     setTimeout(onContinue, 150);
   };
@@ -346,12 +372,28 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
   const handlePropertySelect = (property: {
     propertyId: string;
     title: string;
+    cityName?: string;
+    countryName?: string;
+    iconDomain?: string;
+    iconPath?: string;
   }) => {
-    onChange(property.title, undefined);
+    onChange(
+      property.title,
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      property.countryName,
+      property.cityName,
+      "properties",
+    );
 
     const updatedSearchData = {
       ...searchData,
       destination: property.title,
+      cityName: property.cityName,
+      countryName: property.countryName,
+      searchType: "properties",
     };
 
     const params = new URLSearchParams();
@@ -375,6 +417,14 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       params.set("cityCode", updatedSearchData.cityCode);
     if (updatedSearchData.countryCode)
       params.set("countryCode", updatedSearchData.countryCode);
+    if (updatedSearchData.cityName)
+      params.set("cityName", updatedSearchData.cityName);
+    if (updatedSearchData.countryName)
+      params.set("countryName", updatedSearchData.countryName);
+    if (updatedSearchData.searchType)
+      params.set("searchType", updatedSearchData.searchType);
+    if (updatedSearchData.roomList)
+      params.set("roomList", JSON.stringify(updatedSearchData.roomList));
 
     let baseUrl = "";
     const detailUrl = propertyDetailUrl || "/property-details";
@@ -518,6 +568,33 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
           className="flex flex-col gap-[20px] sm:gap-[24px] w-full"
           data-name="Results-List"
         >
+          {/* Use my current location */}
+          <button
+            type="button"
+            onClick={handleCurrentLocationClick}
+            className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
+          >
+            <div className="flex gap-[8px] items-center min-h-[44px] w-full">
+              <DynamicIcon
+                name="current-location"
+                className="size-[24px] text-text-on-light-strong shrink-0"
+              />
+              <div className="flex-1 min-w-0 flex flex-col justify-center">
+                <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
+                  {labels.useCurrentLocationLabel}
+                </span>
+                {hasLocationAccess === false ? (
+                  <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
+                    {labels.turnOnLocationAccessLabel}
+                  </span>
+                ) : currentLocationText ? (
+                  <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                    {`${labels.nearLabel} ${currentLocationText}`}
+                  </span>
+                ) : null}
+              </div>
+            </div>
+          </button>
           {activeTab === "destination" ? (
             inputValue ? (
               // Filled input destination tab results
@@ -583,10 +660,18 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                                 onClick={() => handlePropertySelect(r)}
                                 className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
                               >
-                                <DynamicIcon
-                                  name="apartment"
-                                  className="size-[24px] text-text-on-light-strong shrink-0"
-                                />
+                                {r.iconDomain && r.iconPath ? (
+                                  <img
+                                    src={`${r.iconDomain}${r.iconPath}`}
+                                    alt=""
+                                    className="size-[24px] shrink-0 object-contain"
+                                  />
+                                ) : (
+                                  <DynamicIcon
+                                    name="apartment"
+                                    className="size-[24px] text-text-on-light-strong shrink-0"
+                                  />
+                                )}
                                 <div className="flex-1 min-w-0 flex flex-col">
                                   <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
                                     {renderHighlightedText(r.title, inputValue)}
@@ -615,34 +700,6 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
             ) : (
               // Empty input destination tab defaults (Current location + Recent searches + Trending worldwide)
               <div className="flex flex-col gap-[24px] w-full">
-                {/* Use my current location */}
-                <button
-                  type="button"
-                  onClick={handleCurrentLocationClick}
-                  className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
-                >
-                  <div className="flex gap-[8px] items-center min-h-[44px] w-full">
-                    <DynamicIcon
-                      name="current-location"
-                      className="size-[24px] text-text-on-light-strong shrink-0"
-                    />
-                    <div className="flex-1 min-w-0 flex flex-col justify-center">
-                      <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
-                        {labels.useCurrentLocationLabel}
-                      </span>
-                      {hasLocationAccess === false ? (
-                        <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
-                          {labels.turnOnLocationAccessLabel}
-                        </span>
-                      ) : currentLocationText ? (
-                        <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                          {`${labels.nearLabel} ${currentLocationText}`}
-                        </span>
-                      ) : null}
-                    </div>
-                  </div>
-                </button>
-
                 {/* RECENT SEARCHES */}
                 {recentSearches.length > 0 && (
                   <div className="flex flex-col gap-[8px] items-start w-full">
@@ -738,34 +795,6 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
           ) : (
             // Experience Tab
             <div className="flex flex-col gap-[20px] sm:gap-[24px] w-full">
-              {/* Use my current location (also shown on Experience tab in Figma) */}
-              <button
-                type="button"
-                onClick={handleCurrentLocationClick}
-                className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
-              >
-                <div className="flex gap-[8px] items-center min-h-[44px] w-full">
-                  <DynamicIcon
-                    name="current-location"
-                    className="size-[24px] text-text-on-light-strong shrink-0"
-                  />
-                  <div className="flex-1 min-w-0 flex flex-col justify-center">
-                    <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
-                      {labels.useCurrentLocationLabel}
-                    </span>
-                    {hasLocationAccess === false ? (
-                      <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
-                        {labels.turnOnLocationAccessLabel}
-                      </span>
-                    ) : currentLocationText ? (
-                      <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                        {`${labels.nearLabel} ${currentLocationText}`}
-                      </span>
-                    ) : null}
-                  </div>
-                </div>
-              </button>
-
               {/* CURATED EXPERIENCES */}
               {!inputValue && experienceItems.length > 0 && (
                 <div className="flex flex-col gap-[8px] items-start w-full">

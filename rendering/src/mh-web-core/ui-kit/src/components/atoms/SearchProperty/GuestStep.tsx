@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 import { SearchData, RoomSelection, SearchPropertyLabels } from "./types";
 import { DynamicIcon } from "@mhadm/ui-kit/assets/icons";
 
@@ -15,6 +15,9 @@ interface GuestStepProps {
   onClose?: () => void;
   onContinue?: () => void;
   labels: Required<SearchPropertyLabels>;
+  guestMax?: number;
+  roomMax?: number;
+  childrenAgesMax?: number;
 }
 
 interface PresetOption {
@@ -30,12 +33,28 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   showCustomEditor = false,
   onCustomEditorToggle,
   labels,
+  guestMax = 12,
+  roomMax = 9,
+  childrenAgesMax = 12,
 }) => {
-  const [roomList, setRoomList] = useState<RoomSelection[]>(
-    searchData.roomList && searchData.roomList.length > 0
-      ? searchData.roomList
-      : [{ adults: 2, children: 0 }],
-  );
+  const [roomList, setRoomList] = useState<RoomSelection[]>(() => {
+    const initialList =
+      searchData.roomList && searchData.roomList.length > 0
+        ? searchData.roomList
+        : [{ adults: 2, children: 0 }];
+
+    return initialList.map((room) => {
+      const ages = room.childrenAges || [];
+      if (ages.length < room.children) {
+        const newAges = [...ages];
+        while (newAges.length < room.children) {
+          newAges.push(6);
+        }
+        return { ...room, childrenAges: newAges };
+      }
+      return room;
+    });
+  });
 
   const presets: PresetOption[] = React.useMemo(() => [
     // {
@@ -79,32 +98,17 @@ export const GuestStep: React.FC<GuestStepProps> = ({
     return match ? match.id : null;
   });
 
-  // If a preset is not matched initially, we should default to custom editor
+  const onChangeRef = useRef(onChange);
   useEffect(() => {
-    const isMatched = presets.some(
-      (p) => JSON.stringify(p.roomList) === JSON.stringify(roomList),
-    );
-    if (!isMatched) {
-      onCustomEditorToggle?.(true);
-    }
-  }, [roomList, onCustomEditorToggle, presets]);
-
-  // If we transition to preset view (showCustomEditor === false) but no preset is selected,
-  // default back to "Two of us"
-  useEffect(() => {
-    if (!showCustomEditor && !selectedPreset) {
-      const twoOfUs = presets.find((p) => p.id === "two-of-us")!;
-      setSelectedPreset(twoOfUs.id);
-      setRoomList(twoOfUs.roomList);
-    }
-  }, [showCustomEditor, selectedPreset, presets]);
+    onChangeRef.current = onChange;
+  }, [onChange]);
 
   useEffect(() => {
     const totalRooms = roomList.length;
     const totalAdults = roomList.reduce((sum, r) => sum + r.adults, 0);
     const totalChildren = roomList.reduce((sum, r) => sum + r.children, 0);
-    onChange(totalRooms, totalAdults, totalChildren, roomList);
-  }, [roomList, onChange]);
+    onChangeRef.current(totalRooms, totalAdults, totalChildren, roomList);
+  }, [roomList]);
 
   const handlePresetSelect = (preset: PresetOption) => {
     setSelectedPreset(preset.id);
@@ -118,8 +122,8 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   };
 
   const handleAddRoom = () => {
-    if (roomList.length < 10) {
-      setRoomList([...roomList, { adults: 2, children: 0 }]);
+    if (roomList.length < roomMax) {
+      setRoomList([...roomList, { adults: 2, children: 0, childrenAges: [] }]);
     }
   };
 
@@ -133,7 +137,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   const handleAdultChange = (roomIndex: number, delta: number) => {
     const newList = roomList.map((room, idx) => {
       if (idx === roomIndex) {
-        const val = Math.max(1, Math.min(10, room.adults + delta));
+        const val = Math.max(1, Math.min(guestMax, room.adults + delta));
         return { ...room, adults: val };
       }
       return room;
@@ -144,8 +148,28 @@ export const GuestStep: React.FC<GuestStepProps> = ({
   const handleChildrenChange = (roomIndex: number, delta: number) => {
     const newList = roomList.map((room, idx) => {
       if (idx === roomIndex) {
-        const val = Math.max(0, Math.min(10, room.children + delta));
-        return { ...room, children: val };
+        const val = Math.max(0, Math.min(guestMax, room.children + delta));
+        let newAges = room.childrenAges ? [...room.childrenAges] : [];
+        if (delta > 0) {
+          for (let i = 0; i < delta; i++) {
+            newAges.push(6);
+          }
+        } else if (delta < 0) {
+          newAges = newAges.slice(0, val);
+        }
+        return { ...room, children: val, childrenAges: newAges };
+      }
+      return room;
+    });
+    setRoomList(newList);
+  };
+
+  const handleChildAgeChange = (roomIndex: number, childIndex: number, newAge: number) => {
+    const newList = roomList.map((room, idx) => {
+      if (idx === roomIndex) {
+        const newAges = room.childrenAges ? [...room.childrenAges] : [];
+        newAges[childIndex] = newAge;
+        return { ...room, childrenAges: newAges };
       }
       return room;
     });
@@ -222,10 +246,10 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                     <div className="flex items-center justify-center p-[4px] relative shrink-0">
                       <button
                         type="button"
-                        disabled={room.adults >= 10}
+                        disabled={room.adults >= guestMax}
                         onClick={() => handleAdultChange(index, 1)}
                         className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
-                          room.adults >= 10
+                          room.adults >= guestMax
                             ? "bg-ui-muted border-none text-text-on-light-subtle cursor-not-allowed"
                             : "border border-base-brand border-solid bg-transparent text-text-on-light-strong hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
@@ -270,10 +294,10 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                     <div className="flex items-center justify-center p-[4px] relative shrink-0">
                       <button
                         type="button"
-                        disabled={room.children >= 10}
+                        disabled={room.children >= guestMax}
                         onClick={() => handleChildrenChange(index, 1)}
                         className={`content-stretch flex flex-col items-center justify-center relative rounded-[100px] shrink-0 size-[32px] transition-all focus:outline-none ${
-                          room.children >= 10
+                          room.children >= guestMax
                             ? "bg-ui-muted border-none text-text-on-light-subtle cursor-not-allowed"
                             : "border border-base-brand border-solid bg-transparent text-text-on-light-strong hover:bg-neutral-50 active:bg-neutral-100"
                         }`}
@@ -284,13 +308,66 @@ export const GuestStep: React.FC<GuestStepProps> = ({
                     </div>
                   </div>
                 </div>
+
+                {/* Children Ages selectors */}
+                {room.children > 0 && (
+                  <div className="flex flex-col gap-4 w-full mt-2 animate-fadeIn">
+                    {Array.from({ length: room.children }).map((_, childIdx) => {
+                      const currentAge = room.childrenAges?.[childIdx] ?? 6;
+                      return (
+                        <div
+                          key={childIdx}
+                          className="flex items-center justify-between py-2 w-full gap-[8px]"
+                        >
+                          <span className="font-sans font-medium text-[#161f38] text-[16px] leading-[24px]">
+                            {labels.childrenLabel} {childIdx + 1}: Age
+                          </span>
+                          
+                          <div className="flex gap-[8px] items-center relative select-none">
+                            <div className="relative flex items-center h-[24px] w-[104px]">
+                              {/* Background Track */}
+                              <div className="absolute left-0 right-0 h-[8px] bg-neutral-200 rounded-[4px]" />
+                              {/* Active Fill Track */}
+                              <div 
+                                className="absolute left-0 h-[8px] bg-[#202b47] rounded-l-[4px]" 
+                                style={{ width: `${(currentAge / childrenAgesMax) * 100}%` }}
+                              />
+                              {/* Input Range */}
+                              <input
+                                type="range"
+                                min="0"
+                                max={childrenAgesMax}
+                                step="1"
+                                value={currentAge}
+                                onChange={(e) =>
+                                  handleChildAgeChange(
+                                    index,
+                                    childIdx,
+                                    parseInt(e.target.value, 10),
+                                  )
+                                }
+                                className="absolute w-full h-[24px] appearance-none bg-transparent cursor-pointer focus:outline-none z-10
+                                           [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:h-[24px] [&::-webkit-slider-thumb]:w-[2px] [&::-webkit-slider-thumb]:bg-[#13213c]
+                                           [&::-moz-range-thumb]:h-[24px] [&::-moz-range-thumb]:w-[2px] [&::-moz-range-thumb]:bg-[#13213c] [&::-moz-range-thumb]:border-none"
+                              />
+                            </div>
+                            {/* Display value */}
+                            <div className="w-[24px] font-sans font-normal text-[16px] leading-[24px] text-text-on-light-strong text-center">
+                              {currentAge === 0 ? "<1" : currentAge}
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
               </div>
             </div>
           ))}
         </div>
 
         {/* Add Another Room Button */}
-        {roomList.length < 10 && (
+        {roomList.length < roomMax && (
           <button
             type="button"
             onClick={handleAddRoom}

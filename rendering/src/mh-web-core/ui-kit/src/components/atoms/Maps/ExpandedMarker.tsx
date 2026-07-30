@@ -153,13 +153,6 @@ export const ExpandedMarker = React.memo(function ExpandedMarker({
           </div>
         </div>
       </div>
-
-      {/* Downward Popup Speech Bubble Triangle */}
-      {!isModal && (
-        <div className="h-[10.5px] w-[24px] overflow-hidden">
-          <div className="mx-auto h-0 w-0 border-l-[12px] border-r-[12px] border-t-[10.5px] border-l-transparent border-r-transparent border-t-base-surface" />
-        </div>
-      )}
     </div>
   );
 });

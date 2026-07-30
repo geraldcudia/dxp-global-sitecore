@@ -275,18 +275,24 @@ const PropertyListingContent = (props: PropertyListingProps) => {
   const promoCodeLink = fields?.PromoCodeLink ?? FALLBACKS.promoCodeLink;
   const propertyDetailUrl =
     fields?.PropertyDetailUrl ?? FALLBACKS.propertyDetailUrl;
-  const brand = fields?.Brand ?? [];
+  const brand = Array.isArray(fields?.Brand) ? fields.Brand : [];
   const showBrand = fields?.ShowBrand ?? { value: false };
-  const amenities = fields?.Amenities ?? [];
+  const amenities = Array.isArray(fields?.Amenities) ? fields.Amenities : [];
   const showAmenities = fields?.ShowAmenities ?? { value: false };
-  const propertyType = fields?.PropertyType ?? [];
+  const propertyType = Array.isArray(fields?.PropertyType)
+    ? fields.PropertyType
+    : [];
   const showPropertyType = fields?.ShowPropertyType ?? { value: false };
-  const starRating = fields?.StarRating ?? [];
+  const starRating = Array.isArray(fields?.StarRating) ? fields.StarRating : [];
   const showStarRating = fields?.ShowStarRating ?? { value: false };
   const propertySortByLabel = fields?.PropertySortByLabel ?? "";
-  const propertySortOptions = fields?.PropertySortOptions ?? [];
+  const propertySortOptions = Array.isArray(fields?.PropertySortOptions)
+    ? fields.PropertySortOptions
+    : [];
   const roomSortByLabel = fields?.RoomSortByLabel ?? "";
-  const roomSortOptions = fields?.RoomSortOptions ?? [];
+  const roomSortOptions = Array.isArray(fields?.RoomSortOptions)
+    ? fields.RoomSortOptions
+    : [];
   const guardedFields: PropertyListingFields = {
     ViewRoomRateLabel: viewRoomRateLabel,
     RatesFromLabel: ratesFromLabel,
@@ -359,30 +365,93 @@ const PropertyListingContent = (props: PropertyListingProps) => {
       }
     : undefined;
 
-  // Dynamic brand options derived from API filter data if available, falling back to Sitecore brands
-  const brandOptions = filterData?.brands?.length
-    ? filterData.brands.map((b) => ({
-        id: b.name.toLowerCase().replace(/\s+/g, "-"),
-        name: b.name,
-        logoUrl: b.logo?.url,
+  const hasFilterData = !!filterData;
+
+  // Option for filter comes from Sitecore data, disabled if not present in the search API's results
+  const brandOptions =
+    brand?.map((item) => {
+      const id = item.fields?.Value?.value || item.name;
+      const name = item.displayName || item.name;
+      const activeBrand = filterData?.brands?.find(
+        (ab) => ab.name.toLowerCase() === name.toLowerCase(),
+      );
+      const isActive = !hasFilterData || !!activeBrand;
+      return {
+        id,
+        name,
+        logoUrl: activeBrand?.logo?.url,
+        disabled: !isActive,
+      };
+    }) || [];
+
+  // Amenity options based on Sitecore, disabled if not present in active amenities
+  const amenityOptions =
+    amenities?.map((item) => {
+      const id = item.fields?.Value?.value || item.name;
+      const label = item.displayName || item.name;
+      const activeAmenity = filterData?.amenities?.find(
+        (aa) => aa.code.toLowerCase() === id.toLowerCase(),
+      );
+      const isActive = !hasFilterData || !!activeAmenity;
+      return {
+        id,
+        label,
+        iconName: activeAmenity?.icon || id.toLowerCase(),
+        disabled: !isActive,
+      };
+    }) || [];
+
+  // Property type options based on Sitecore, disabled if not present in active property types
+  const propertyTypeOptions =
+    propertyType?.map((item) => {
+      const id = item.fields?.Value?.value || item.name;
+      const label = item.displayName || item.name;
+      const activePt = filterData?.propertyTypes?.find(
+        (apt) => apt.code.toLowerCase() === id.toLowerCase(),
+      );
+      const isActive = !hasFilterData || !!activePt;
+      return {
+        id,
+        label,
+        disabled: !isActive,
+      };
+    }) || [];
+
+  // Star rating options based on Sitecore, disabled if not present in active properties' star ratings
+  const fullStarRatingOptions = starRating?.length
+    ? starRating.map((item) => {
+        const valueStr = item.fields?.Value?.value || item.name;
+        const value = parseInt(valueStr, 10) || 5;
+        const label = item.displayName || valueStr;
+        return { value, label };
+      })
+    : [
+        { value: 5, label: "5" },
+        { value: 4, label: "4" },
+        { value: 3, label: "3" },
+      ];
+
+  const activeStarRatings = new Set(
+    properties
+      ?.map((p) => p.hotelStars)
+      .filter((stars): stars is number => typeof stars === "number") || [],
+  );
+
+  const starRatingOptions = fullStarRatingOptions.map((r) => {
+    const isActive = !hasFilterData || activeStarRatings.has(r.value);
+    return {
+      ...r,
+      disabled: !isActive,
+    };
+  });
+
+  // Sort options based on Sitecore
+  const sortOptions = propertySortOptions?.length
+    ? propertySortOptions.map((item) => ({
+        id: item.name || item.fields?.Value?.value,
+        label: item.displayName || item.name,
       }))
-    : brand?.map((item) => ({
-        id: item.fields?.Value?.value || item.name,
-        name: item.displayName || item.name,
-      }));
-
-  // Dynamic amenity options derived from API filter data if available
-  const amenityOptions = filterData?.amenities?.map((a) => ({
-    id: a.code,
-    label: a.label,
-    iconName: a.icon,
-  }));
-
-  // Dynamic property type options derived from API filter data if available
-  const propertyTypeOptions = filterData?.propertyTypes?.map((pt) => ({
-    id: pt.code,
-    label: pt.label,
-  }));
+    : undefined;
 
   if (status === "loading") {
     return (
@@ -421,16 +490,24 @@ const PropertyListingContent = (props: PropertyListingProps) => {
       brandOptions={brandOptions}
       amenityOptions={amenityOptions}
       propertyTypeOptions={propertyTypeOptions}
+      starRatingOptions={starRatingOptions}
+      sortOptions={sortOptions}
+      sortByLabel={guardedFields.PropertySortByLabel?.value}
+      showBrand={guardedFields.ShowBrand?.value}
+      showStarRating={guardedFields.ShowStarRating?.value}
+      showAmenities={guardedFields.ShowAmenities?.value}
+      showPropertyType={guardedFields.ShowPropertyType?.value}
       bookingLabel={guardedFields.ViewRoomRateLabel?.value}
       ratesFromLabel={guardedFields.RatesFromLabel?.value}
       perNightLabel={guardedFields.PerNightLabel?.value}
       filtersLabel={guardedFields.FilterButtonLabel?.value}
       listLabel={guardedFields.ListViewLabel?.value}
       mapLabel={guardedFields.MapViewLabel?.value}
-      showBrand={guardedFields.ShowBrand?.value}
       propertyDetailUrl={propertyDetailUrlString}
       mapApiKeyRequiredLabel={guardedFields.MapApiKeyRequiredLabel?.value}
-      mapInvalidCoordinatesLabel={guardedFields.MapInvalidCoordinatesLabel?.value}
+      mapInvalidCoordinatesLabel={
+        guardedFields.MapInvalidCoordinatesLabel?.value
+      }
       newLabel={guardedFields.NewLabel?.value}
       noImageAvailableLabel={guardedFields.NoImageAvailableLabel?.value}
       previousImageLabel={guardedFields.PreviousImageLabel?.value}

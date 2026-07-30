@@ -194,4 +194,147 @@ describe("PropertyListingContainer", () => {
     expect(screen.getByText("Beautiful Anantara Resort")).toBeInTheDocument();
     expect(screen.queryByText("Luxury Beach Resort")).not.toBeInTheDocument();
   });
+
+  it("sorts properties by top guest rating descending", () => {
+    const filters = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: [] as string[],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+      sort: "top-guest-rating",
+    };
+    const properties = [
+      {
+        searchId: "search-1",
+        title: "Lower Rating Hotel",
+        tripadvisorReviewScore: 3.5,
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+      {
+        searchId: "search-2",
+        title: "Higher Rating Hotel",
+        tripadvisorReviewScore: 4.9,
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+    ];
+
+    render(<PropertyListingContainer properties={properties} filters={filters} />);
+    const headings = screen.getAllByRole("heading", { level: 2 });
+    expect(headings[0]).toHaveTextContent("Higher Rating Hotel");
+    expect(headings[1]).toHaveTextContent("Lower Rating Hotel");
+  });
+
+  it("sorts properties by price ascending and descending", () => {
+    const filtersLowToHigh = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: [] as string[],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+      sort: "price-low-to-high",
+    };
+    const filtersHighToLow = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: [] as string[],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+      sort: "price-high-to-low",
+    };
+    const properties = [
+      {
+        searchId: "search-1",
+        title: "Expensive Hotel",
+        currency: "THB",
+        pricePerNight: 8000,
+      },
+      {
+        searchId: "search-2",
+        title: "Cheap Hotel",
+        currency: "THB",
+        pricePerNight: 2000,
+      },
+    ];
+
+    const { unmount } = render(
+      <PropertyListingContainer properties={properties} filters={filtersLowToHigh} />
+    );
+    let headings = screen.getAllByRole("heading", { level: 2 });
+    expect(headings[0]).toHaveTextContent("Cheap Hotel");
+    expect(headings[1]).toHaveTextContent("Expensive Hotel");
+
+    unmount();
+
+    render(
+      <PropertyListingContainer properties={properties} filters={filtersHighToLow} />
+    );
+    headings = screen.getAllByRole("heading", { level: 2 });
+    expect(headings[0]).toHaveTextContent("Expensive Hotel");
+    expect(headings[1]).toHaveTextContent("Cheap Hotel");
+  });
+
+  it("sorts properties by recommendation descending", () => {
+    const filters = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: [] as string[],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+      sort: "recommendation",
+    };
+    const properties = [
+      {
+        searchId: "search-1",
+        title: "Not Recommended Hotel",
+        isRecommended: false,
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+      {
+        searchId: "search-2",
+        title: "Recommended Hotel",
+        isRecommended: true,
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+    ];
+
+    render(<PropertyListingContainer properties={properties} filters={filters} />);
+    const headings = screen.getAllByRole("heading", { level: 2 });
+    expect(headings[0]).toHaveTextContent("Recommended Hotel");
+    expect(headings[1]).toHaveTextContent("Not Recommended Hotel");
+  });
+
+  it("falls back to original order when sort is best-match", () => {
+    const filters = {
+      priceRange: [1000, 10000] as [number, number],
+      starRatings: [] as number[],
+      brands: [] as string[],
+      amenities: [] as string[],
+      propertyTypes: [] as string[],
+      sort: "best-match",
+    };
+    const properties = [
+      {
+        searchId: "search-1",
+        title: "First Hotel",
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+      {
+        searchId: "search-2",
+        title: "Second Hotel",
+        currency: "THB",
+        pricePerNight: 5000,
+      },
+    ];
+
+    render(<PropertyListingContainer properties={properties} filters={filters} />);
+    const headings = screen.getAllByRole("heading", { level: 2 });
+    expect(headings[0]).toHaveTextContent("First Hotel");
+    expect(headings[1]).toHaveTextContent("Second Hotel");
+  });
 });

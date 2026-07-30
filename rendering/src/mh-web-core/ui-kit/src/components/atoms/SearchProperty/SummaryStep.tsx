@@ -14,49 +14,6 @@ interface SummaryStepProps {
   labels: Required<SearchPropertyLabels>;
 }
 
-const getDestinationImage = (destination: string) => {
-  const dest = (destination || "").toLowerCase();
-  if (dest.includes("phuket")) {
-    return "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80";
-  }
-  if (dest.includes("bangkok")) {
-    return "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=800&q=80";
-  }
-  if (dest.includes("bali")) {
-    return "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80";
-  }
-  return "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80";
-};
-
-const getCountryFromDestination = (destination: string) => {
-  if (!destination) return "Thailand";
-  const parts = destination.split(",");
-  if (parts.length > 1) {
-    return parts[parts.length - 1].trim();
-  }
-  const destLower = destination.toLowerCase();
-  if (
-    destLower.includes("phuket") ||
-    destLower.includes("bangkok") ||
-    destLower.includes("samui")
-  ) {
-    return "Thailand";
-  }
-  if (destLower.includes("bali") || destLower.includes("jakarta")) {
-    return "Indonesia";
-  }
-  return "Thailand";
-};
-
-const getCityFromDestination = (
-  destination: string,
-  phuketFallback: string,
-) => {
-  if (!destination) return phuketFallback;
-  const parts = destination.split(",");
-  return parts[0].trim();
-};
-
 export const SummaryStep: React.FC<SummaryStepProps> = ({
   searchData,
   onEdit,
@@ -102,9 +59,8 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
     );
   };
 
-  const destination = searchData.destination || labels.phuketFallbackLabel;
-  const country = getCountryFromDestination(destination);
-  const city = getCityFromDestination(destination, labels.phuketFallbackLabel);
+  const destination = searchData.destination;
+  const subtitle = searchData.countryName || searchData.cityName || "";
 
   return (
     <div className="flex flex-col h-full bg-white select-none">
@@ -121,25 +77,19 @@ export const SummaryStep: React.FC<SummaryStepProps> = ({
         <div className="flex flex-col gap-[16px] max-w-[440px] mx-auto w-full">
           {/* Image Card Navigation */}
           <div className="relative w-full aspect-[343/228.6] md:h-[293px] md:aspect-none bg-base-brand overflow-clip rounded-[8px] shrink-0 shadow-sm">
-            <img
-              alt={destination}
-              className="absolute inset-0 max-w-none object-cover pointer-events-none size-full animate-fade-in"
-              src={getDestinationImage(destination)}
-            />
+            <img className="absolute inset-0 max-w-none object-cover pointer-events-none size-full animate-fade-in" />
             {/* Dark overlay with gradience exactly matching Figma */}
             <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0.1)] via-[rgba(0,0,0,0.2)] to-[rgba(0,0,0,0.4)] inset-0" />
 
-            {/* Top Region Title: Country Name */}
             <div className="absolute top-0 left-0 right-0 py-[16px] px-[12px] flex items-center justify-center">
               <span className="typography-subheading-md text-white font-semibold uppercase">
-                {country}
+                {subtitle}
               </span>
             </div>
 
-            {/* Bottom Region Title: City Name */}
             <div className="absolute bottom-0 left-0 right-0 pb-[32px] pt-[16px] px-[12px] flex flex-col items-center">
               <span className="typography-h3 text-white text-center">
-                {city}
+                {destination}
               </span>
             </div>
           </div>

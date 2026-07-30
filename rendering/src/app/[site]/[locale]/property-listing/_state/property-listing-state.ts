@@ -31,6 +31,8 @@ type LoadPropertyListingInput = {
   cityCode?: string;
   countryCode?: string;
   destinationType?: string;
+  locale?: string;
+  childrenAges?: number[];
 };
 
 function asErrorMessage(error: unknown, fallback: string): string {
@@ -51,6 +53,9 @@ export const loadPropertyListingAtom = atom(
     let queryCityCode: string | undefined;
     let queryCountryCode: string | undefined;
     let queryDestinationType: string | undefined;
+    const queryChildrenAges: number[] = [];
+
+    let urlLocale: string | undefined;
 
     if (typeof window !== "undefined") {
       const searchParams = new URLSearchParams(window.location.search);
@@ -71,6 +76,34 @@ export const loadPropertyListingAtom = atom(
       queryCityCode = searchParams.get("cityCode") || undefined;
       queryCountryCode = searchParams.get("countryCode") || undefined;
       queryDestinationType = searchParams.get("destinationType") || undefined;
+
+      const roomListStr = searchParams.get("roomList");
+      if (roomListStr) {
+        try {
+          const roomList = JSON.parse(roomListStr);
+          if (Array.isArray(roomList)) {
+            roomList.forEach((room: { childrenAges?: number[] }) => {
+              if (room.childrenAges && Array.isArray(room.childrenAges)) {
+                queryChildrenAges.push(...room.childrenAges);
+              }
+            });
+          }
+        } catch (e) {
+          console.error("Failed to parse roomList for childrenAges:", e);
+        }
+      }
+
+      const pathname = window.location.pathname || "";
+      const segments = pathname.split("/").filter(Boolean);
+      const SITE_LOCALE_SEGMENT_PATTERN = /^[a-z]{2}(?:-[a-z]{2,4})?$/i;
+
+      if (segments.length >= 2 && SITE_LOCALE_SEGMENT_PATTERN.test(segments[1])) {
+        urlLocale = segments[1];
+      } else if (segments.length >= 1 && SITE_LOCALE_SEGMENT_PATTERN.test(segments[0])) {
+        urlLocale = segments[0];
+      } else if (typeof document !== "undefined" && document.documentElement?.lang) {
+        urlLocale = document.documentElement.lang;
+      }
     }
 
     const from = input?.from || queryFrom || dayjs().format("YYYY-MM-DD");
@@ -79,6 +112,8 @@ export const loadPropertyListingAtom = atom(
     const rooms = input?.rooms ?? queryRooms ?? 1;
     const adults = input?.adults ?? queryAdults ?? 2;
     const children = input?.children ?? queryChildren ?? 0;
+    const childrenAges = input?.childrenAges || queryChildrenAges;
+    const locale = input?.locale || urlLocale || "en";
 
     const destinationType = input?.destinationType || queryDestinationType;
     let cityCode: string | undefined;
@@ -90,7 +125,7 @@ export const loadPropertyListingAtom = atom(
       countryCode = input?.countryCode || queryCountryCode;
     }
 
-    const requestKey = `${from}:${to}:${rooms}:${adults}:${children}:${destinationType}:${cityCode || ""}:${countryCode || ""}`;
+    const requestKey = `${from}:${to}:${rooms}:${adults}:${children}:${childrenAges.join(",")}:${destinationType}:${cityCode || ""}:${countryCode || ""}:${locale}`;
     const currentKey = get(propertyListingRequestKeyAtom);
     const currentStatus = get(propertyListingStatusAtom);
 
@@ -116,10 +151,12 @@ export const loadPropertyListingAtom = atom(
           children,
           cityCode,
           countryCode,
+          childrenAges: childrenAges.length > 0 ? childrenAges : undefined,
         },
         {
           headers: {
             "x-currency": "USD",
+            "x-language": locale,
           },
         }
       );
