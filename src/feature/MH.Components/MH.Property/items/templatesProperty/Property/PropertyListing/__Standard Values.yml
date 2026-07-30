@@ -23,7 +23,7 @@ Languages:
       Hint: ShowRefund
       Value: 1
     - ID: "14bea513-7b91-484b-909c-fe93e1be90d9"
-      Hint: SortByLabel
+      Hint: PropertySortByLabel
       Value: SORT BY
     - ID: "16bd82f9-10ee-40ac-bb5b-ee12d477fb46"
       Hint: ShowBedType
@@ -101,6 +101,14 @@ Languages:
       Value: |
         {468F3388-63BF-4642-B393-21487D5F7B53}
         {F5D1BA4B-96D8-4874-AD13-5CFF78631991}
+    - ID: "7101c5d3-e30b-4c57-9f38-518bbd7fa4f3"
+      Hint: RoomSortOptions
+      Value: |
+        {742A5C08-B7EB-4133-85A3-A13CB3744346}
+        {A343BF89-5EF7-48F5-9352-90A0381850D7}
+        {13B27F09-740F-420F-A37B-04250D0A1E07}
+        {16E4C509-5982-4BCF-9231-98D50113EA91}
+        {243068C0-B18D-40AD-AB64-F2AC97B9588A}
     - ID: "7144e6e8-78c0-4d35-9826-ebb6f5e88bda"
       Hint: DestinationLabel
       Value: Destinations
@@ -115,7 +123,7 @@ Languages:
       Value: 1
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "9c356ced-7819-4a1e-bdc9-1747f8faf40c"
+      Value: "69e20262-3308-433e-ad2d-5684403b2954"
     - ID: "8cdc98a7-467f-493a-bc73-182e75bdb9dd"
       Hint: ExplorePropertyLabel
       Value: EXPLORE PROPERTY
@@ -149,11 +157,14 @@ Languages:
       Value: View Room Rates
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260729T074115Z
+      Value: 20260730T054615Z
     - ID: "dc01c384-22c2-4d40-876e-28e0859b204a"
       Hint: PromoCodeLink
       Value: |
         <link text="HAVE A PROMO CODE?" linktype="external" url="http://www.promocode.com" anchor="" target="" />
+    - ID: "dc5bbbd7-6ae3-459c-a84a-77bf9cca7d5a"
+      Hint: RoomSortByLabel
+      Value: SORT BY
     - ID: "dd7950e4-41c8-4a5d-abbf-59a73f25edfe"
       Hint: ViewRoomRateLabel
       Value: VIEW ROOM RATE
@@ -190,7 +201,7 @@ Languages:
         {9CC364B9-9BFF-4A7B-BE0A-57D78227C56B}
         {0D45C095-7DAB-42FC-83DB-BC3DF300930F}
     - ID: "fee38fd9-f192-43ad-aced-bd82fcf27c6d"
-      Hint: SortValues
+      Hint: PropertySortOptions
       Value: |
         {742A5C08-B7EB-4133-85A3-A13CB3744346}
         {A343BF89-5EF7-48F5-9352-90A0381850D7}
