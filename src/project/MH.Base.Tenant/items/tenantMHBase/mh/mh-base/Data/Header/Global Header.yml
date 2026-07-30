@@ -1,0 +1,704 @@
+﻿---
+ID: "a021d3ae-63f7-4f14-b8b2-f756ad0dacb5"
+Parent: "48ec4ffd-48a4-4fdc-9407-fe0e676e61e7"
+Template: "94499a58-b2a7-4cff-8b60-75145527d1ce"
+Path: "/sitecore/content/mh/mh-base/Data/Header/Global Header"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "329e95cc-ff53-4d61-aff2-e67d63538b92"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092605Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7a8f5faa-8059-41c9-abb1-c990a23e15c2"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092706Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0de7e5fa-4350-4ea8-bb77-8bff7427675a"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: |
+        {AF584191-45C9-4201-8740-5409F4CF8BDD}
+        {1E0E2B46-F45E-42FE-8CE6-86DD1BBA6F41}
+        {8AD066BE-78DD-4625-AC1A-175D23F9CA36}
+        {7F02899F-972B-4359-9482-6F49C039251D}
+        {459F0DE0-9EEA-4218-B336-6C49DF8A3F62}
+        {2076D51E-F9C8-4600-B993-B5BFC2419843}
+        {00021BB9-9E20-40D8-BDDF-1B1BFBBD62AE}
+        {5DD1BA76-AEAD-480E-8917-0F9A0D955F5C}
+        {8A57E8AF-36AA-4240-A611-AC6575DEC9A2}
+        {758CA54E-8BCE-4BCA-AA0E-40734FA73EC8}
+        {80420858-99AD-4209-B89D-83649B8F8077}
+        {CA70DAA3-A330-4275-9177-2DE4B9A58515}
+        {CF84EB9E-87AF-442F-82B0-913543D5863F}
+        {EA50150A-E192-4453-8C60-2DC70AD38D03}
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T101733Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c44d76b3-afc1-49ac-b67f-407f2a45def1"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092818Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "40a2c32f-a12e-407a-ac5d-9178ab158a74"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092922Z
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b82981ca-8b4c-40fc-8f3c-83c31c56b8b4"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093131Z
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "584c8de2-0e9d-4d44-b20c-98c08a684f45"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093235Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "590c0fa9-9dd1-4fc4-b487-eaa798553b9a"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093348Z
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6a50e396-0afc-4b70-ba1e-6e94d11aafee"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093537Z
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ca00c200-da9e-4524-ab07-e722f3e932bb"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093650Z
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2e212550-47f3-4b51-b28a-d59bbf393a0f"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T084405Z
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "97dacbf4-195d-43a7-bec5-90e4c3f9e73a"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093930Z
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "59f9abf5-f939-4a27-a134-d378ddf5c7b9"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094103Z
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "092af7a1-53c6-4580-a2fe-d355b7a95c3a"
+      Hint: SupportLink
+      Value: |
+        <link linktype="external" url="https://support.sitecore.com/csm" target="" text="Support" title="" class=""/>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T041238Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5ab54a8e-7eed-4d88-b132-c4066ee801c0"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="62c6d703-e458-4a0d-9ad9-1c6f41a44728" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f3ae677a-497a-46fb-b552-4c860a1e921c"
+    - ID: "b1a85df7-5834-44fd-b489-a5bb4cdba670"
+      Hint: LanguageSelector
+      Value: "{AF584191-45C9-4201-8740-5409F4CF8BDD}"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "cc5f6864-39f2-4939-9072-305698cff7f9"
+      Hint: CurrencySelector
+      Value: |
+        {691C3DFB-3834-430D-91E9-BF7C4460D864}
+        {DD1BE761-BE09-42BA-B8E2-128CCD62B2B6}
+        {F104104C-38E1-4C94-B75E-8BA0097B4660}
+        {2451F297-AD1F-4DE1-B809-3FB51CE8EC58}
+        {B9BAB830-1462-4C8F-9DB3-FEC4F832C2D3}
+        {DC58BDFA-F327-4BCB-8A15-8869BAE9608E}
+        {CFCCF041-A67A-48EF-9B3F-C6AFBE035845}
+        {DBCAF704-B20C-41A6-A55E-B5C11EC805FA}
+        {4C1A1492-6238-452F-BE69-265E730EDA33}
+        {6F789B72-86A0-430B-B365-2B7DB91A6FAA}
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094228Z

@@ -1,0 +1,31 @@
+﻿---
+ID: "e48a4313-0ccb-4305-8897-e6c2a3947402"
+Parent: "b082cb4d-e32c-4cce-9dff-0786e6dc7c5c"
+Template: "86177c1e-6a26-44e9-8bca-ecd6c139889d"
+Path: "/sitecore/content/mh/mh-base/Test/Data/Column Control 2"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260708T101949Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\kaemkowit@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\kaemkowit@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "650dbd08-42a0-4526-9f10-b01350360f77"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\kaemkowit@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260708T101949Z

@@ -1,0 +1,487 @@
+﻿---
+ID: "0d6f4985-12da-4293-ad0e-77c1a22bde07"
+Parent: "1e56d9f1-ba41-4805-bd97-04b8e4c7846e"
+Template: "0a7aa373-5ed1-4e9b-9678-22d3c5faf6df"
+Path: "/sitecore/content/mh/mh-base/Home-Old-Do-Not-Use/Rich Text/Data/Text 1"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ab5fc999-53b3-4b58-b53f-7a1f5eccd607"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092601Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0c477dec-1e0c-4b5c-ad6f-b434ad2d7936"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092702Z
+  - Version: 2
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Überschrift 1 fett</strong></h1><h2><em>Überschrift 2 kursiv</em></h2><h3><u>Überschrift 3 unterstrichen</u></h3><h4><s>Überschrift 4 durchgestrichen</s></h4><h5><mark>Überschrift 5 hervorgehoben</mark></h5><h6><code>Überschrift 6 in Monospace/Code-Schriftart</code></h6><p><a href="https://example.com">Beispiel für einen anklickbaren Link</a></p><ol><li>Nummerierte Liste Punkt 1</li><li>Nummerierte Liste Punkt 2</li></ol><ul><li>Aufzählungspunkt A</li><li>Aufzählungspunkt B</li></ul><blockquote><p>"<em>Dies ist ein Beispiel für ein Blockzitat mit Kursivschrift.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>Nr.</th><th>Name</th><th>Adresse</th><th>Geschlecht</th><th>Alter</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>W</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8ff2ce24-f050-4576-857f-956d65c33762"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T083444Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><span class="text-big"><span class="handwriting">Handwriting</span></span></p><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c3625d69-5d30-40d9-b51b-5ef5d97af401"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T014551Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6b6c8f36-325d-4356-9e6b-bda9a145caaa"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092815Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8550a090-5897-4cf3-ac32-aa0cd9b979ce"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092918Z
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "731a4a1c-e810-4fb9-88aa-fb48fa65e20d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093127Z
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d48be404-9c4e-4bbe-9459-95ed1c8d8a21"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093231Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "86a23689-7f98-484a-8ef4-13ce5d717cb9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093344Z
+  - Version: 2
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>見出し1（太字）</strong></h1><h2><em>見出し2（斜体）</em></h2><h3><u>見出し3（下線付き）</u></h3><h4><s>見出し4（取り消し線）</s></h4><h5><mark>見出し5（ハイライト）</mark></h5><h6><code>見出し6（等幅フォント/コードフォント）</code></h6><p><a href="https://example.com">クリック可能なリンクの例</a></p><ol><li>番号付きリスト項目1</li><li>番号付きリスト項目2</li></ol><ul><li>箇条書きリスト項目A</li><li>箇条書きリスト項目B</li></ul><blockquote><p>「<em>これは斜体の引用例です。</em>」</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>番号</th><th>名前</th><th>住所</th><th>性別</th><th>年齢</th></tr></thead><tbody><tr><td>1</td><td>アンジェラ</td><td>ID</td><td>女性</td><td>27</td></tr><tr><td>2</td><td>ルー</td><td>PH</td><td>男性</td><td>28</td></tr><tr><td>3</td><td>アンキット</td><td>MY</td><td>男性</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "30c523b0-be90-4d17-8aa3-6a50a2daddc0"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T083511Z
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "eb3dc6f9-d910-421b-bf09-4c23e60723c8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093532Z
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "04964dde-15f8-496c-a254-75e6e3fa31dc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093644Z
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cdb3e1af-87a7-46c2-b916-149fd9d2a86e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093812Z
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1e540632-4340-481b-b571-310ccfd46e39"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093924Z
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "94bb6677-93b9-4f6c-bf44-1406aae4e1c2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094058Z
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260611T033917Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><h1><strong>Heading 1 with bold</strong></h1><h2><em>Heading 2 with italics</em></h2><h3><u>Heading 3 underlined</u></h3><h4><s>Heading 4 strikethrough</s></h4><h5><mark>Heading 5 highlighted</mark></h5><h6><code>Heading 6 in monospace/code font</code></h6><p><a href="https://example.com">Clickable link example</a></p><ol><li>Numbered List Item 1</li><li>Numbered List Item 2</li></ol><ul><li>Bulleted List Item A</li><li>Bulleted List Item B</li></ul><blockquote><p>"<em>This is a blockquote example with italics.</em>"</p></blockquote><p><a href="tel:+6298298392">+6298298392</a></p><figure class="table"><table><thead><tr><th>No</th><th>Name</th><th>Address</th><th>Gender</th><th>Age</th></tr></thead><tbody><tr><td>1</td><td>Angela</td><td>ID</td><td>F</td><td>27</td></tr><tr><td>2</td><td>Lou</td><td>PH</td><td>M</td><td>28</td></tr><tr><td>3</td><td>Ankit</td><td>MY</td><td>M</td><td>29</td></tr></tbody></table></figure><p>&nbsp;</p><hr /><p>&nbsp;</p><figure class="image"><img src="-/media/EAD138C29BE44739B81B5515682093FC.ashx" alt="spa-wellness" /></figure></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "08dea13f-2591-48e2-a444-45e5570ecf33"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094223Z

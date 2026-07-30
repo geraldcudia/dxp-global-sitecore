@@ -1,0 +1,611 @@
+﻿---
+ID: "40628236-3586-4fcb-8dfb-2162f3a60a3a"
+Parent: "5e34bb1b-9144-42b8-8a8f-924f88095c9b"
+Template: "903dcb34-ce1f-4fae-a637-590a9d40c0f3"
+Path: "/sitecore/content/mh/mh-base/Home-Old-Do-Not-Use/Title/Data/Search"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "66854c0f-95a9-4df3-b93b-c682b89fc3d3"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092603Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "412364ff-eeaf-4e38-b01c-4ca884b68c03"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092704Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ba1e5d61-e075-43b0-a53f-64cc8219f776"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260625T074230Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6645f421-5226-43ba-b7e0-0acbfe4d488a"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092817Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "52e68ac6-bd7d-4667-b27d-2b47a59b7fef"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092920Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9284c1d6-ee58-4c43-b543-eccc2a7eac89"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093130Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "59395984-bb2b-45ce-9d65-5b1e2a5200f6"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093233Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9cdef500-c440-4f33-9852-d75e19c5726f"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093346Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f3c8ccb9-f9ef-435b-891d-5ff774502341"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093535Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3fc58480-3000-4a75-aea0-b3cf83805886"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093648Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "728fdff1-3edf-4623-beb7-bcafc8e1bfd9"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093815Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ba8ea769-7d73-4751-91c8-0368c6efb118"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093927Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cf65ad78-9caf-47c9-9f31-a03470f58a40"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094101Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
+      Hint: DestinationPlaceholder
+      Value: "Where would you like to go?"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T110447Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
+      Hint: FindHotelsButtonLabel
+      Value: Find Hotels
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e0efef30-93b4-4fdb-9f61-b93ec19fcf8b"
+    - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
+      Hint: PromoCodeLabel
+      Value: "Have a promo code?"
+    - ID: "bacd67f3-7e50-4137-bde8-2007f1bd657a"
+      Hint: RoomsGuestsLabel
+      Value: Rooms & Guests
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094226Z
+    - ID: "e260611f-e546-4d81-a557-499a515b72fe"
+      Hint: destinationLabel
+      Value: Destination
+    - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
+      Hint: selectDatesLabel
+      Value: "Check-in & Check-out"

@@ -1,0 +1,40 @@
+﻿---
+ID: "708a1817-cec3-4fe0-a3af-848246e8a7a5"
+Parent: "0c8a8db0-e9f3-4ab5-896f-999d9e69b79f"
+Template: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Path: "/sitecore/content/mh/mh-base/Data/Carousel/Featured Stay/NH"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 87
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a145d3bb-f611-4935-afc5-17aa5a149746"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "071e20bc-97a7-4402-926b-8b384b384281"
+      Hint: Image
+      Value: |
+        <image mediaid="3e310559-3e53-4d25-b37d-dcfa1f8ac151" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260709T084622Z
+    - ID: "3adb7c2e-1ef5-406f-a766-ea1781d66717"
+      Hint: Title
+      Value: NH
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c56ff978-fc8c-484e-9388-25d37f82289f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T084204Z

@@ -1,0 +1,70 @@
+﻿---
+ID: "027fe8ec-d8a1-403c-a98a-c2b537863dda"
+Parent: "de774711-cec1-4bdf-859c-57e578d2cb03"
+Template: "f606cbc2-02d8-4a68-bb5b-a26f8e945c46"
+Path: "/sitecore/content/mh/mh-base/Home/property-listing"
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{4F6D66C1-F95D-4B83-B017-F8F737090B1C}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a5e832b7-f7a7-40ab-a511-4055d4c05e39"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{EE4F7A1B-99B6-42CE-AEA7-1E5907889E55}"
+              p:before="*"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{E27F6A53-AD0E-4F7E-AFBC-7372F0A14F34}"
+              p:after="r[@uid='{EE4F7A1B-99B6-42CE-AEA7-1E5907889E55}']"
+              s:ds="0c8a8db0-e9f3-4ab5-896f-999d9e69b79f"
+              s:id="{930FB7EB-446D-4500-A783-09980D47526F}"
+              s:par="ComponentID&amp;PropertyID&amp;ExperienceID&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic=1&amp;Variant=badge-price-overlay&amp;AutoplayInterval=4000&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="headless-main" />
+            <r
+              uid="{8AC7330E-B710-4C61-AB4F-F3A399E600BD}"
+              p:after="*[1=2]"
+              s:ds="4ac00396-8320-4110-807b-c9e16bb400e5"
+              s:id="{28937760-D3D8-4367-B186-500CE10A330A}"
+              s:par="Size&amp;FullWidth&amp;Theme&amp;Position&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260714T050248Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "property-listing"
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "property-listing"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2debe6f3-e67c-46d6-8d1c-974f50bb5a7c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260716T140323Z

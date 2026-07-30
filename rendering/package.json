@@ -2,6 +2,11 @@
   "name": "mh-global-website-sitecore",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@9.11.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.11.0"
+  },
   "author": {
     "name": "Sitecore Corporation",
     "url": "https://doc.sitecore.com/xmc/en/developers/content-sdk/index.html"
@@ -155,8 +160,8 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "ai:ticket-doc": "cd .. && gemini --skip-trust --approval-mode yolo -p \"Read @docs/TICKET_DOC_GENERATOR.md, analyze the current git branch name, status, and diff, and generate/update the matching ticket documentation file in docs/tickets/.\"",
-    "ai:pr-summary": "cd .. && git diff origin/develop > my-changes.diff && gemini --skip-trust --approval-mode yolo -p \"Read @docs/PR_GENERATOR.md, @docs/PULL_REQUEST_TEMPLATE.MD, and @my-changes.diff to compile the PR summary. You MUST strictly preserve the exact format of the template, checking relevant items by replacing '⬜' with '✅', and leaving inapplicable ones as '⬜'. Do NOT remove or modify these checkbox lines. Print ONLY the markdown pull request summary.\" > PR_SUMMARY.md && node -e \"const fs = require('fs'); fs.existsSync('my-changes.diff') && fs.unlinkSync('my-changes.diff')\"",
+    "ai:ticket-doc": "cd .. && gemini --skip-trust --approval-mode yolo -p \"Read @docs/TICKET_DOC_GENERATOR.md, analyze the current git branch name, status, and diff, and generate/update the matching ticket documentation file in docs/tickets/. Your output must contain ONLY the completed Markdown template and absolutely no extra conversational text or command run explanations. Do NOT run any shell commands yourself (the branch name and diffs are already handled by the caller).\"",
+    "ai:pr-summary": "cd .. && git diff origin/develop > my-changes.diff && gemini --skip-trust --approval-mode yolo -p \"Read @docs/PR_GENERATOR.md, @docs/PULL_REQUEST_TEMPLATE.MD, and @my-changes.diff to compile the PR summary. You MUST strictly preserve the exact format of the template, checking relevant items by replacing '⬜' with '✅', and leaving inapplicable ones as '⬜'. Do NOT remove or modify these checkbox lines. Print ONLY the markdown pull request summary. Your output must contain ONLY the completed Markdown template and absolutely no extra conversational text or command run explanations. Do NOT run any shell commands yourself (the branch name and diff deletion are already handled by the caller).\" > PR_SUMMARY.md && node -e \"const fs = require('fs'); fs.existsSync('my-changes.diff') && fs.unlinkSync('my-changes.diff')\"",
     "ai:pr-publish": "node scripts/publish-bitbucket-pr.mjs",
     "ai:pipeline": "node scripts/run-ai-pipeline.mjs"
   }

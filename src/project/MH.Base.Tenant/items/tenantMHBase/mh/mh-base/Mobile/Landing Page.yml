@@ -1,0 +1,2034 @@
+﻿---
+ID: "796e27f9-ed37-4ddc-a93d-3e12d3991667"
+Parent: "37c8a27b-26c1-4103-8c60-d47dcbe64097"
+Template: "452660e0-6a00-49ad-ae86-1e365034c98d"
+Path: "/sitecore/content/mh/mh-base/Mobile/Landing Page"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{D2F67DEF-37FD-4DF7-8BC0-5D239B226DC6}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ed272009-d7ef-4c19-a335-7d9c8a7cf9e3"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - AR"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "655e6a42-9026-48d3-a56e-94ee46574728"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015034Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: صفحة الهبوط
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: صفحة الهبوط
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "12423cbd-32f7-40cf-94a6-716dde8d3978"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T011959Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: صفحة الهبوط
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: صفحة الهبوط
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "75b9a53c-8487-4c09-abd7-e04b86b7768a"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T013953Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: صفحة الهبوط
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: صفحة الهبوط
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "216fd56e-8403-48ef-ad44-4299673bac36"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040428Z
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - DE"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "bcd426e0-14b8-419d-aaa3-ce7a46632514"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T014906Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landingpage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landingpage
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b878ae37-9a14-4c1c-a46c-f24322ad0969"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T014010Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landingpage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landingpage
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b34b0a11-680f-4739-8c54-e612d8f1a5b1"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T040531Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T041117Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landingpage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landingpage
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9cd30116-586d-49d0-818b-1c4d2cf7ea0a"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T041117Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T045450Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landing Page
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "36dd0567-00ca-4e26-8798-3d6852dde75a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\avitadewi@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T035608Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T041117Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landing Page
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ca0c826b-bc44-47a0-b58a-980879fb1b03"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T041117Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T041117Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T045507Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landing Page
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "18776d47-eadd-4f69-b61a-7b4a96b72e86"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T045507Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T045507Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{A0ECD832-5950-4607-A6BB-25B1184C38D1}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Find Your Kind of Escape"
+              s:id="{930FB7EB-446D-4500-A783-09980D47526F}"
+              s:par="ComponentID&amp;PropertyID&amp;ExperienceID&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;Variant=autoplay-overlay&amp;AutoplayInterval=4000&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{A0ECD832-5950-4607-A6BB-25B1184C38D1}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{A052AEBE-73E6-475D-9DA2-C18D99233069}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Anantara Hotel and Resort"
+              s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;Ratio=50&amp;FieldNames=%7B3D0F4F65-3087-4898-933C-1C717B1FF4A4%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;leftRatio=70"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{1FED78C1-6020-44B8-BC59-A960F1D30397}"
+              p:after="r[@uid='{A052AEBE-73E6-475D-9DA2-C18D99233069}']"
+              s:ds="local:/Data/Stay Somewhere Extraordinary"
+              s:id="{930FB7EB-446D-4500-A783-09980D47526F}"
+              s:par="ComponentID&amp;PropertyID&amp;ExperienceID&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;Variant=variable-width&amp;AutoplayInterval=4000&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{6A73ABB4-5852-4160-A4F6-FABAA04FE829}"
+              p:after="r[@uid='{1FED78C1-6020-44B8-BC59-A960F1D30397}']"
+              s:ds="b969f277-640e-41a4-9d7b-9920e305b35a"
+              s:id="{8685BB71-BA66-4B01-8968-0E5CE5F26D54}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+            <r
+              uid="{9BC782B2-6D62-4F8D-BC1D-4BA36A1A0B15}"
+              p:after="r[@uid='{6A73ABB4-5852-4160-A4F6-FABAA04FE829}']"
+              s:ds="local:/Data/Maldive Summer Escape"
+              s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;leftRatio&amp;FieldNames=%7B3D0F4F65-3087-4898-933C-1C717B1FF4A4%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-5-3" />
+            <r
+              uid="{5A0CA84F-FA4E-4D10-BEB5-3EC23EB98451}"
+              p:after="*[1=2]"
+              s:ds="d4e16ae0-833a-4645-9108-33e159c47297"
+              s:id="{C6CE03B8-F249-4CF1-BCB2-7976275D3E64}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;isDynamic&amp;leftRatio&amp;FieldNames=%7BC3B4105F-7652-4612-ACF5-EF1683259D00%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles"
+              s:ph="/headless-main/sxa-landing-page/row-6-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T045513Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Landing Page
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d5fada9a-fdc6-44e2-8ad5-4a3516df1e2e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T045513Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T043929Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - ES"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7fda4b93-d5b8-4e1f-92e5-b787b769e300"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015014Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T045513Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Página de destino
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Página de destino
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "10dba246-d1de-440f-a409-fcd7d0f968ff"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T045513Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T053334Z
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - FR"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9a782502-6f18-4f34-b16e-cd10c1b60029"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015003Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{56B28100-629E-4A41-92C8-81B050E3C8A7}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="87836ce4-0b42-4f5a-9b94-ffe254268d51"
+              s:id="{E64540CE-D70B-4C25-9B34-4D3FCB8C8661}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;ContainerHeight&amp;ContainerWidth&amp;ContentAlignment&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{BC736CA3-8F00-4788-8441-6431DB2373F6}"
+              p:after="*[1=2]"
+              s:ds="local:/Data/Column Control 3"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment&amp;Margin&amp;Padding&amp;Padding-Value&amp;Margin-Value&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T045513Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Page de destination
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Page de destination
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "509b62d5-bfd4-48f3-bccc-5dadcac54061"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T045513Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T095532Z
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - HE"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "668fdea9-269a-41a7-94ed-bac5bc4561ce"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015122Z
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - IT"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "29fc7b95-9c0f-472e-9b36-d92ede095b6b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T014913Z
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page- JP"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2f9c2045-3409-464d-af12-69f79cf395a9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T014857Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: ランディングページ
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: ランディングページ
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fc827d2b-80df-4815-aca9-d144e71e7ccd"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T083038Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: ランディングページ
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: ランディングページ
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6e8985f7-ed15-4df6-926a-1e22f79a4660"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T014024Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="r[@uid='{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}']"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+            <r
+              uid="{BA4B8349-EF98-400B-A5C3-196982A25CD9}"
+              p:after="r[@uid='{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}']"
+              s:ds="local:/Data/Text 2"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="/headless-main/sxa-landing-page/row-1-3" />
+            <r
+              uid="{9EDD266C-926A-48EB-BE64-D8F26AB2065E}"
+              p:after="r[@uid='{BA4B8349-EF98-400B-A5C3-196982A25CD9}']"
+              s:ds="local:/Data/Column Control 2"
+              s:id="{9A0BDE71-9F18-4DB3-ADBB-4664F45EF228}"
+              s:par="Alignment=Center&amp;Margin=Default&amp;Padding=Top%20Right%20Bottom%20Left&amp;Padding-Value&amp;Margin-Value=Default&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="/headless-main/sxa-landing-page/row-2-3" />
+            <r
+              uid="{03B88E90-B8B8-44FF-A225-808FF830A09F}"
+              p:after="r[@uid='{9EDD266C-926A-48EB-BE64-D8F26AB2065E}']"
+              s:ds="local:/Data/Image 4"
+              s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B63B2A90B-2EC8-4193-8FDF-F1F32AFD39C2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-1-0-4" />
+            <r
+              uid="{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}"
+              p:after="r[@uid='{03B88E90-B8B8-44FF-A225-808FF830A09F}']"
+              s:ds="local:/Data/Text 3"
+              s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B9C7D6B36-FC5F-4F1A-B673-9E16183D0B37%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}"
+              p:after="r[@uid='{86C6D0C4-B25D-428D-9AF1-984BCB2BFC81}']"
+              s:ds="local:/Data/Button 1"
+              s:id="{CB6B9952-E2A3-4C30-B0D6-26FCB51DF39D}"
+              s:par="ButtonType=primary&amp;ButtonSize&amp;HtmlType&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/sxa-landing-page/row-2-3/column-2-0-4" />
+            <r
+              uid="{BB8AB2CC-DABB-428B-9E21-8EB09D818312}"
+              p:after="r[@uid='{FC24FD0B-271E-4ABE-A4D7-D4ECF6D6F144}']"
+              s:ds="8d9c2280-c018-4799-b50d-5afc4b26a819"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7B4E800A10-A739-46B2-9A91-CBE27BD9BECC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/sxa-landing-page/row-3-3" />
+            <r
+              uid="{7AF42F32-7BF5-4C19-97F1-A7EB4A5958D4}"
+              p:after="*[1=2]"
+              s:ds="bb277c14-efe1-480d-90b0-81873af6562d"
+              s:id="{FC45F4B1-CF65-4C5C-BF8D-0D80126219E5}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames=%7BF91203F4-0873-4351-B566-6F909288A90B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/sxa-landing-page/row-4-3" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260703T041117Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: ランディングページ
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: ランディングページ
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a6bb7281-9bd1-4672-8644-ac9c76b27e77"
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: AI translated
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260703T041117Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260703T043550Z
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page- NL"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "15b220ea-9565-4bb9-88b5-978b345d43fb"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015100Z
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - PT"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9b7b7880-d8b4-4370-878c-3e16f2842008"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T014954Z
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - RU"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "77ff874f-2f5d-4482-8725-12d6b84a63bf"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015026Z
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - TH"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "bb954970-c6f3-4906-8121-b06717527ec2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T014934Z
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - VI"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c4daf263-24d1-4139-a2be-7d128e3b7cd7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T015044Z
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{AAAF7A17-3BB6-4542-B2CF-1EF78EC5290C}"
+              p:before="*"
+              s:ds="local:/Data/Container"
+              s:id="{BCEDAF58-760A-4B66-8B8B-E38EC813778A}"
+              s:par="ThemeOverride&amp;BackgroundImage&amp;Background Color&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;SearchIgnore&amp;FieldNames&amp;Styles&amp;Border Type&amp;RenderingIdentifier&amp;Layout Type=Full%20Width&amp;CSSStyles=w-full%20h-full%20flex%20flex-col%20justify-end&amp;Padding&amp;Margin&amp;Padding-Value&amp;Margin-Value&amp;Content-Alignment&amp;DynamicPlaceholderId=1"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2" />
+            <r
+              uid="{CE965FD5-EF62-48F7-BD9B-963DD0DB6626}"
+              p:after="*[1=2]"
+              s:ds="6662ddc5-85c6-4c50-b228-fc54007896b1"
+              s:id="{289D339A-6F10-44BE-9487-20DCF50B0B9B}"
+              s:par="Theme&amp;GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="/headless-main/sxa-landing-page/hero-banner-search-2/container-1" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260624T040157Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Landing Page
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: "Landing Page - CN"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2bff677d-4d36-49cc-856b-c579070bd63f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T014924Z

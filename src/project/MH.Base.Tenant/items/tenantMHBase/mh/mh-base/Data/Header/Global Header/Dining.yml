@@ -1,0 +1,45 @@
+﻿---
+ID: "5b36dcc4-1273-4009-a446-b9d4ecc4c8d0"
+Parent: "a021d3ae-63f7-4f14-b8b2-f756ad0dacb5"
+Template: "fad6cdc5-7786-4867-8955-85b80086187f"
+Path: "/sitecore/content/mh/mh-base/Data/Header/Global Header/Dining"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "316d2a25-98f3-4540-9310-6b854a9478af"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260622T065108Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "65e2e879-7366-4e3c-9154-ffde0cd0211d"
+      Hint: MenuItemLink
+      Value: |
+        <link linktype="internal" id="93db2bbc5f2143b3b261d7200eef6f6e" anchor="" querystring="" target="" class="" text="Dining" title=""/>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b1a4b828-3de1-4223-9ec5-2c98db6cf2ef"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260623T081801Z
