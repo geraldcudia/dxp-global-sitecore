@@ -1,0 +1,38 @@
+﻿---
+ID: "36585dec-7554-4f82-b130-0d627a262015"
+Parent: "1e56d9f1-ba41-4805-bd97-04b8e4c7846e"
+Template: "0a7aa373-5ed1-4e9b-9678-22d3c5faf6df"
+Path: "/sitecore/content/mh/mh-base/Home-Old-Do-Not-Use/Rich Text/Data/Text 2"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260702T103931Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <div class="ck-content"><div class="section-header" style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(19, 33, 60);font-family:&quot;Sitka Text&quot;, Palatino, &quot;Palatino Linotype&quot;, &quot;Palatino LT STD&quot;, &quot;Book Antiqua&quot;, Georgia, serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:0.8px;margin-bottom:30px;orphans:2;padding:0px 5px;position:relative;text-align:center;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;z-index:1;"><h1 class="section-header__text t-xl" style="box-sizing:border-box;color:rgb(19, 33, 60);display:block;font-family:Manuka, Impact, Haettenschweiler, &quot;Franklin Gothic Bold&quot;, Charcoal, &quot;Helvetica Inserat&quot;, &quot;Bitstream Vera Sans Bold&quot;, &quot;Arial Black&quot;, &quot;sans serif&quot; !important;font-size:3.6em;letter-spacing:0.02em;line-height:1.25;margin:0px auto;max-width:940px;text-align:center;text-transform:none;"><strong>Explore the World with Minor Hotels</strong></h1></div><div class="readmore t-c-m" style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:border-box;color:rgb(19, 33, 60);font-family:&quot;Sitka Text&quot;, Palatino, &quot;Palatino Linotype&quot;, &quot;Palatino LT STD&quot;, &quot;Book Antiqua&quot;, Georgia, serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:0.8px;line-height:1.5em;orphans:2;padding:0px 25px;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;" data-readmoretext="Read More" data-readlesstext="Read Less" data-collapse-height="90" data-link-class="link-readmore--center"><p style="box-sizing:border-box;margin-top:0px;text-align:center;">Minor Hotels is at the heart of the world’s most exciting cities, nestled on the world’s most beautiful beaches, and hidden within the most remote jungle retreats. Let us show you the world, from seamless city stays to exclusive safari lodges and luxury resorts on private islands.</p><p style="box-sizing:border-box;text-align:center;">Savour world-class dining at our collection of Wolseley restaurants, or sip cocktails with trendy socialites at SEEN. Embrace holistic wellness through revitalising therapies, or embark on the journey of a lifetime by train, luxury cruise or private jet.</p><p style="box-sizing:border-box;text-align:center;">Wherever your adventure takes you, we’re there. Discover the world with Minor Hotels.</p></div></div>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fff56de2-dfb0-496f-b972-f4b540ecbc3b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260702T103939Z

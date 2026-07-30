@@ -1,0 +1,48 @@
+﻿---
+ID: "5a41d06e-f937-4daa-971c-ccbd5cda6e08"
+Parent: "3411bec9-cd73-4aea-b08e-4cb50673add9"
+Template: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Path: "/sitecore/content/mh/mh-base/Mobile/Landing Page/Data/Find Your Kind of Escape/Active Adventures"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 150
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "974adb33-37f0-456d-9667-6116ea3449ef"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "071e20bc-97a7-4402-926b-8b384b384281"
+      Hint: Image
+      Value: |
+        <image mediaid="ef5df353-17a1-49c9-b703-e3daa3db823f" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T043904Z
+    - ID: "3adb7c2e-1ef5-406f-a766-ea1781d66717"
+      Hint: Title
+      Value: Active Adventures
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b6d6d171-5c56-4a77-ab1e-9c91e1fa9e7a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d7f50bbe-9e87-41f1-bee7-0ada5dc5caa9"
+      Hint: Eyebrow
+      Value: 80 properties
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T081337Z

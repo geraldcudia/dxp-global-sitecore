@@ -102,6 +102,7 @@ definitions:
           - pnpm
         script:
           - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
           - corepack pnpm install --dir rendering
           - cd rendering
           - pnpm run lint
@@ -116,6 +117,7 @@ definitions:
           - pnpm
         script:
           - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
           - corepack pnpm install --dir rendering
           - cd rendering
           - pnpm run storybook:build:ci
@@ -235,7 +237,7 @@ pipelines:
       - step: *validate-commit-messages
       - parallel:
           - step: *validate-sitecore-backend
-          # - step: *validate-sitecoreai-modules
+          - step: *validate-sitecoreai-modules
           - step: *validate-rendering
           - step: *validate-storybook
 

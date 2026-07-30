@@ -1,0 +1,45 @@
+﻿---
+ID: "c4abff73-944d-46f7-b5b4-9c276ac8a2c9"
+Parent: "f9e4f5fc-8173-4331-9c7a-689f353f8332"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Mobile/Landing Page/Data/Anantara Hotel and Resort/Anantara Hotel and Resort"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T045446Z
+    - ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+      Hint: Title
+      Value: Anantara Hotel and Resort
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+      Hint: Description
+      Value: Guests enjoy the ultimate luxury retreat experience, meticulously designed to provide serene escapes from the stresses of everyday life.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7e7d5528-451f-401a-abb8-1f730e662e0d"
+    - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+      Hint: CTALink
+      Value: |
+        <link linktype="internal" id="de774711-cec1-4bdf-859c-57e578d2cb03" anchor="" querystring="" target="" class="" text="Discover More" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+      Hint: Image
+      Value: |
+        <image mediaid="fdbd7f7f-a3a4-4842-8ed4-9ff04c640007" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T075452Z

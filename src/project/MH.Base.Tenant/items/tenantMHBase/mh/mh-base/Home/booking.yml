@@ -1,0 +1,34 @@
+﻿---
+ID: "3a019309-ea11-41d4-a090-0627dbc09923"
+Parent: "de774711-cec1-4bdf-859c-57e578d2cb03"
+Template: "1c6e08a1-239d-48fd-a7e8-1c84664bd355"
+Path: "/sitecore/content/mh/mh-base/Home/booking"
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{212E2256-C2DD-4677-A907-F11214CA0D8C}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T031304Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Booking
+    - ID: "72639291-b46c-4562-98c3-3275a9348ec6"
+      Hint: Title
+      Value: Booking
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "098f46b5-8bf1-4c84-95ec-097fefb60843"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260715T032730Z

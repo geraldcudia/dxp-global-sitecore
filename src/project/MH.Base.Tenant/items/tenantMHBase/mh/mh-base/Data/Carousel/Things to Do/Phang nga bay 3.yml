@@ -1,0 +1,59 @@
+﻿---
+ID: "4d6df57c-9b5b-4bcf-afd3-1093fa2c1b9b"
+Parent: "45325490-6694-47e0-9803-7e2fb792b2bf"
+Template: "cf576706-9705-442f-854d-8c70a0fa05b2"
+Path: "/sitecore/content/mh/mh-base/Data/Carousel/Things to Do/Phang nga bay 3"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "071e20bc-97a7-4402-926b-8b384b384281"
+      Hint: Image
+      Value: |
+        <image mediaid="3e310559-3e53-4d25-b37d-dcfa1f8ac151" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260713T073502Z
+    - ID: "2e87f124-704a-4dbf-b072-7e0f859d1ff0"
+      Hint: Currency
+      Value: 4.9/5
+    - ID: "3adb7c2e-1ef5-406f-a766-ea1781d66717"
+      Hint: Title
+      Value: Phang nga bay
+    - ID: "47ee302b-a1dd-4da8-9e19-87117f087f16"
+      Hint: PriceLabelPrefix
+      Value: 
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "6207d79a-6db9-4f03-8d13-bb6c3e2d7239"
+      Hint: Price
+      Value: 
+    - ID: "6f15e8f7-195c-45c6-a34a-e43014f8639c"
+      Hint: BadgeLabel
+      Value: Nature
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3528e351-ebe5-48cc-a091-1bbd82cd4e7a"
+    - ID: "a382adff-2dbf-444c-a311-f748d94b195c"
+      Hint: PriceLabelSuffix
+      Value: 
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d7f50bbe-9e87-41f1-bee7-0ada5dc5caa9"
+      Hint: Eyebrow
+      Value: Famous limestone cliffs
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260713T091108Z

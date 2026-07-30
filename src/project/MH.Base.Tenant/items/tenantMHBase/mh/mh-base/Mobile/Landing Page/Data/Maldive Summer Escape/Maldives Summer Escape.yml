@@ -1,0 +1,48 @@
+﻿---
+ID: "8fbe43a2-ca3b-4f61-b4d4-8dbe74c837c1"
+Parent: "f7472eee-7ed7-42b5-84f7-c38aaf5dab4c"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Mobile/Landing Page/Data/Maldive Summer Escape/Maldives Summer Escape"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T082129Z
+    - ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+      Hint: Title
+      Value: Maldives Summer Escape
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+      Hint: Description
+      Value: Enjoy up to 30% Savings on extended stays including daily breakfast and seaplane transfers for two. Rediscover Paradise.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "79d3269f-22af-46a2-8b4e-b2d39d71e9b7"
+    - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+      Hint: CTALink
+      Value: |
+        <link linktype="internal" id="de774711-cec1-4bdf-859c-57e578d2cb03" anchor="" querystring="" target="" class="" text="View Offer" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+      Hint: Image
+      Value: |
+        <image mediaid="2acf6fc1-b063-4856-b8b9-26aeb7191131" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T082559Z
+    - ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
+      Hint: SubTitle
+      Value: Limited Time Offer

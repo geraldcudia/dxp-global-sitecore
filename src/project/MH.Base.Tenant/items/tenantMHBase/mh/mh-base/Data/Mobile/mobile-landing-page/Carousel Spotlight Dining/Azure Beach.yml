@@ -1,0 +1,48 @@
+﻿---
+ID: "43172a0e-3a83-465d-a54b-eaf77e50a49e"
+Parent: "4987eb67-5ec0-4dd6-95ed-a78e9e28a2e0"
+Template: "9a70fee4-d2e4-43fa-a09a-0627d665c620"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Carousel Spotlight Dining/Azure Beach"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T070250Z
+    - ID: "36d96382-fbed-4d8c-850e-f830a2af9247"
+      Hint: Title
+      Value: Azure Beach
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "7caaaef2-5349-45f7-ba3c-3f68d3bf9cad"
+      Hint: Description
+      Value: Dine with your toes in the sand at our beachfront restaurant featuring fresh seafood and tropical flavors.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ef21181d-25ad-45a2-a524-0878428ab46d"
+    - ID: "9d2a683d-87d7-4be3-b9f8-fea04f97bdc8"
+      Hint: CTALink
+      Value: |
+        <link linktype="internal" id="de774711-cec1-4bdf-859c-57e578d2cb03" anchor="" querystring="" target="" class="" text="Explore More" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "bde953c9-9786-41d2-be09-48b4972f51e3"
+      Hint: Image
+      Value: |
+        <image mediaid="04f8d236-5e0a-4a5b-94ff-c9aa093168ad" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T070515Z
+    - ID: "e125eb22-5ada-4b1b-89f3-2758bd513a9b"
+      Hint: SubTitle
+      Value: Anantara resorts

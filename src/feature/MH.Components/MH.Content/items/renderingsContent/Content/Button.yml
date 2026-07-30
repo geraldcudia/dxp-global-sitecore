@@ -12,13 +12,13 @@ SharedFields:
   Value: Business/16x16/paperclip.png
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
-  Value: /sitecore/templates/Feature/MH/Components/Content/Button
+  Value: /sitecore/templates/Feature/MH/Content/Button
 - ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
   Hint: Parameters Template
   Value: "{84C026AC-0F07-448F-B1F2-D519165EEF93}"
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "9e112d63-d71a-4737-b227-35e5fb26f7f8"
+  Value: "780ddea5-3f0b-48c3-988f-06607775360a"
 - ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
   Hint: OtherProperties
   Value: IsAutoDatasourceRendering=true&IsRenderingsWithDynamicPlaceholders=true
@@ -40,11 +40,11 @@ Languages:
         sitecore\mkaikubad@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "b872960d-fa8b-4d20-95af-b3f72e946ef1"
+      Value: "6172c90f-7f87-4ecd-92a5-e125104e294f"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260630T093853Z
+      Value: 20260730T072034Z

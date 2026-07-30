@@ -1,0 +1,449 @@
+﻿---
+ID: "efddf0b9-f8b1-4c69-81a2-3de2f46e442a"
+Parent: "51c4a677-fb28-4be1-b7e5-3dd2eff45866"
+Template: "8615e988-0596-44fe-911f-a62b8570bd74"
+Path: "/sitecore/content/mh/mh-base/Data/ContentImage Folder/ContentImage"
+Languages:
+- Language: ar
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c2db1227-8b2b-458e-bf51-5ca78c0e7490"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092604Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: de
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "42795cfa-354a-4f77-ac58-46bdc673ccac"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092705Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6d52d514-d5bc-43a3-9dc8-1feda9896757"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T082537Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8d24b356-e10d-4926-a9bf-92c03fffba0d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092818Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: fr
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4f506adb-41d9-4580-be06-61843e873dd1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T092921Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: he
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "90a37115-b6e7-4689-9e8c-7aa84eba1c33"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093130Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: it
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e135ea75-088f-4f91-a394-2931be39211a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093234Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: ja
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "96cd2202-4f45-42dc-9e02-a305927e2547"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093347Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: nl
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "aaa6d83f-d6ba-4a87-a484-56940b19f080"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093536Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: pt
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "70f5c5ff-57f9-425f-85bb-a7cca6db13b0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093649Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: ru
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "01c7b5aa-ed0c-4e4a-8747-3ac8c94fcf83"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093816Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: th
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9c02dc02-e7de-4a69-96be-e0c7a88933f9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T093929Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: vi
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "126adb0a-e347-4b80-94d4-671afd8d47b3"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094103Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>
+- Language: zh
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260701T065130Z
+    - ID: "3d765a24-6809-4e2f-88f0-4ad972a4ea32"
+      Hint: Headline
+      Value: ContentImage
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "730bf46a-9bc2-41a1-b252-eaceb1d4d713"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ankitpachauri@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260701T094228Z
+    - ID: "e5a190ba-1a89-466e-9455-64ffec1bf66e"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><p>This is the text</p><p>&nbsp;</p></div>

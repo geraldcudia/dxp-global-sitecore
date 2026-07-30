@@ -9,11 +9,6 @@
         "scope": "singleItem"
       },
       {
-        "name": "settingsGlobal",
-        "path": "/sitecore/system/Settings/Feature/Global",
-        "scope": "singleItem"
-      },
-      {
         "name": "settingsFoundation",
         "path": "/sitecore/system/Settings/Foundation/MH",
         "scope": "singleItem"
@@ -24,18 +19,8 @@
         "scope": "singleItem"
       },
       {
-        "name": "renderingsGlobal",
-        "path": "/sitecore/layout/Renderings/Feature/Global",
-        "scope": "singleItem"
-      },
-      {
         "name": "templatesFeature",
         "path": "/sitecore/templates/Feature/MH",
-        "scope": "singleItem"
-      },
-      {
-        "name": "templatesGlobal",
-        "path": "/sitecore/templates/Feature/Global",
         "scope": "singleItem"
       },
       {
@@ -46,11 +31,6 @@
       {
         "name": "branchesFeature",
         "path": "/sitecore/templates/Branches/Feature/MH",
-        "scope": "singleItem"
-      },
-      {
-        "name": "branchesGlobal",
-        "path": "/sitecore/templates/Branches/Feature/Global",
         "scope": "singleItem"
       },
       {

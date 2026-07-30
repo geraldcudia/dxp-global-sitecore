@@ -1,0 +1,41 @@
+﻿---
+ID: "4987eb67-5ec0-4dd6-95ed-a78e9e28a2e0"
+Parent: "b09c2f14-a0a2-4a68-aaa9-944acf13ca33"
+Template: "fd881d93-747b-4e68-bf50-c582afbe22b8"
+Path: "/sitecore/content/mh/mh-base/Data/Mobile/mobile-landing-page/Carousel Spotlight Dining"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260710T065713Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d5bdd5ea-db98-4642-a009-bc070bfe62d7"
+    - ID: "a8583d09-47e8-4928-bd48-2f23c8cb8a81"
+      Hint: SubTitle
+      Value: Dining
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\gcudia@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260710T070515Z
+    - ID: "e9c8e164-9a20-4b5d-8c3c-440462fab72d"
+      Hint: CTALink
+      Value: |
+        <link linktype="internal" id="de774711-cec1-4bdf-859c-57e578d2cb03" anchor="" querystring="" target="" class="" text="View All Restaurant" title=""/>
+    - ID: "fc677899-52ba-4a22-a5f5-7c868053b141"
+      Hint: Title
+      Value: Unforgettable Feasts Await

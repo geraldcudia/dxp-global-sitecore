@@ -1,0 +1,27 @@
+﻿---
+ID: "44164950-1ac2-4ed7-9bda-2af36a4c769c"
+Parent: "4cd88d3d-5ddd-498a-a0e2-fdc07111192d"
+Template: "ff3245a9-8301-4bbf-97b1-bea41e092e46"
+Path: "/sitecore/content/mh/mh-base/Data/Footer Links/Explore Links/Explore"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260708T041246Z
+    - ID: "89e30be5-f486-402d-8e91-dd657ee1e43c"
+      Hint: Link
+      Value: |
+        <link text="Explore" linktype="external" url="" anchor="" target="" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "37a1cb07-daf5-4dac-9c29-797b33098b4d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\lumali@deloitte.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260708T044924Z
