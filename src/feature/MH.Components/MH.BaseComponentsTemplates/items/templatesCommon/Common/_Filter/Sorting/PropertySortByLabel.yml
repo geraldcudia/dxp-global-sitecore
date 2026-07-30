@@ -1,8 +1,8 @@
 ﻿---
 ID: "14bea513-7b91-484b-909c-fe93e1be90d9"
-Parent: "c926ab64-3e48-4bd2-bd3f-5e6571627884"
+Parent: "aa81e379-8df8-4a52-b0a1-2d2ba721874b"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/Feature/MH/Common/_Filter/Filter Labels/SortByLabel
+Path: /sitecore/templates/Feature/MH/Common/_Filter/Sorting/PropertySortByLabel
 SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
