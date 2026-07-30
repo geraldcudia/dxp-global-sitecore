@@ -22,7 +22,13 @@
       {
         "name": "projectMedia",
         "path": "/sitecore/media library/Project/MH",
-        "scope": "ItemAndDescendants"
+        "scope": "ItemAndDescendants",
+        "rules": [
+          {
+            "path": "/14306408_1920_1080_24fps",
+            "scope": "ignored"
+          }
+        ]
       },
       {
         "name": "templatesMHBase",
