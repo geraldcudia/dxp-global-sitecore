@@ -102,6 +102,7 @@ definitions:
           - pnpm
         script:
           - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
           - corepack pnpm install --dir rendering
           - cd rendering
           - pnpm run lint
@@ -116,6 +117,7 @@ definitions:
           - pnpm
         script:
           - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
           - corepack pnpm install --dir rendering
           - cd rendering
           - pnpm run storybook:build:ci
