@@ -2,6 +2,11 @@
   "name": "mh-global-website-sitecore",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@9.11.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.11.0"
+  },
   "author": {
     "name": "Sitecore Corporation",
     "url": "https://doc.sitecore.com/xmc/en/developers/content-sdk/index.html"
