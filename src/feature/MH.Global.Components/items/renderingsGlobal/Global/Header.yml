@@ -42,6 +42,14 @@ SharedFields:
               }
             }
           }
+          children {
+            results {
+              ... on NavMenuItem {
+                icon: field(name: "Icon") { jsonValue }
+                link: field(name: "MenuItemLink") { jsonValue }
+              }
+            }
+          }
         }
       }
     }
@@ -56,7 +64,9 @@ SharedFields:
   Value: 0
 - ID: "a2f5d9df-8cba-4a1d-99eb-51acb94cb057"
   Hint: Page Editor Buttons
-  Value: 
+  Value: |
+    {587F8FBD-E38F-4E2B-8DE4-1F474D9DDD00}
+    {31A3A929-C599-4DD3-91A6-F4A9487CC8B7}
 - ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
   Hint: Parameters Template
   Value: "{E3A81E7D-2E62-4606-B9FD-B28FBD07B6DD}"
@@ -68,7 +78,7 @@ SharedFields:
   Value: 
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "d792b1fc-ce44-42fe-a26c-363bbea85015"
+  Value: "f82524c4-7d42-45a5-88d3-bf86a5e1a938"
 - ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
   Hint: OtherProperties
   Value: IsRenderingsWithDynamicPlaceholders=true
@@ -90,11 +100,11 @@ Languages:
         sitecore\JssImport
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "e00ace65-c94d-4c15-9a35-79455b82534d"
+      Value: "f6d931d4-88cb-4759-b203-5cf628ebeaed"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\lumali@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260722T051812Z
+      Value: 20260729T081444Z
