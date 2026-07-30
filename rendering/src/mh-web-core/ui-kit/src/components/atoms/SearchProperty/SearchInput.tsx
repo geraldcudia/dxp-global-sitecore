@@ -137,7 +137,7 @@ export const SearchInput: React.FC<SearchInputProps> = ({
   return (
     <button
       onClick={onClick}
-      className="w-full text-left bg-white border border-ui-muted hover:border-ui-medium focus:ring-2 focus:ring-action-ol-focus/30 transition-colors rounded-md flex items-center px-[17px] py-[13px] relative outline-none gap-3 cursor-pointer"
+      className="w-full text-left bg-white border border-ui-muted hover:border-ui-medium focus:ring-2 focus:ring-action-ol-focus/30 transition-colors rounded-md flex items-center px-padding-lg py-padding-md relative outline-none gap-3 cursor-pointer"
     >
       <DynamicIcon
         className="size-6 text-text-on-light-subtle shrink-0"

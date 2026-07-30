@@ -37,14 +37,23 @@ export function mapPropertyDetailToContainerProps(
         shareLabel: asFieldValue(""),
       },
       location: {
-        addressLabel: asFieldValue(property.location?.address?.fullAddress),
+        addressLabel: asFieldValue(
+          [
+            property.location?.address?.addressLine1,
+            property.location?.address?.city,
+            property.location?.address?.province,
+            property.location?.address?.postalCode,
+          ]
+            .filter(Boolean)
+            .join(", "),
+        ),
         directionUrl: property.location?.directionUrl,
       },
       rating: {
         value: asFieldValue(
           property.tripadvisorReviewScore
             ? `${property.tripadvisorReviewScore}/5`
-            : "",
+            : "0/5",
         ),
         reviewsCount: asFieldValue(
           String(property.tripadvisorReviewCount ?? 0),
@@ -155,6 +164,7 @@ export function mapPropertyDetailToContainerProps(
 
       return {
         roomId: room.roomCode,
+        roomCategoryCode: room.roomCategoryCode,
         roomName: room.roomName,
         images,
         highlights,
@@ -186,24 +196,29 @@ export function mapPropertyDetailToContainerProps(
       };
     });
 
-  const prices = rooms
-    .map((r) => r.fromPrice?.amount)
-    .filter((p): p is number => typeof p === "number");
+  const pricePerNights = rooms
+    .flatMap((r) =>
+      (r.rateGroups ?? []).flatMap((g) =>
+        (g.rates ?? []).map((rate) => rate.pricing?.pricePerNight),
+      ),
+    )
+    .filter((p): p is number => p !== undefined);
   const filterConfig: PropertyDetailContainerProps["filterConfig"] = {
     priceRangeLimit: {
-      min: prices.length > 0 ? Math.min(...prices) : 5000,
-      max: prices.length > 0 ? Math.max(...prices) : 50000,
-      currency: rooms[0]?.fromPrice?.currency ?? "THB",
+      min: pricePerNights.length > 0 ? Math.min(...pricePerNights) : 5000,
+      max: pricePerNights.length > 0 ? Math.max(...pricePerNights) : 50000,
+      currency:
+        rooms[0]?.rateGroups?.[0]?.rates?.[0]?.pricing?.currency ??
+        rooms[0]?.fromPrice?.currency ??
+        "THB",
     },
     roomTypeOptions: Array.from(
-      new Set(
-        rooms.map((r) => r.roomName.toLowerCase().replace(/\s+/g, "-")),
-      ),
-    ).map((id) => {
-      const room = rooms.find(
-        (r) => r.roomName.toLowerCase().replace(/\s+/g, "-") === id,
-      );
-      return { id, label: room?.roomName ?? id };
+      new Set(rooms.map((room) => room.roomCategoryCode).filter(Boolean)),
+    ).map((code) => {
+      const label = code
+        ? code.charAt(0).toUpperCase() + code.slice(1).toLowerCase()
+        : code;
+      return { id: code, label };
     }),
     roomAmenityOptions: Array.from(
       new Set(

@@ -9,5 +9,10 @@
 
 export interface PropertyAddress {
   /** Complete formatted postal address of the property. */
-  fullAddress: string;
+  fullAddress?: string;
+  addressLine1?: string;
+  city?: string;
+  province?: string;
+  postalCode?: string;
+  countryCode?: string;
 }

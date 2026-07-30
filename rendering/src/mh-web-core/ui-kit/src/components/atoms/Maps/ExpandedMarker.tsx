@@ -132,7 +132,9 @@ export const ExpandedMarker = React.memo(function ExpandedMarker({
                 </span>
               )}
               <span className="font-body font-medium text-[14px] leading-[20px] text-text-on-light-subtle">
-                {perNightLabel}
+                {perNightLabel && !perNightLabel.trim().startsWith("/") 
+                  ? `/ ${perNightLabel.trim()}` 
+                  : perNightLabel}
               </span>
             </div>
 

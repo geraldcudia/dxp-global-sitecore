@@ -95,6 +95,10 @@ export function PropertyCard({
   const hasImages = images.length > 0;
   const showGalleryControls = images.length > 1;
 
+  const formattedPerNightLabel = perNightLabel && !perNightLabel.trim().startsWith("/")
+    ? `/ ${perNightLabel.trim()}`
+    : perNightLabel;
+
   const handlePrevImage = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
@@ -363,7 +367,7 @@ export function PropertyCard({
                 {pricePerNight.toLocaleString()}
               </span>
               <span className="typography-body-sm font-medium text-ui-medium whitespace-nowrap ml-1">
-                {currency} {perNightLabel}
+                {currency} {formattedPerNightLabel}
               </span>
             </div>
           </div>

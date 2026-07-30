@@ -9,10 +9,10 @@ import {
   LinkField,
   RichTextField,
   AppPlaceholder,
+  NextjsContentSdkComponent,
 } from "@sitecore-content-sdk/nextjs";
 import React, { JSX } from "react";
 import { Hero, Typography, Button, type HeroItem } from "@mhadm/ui-kit";
-import componentMap from "../../../.sitecore/component-map";
 import { useSitecore } from "@sitecore-content-sdk/nextjs";
 
 interface HeroBannerFields {
@@ -36,6 +36,7 @@ type HeroBannerProps = {
     params: ComponentParams;
     fields: HeroBannerFields;
   };
+  componentMap: Map<string, NextjsContentSdkComponent>;
 };
 
 function toPlainText(input: string | undefined): string {
@@ -65,7 +66,10 @@ const FALLBACKS = {
   subtitle: "560+ properties worldwide",
 };
 
-export const Default = ({ rendering }: HeroBannerProps): JSX.Element => {
+export const Default = ({
+  rendering,
+  componentMap,
+}: HeroBannerProps): JSX.Element => {
   const { page } = useSitecore();
   const { fields } = rendering;
   const mediaType = asString(fields.MediaType?.value);
@@ -73,7 +77,7 @@ export const Default = ({ rendering }: HeroBannerProps): JSX.Element => {
 
   const titleValue = fields.Title?.value || FALLBACKS.title;
   const titleNode = (
-    <Typography variant="hero" color="white">
+    <Typography variant="h1" color="white">
       {titleValue}
     </Typography>
   );
