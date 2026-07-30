@@ -3,7 +3,6 @@
 import { Header } from "@mhadm/ui-kit/components/layout/Header";
 import { ensureDevLandingEnabled } from "../_utils";
 import { Hero, SearchProperty } from "@mhadm/ui-kit";
-import { truncate } from "fs";
 
 export default function MinorHotelPage() {
   ensureDevLandingEnabled();

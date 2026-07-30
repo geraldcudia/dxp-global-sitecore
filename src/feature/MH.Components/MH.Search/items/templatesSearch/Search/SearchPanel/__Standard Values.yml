@@ -8,21 +8,70 @@ Languages:
   Versions:
   - Version: 1
     Fields:
+    - ID: "02944c34-b6bf-4807-b694-8c5b3c88c98f"
+      Hint: addPromoCodeLabel
+      Value: Add promo code
+    - ID: "0c2b0c5c-7e1d-4043-9937-2f2d22b4c4f7"
+      Hint: propertyDetailUrl
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{EA4DA943-B891-439D-BE34-262D06B5EB69}" />
+    - ID: "0d6a440f-4511-4abc-add4-67e9c45f66f7"
+      Hint: nearLabel
+      Value: Near
+    - ID: "136bdbb4-fd50-483d-99a0-77111bd4448d"
+      Hint: headerSearchTitle
+      Value: Search
     - ID: "13884eaa-24db-4819-a37c-677aa3ee1d10"
       Hint: InfantLabel
       Value: Infant(s)
     - ID: "16a97186-06db-43c8-962b-e6507c40eac2"
       Hint: ChildLabel
       Value: Child(ren)
+    - ID: "193d5d3f-4aac-49ff-86c3-77d4aeafc59f"
+      Hint: recentSearchesSectionTitle
+      Value: recent searches
+    - ID: "19c0a2ad-9da4-4cd1-b74a-ee84ac4df1e3"
+      Hint: datesLabel
+      Value: DATES
+    - ID: "1f4fabce-6ef8-410e-890b-7e581fa6817b"
+      Hint: presetGroupFriendsName
+      Value: Group of friends
+    - ID: "1fa28a97-aa48-4236-b0b2-ab5b917226b8"
+      Hint: checkInLabel
+      Value: "Check-in"
     - ID: "210f6a7e-7661-4d37-9397-8acb5d1d1014"
       Hint: DestinationPlaceholder
       Value: "Where to next?"
+    - ID: "227d3f7d-461c-4bdf-bbb9-77f2bbcc058f"
+      Hint: chooseDatesLabel
+      Value: Choose dates
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260204T081405Z
+    - ID: "27d68626-0f48-4078-a085-9579535922d8"
+      Hint: pointsOfInterestSectionTitle
+      Value: POINTS OF INTEREST
+    - ID: "3123b39b-2098-4e20-b523-6cd661ff5449"
+      Hint: curatedExperiencesSectionTitle
+      Value: CURATED Experiences
+    - ID: "313c8388-3fec-4ec7-8f21-5c52b989be65"
+      Hint: noMatchingDestinationsLabel
+      Value: No matching destinations found.
+    - ID: "37f43a19-a6d0-40f8-819e-645ef17c527e"
+      Hint: orLabel
+      Value: Or
+    - ID: "3b534476-7df3-427f-b455-19827bd78567"
+      Hint: adultsLabel
+      Value: Adults
     - ID: "3cd12648-c01a-4a13-8a79-ade1d48b0787"
       Hint: ChildHelpText
       Value: "Ages 3-12"
+    - ID: "408872a4-0095-4199-b277-97e262d58da6"
+      Hint: enterPromoCodePlaceholder
+      Value: ENTER PROMO CODE
+    - ID: "415177fb-9859-476a-afbc-9fb3a0a730b3"
+      Hint: byExperienceLabel
+      Value: By Experience
     - ID: "4c642dc5-ac6c-44cc-9a16-617486203c54"
       Hint: AdultLabel
       Value: Adult(s)
@@ -30,6 +79,21 @@ Languages:
       Hint: __Owner
       Value: |
         sitecore\ecanete@deloitte.com
+    - ID: "5502749c-6902-475b-83f4-fbd926e70ae5"
+      Hint: customLabel
+      Value: Custom
+    - ID: "567a2753-b8ce-4b0a-8ab0-ad325102c5ac"
+      Hint: headerRoomGuestTitle
+      Value: Room & Guest
+    - ID: "57dfe99c-1793-414c-9bae-376706ae0103"
+      Hint: presetJustMeSubtitle
+      Value: 1 Room, 1 Adult
+    - ID: "57e10e93-41fc-4ef2-aa74-49fafd6995a7"
+      Hint: roomPluralLabel
+      Value: Rooms
+    - ID: "584d5fad-6899-44bf-91de-dc450dd6d081"
+      Hint: roomHeaderPrefix
+      Value: Room
     - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
       Hint: __Created by
       Value: |
@@ -37,16 +101,89 @@ Languages:
     - ID: "5e8655c8-954b-4909-b437-a49823856b9c"
       Hint: FindHotelsButtonLabel
       Value: Find Hotels
+    - ID: "60c7253a-a848-4498-b04d-a53445f463ed"
+      Hint: propertiesSectionTitle
+      Value: PROPERTIES
+    - ID: "63ff2907-4e8d-44ad-a291-6f4760aaa7b0"
+      Hint: flexibleTabLabel
+      Value: I'm Flexible
     - ID: "6432310c-55a1-4ed5-b41e-6010e7cae12f"
       Hint: PropertyListingUrl
       Value: |
         <link text="Property Listing Dynamic Page" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{027FE8EC-D8A1-403C-A98A-C2B537863DDA}" />
+    - ID: "66cdf9c0-5be6-4a3c-b256-f0097c0c2332"
+      Hint: headerReviewDetailsTitle
+      Value: Review details
+    - ID: "68ae5549-b4dc-4efe-95c0-8058c475d04c"
+      Hint: presetGroupFriendsSubtitle
+      Value: 2 Rooms, 4 Adults
+    - ID: "6c059ce1-d51f-475c-b02f-770dee17d905"
+      Hint: checkOutLabel
+      Value: "Check-out"
+    - ID: "6c4a7294-f9f1-498f-9a0d-0e6684055899"
+      Hint: includeTaxesLabel
+      Value: Include taxes and fees
+    - ID: "7499441f-38ca-40fd-997c-a50f4a13e241"
+      Hint: guestPluralLabel
+      Value: Guests
+    - ID: "78f9b768-bc03-4fef-af65-36a159dcad67"
+      Hint: continueLabel
+      Value: Continue
+    - ID: "79f62460-f8be-49aa-b5e9-ac3aa26d4c3f"
+      Hint: childrenLabel
+      Value: Children
+    - ID: "7e52aee6-6b78-443d-ac44-52f25c2dda4e"
+      Hint: presetLastBookingSubtitle
+      Value: 3 Rooms, 6 Adults
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "049f7956-be5e-4cf1-b5db-9dcd1360e172"
+      Value: "fcf4a954-c356-4c25-96b3-16e7829b9da7"
+    - ID: "8d1f31f8-c060-4752-9a78-6a9e04c2bc3c"
+      Hint: whosStayingHeading
+      Value: "Who’s staying?"
+    - ID: "9675585c-2a17-4b78-a3d5-1080542f0feb"
+      Hint: presetLastBookingName
+      Value: From your last booking
+    - ID: "9bed94d7-2614-4d2f-97cc-a650264ef1a0"
+      Hint: roomsLabel
+      Value: ROOMS
     - ID: "9e394ba6-0eab-4651-921b-58155f973a42"
       Hint: PromoCodeLabel
       Value: "Have a Promo Code?"
+    - ID: "9ebc5313-d02a-494a-866d-7453dce06b64"
+      Hint: destinationsSectionTitle
+      Value: DESTINATIONS
+    - ID: "a4f6ce86-980a-4003-bc4b-bb101d459ced"
+      Hint: exactDateTabLabel
+      Value: Exact Date
+    - ID: "a6a05a0d-4a18-43da-a434-b0728552036b"
+      Hint: presetTwoOfUsName
+      Value: Two of us
+    - ID: "a8d06fcd-b662-4133-89fc-f1cdcf566fa2"
+      Hint: customSubtitle
+      Value: Set rooms, adults and children
+    - ID: "abeb5cb6-6509-4c98-8cc3-6e9fa01d418b"
+      Hint: nightSingleLabel
+      Value: night
+    - ID: "ace2d4a8-a3c5-4f6f-b193-309737a953fa"
+      Hint: headerDatesTitle
+      Value: Dates
+    - ID: "ad0376e0-5e40-4de1-aaf8-a7817e253311"
+      Hint: useCurrentLocationLabel
+      Value: Use my current location
+    - ID: "b0f84883-6e2f-411c-8965-b8e303fad9d5"
+      Hint: presetTwoOfUsSubtitle
+      Value: 1 Room, 2 Adults
+    - ID: "b18eb519-cadd-41a3-af24-2bef963121bc"
+      Hint: nightPluralLabel
+      Value: nights
+    - ID: "b44eecda-a728-456d-86df-0bbe5dc5c483"
+      Hint: searchInputPlaceholders
+      Value: |
+        {EE2FADFE-43F0-40CE-9479-D0F214D1A7E7}
+        {EE4FBB05-2291-4CB9-8136-95EE60263B95}
+        {6529AD4E-680B-4943-A710-1599B7351189}
+        {87086FDC-701F-4588-BDFA-6FE647796432}
     - ID: "b8c44f46-c290-440a-9b42-987db2018283"
       Hint: InfantHelpText
       Value: Under 3
@@ -56,13 +193,52 @@ Languages:
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
+    - ID: "c89e5873-adcb-4a48-869e-220be3491ac3"
+      Hint: byDestinationLabel
+      Value: By Destination
+    - ID: "c8ca9790-f86f-4257-bdef-e6041e82aec2"
+      Hint: findWhatMovesYouLabel
+      Value: Find what moves you
+    - ID: "cf411848-6c16-4a39-be64-eddeb3c3ddb2"
+      Hint: editLabel
+      Value: EDIT
+    - ID: "d5bc19ae-7aa2-4612-b247-063ad444c676"
+      Hint: presetJustMeName
+      Value: Just me
+    - ID: "d8495aaa-d4ab-4169-9ae8-c8fb1e948273"
+      Hint: guestSingleLabel
+      Value: 1 Guest
+    - ID: "d86e51e9-530c-4fb9-9ce0-7115441f3a19"
+      Hint: exploreTheWorldSectionTitle
+      Value: EXPLORE THE WORLD
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260715T034249Z
+      Value: 20260729T075715Z
+    - ID: "dac2ac1d-9ee8-4306-ac1c-293fae06ee59"
+      Hint: whereCanWeTakeYouLabel
+      Value: "WHERE CAN WE TAKE YOU?"
+    - ID: "e1b524a3-49fd-4158-a7f4-e535790ebc8a"
+      Hint: whenAreYouStayingHeading
+      Value: When are you staying in 
     - ID: "e260611f-e546-4d81-a557-499a515b72fe"
-      Hint: DestinationLabel
+      Hint: destinationLabel
       Value: Destination
+    - ID: "e6255af6-17ce-4854-ab12-5625ad97fe69"
+      Hint: removeLabel
+      Value: Remove
+    - ID: "ea589153-8edf-46df-8ac5-41dd72837efa"
+      Hint: addAnotherRoomLabel
+      Value: add another room
+    - ID: "eeade270-ba91-442c-aef4-2e1f38944613"
+      Hint: ageBasedRatesLabel
+      Value: "Age-based rates may be available"
     - ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
-      Hint: CheckInCheckOutLabel
-      Value: Dates
+      Hint: selectDatesLabel
+      Value: Select dates
+    - ID: "f54534ea-2baf-4af9-89eb-52d485517822"
+      Hint: searchPropertiesLabel
+      Value: Search properties
+    - ID: "feec0302-5b35-4334-9ab5-085528d92809"
+      Hint: roomSingleLabel
+      Value: 1 Room

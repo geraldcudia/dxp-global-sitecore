@@ -381,7 +381,7 @@ export function Carousel({
   return (
     <div
       className={cn(
-        "flex flex-col items-center gap-stack-lg sm:gap-stack-xl px-padding-lg py-padding-4xl sm:px-padding-6xl sm:py-padding-7xl",
+        "flex flex-col items-center gap-stack-lg sm:gap-stack-xl px-padding-lg py-padding-4xl sm:px-padding-5xl sm:py-padding-6xl",
         className,
       )}
       style={sectionBgStyle}

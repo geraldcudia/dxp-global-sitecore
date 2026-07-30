@@ -23,6 +23,15 @@ jest.mock("../../../../../sdk-api/src", () => ({
   }),
 }));
 
+beforeAll(() => {
+  jest.useFakeTimers();
+  jest.setSystemTime(new Date("2026-07-15"));
+});
+
+afterAll(() => {
+  jest.useRealTimers();
+});
+
 describe("Calendar shouldShowPrice logic", () => {
   const onChangeMock = jest.fn();
 

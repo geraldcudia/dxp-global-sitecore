@@ -37,7 +37,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
       : [{ adults: 2, children: 0 }],
   );
 
-  const presets: PresetOption[] = [
+  const presets: PresetOption[] = React.useMemo(() => [
     // {
     //   id: "from-last-booking",
     //   name: labels.presetLastBookingName,
@@ -69,7 +69,7 @@ export const GuestStep: React.FC<GuestStepProps> = ({
         { adults: 2, children: 0 },
       ],
     },
-  ];
+  ], [labels]);
 
   const [selectedPreset, setSelectedPreset] = useState<string | null>(() => {
     // Attempt to match initial roomList with one of the presets
