@@ -5,6 +5,13 @@ import path from "path";
 const mhWebCorePath = path.resolve(__dirname, "src/mh-web-core");
 
 const nextConfig: NextConfig = {
+  env: {
+    // Maps your allowed variable name to the expected JSS key
+    SITECORE_EDITING_SECRET:
+      process.env.NEXT_SITECORE_EDITING_SECRET ||
+      process.env.JSS_EDITING_SECRET ||
+      process.env.SITECORE_EDITING_SECRET,
+  },
   // Produce a standalone build (.next/standalone) so the custom
   // scripts/prepare-standalone.mjs step has output to package for deployment.
   output: "standalone",

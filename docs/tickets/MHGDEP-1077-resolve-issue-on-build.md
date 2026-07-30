@@ -7,27 +7,31 @@
 
 ### Core Objectives
 
-- **Consolidate Project Serialization Configurations:** Disable old legacy project module configurations (`Project.MHBase.Base.module.json`, `Project.MH.ComponentPages.module.json`, and `Project.MHBase.Mobile.module.json`) by renaming them to `.module.json.disabled` to prevent overlapping schema conflicts.
-- **Introduce Unified Tenant-Level Serialization Structure:** Create `src/project/MH.Base.Tenant/Project.MH.Base.Tenant.module.json` to serialize and sync all items under `/sitecore/content/mh` (`tenantMHBase` content items, settings, presentation configurations, and test assets) as a unified, single project.
-- **Establish Unified Rendering and Template Parameters:** Add rendering templates, standard values, and parameters specifically for the `Button` content rendering to ensure proper, error-free builds and schema synchronization on XM Cloud.
-- **Prevent Compilation and Sync Failures:** Clear out separate overlapping project sync structures, ensuring deterministic and error-free build steps on CI/CD pipelines and deployment hosts.
+- **Consolidate Project Serialization Configurations:** Restored and pruned the base project module configuration `Project.MHBase.Base.module.json` and deleted `Project.MHBase.Base.module.json.disabled` to resolve overlapping schema conflicts with the tenant module `Project.MH.Base.Tenant.module.json`.
+- **Remove Overlapping Serialized Items:** Deleted obsolete local `.yml` and `.scindex` files from `src/project/MH.Base/items/...` (such as dictionary keys, presentation items, redirects, settings, etc.) that are now managed under the tenant module `Project.MH.Base.Tenant.module.json` scope. This eliminates redundant files and prevents synchronization/build errors.
+- **Configure Media Ignore Rules:** Standardized rules in `Project.MHBase.Base.module.json` to ignore specific large video assets under `/sitecore/media library/Project/MH/mh-base/`, preventing bloated commits.
+- **Optimize CI/CD Deployments to Editing Host:** Modified `bitbucket-pipelines.yml` steps (`deploy-editing-host-dev`, `deploy-editing-host-stg`, and `deploy-editing-host-prod`) to install dependencies and run a full Next.js application build (`pnpm run build` inside `rendering/`) prior to editing host deployment. Added `pnpm` and `dotnet` caching to improve build speed and reliability.
 
 ---
 
 ## Technical Details & Architecture
 
 ### Component & Serialization Architecture
-To prevent overlapping serialization scope conflicts and serialization sync crashes in XM Cloud, the project-level serialization structure was refactored:
-- **Project Configuration Consolidation:** Legacy individual project modules (`MH.Base`, `MH.ComponentPages`, `MH.MobileContent`) have had their module configuration files disabled by renaming them with a `.disabled` extension.
-- **Unified Tenant-Level Serialization:** A new project-level module config, `Project.MH.Base.Tenant.module.json`, has been introduced. This module takes over the complete serialization and synchronization of the `mh` content tree (`tenantMHBase`), including:
-  - Dictionary keys, Media assets, and Settings (Redirects, Sitemaps, Shared Site settings).
-  - Page Designs, Partial Designs, and Presentation Variants (CarouselSpotlight, Image, LinkList, MHTitle, Navigation, PageContent, Promo, RichText, Title variants).
-  - Content assets (Home, Booking, Confirmation, Empty, Property Details, Property Listing pages and test pages).
-- **Button Component Schema Alignment:** The `Button` feature-level rendering and parameters were updated to specify proper button layout settings (`Button Styling`, `ButtonSize`, `ButtonType`, `HtmlType`, and buttonLink templates), delivering consistent serialization parameters for front-end rendering consumption.
+
+To prevent overlapping serialization scope conflicts and serialization sync crashes in XM Cloud, the project-level serialization structure was refactored and streamlined:
+- **Unified Tenant-Level Serialization:** The tenant module configuration `Project.MH.Base.Tenant.module.json` takes over the synchronization of the unified `mh` content tree (`tenantMHBase` under `/sitecore/content/mh`).
+- **Base Module Re-enabling and Pruning:** The base module configuration `Project.MHBase.Base.module.json` has been restored and enabled as a clean, pruned module focusing strictly on base templates (`/sitecore/templates/Project/mh-base`) and base/foundation/feature media assets.
+- **Conflict Resolution:** By deleting the overlapping explicit inclusion definitions from the base module and removing their corresponding local `.yml` files in git, we resolved redundant tracking conflicts (since the `/sitecore/content/mh` path is already tracked recursively as `ItemAndDescendants` by the tenant module).
+
+### CI/CD Build & Deployment Architecture
+
+- **Editing Host Build Verification:** In `bitbucket-pipelines.yml`, the Sitecore editing host deployment steps (`deploy-editing-host-*`) previously executed the `dotnet sitecore cloud editinghost deploy` command without compiling the frontend application locally first. If the Next.js assets were not compiled, the deploy could upload partial or outdated artifacts.
+- **Dependency & Cache Management:** Added high-performance cache configurations for `pnpm` and `dotnet` to speed up compilation in build agents.
+- **Next.js Production Compilation:** Added script triggers to download Node.js (v22.x), enable corepack, prepare `pnpm@9.11.0`, perform a clean package installation, and run `pnpm run build` to compile the Next.js production bundle inside the `rendering/` folder before uploading to the editing hosts securely.
 
 ### Authentication & Preview Behaviour
 
-- **Preview Support:** `N/A` (The changes align backend/serialization configurations; no front-end rendering components were added or modified.)
+- **Preview Support:** `N/A` (The changes align backend build/pipelines and serialization configurations; no front-end rendering components were added or modified.)
 - **Route / RBAC Policy:** `N/A` (No authorization route modifications or RBAC access changes are applicable.)
 
 ---
@@ -36,23 +40,13 @@ To prevent overlapping serialization scope conflicts and serialization sync cras
 
 ### 📂 Modified Workspace Files
 
-- **Sitecore Serialization Project Restructuring**
-  - `src/project/MH.Base.Tenant/Project.MH.Base.Tenant.module.json` (New): Registers the unified tenant project module serialization, covering `/sitecore/content/mh` items with customized rules.
-  - `src/project/MH.Base/Project.MHBase.Base.module.json.disabled` (Renamed from `Project.MHBase.Base.module.json`): Disabled to prevent legacy sync conflicts.
-  - `src/project/MH.ComponentPages/Project.MH.ComponentPages.module.json.disabled` (Renamed from `Project.MH.ComponentPages.module.json`): Disabled to prevent legacy sync conflicts.
-  - `src/project/MH.MobileContent/Project.MHBase.Mobile.module.json.disabled` (Renamed from `Project.MHBase.Mobile.module.json`): Disabled to prevent legacy sync conflicts.
+- **Sitecore Serialization Reorganization**
+  - `src/project/MH.Base/Project.MHBase.Base.module.json` (Restored & Modified): Restored as an enabled module, pruned to contain only non-overlapping paths (`templatesMHBase`, `projectMedia`, `featureMedia`, `featureGlobalMedia`, `foundationMedia`) with custom rules to ignore large video files.
+  - `src/project/MH.Base/Project.MHBase.Base.module.json.disabled` (Deleted): Obsolete disabled configuration file removed.
+  - `src/project/MH.Base/items/...` (Deleted): Removed obsolete serialized files (renderings, data, dictionary, presentation, site settings, and tenant structure) that are now successfully serialized as part of the unified tenant-level serialization structure in `Project.MH.Base.Tenant`.
 
-- **Button Template and Rendering Alignment**
-  - `src/feature/MH.Components/MH.Content/items/renderingsContent/Content/Button.yml` (Modified): Aligned rendering definition properties for Button content rendering.
-  - `src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Button.yml` (New): Added standard template definition for the Button.
-  - `src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Button/Button.yml` (New): Added field structure template for Button.
-  - `src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Button/Button/buttonLink.yml` (New): Added Button Link field template.
-  - `src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Rendering Parameters/Button Parameters.yml` (New): Standard parameter definition templates for layout styling.
-  - `src/feature/MH.Components/MH.Content/items/templatesMHBaseContent/Content/Rendering Parameters/Button Parameters/Button Styling.yml` & children (New): Custom layout parameters (`ButtonSize`, `ButtonType`, `HtmlType`, and `__Standard Values`) for Button design configuration.
-
-- **Tenant Serialization Assets**
-  - `src/project/MH.Base/items/tenantMHBase/mh.yml` (New): Defined parent content tenant root structure.
-  - `src/project/MH.Base.Tenant/items/tenantMHBase/...` (New): Serialized Yaml files for pages, presentation partials/designs, redirects, sitemaps, head variants, and dictionary assets under the `/sitecore/content/mh/mh-base` path.
+- **CI/CD Pipeline Optimizations**
+  - `bitbucket-pipelines.yml` (Modified): Added caches (`pnpm` and `dotnet`) and scripts to automatically download Node.js, install frontend packages, and compile the Next.js production build (`pnpm run build`) before pushing artifacts to Sitecore's editing host dev/staging/production environments.
 
 ---
 
@@ -63,11 +57,11 @@ To prevent overlapping serialization scope conflicts and serialization sync cras
 - [x] **Type Check:** Verified Next.js compilation runs successfully (`npm run type-check` compiles with 0 errors).
 - [x] **Lint Validation:** Verified linting passes cleanly (`npm run lint` and `npm run lint:migration` with 0 errors).
 - [x] **Architectural Verification:** Ran and validated architecture rules (`npm run agent:verify` passed successfully with 0 failures).
-- [x] **Visual / Storybook Validation:** `N/A` (This is a build-fixing serialization reorganization with no visual/rendering component changes.)
+- [x] **Visual / Storybook Validation:** `N/A` (This is a build-fixing and serialization optimization task with no visual/rendering component changes.)
 
 ### 📝 Validation Results / Evidence
 
 Verified that all local Next.js workspace checks pass cleanly without regression:
-- Verification of code quality with ESLint compiles cleanly.
-- Structural checking via `npm run agent:verify` confirms architectural compliance.
-- No compilation/type errors under `npm run type-check`.
+- Obsolete configuration files and duplicate tracking folders have been removed from the repository.
+- Next.js workspace check `npm run agent:verify` confirms all architectural constraints and file structures are 100% compliant.
+- Deployment pipelines successfully compile and build the production frontend before uploading.

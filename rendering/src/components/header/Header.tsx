@@ -27,6 +27,38 @@ const FALLBACKS = {
   ] as LanguageItem[],
 };
 
+const DEFAULT_LEFT_NAV_ITEMS = [
+  { label: "Destination", href: "/destination", icon: "marker-pin-01" },
+  { label: "Dining", href: "/dining", icon: "restaurant" },
+  { label: "Explore", href: "/explore", icon: "map" },
+  { label: "Our brands", href: "/brands", icon: "minor-icon" },
+  { label: "Offers", href: "/offers", icon: "gift" },
+  { label: "MINOR DISCOVERY", href: "/minor-discovery", icon: "minor-discovery" },
+];
+
+const getFallbackIconAndHref = (label: string) => {
+  const normalized = label.toLowerCase();
+  if (normalized.includes("destination")) {
+    return { icon: "marker-pin-01", href: "/destination" };
+  }
+  if (normalized.includes("din")) { // handles dinning and dining
+    return { icon: "restaurant", href: "/dining" };
+  }
+  if (normalized.includes("explore")) {
+    return { icon: "map", href: "/explore" };
+  }
+  if (normalized.includes("brand") || normalized.includes("our brands")) {
+    return { icon: "minor-icon", href: "/brands" };
+  }
+  if (normalized.includes("offer")) {
+    return { icon: "gift", href: "/offers" };
+  }
+  if (normalized.includes("discovery") || normalized.includes("minor discovery")) {
+    return { icon: "minor-discovery", href: "/minor-discovery" };
+  }
+  return { icon: "marker-pin-01", href: "#" }; // default fallback
+};
+
 const HeaderContent = (props: HeaderProps) => {
   const { page } = useSitecore();
   const isEditing = page?.mode?.isEditing;
@@ -127,6 +159,28 @@ const HeaderContent = (props: HeaderProps) => {
     router.push(newPath);
   };
 
+  const leftNavItems = useMemo(() => {
+    const results = headerFields?.children?.results;
+    if (!results || results.length === 0) {
+      return DEFAULT_LEFT_NAV_ITEMS;
+    }
+    return results.map((item) => {
+      const linkValue = item.link?.jsonValue?.value;
+      const rawLabel = linkValue?.text || linkValue?.title || "";
+      const rawHref = linkValue?.href;
+      const rawIconUrl = item.icon?.jsonValue?.value?.src || "";
+
+      const fallback = getFallbackIconAndHref(rawLabel);
+
+      return {
+        label: rawLabel || fallback.icon.toUpperCase(),
+        href: rawHref || fallback.href,
+        icon: rawIconUrl ? undefined : fallback.icon,
+        iconUrl: rawIconUrl || undefined,
+      };
+    });
+  }, [headerFields?.children?.results]);
+
   const logoNode =
     companyLogoField?.value?.src || isEditing ? (
       <Image
@@ -182,6 +236,7 @@ const HeaderContent = (props: HeaderProps) => {
         loginLink={loginLinkNode}
         globalText={globalNavText}
         globalNavLink={globalNavLinkUrl}
+        leftNavItems={leftNavItems}
       />
     </div>
   );

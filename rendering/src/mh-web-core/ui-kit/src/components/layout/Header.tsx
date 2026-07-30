@@ -53,6 +53,13 @@ export interface HeaderProps {
   myBookingLink?: React.ReactNode;
   /** Custom rendered link/node for "Login" */
   loginLink?: React.ReactNode;
+  /** Menu Left Nav items displayed when clicking on the Hamburger Menu */
+  leftNavItems?: {
+    label: string;
+    href: string;
+    icon?: string;
+    iconUrl?: string;
+  }[];
 }
 export function Header({
   theme = "light",
@@ -76,6 +83,7 @@ export function Header({
   loginText = "Login",
   myBookingLink,
   loginLink,
+  leftNavItems = [],
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isLanguageOpen, setIsLanguageOpen] = useState(false);
@@ -153,11 +161,7 @@ export function Header({
           {/* NavGlobal wrapper */}
           <div className="flex flex-col items-center justify-center py-2 w-full">
             {/* Content row */}
-            <div
-              className={cn(
-                "flex items-center justify-between w-full",
-              )}
-            >
+            <div className={cn("flex items-center justify-between w-full")}>
               {/* Hamburger / Close button — left */}
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -249,7 +253,10 @@ export function Header({
                       className="flex items-center justify-center"
                       aria-label="Log in"
                     >
-                      <DynamicIcon name="profile" className={cn("h-[24px] w-[24px]", textClass)} />
+                      <DynamicIcon
+                        name="profile"
+                        className={cn("h-[24px] w-[24px]", textClass)}
+                      />
                     </button>
                   )}
                 </div>
@@ -411,7 +418,12 @@ export function Header({
                     {memberTier.charAt(0).toUpperCase()}
                   </span>
                 </div>
-                <span className={cn("font-semibold text-[16px] normal-case", textClass)}>
+                <span
+                  className={cn(
+                    "font-semibold text-[16px] normal-case",
+                    textClass,
+                  )}
+                >
                   Hi, {username}
                 </span>
               </div>
@@ -452,7 +464,6 @@ export function Header({
                 </div>
               </div>
             )}
-
           </div>
         </div>
 
@@ -697,6 +708,61 @@ export function Header({
             </div>
           </div>
         )}
+
+        {/* Backdrop for Menu Left Nav (Desktop only) */}
+        {mobileMenuOpen && (
+          <div
+            className="fixed inset-0 bg-[#0e1934]/40 backdrop-blur-[2px] z-40 hidden md:block"
+            onClick={() => setMobileMenuOpen(false)}
+          />
+        )}
+
+        {/* Menu Left Nav Drawer (Desktop only) */}
+        <div
+          className={cn(
+            "fixed top-0 left-0 bottom-0 w-full sm:w-[480px] bg-white text-[#13213c] z-50 transition-transform duration-300 ease-in-out shadow-2xl flex flex-col p-[24px] md:p-[48px] gap-[24px] h-full hidden md:flex",
+            mobileMenuOpen ? "translate-x-0" : "-translate-x-full",
+          )}
+        >
+          {/* Close Button Row */}
+          <div className="flex items-center justify-start">
+            <button
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-center p-[10px] rounded-full hover:bg-[#13213c]/5 transition-all focus:outline-none"
+              aria-label="Close menu"
+            >
+              <DynamicIcon
+                name="close"
+                className="size-[24px] text-[#13213c]"
+              />
+            </button>
+          </div>
+
+          {/* Menu Items */}
+          <div className="flex flex-col gap-[24px] py-[24px] overflow-y-auto">
+            {leftNavItems.map((item, idx) => (
+              <Link
+                key={idx}
+                href={item.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex gap-[12px] items-center p-[12px] rounded-[8px] hover:bg-[#13213c]/5 transition-all duration-200 group w-full"
+              >
+                {(item.icon || item.iconUrl) && (
+                  <div className="flex items-center justify-center size-[40px] shrink-0 text-[#13213c]">
+                    <DynamicIcon
+                      name={item.icon}
+                      url={item.iconUrl}
+                      className="size-[24px] group-hover:scale-110 transition-transform duration-200"
+                    />
+                  </div>
+                )}
+                <span className="font-sans font-medium text-[22px] tracking-[2.2px] uppercase text-[#13213c] leading-[28px]">
+                  {item.label}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
       </header>
       {position === "sticky" && <div className="h-16 md:h-20" />}
     </>

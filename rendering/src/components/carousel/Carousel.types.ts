@@ -7,40 +7,40 @@ import { Field, LinkField, ImageField } from "@sitecore-content-sdk/nextjs";
 export interface CarouselItemField {
   id: string;
   name?: string;
-  title: {
+  Title: {
     jsonValue: Field<string>;
   };
-  image: {
+  Image: {
     jsonValue: ImageField;
   };
-  link?: {
+  Link?: {
     jsonValue: LinkField;
   };
-  eyebrow?: {
+  Eyebrow?: {
     jsonValue: Field<string>;
   };
-  badgeLabel?: {
+  BadgeLabel?: {
     jsonValue: Field<string>;
   };
-  price?: {
+  Price?: {
     jsonValue: Field<number | string>;
   };
-  currency?: {
+  Currency?: {
     jsonValue: Field<string>;
   };
-  priceLabelPrefix?: {
+  PriceLabelPrefix?: {
     jsonValue: Field<string>;
   };
-  priceLabelSuffix?: {
+  PriceLabelSuffix?: {
     jsonValue: Field<string>;
   };
-  rating?: {
+  Rating?: {
     jsonValue: Field<string>;
   };
-  tag?: {
+  Tag?: {
     jsonValue: Field<string>;
   };
-  description?: {
+  Description?: {
     jsonValue: Field<string>;
   };
 }
