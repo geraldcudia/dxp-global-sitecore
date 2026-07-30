@@ -211,21 +211,54 @@ definitions:
 
     - step: &deploy-editing-host-dev
         name: Deploy Next.js to Sitecore Deploy Editing Host (Dev)
+        caches:
+          - pnpm
+          - dotnet
         script:
+          - curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+          - apt-get install -y nodejs
+          - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
+          - corepack pnpm install --dir rendering
+          - cd rendering
+          - pnpm run build
+          - cd ..
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_DEV --upload
 
     - step: &deploy-editing-host-stg
         name: Deploy Next.js to Sitecore Deploy Editing Host (Staging)
+        caches:
+          - pnpm
+          - dotnet
         script:
+          - curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+          - apt-get install -y nodejs
+          - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
+          - corepack pnpm install --dir rendering
+          - cd rendering
+          - pnpm run build
+          - cd ..
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_STG --upload
 
     - step: &deploy-editing-host-prod
         name: Deploy Next.js to Sitecore Deploy Editing Host (Production)
+        caches:
+          - pnpm
+          - dotnet
         script:
+          - curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+          - apt-get install -y nodejs
+          - corepack enable
+          - corepack prepare pnpm@9.11.0 --activate
+          - corepack pnpm install --dir rendering
+          - cd rendering
+          - pnpm run build
+          - cd ..
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_PROD --upload

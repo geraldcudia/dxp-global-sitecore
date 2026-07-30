@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.MH.Base",
+  "references": ["Foundation.*", "Feature.*"],
+  "items": {
+    "includes": [
+      {
+        "name": "templatesMHBase",
+        "path": "/sitecore/templates/Project/mh-base",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "projectMedia",
+        "path": "/sitecore/media library/Project/MH",
+        "scope": "ItemAndDescendants",
+        "rules": [
+          {
+            "path": "/mh-base/14306408_1920_1080_24fps",
+            "scope": "ignored"
+          },
+          {
+            "path": "/mh-base/MH Hero Banner Video",
+            "scope": "ignored"
+          }
+        ]
+      },
+      {
+        "name": "featureMedia",
+        "path": "/sitecore/media library/Feature/MH",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "featureGlobalMedia",
+        "path": "/sitecore/media library/Feature/Global",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "foundationMedia",
+        "path": "/sitecore/media library/Foundation/MH",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}
