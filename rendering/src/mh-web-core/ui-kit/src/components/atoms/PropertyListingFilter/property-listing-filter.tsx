@@ -65,6 +65,15 @@ export interface PropertyListingFilterProps {
   /** If true, shows the brand filter section */
   showBrand?: boolean;
 
+  /** If true, shows the star rating filter section */
+  showStarRating?: boolean;
+
+  /** If true, shows the amenities filter section */
+  showAmenities?: boolean;
+
+  /** If true, shows the property type filter section */
+  showPropertyType?: boolean;
+
   /** If true, the modal popup is open */
   isModalOpen?: boolean;
   /** Callback when modal open state changes */
@@ -94,22 +103,26 @@ export interface BrandOption {
   logoUrl?: string;
   /** Optional inline SVG or component to render instead of image */
   logoComponent?: React.ReactNode;
+  disabled?: boolean;
 }
 
 export interface AmenityOption {
   id: string;
   label: string;
   iconName: string;
+  disabled?: boolean;
 }
 
 export interface PropertyTypeOption {
   id: string;
   label: string;
+  disabled?: boolean;
 }
 
 export interface StarRatingOption {
   value: number;
   label: string;
+  disabled?: boolean;
 }
 
 // Default brand logo options to render nicely in storybook/workspace
@@ -175,6 +188,9 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
   propertyTypeOptions = DEFAULT_PROPERTY_TYPES,
   sortOptions = DEFAULT_SORT_OPTIONS,
   showBrand = true,
+  showStarRating = true,
+  showAmenities = true,
+  showPropertyType = true,
   isModalOpen: controlledIsModalOpen,
   onModalOpenChange,
 
@@ -679,58 +695,65 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
           <hr className="border-0 border-b border-ui-ghost w-full" />
 
           {/* SECTION 2: STAR RATING */}
-          <div className="flex flex-col gap-stack-xl">
-            <Typography
-              variant="sh4"
-              color="on-light-strong"
-              className="uppercase select-none"
-            >
-              {starRatingSectionLabel}
-            </Typography>
+          {showStarRating && (
+            <>
+              <div className="flex flex-col gap-stack-xl">
+                <Typography
+                  variant="sh4"
+                  color="on-light-strong"
+                  className="uppercase select-none"
+                >
+                  {starRatingSectionLabel}
+                </Typography>
 
-            <div className="border border-ui-muted flex items-center w-full select-none">
-              {starRatingOptions.map((rating, idx) => {
-                const isSelected = localValues.starRatings.includes(
-                  rating.value,
-                );
-                return (
-                  <React.Fragment key={rating.value}>
-                    <button
-                      onClick={() => toggleStarRating(rating.value)}
-                      className={cn(
-                        "flex-1 flex gap-inline-md items-center justify-center p-3 cursor-pointer transition-all duration-300 outline-none border-0",
-                        isSelected
-                          ? "bg-base-brand text-text-on-dark-strong"
-                          : "bg-transparent text-text-on-light-strong hover:bg-base-secondary-lower",
-                      )}
-                    >
-                      <Typography
-                        variant="body-s"
-                        className="select-none font-medium"
-                      >
-                        {rating.label}
-                      </Typography>
-                      <DynamicIcon
-                        name="star-fill"
-                        className={cn(
-                          "size-6",
-                          isSelected
-                            ? "text-text-on-dark-strong"
-                            : "text-text-on-light-strong",
+                <div className="border border-ui-muted flex items-center w-full select-none">
+                  {starRatingOptions.map((rating, idx) => {
+                    const isSelected = localValues.starRatings.includes(
+                      rating.value,
+                    );
+                    return (
+                      <React.Fragment key={rating.value}>
+                        <button
+                          onClick={() => !rating.disabled && toggleStarRating(rating.value)}
+                          disabled={rating.disabled}
+                          className={cn(
+                            "flex-1 flex gap-inline-md items-center justify-center p-3 cursor-pointer transition-all duration-300 outline-none border-0",
+                            isSelected
+                              ? "bg-base-brand text-text-on-dark-strong"
+                              : "bg-transparent text-text-on-light-strong hover:bg-base-secondary-lower",
+                            rating.disabled && "opacity-40 cursor-not-allowed hover:bg-transparent"
+                          )}
+                        >
+                          <Typography
+                            variant="body-s"
+                            className="select-none font-medium"
+                          >
+                            {rating.label}
+                          </Typography>
+                          <DynamicIcon
+                            name="star-fill"
+                            className={cn(
+                              "size-6",
+                              isSelected
+                                ? "text-text-on-dark-strong"
+                                : "text-text-on-light-strong",
+                              rating.disabled && "text-text-on-light-subtle"
+                            )}
+                            aria-hidden
+                          />
+                        </button>
+                        {idx < starRatingOptions.length - 1 && (
+                          <div className="h-8 w-px bg-ui-muted shrink-0" />
                         )}
-                        aria-hidden
-                      />
-                    </button>
-                    {idx < starRatingOptions.length - 1 && (
-                      <div className="h-8 w-px bg-ui-muted shrink-0" />
-                    )}
-                  </React.Fragment>
-                );
-              })}
-            </div>
-          </div>
+                      </React.Fragment>
+                    );
+                  })}
+                </div>
+              </div>
 
-          <hr className="border-0 border-b border-ui-ghost w-full" />
+              <hr className="border-0 border-b border-ui-ghost w-full" />
+            </>
+          )}
 
           {showBrand && (
             <>
@@ -750,12 +773,14 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
                     return (
                       <button
                         key={brand.id}
-                        onClick={() => toggleBrand(brand.id)}
+                        onClick={() => !brand.disabled && toggleBrand(brand.id)}
+                        disabled={brand.disabled}
                         className={cn(
                           "relative bg-base-surface flex items-center justify-center aspect-[193/70.6] px-4 border transition-all duration-300 cursor-pointer outline-none",
                           isSelected
                             ? "border-base-brand border-md ring-1 ring-base-brand"
                             : "border-ui-muted hover:border-base-brand",
+                          brand.disabled && "opacity-40 cursor-not-allowed border-ui-muted hover:border-ui-muted"
                         )}
                       >
                         {/* White Brand Logo overlay */}
@@ -820,100 +845,113 @@ export const PropertyListingFilter: React.FC<PropertyListingFilterProps> = ({
           )}
 
           {/* SECTION 4: AMENITIES */}
-          <div className="flex flex-col gap-stack-xl">
-            <Typography
-              variant="sh4"
-              color="on-light-strong"
-              className="uppercase select-none"
-            >
-              {amenitiesSectionLabel}
-            </Typography>
+          {showAmenities && (
+            <>
+              <div className="flex flex-col gap-stack-xl">
+                <Typography
+                  variant="sh4"
+                  color="on-light-strong"
+                  className="uppercase select-none"
+                >
+                  {amenitiesSectionLabel}
+                </Typography>
 
-            <div className="flex flex-wrap gap-stack-md gap-inline-md w-full">
-              {amenityOptions.map((amenity) => {
-                const isSelected = localValues.amenities.includes(amenity.id);
-                return (
-                  <button
-                    key={amenity.id}
-                    onClick={() => toggleAmenity(amenity.id)}
-                    className={cn(
-                      "flex gap-inline-md items-center justify-center h-9 px-padding-md py-padding-xs rounded-full cursor-pointer transition-all duration-300 border outline-none",
-                      isSelected
-                        ? "bg-base-brand border-base-brand text-text-on-dark-strong"
-                        : "bg-base-surface border-ui-muted text-text-on-light-strong hover:border-base-brand",
-                    )}
-                  >
-                    <DynamicIcon
-                      name={amenity.iconName}
-                      className="size-6 shrink-0"
-                      aria-hidden
-                    />
-                    <Typography
-                      variant="body-s"
-                      className="whitespace-nowrap select-none font-medium"
-                    >
-                      {amenity.label}
-                    </Typography>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+                <div className="flex flex-wrap gap-stack-md gap-inline-md w-full">
+                  {amenityOptions.map((amenity) => {
+                    const isSelected = localValues.amenities.includes(amenity.id);
+                    return (
+                      <button
+                        key={amenity.id}
+                        onClick={() => !amenity.disabled && toggleAmenity(amenity.id)}
+                        disabled={amenity.disabled}
+                        className={cn(
+                          "flex gap-inline-md items-center justify-center h-9 px-padding-md py-padding-xs rounded-full cursor-pointer transition-all duration-300 border outline-none",
+                          isSelected
+                            ? "bg-base-brand border-base-brand text-text-on-dark-strong"
+                            : "bg-base-surface border-ui-muted text-text-on-light-strong hover:border-base-brand",
+                          amenity.disabled && "opacity-40 cursor-not-allowed border-ui-muted hover:border-ui-muted text-text-on-light-subtle"
+                        )}
+                      >
+                        <DynamicIcon
+                          name={amenity.iconName}
+                          className="size-6 shrink-0"
+                          aria-hidden
+                        />
+                        <Typography
+                          variant="body-s"
+                          className="whitespace-nowrap select-none font-medium"
+                        >
+                          {amenity.label}
+                        </Typography>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
 
-          <hr className="border-0 border-b border-ui-ghost w-full" />
+              <hr className="border-0 border-b border-ui-ghost w-full" />
+            </>
+          )}
 
           {/* SECTION 5: PROPERTY TYPE */}
-          <div className="flex flex-col gap-stack-xl pb-4">
-            <Typography
-              variant="sh4"
-              color="on-light-strong"
-              className="uppercase select-none"
-            >
-              {propertyTypeSectionLabel}
-            </Typography>
+          {showPropertyType && (
+            <div className="flex flex-col gap-stack-xl pb-4">
+              <Typography
+                variant="sh4"
+                color="on-light-strong"
+                className="uppercase select-none"
+              >
+                {propertyTypeSectionLabel}
+              </Typography>
 
-            <div className="flex flex-col gap-stack-lg w-full">
-              {propertyTypeOptions.map((propType) => {
-                const isChecked = localValues.propertyTypes.includes(
-                  propType.id,
-                );
-                return (
-                  <button
-                    key={propType.id}
-                    onClick={() => togglePropertyType(propType.id)}
-                    className="flex gap-inline-lg items-center text-left hover:opacity-85 cursor-pointer outline-none w-full group shrink-0"
-                    role="checkbox"
-                    aria-checked={isChecked}
-                  >
-                    {/* Checkbox Box Visual */}
-                    <div
+              <div className="flex flex-col gap-stack-lg w-full">
+                {propertyTypeOptions.map((propType) => {
+                  const isChecked = localValues.propertyTypes.includes(
+                    propType.id,
+                  );
+                  return (
+                    <button
+                      key={propType.id}
+                      onClick={() => !propType.disabled && togglePropertyType(propType.id)}
+                      disabled={propType.disabled}
                       className={cn(
-                        "size-6 flex items-center justify-center shrink-0 border border-base-brand rounded-none transition-all duration-200",
-                        isChecked
-                          ? "bg-base-brand"
-                          : "bg-base-surface group-hover:border-base-brand",
+                        "flex gap-inline-lg items-center text-left hover:opacity-85 cursor-pointer outline-none w-full group shrink-0",
+                        propType.disabled && "opacity-40 cursor-not-allowed hover:opacity-100"
                       )}
+                      role="checkbox"
+                      aria-checked={isChecked}
                     >
-                      {isChecked && (
-                        <DynamicIcon
-                          name="check"
-                          className="size-4 text-text-on-dark-strong"
-                          strokeWidth={3}
-                        />
-                      )}
-                    </div>
-                    <Typography
-                      variant="body-s"
-                      color="on-light-strong"
-                      className="select-none font-medium"
-                    >
-                      {propType.label}
-                    </Typography>
-                  </button>
-                );
-              })}
+                      {/* Checkbox Box Visual */}
+                      <div
+                        className={cn(
+                          "size-6 flex items-center justify-center shrink-0 border border-base-brand rounded-none transition-all duration-200",
+                          isChecked
+                            ? "bg-base-brand"
+                            : "bg-base-surface group-hover:border-base-brand",
+                          propType.disabled && "border-ui-muted"
+                        )}
+                      >
+                        {isChecked && (
+                          <DynamicIcon
+                            name="check"
+                            className="size-4 text-text-on-dark-strong"
+                            strokeWidth={3}
+                          />
+                        )}
+                      </div>
+                      <Typography
+                        variant="body-s"
+                        color="on-light-strong"
+                        className="select-none font-medium"
+                      >
+                        {propType.label}
+                      </Typography>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-          </div>
+          )}
         </Modal.Content>
 
         {/* STICKY FOOTER */}

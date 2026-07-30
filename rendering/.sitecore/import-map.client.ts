@@ -33,7 +33,6 @@ import { sanitizeSitecoreLinkField } from 'lib/sanitize-sitecore-link-field';
 import { buildContentHubSrcSet } from 'lib/content-hub-image';
 import { cn } from 'lib/utils';
 import { IconName } from 'src/enumerations/Icon.enum';
-import componentMap from '.sitecore/component-map';
 import NextLink from 'next/link';
 import { DynamicIcon } from 'src/mh-web-core/ui-kit/src/assets/icons/DynamicIcon';
 import client from 'src/lib/sitecore-client';
@@ -216,12 +215,6 @@ const importMap = [
     module: 'src/enumerations/Icon.enum',
     exports: [
       { name: 'IconName', value: IconName },
-    ]
-  },
-  {
-    module: '.sitecore/component-map',
-    exports: [
-      { name: 'default', value: componentMap },
     ]
   },
   {

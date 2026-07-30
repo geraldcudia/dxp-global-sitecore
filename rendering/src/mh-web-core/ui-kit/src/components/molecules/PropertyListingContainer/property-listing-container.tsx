@@ -9,6 +9,7 @@ import {
   BrandOption,
   AmenityOption,
   PropertyTypeOption,
+  SortOption,
 } from "../../atoms/PropertyListingFilter/property-listing-filter";
 import { PropertyCard } from "../../atoms/PropertyCard/property-card";
 import { Maps } from "../../atoms/Maps/maps";
@@ -60,6 +61,11 @@ export interface PropertyListingContainerProps {
   propertyDetailUrl?: string;
 
   showBrand?: boolean;
+  showStarRating?: boolean;
+  showAmenities?: boolean;
+  showPropertyType?: boolean;
+  sortOptions?: SortOption[];
+  sortByLabel?: string;
 
   // Maps integrations
   googleMapsApiKey?: string;
@@ -136,6 +142,11 @@ export const PropertyListingContainer: React.FC<
   propertyDetailUrl,
 
   showBrand,
+  showStarRating,
+  showAmenities,
+  showPropertyType,
+  sortOptions,
+  sortByLabel,
 
   // Maps integration
   googleMapsApiKey,
@@ -422,6 +433,11 @@ export const PropertyListingContainer: React.FC<
           amenityOptions={amenityOptions}
           propertyTypeOptions={propertyTypeOptions}
           showBrand={showBrand}
+          showStarRating={showStarRating}
+          showAmenities={showAmenities}
+          showPropertyType={showPropertyType}
+          sortOptions={sortOptions}
+          sortByLabel={sortByLabel}
           listLabel={listLabel}
           mapLabel={mapLabel}
           modalTitleLabel={modalTitleLabel}
