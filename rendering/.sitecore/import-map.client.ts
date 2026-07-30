@@ -13,10 +13,12 @@ import React from 'react';
 import { CloudSDK } from '@sitecore-cloudsdk/core/browser';
 import { pageView } from '@sitecore-cloudsdk/events/browser';
 import { useSitecore, RichText, Text, Link, Image, NextImage, AppPlaceholder, CdpHelper, Placeholder } from '@sitecore-content-sdk/nextjs';
-import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { useSearchParams, useRouter, useParams, usePathname } from 'next/navigation';
 import { SearchProperty, DEFAULT_LABELS, Hero, Typography, Button as Button_19fd708507dbb988a1b14c32fdc0605c8f992dd4, Carousel } from '@mhadm/ui-kit';
 import dayjs from 'dayjs';
 import { useTranslations, useLocale } from 'next-intl';
+import { getDestinationSearch } from 'src/mh-web-core/sdk-api/src/index';
+import { resolveLocale } from 'src/mh-web-core/ui-kit/src/components/atoms/SearchProperty/search-state';
 import { PropertyListingContainer, PropertyDetailContainer, BookingConfirmationContainer, BookingContainer } from '@mhadm/ui-kit/components/molecules';
 import { usePropertyListing, usePropertyListingFilters } from 'src/app/[site]/[locale]/property-listing/_state/usePropertyListingState';
 import { PropertyListingStateProvider } from 'src/app/[site]/[locale]/property-listing/_state/PropertyListingStateProvider';
@@ -85,6 +87,7 @@ const importMap = [
     exports: [
       { name: 'useSearchParams', value: useSearchParams },
       { name: 'useRouter', value: useRouter },
+      { name: 'useParams', value: useParams },
       { name: 'usePathname', value: usePathname },
     ]
   },
@@ -110,6 +113,18 @@ const importMap = [
     exports: [
       { name: 'useTranslations', value: useTranslations },
       { name: 'useLocale', value: useLocale },
+    ]
+  },
+  {
+    module: 'src/mh-web-core/sdk-api/src/index',
+    exports: [
+      { name: 'getDestinationSearch', value: getDestinationSearch },
+    ]
+  },
+  {
+    module: 'src/mh-web-core/ui-kit/src/components/atoms/SearchProperty/search-state',
+    exports: [
+      { name: 'resolveLocale', value: resolveLocale },
     ]
   },
   {

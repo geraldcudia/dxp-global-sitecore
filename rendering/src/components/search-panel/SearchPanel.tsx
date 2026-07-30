@@ -1,8 +1,8 @@
 "use client";
 
-import React, { JSX, Suspense, useState } from "react";
+import React, { JSX, Suspense, useState, useEffect } from "react";
 import { Field, useSitecore, LinkField } from "@sitecore-content-sdk/nextjs";
-import { useSearchParams, useRouter } from "next/navigation";
+import { useSearchParams, useRouter, useParams } from "next/navigation";
 import { ComponentProps } from "lib/component-props";
 import {
   SearchProperty,
@@ -13,6 +13,8 @@ import {
 } from "@mhadm/ui-kit";
 import dayjs from "dayjs";
 import { useTranslations } from "next-intl";
+import { getDestinationSearch, type DestinationSuggestion, type PropertySuggestion } from "../../mh-web-core/sdk-api/src";
+import { resolveLocale } from "../../mh-web-core/ui-kit/src/components/atoms/SearchProperty/search-state";
 
 export interface SearchInputPlaceItem {
   id?: string;
@@ -104,6 +106,7 @@ const SearchPanelInner = ({
 }): JSX.Element => {
   const searchParams = useSearchParams();
   const router = useRouter();
+  const params = useParams();
   const fields = props.fields;
   const { page: sitecorePage } = useSitecore();
   const t = useTranslations(sitecorePage.siteName);
@@ -137,6 +140,9 @@ const SearchPanelInner = ({
     const cityCode = searchParams.get("cityCode") || undefined;
     const countryCode = searchParams.get("countryCode") || undefined;
     const destinationType = searchParams.get("destinationType") || undefined;
+    const countryName = searchParams.get("countryName") || undefined;
+    const cityName = searchParams.get("cityName") || undefined;
+    const searchType = searchParams.get("searchType") || undefined;
 
     const roomList: RoomSelection[] = Array.from({ length: rooms }, (_, i) => {
       if (i === 0) return { adults, children: child };
@@ -155,8 +161,73 @@ const SearchPanelInner = ({
       cityCode,
       countryCode,
       destinationType,
+      countryName,
+      cityName,
+      searchType,
     };
   });
+
+  useEffect(() => {
+    if (!isEdit || !searchData.destination || !searchData.searchType) return;
+
+    const fetchDestinationDetails = async () => {
+      try {
+        const query = searchData.destination;
+        const type = searchData.searchType;
+
+        const resolvedLocale = resolveLocale(params?.locale as string);
+        const response = await getDestinationSearch(
+          { q: query },
+          {
+            headers: {
+              "x-language": resolvedLocale,
+            },
+          },
+        );
+
+        if (response.status === 200 && response.data?.data) {
+          const apiData = response.data.data;
+          const list = apiData[type as "destinations" | "properties"];
+          if (Array.isArray(list)) {
+            const found = list.find(
+              (item: DestinationSuggestion | PropertySuggestion) =>
+                item.title === query
+            );
+            if (found) {
+              if (type === "destinations") {
+                const destItem = found as DestinationSuggestion;
+                const countryName =
+                  destItem.countryName ||
+                  (destItem.destinationType === "country" ? destItem.title : undefined);
+                const cityName =
+                  destItem.destinationType === "city" ? destItem.title : undefined;
+
+                setSearchData((prev) => ({
+                  ...prev,
+                  cityCode: destItem.cityCode,
+                  countryCode: destItem.countryCode,
+                  destinationType: destItem.destinationType,
+                  countryName,
+                  cityName,
+                }));
+              } else if (type === "properties") {
+                const propItem = found as PropertySuggestion;
+                setSearchData((prev) => ({
+                  ...prev,
+                  cityName: propItem.cityName,
+                  countryName: propItem.countryName,
+                }));
+              }
+            }
+          }
+        }
+      } catch (err) {
+        console.error("Failed to fetch isEdit destination search details:", err);
+      }
+    };
+
+    fetchDestinationDetails();
+  }, [isEdit, searchData.destination, searchData.searchType, params?.locale]);
 
   const propertyListUrl =
     fields?.PropertyListingUrl?.value?.href || "/property-listing";
@@ -184,6 +255,9 @@ const SearchPanelInner = ({
         params.set("countryCode", data.countryCode);
       }
     }
+    if (data.countryName) params.set("countryName", data.countryName);
+    if (data.cityName) params.set("cityName", data.cityName);
+    if (data.searchType) params.set("searchType", data.searchType);
     return params.toString();
   };
 

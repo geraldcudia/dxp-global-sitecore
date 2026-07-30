@@ -16,6 +16,9 @@ export interface SearchData {
   cityCode?: string;
   countryCode?: string;
   destinationType?: string;
+  cityName?: string;
+  countryName?: string;
+  searchType?: string;
 }
 
 export type SearchStep = "destination" | "dates" | "guests" | "summary";
@@ -60,8 +63,6 @@ export interface SearchPropertyLabels {
 
   // Placeholders
   searchInputPlaceholders?: string[];
-  phuketFallbackLabel?: string;
-  bangkokFallbackLabel?: string;
   nearLabel?: string;
   whereCanWeTakeYouLabel?: string;
   findWhatMovesYouLabel?: string;
@@ -158,8 +159,6 @@ export const DEFAULT_LABELS: Required<SearchPropertyLabels> = {
     "SNORKELLING IN THAILAND",
     "A STYLISH STAY IN MILAN",
   ],
-  phuketFallbackLabel: "Phuket",
-  bangkokFallbackLabel: "Bangkok, Thailand",
   nearLabel: "Near",
   whereCanWeTakeYouLabel: "WHERE CAN WE TAKE YOU?",
   findWhatMovesYouLabel: "Find what moves you",

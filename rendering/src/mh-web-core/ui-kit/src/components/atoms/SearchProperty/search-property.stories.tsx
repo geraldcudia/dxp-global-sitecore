@@ -178,8 +178,6 @@ export const SpanishTranslation: Story = {
         "SNORKEL EN TAILANDIA",
         "UNA ESTANCIA ELEGANTE EN MILÁN",
       ],
-      phuketFallbackLabel: "Phuket",
-      bangkokFallbackLabel: "Bangkok, Tailandia",
       nearLabel: "Cerca de Bangkok, Tailandia",
       whereCanWeTakeYouLabel: "¿A DÓNDE PODEMOS LLEVARTE?",
       findWhatMovesYouLabel: "Encuentra lo que te mueve",

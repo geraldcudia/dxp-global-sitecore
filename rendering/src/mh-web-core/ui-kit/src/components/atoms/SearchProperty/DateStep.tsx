@@ -28,7 +28,7 @@ export const DateStep: React.FC<DateStepProps> = ({
     { key: "flexible", label: labels.flexibleTabLabel },
   ] as const;
 
-  const destination = searchData.destination || labels.phuketFallbackLabel;
+  const destination = searchData.destination || "";
 
   return (
     <div className="flex flex-col items-center py-[24px] px-[16px] sm:py-[32px] sm:px-[48px] gap-[24px] select-none">

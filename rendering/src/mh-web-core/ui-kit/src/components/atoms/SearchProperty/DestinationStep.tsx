@@ -22,6 +22,9 @@ interface DestinationStepProps {
     cityCode?: string,
     countryCode?: string,
     destinationType?: string,
+    countryName?: string,
+    cityName?: string,
+    searchType?: string,
   ) => void;
   onContinue: () => void;
   labels: Required<SearchPropertyLabels>;
@@ -59,6 +62,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       cityCode?: string;
       countryCode?: string;
       countryName?: string;
+      cityName?: string;
       propertyCount?: number;
     }>
   >([]);
@@ -307,8 +311,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
     cityCode?: string;
     countryCode?: string;
     countryName?: string;
+    cityName?: string;
     propertyCount?: number;
   }) => {
+    const countryName =
+      dest.countryName ||
+      (dest.destinationType === "country" ? dest.title : undefined);
+    const cityName =
+      dest.destinationType === "city" ? dest.title : dest.cityName;
+
     try {
       const stored = localStorage.getItem("recent_searches");
       let recent: Array<{
@@ -317,6 +328,7 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
         cityCode?: string;
         countryCode?: string;
         countryName?: string;
+        cityName?: string;
         propertyCount?: number;
       }> = stored ? JSON.parse(stored) : [];
 
@@ -325,7 +337,8 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
         destinationType: dest.destinationType,
         cityCode: dest.cityCode,
         countryCode: dest.countryCode,
-        countryName: dest.countryName,
+        countryName,
+        cityName,
         propertyCount: dest.propertyCount,
       };
 
@@ -343,17 +356,15 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
 
     setInputValue(dest.title);
 
-    const cityCode =
-      dest.destinationType === "city" ? dest.cityCode : undefined;
-    const countryCode =
-      dest.destinationType === "country" ? dest.countryCode : undefined;
-
     onChange(
       dest.title,
       undefined,
-      cityCode,
-      countryCode,
+      dest.cityCode,
+      dest.countryCode,
       dest.destinationType,
+      countryName,
+      cityName,
+      "destinations",
     );
     setTimeout(onContinue, 150);
   };
@@ -361,12 +372,28 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
   const handlePropertySelect = (property: {
     propertyId: string;
     title: string;
+    cityName?: string;
+    countryName?: string;
+    iconDomain?: string;
+    iconPath?: string;
   }) => {
-    onChange(property.title, undefined);
+    onChange(
+      property.title,
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      property.countryName,
+      property.cityName,
+      "properties",
+    );
 
     const updatedSearchData = {
       ...searchData,
       destination: property.title,
+      cityName: property.cityName,
+      countryName: property.countryName,
+      searchType: "properties",
     };
 
     const params = new URLSearchParams();
@@ -390,6 +417,12 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
       params.set("cityCode", updatedSearchData.cityCode);
     if (updatedSearchData.countryCode)
       params.set("countryCode", updatedSearchData.countryCode);
+    if (updatedSearchData.cityName)
+      params.set("cityName", updatedSearchData.cityName);
+    if (updatedSearchData.countryName)
+      params.set("countryName", updatedSearchData.countryName);
+    if (updatedSearchData.searchType)
+      params.set("searchType", updatedSearchData.searchType);
 
     let baseUrl = "";
     const detailUrl = propertyDetailUrl || "/property-details";
@@ -625,10 +658,18 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
                                 onClick={() => handlePropertySelect(r)}
                                 className="py-[8px] px-0 sm:p-[8px] hover:bg-neutral-50 sm:rounded-[8px] transition-colors text-left w-full flex items-center gap-[8px] cursor-pointer focus:outline-none"
                               >
-                                <DynamicIcon
-                                  name="apartment"
-                                  className="size-[24px] text-text-on-light-strong shrink-0"
-                                />
+                                {r.iconDomain && r.iconPath ? (
+                                  <img
+                                    src={`${r.iconDomain}${r.iconPath}`}
+                                    alt=""
+                                    className="size-[24px] shrink-0 object-contain"
+                                  />
+                                ) : (
+                                  <DynamicIcon
+                                    name="apartment"
+                                    className="size-[24px] text-text-on-light-strong shrink-0"
+                                  />
+                                )}
                                 <div className="flex-1 min-w-0 flex flex-col">
                                   <span className="font-sans font-semibold text-[16px] leading-[24px] text-text-on-light-strong">
                                     {renderHighlightedText(r.title, inputValue)}

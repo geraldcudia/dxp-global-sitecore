@@ -122,7 +122,10 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                   experience?: string,
                   cityCode?: string,
                   countryCode?: string,
-                  destinationType?: string
+                  destinationType?: string,
+                  countryName?: string,
+                  cityName?: string,
+                  searchType?: string
                 ) => {
                   setSearchData((prev) => ({
                     ...prev,
@@ -131,6 +134,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                     cityCode,
                     countryCode,
                     destinationType,
+                    countryName,
+                    cityName,
+                    searchType,
                   }));
                 }}
                 onContinue={() => setCurrentStep("dates")}
