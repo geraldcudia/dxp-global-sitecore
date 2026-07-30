@@ -10,7 +10,8 @@
       "enabled": true,
       "type": "sxa",
       "buildCommand": "build",
-      "runCommand": "next:start"
+      "runCommand": "next:start",
+      "packageManager": "pnpm"
     },
     "mhnextjs-sitecore": {
       "path": "./rendering",
@@ -19,7 +20,8 @@
       "enabled": true,
       "type": "sxa",
       "buildCommand": "build",
-      "runCommand": "next:start"
+      "runCommand": "next:start",
+      "packageManager": "pnpm"
     }
   },
   "transforms": [
