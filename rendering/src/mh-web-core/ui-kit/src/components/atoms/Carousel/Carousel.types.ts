@@ -14,6 +14,9 @@ export type CarouselItem = {
   description?: string;
   eyebrow?: string;
 
+  imageWidth?: number;
+  imageHeight?: number;
+
   badgeLabel?: string;
   price?: number;
   currency?: string;
