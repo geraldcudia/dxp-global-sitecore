@@ -5,8 +5,23 @@
   "items": {
     "includes": [
       {
-        "name": "mediaMh",
-        "path": "/sitecore/media library/Project/mh/mh-base",
+        "name": "foundationMedia",
+        "path": "/sitecore/media library/Foundation/MH",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "featureMedia",
+        "path": "/sitecore/media library/Feature/MH",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "featureGlobalMedia",
+        "path": "/sitecore/media library/Feature/Global",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "projectMedia",
+        "path": "/sitecore/media library/Project/MH",
         "scope": "ItemAndDescendants"
       },
       {
@@ -123,8 +138,8 @@
         "allowedPushOperations": "CreateOnly"
       },
       {
-        "name": "dataPropertyOverviewMHBase",
-        "path": "/sitecore/content/mh/mh-base/Data/PropertyOverview",
+        "name": "dataPropertyDetailsMHBase",
+        "path": "/sitecore/content/mh/mh-base/Data/Property Details",
         "scope": "ItemAndDescendants",
         "allowedPushOperations": "CreateOnly"
       },
