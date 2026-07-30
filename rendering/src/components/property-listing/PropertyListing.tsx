@@ -145,7 +145,7 @@ export interface PropertyListingFields {
   PropertySortOptions: SortValueItem[];
   RoomSortByLabel: Field<string>;
   RoomSortOptions: SortValueItem[];
-  
+
   PropertyDetailUrl: LinkField;
 }
 
@@ -283,8 +283,10 @@ const PropertyListingContent = (props: PropertyListingProps) => {
   const showPropertyType = fields?.ShowPropertyType ?? { value: false };
   const starRating = fields?.StarRating ?? [];
   const showStarRating = fields?.ShowStarRating ?? { value: false };
-  const sortByLabel = fields?.SortByLabel ?? { value: "Sort By" };
-  const sortValues = fields?.SortValues ?? [];
+  const propertySortByLabel = fields?.PropertySortByLabel ?? "";
+  const propertySortOptions = fields?.PropertySortOptions ?? [];
+  const roomSortByLabel = fields?.RoomSortByLabel ?? "";
+  const roomSortOptions = fields?.RoomSortOptions ?? [];
   const guardedFields: PropertyListingFields = {
     ViewRoomRateLabel: viewRoomRateLabel,
     RatesFromLabel: ratesFromLabel,
@@ -339,8 +341,10 @@ const PropertyListingContent = (props: PropertyListingProps) => {
     ShowPropertyType: showPropertyType,
     StarRating: starRating,
     ShowStarRating: showStarRating,
-    SortByLabel: sortByLabel,
-    SortValues: sortValues,
+    PropertySortByLabel: propertySortByLabel,
+    PropertySortOptions: propertySortOptions,
+    RoomSortByLabel: roomSortByLabel,
+    RoomSortOptions: roomSortOptions,
   };
 
   const { data: properties, status, error, filterData } = usePropertyListing();
