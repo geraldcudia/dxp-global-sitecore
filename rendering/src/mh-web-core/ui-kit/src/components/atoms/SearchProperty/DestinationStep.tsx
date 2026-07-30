@@ -8,7 +8,11 @@ import {
   type DestinationSearchData,
 } from "../../../../../sdk-api/src";
 import { useAtomValue, useSetAtom } from "jotai";
-import { searchExploreAtom, loadSearchExploreAtom, resolveLocale } from "./search-state";
+import {
+  searchExploreAtom,
+  loadSearchExploreAtom,
+  resolveLocale,
+} from "./search-state";
 
 interface DestinationStepProps {
   searchData: SearchData;
@@ -539,6 +543,33 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
           className="flex flex-col gap-[20px] sm:gap-[24px] w-full"
           data-name="Results-List"
         >
+          {/* Use my current location */}
+          <button
+            type="button"
+            onClick={handleCurrentLocationClick}
+            className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
+          >
+            <div className="flex gap-[8px] items-center min-h-[44px] w-full">
+              <DynamicIcon
+                name="current-location"
+                className="size-[24px] text-text-on-light-strong shrink-0"
+              />
+              <div className="flex-1 min-w-0 flex flex-col justify-center">
+                <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
+                  {labels.useCurrentLocationLabel}
+                </span>
+                {hasLocationAccess === false ? (
+                  <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
+                    {labels.turnOnLocationAccessLabel}
+                  </span>
+                ) : currentLocationText ? (
+                  <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
+                    {`${labels.nearLabel} ${currentLocationText}`}
+                  </span>
+                ) : null}
+              </div>
+            </div>
+          </button>
           {activeTab === "destination" ? (
             inputValue ? (
               // Filled input destination tab results
@@ -636,34 +667,6 @@ export const DestinationStep: React.FC<DestinationStepProps> = ({
             ) : (
               // Empty input destination tab defaults (Current location + Recent searches + Trending worldwide)
               <div className="flex flex-col gap-[24px] w-full">
-                {/* Use my current location */}
-                <button
-                  type="button"
-                  onClick={handleCurrentLocationClick}
-                  className="flex flex-col items-start justify-center min-h-[60px] py-[8px] px-0 sm:p-[8px] w-full hover:bg-neutral-50 sm:rounded-[8px] transition-colors cursor-pointer text-left focus:outline-none"
-                >
-                  <div className="flex gap-[8px] items-center min-h-[44px] w-full">
-                    <DynamicIcon
-                      name="current-location"
-                      className="size-[24px] text-text-on-light-strong shrink-0"
-                    />
-                    <div className="flex-1 min-w-0 flex flex-col justify-center">
-                      <span className="font-sans font-medium text-[16px] leading-[24px] text-text-on-light-strong">
-                        {labels.useCurrentLocationLabel}
-                      </span>
-                      {hasLocationAccess === false ? (
-                        <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium underline">
-                          {labels.turnOnLocationAccessLabel}
-                        </span>
-                      ) : currentLocationText ? (
-                        <span className="font-sans font-normal text-[14px] leading-[20px] text-ui-medium">
-                          {`${labels.nearLabel} ${currentLocationText}`}
-                        </span>
-                      ) : null}
-                    </div>
-                  </div>
-                </button>
-
                 {/* RECENT SEARCHES */}
                 {recentSearches.length > 0 && (
                   <div className="flex flex-col gap-[8px] items-start w-full">
