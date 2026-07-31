@@ -19,12 +19,13 @@ SharedFields:
     {44A022DB-56D3-419A-B43B-E27E4D8E9C41}
     {D0F6BE14-2A2D-4C56-ACB5-80CAA573B8E2}
     {8BA7DAC6-32ED-4378-BD9E-5DA5B0F9848D}
+    {724E1569-BE2D-4F94-B916-CEF4EFC128C6}
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: 100
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "18543770-70fb-47d0-bcd5-b8030286a5a2"
+  Value: "2a739ceb-3ed9-43cd-8198-4026d01049e7"
 - ID: "f7d48a55-2158-4f02-9356-756654404f73"
   Hint: __Standard values
   Value: "{ECB23890-84FC-4272-BD9E-534E025E3DAE}"
@@ -49,11 +50,11 @@ Languages:
         sitecore\admin
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "1ea7ba02-cdd8-455c-8cd3-4afbd3f78804"
+      Value: "e4b0f7bd-f578-46b5-9e04-d2db818eda9a"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\lumali@deloitte.com
+        sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260629T082437Z
+      Value: 20260730T101955Z

@@ -9,13 +9,13 @@ SharedFields:
   Value: /sitecore/system/Settings/Foundation/Global/Enums/Filter/Property Type
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type
-  Value: "Single-Line Text"
+  Value: Multilist
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: 1500
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "136980ba-7427-4629-b23f-24478320616e"
+  Value: "d5fe23f5-38d8-41b6-b6ce-9d25ea87b582"
 Languages:
 - Language: en
   Fields:
@@ -44,11 +44,11 @@ Languages:
         sitecore\gcudia@deloitte.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "ad37965d-0174-4370-bfa2-b24ec3be3251"
+      Value: "661550f9-d61e-409f-88c5-83c1ad8a5e9c"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\gcudia@deloitte.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260709T104522Z
+      Value: 20260731T013841Z

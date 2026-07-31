@@ -42,15 +42,15 @@ interface Fields {
   whereCanWeTakeYouLabel?: Field<string>;
   findWhatMovesYouLabel?: Field<string>;
   noMatchingDestinationsLabel?: Field<string>;
+  recentSearchCountMax?: Field<number>;
+  timeTransition?: Field<number>;
 
   // Dates Content
   headerDatesTitle?: Field<string>;
   exactDateTabLabel?: Field<string>;
   flexibleTabLabel?: Field<string>;
   chooseDatesLabel?: Field<string>;
-  selectDatesLabel?: Field<string>;
-  nightSingleLabel?: Field<string>;
-  nightPluralLabel?: Field<string>;
+  selectNightsLabel?: Field<string>;
   whenAreYouStayingHeading?: Field<string>;
   checkInLabel?: Field<string>;
   checkOutLabel?: Field<string>;
@@ -76,6 +76,9 @@ interface Fields {
   roomHeaderPrefix?: Field<string>;
   adultsLabel?: Field<string>;
   childrenLabel?: Field<string>;
+  guestMax?: Field<number>;
+  roomCountMax?: Field<number>;
+  childrenAgeMax?: Field<number>;
 
   //Review Details Content
   headerReviewDetailsTitle?: Field<string>;
@@ -203,8 +206,6 @@ const SearchPanelInner = ({
     continueLabel: fields?.continueLabel?.value || DEFAULT_LABELS.continueLabel,
     chooseDatesLabel:
       fields?.chooseDatesLabel?.value || DEFAULT_LABELS.chooseDatesLabel,
-    selectDatesLabel:
-      fields?.selectDatesLabel?.value || DEFAULT_LABELS.selectDatesLabel,
     roomSingleLabel:
       fields?.roomSingleLabel?.value || DEFAULT_LABELS.roomSingleLabel,
     roomPluralLabel:
@@ -213,10 +214,6 @@ const SearchPanelInner = ({
       fields?.guestSingleLabel?.value || DEFAULT_LABELS.guestSingleLabel,
     guestPluralLabel:
       fields?.guestPluralLabel?.value || DEFAULT_LABELS.guestPluralLabel,
-    nightSingleLabel:
-      fields?.nightSingleLabel?.value || DEFAULT_LABELS.nightSingleLabel,
-    nightPluralLabel:
-      fields?.nightPluralLabel?.value || DEFAULT_LABELS.nightPluralLabel,
     searchPropertiesLabel:
       fields?.searchPropertiesLabel?.value ||
       DEFAULT_LABELS.searchPropertiesLabel,

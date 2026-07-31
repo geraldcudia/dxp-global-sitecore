@@ -2,7 +2,7 @@
 ID: "f21db298-7a6e-4203-947f-247194c5d9c7"
 Parent: "80f00287-c8dd-44a6-9f24-141e57faf13d"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Dates Content/selectDatesLabel
+Path: /sitecore/templates/Feature/MH/Search/SearchPanel/Dates Content/selectNightsLabel
 SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type

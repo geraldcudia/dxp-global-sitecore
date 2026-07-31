@@ -65,6 +65,16 @@ Languages:
     - ID: "3cee7e27-eb6a-44b0-a052-96b0e2499095"
       Hint: ViewPropertyPageLabel
       Value: View Property Page
+    - ID: "52473c37-f6e6-4197-89be-848f675e216f"
+      Hint: Amenities
+      Value: |
+        {FD3B36BA-1CCF-4514-A401-BAB0AA804F1F}
+        {1AC7735E-C7E1-424E-A73E-25AE883F3FB3}
+        {9A6E1CD2-1FB7-4EB8-AD54-250564EB7FF2}
+        {E6708537-5E5A-44E2-964E-07EBF3F07F41}
+        {BF4136A8-92CB-40B7-8088-E14927406BD3}
+        {36D89EE0-D629-43A8-AF11-F0611AE9B0C5}
+        {A5947B9C-2408-4FF4-9331-A8C7A863A2E4}
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -123,7 +133,7 @@ Languages:
       Value: 1
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "69e20262-3308-433e-ad2d-5684403b2954"
+      Value: "eb70192e-e42d-47fa-9592-e6e729e982c8"
     - ID: "8cdc98a7-467f-493a-bc73-182e75bdb9dd"
       Hint: ExplorePropertyLabel
       Value: EXPLORE PROPERTY
@@ -157,7 +167,7 @@ Languages:
       Value: View Room Rates
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20260730T054615Z
+      Value: 20260731T015005Z
     - ID: "dc01c384-22c2-4d40-876e-28e0859b204a"
       Hint: PromoCodeLink
       Value: |
