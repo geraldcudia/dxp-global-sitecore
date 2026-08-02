@@ -1,0 +1,45 @@
+name: Promote XMCloud Deployment
+description: Promote XMCloud Deployment
+
+inputs:
+  promote_env:
+    description: Which environment to promote from
+    required: true
+    default: "DEV"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+    - name: Ensure Dotnetcore enabled
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: "8.x"
+    - name: Promote XMC Deployment to STG
+      shell: powershell
+      run: |
+        dotnet tool restore
+        dotnet sitecore cloud login --client-credentials --client-id ${{ env.XMCLOUD_CLIENT_ID }} --client-secret ${{ env.XMCLOUD_CLIENT_SECRET }} --verbose --allow-write true
+
+        # Get the environment list
+        $environment_list = dotnet sitecore cloud environment list --project-id ${{ env.XMCLOUD_PROJECT_ID }} --json
+        $environments = $environment_list | ConvertFrom-Json
+        Write-Output $environments
+
+        # Capture the last successful deployment ID
+        $environments | ForEach-Object { if ($_.name -eq '${{ inputs.promote_env }}') { $deployment_id = $_.lastSuccessfulDeploymentId } }
+
+        if ($null -eq $deployment_id -or $deployment_id -eq '') {
+            Write-Output "No matching environment was found!"
+            exit 1
+        }
+
+        # Promote deployment
+        Write-Output "Promoting XMCloud deployment-id $deployment_id to Staging (XMCloud environment-id ${{ env.XMCLOUD_ENVIRONMENT_ID }})"
+        dotnet sitecore cloud environment promote --environment-id ${{ env.XMCLOUD_ENVIRONMENT_ID }} --source-id $deployment_id | Tee-Object -FilePath console.output
+
+        # Check deployment status
+        if (-not (Select-String -Path console.output -Pattern "Your deployment is complete and the Sitecore CM instance is available")) {
+            exit 1
+        }

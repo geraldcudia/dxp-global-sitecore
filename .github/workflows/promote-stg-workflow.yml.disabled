@@ -1,0 +1,30 @@
+name: mh-sitecore-promote-stg
+
+on:
+  push:
+    branches:
+      - staging
+
+jobs:
+  promote_xmc_deployment:
+    name: XMCloud - Promote Deployment
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Promote XMCloud DEV to STG
+        uses: ./.github/actions/promote-xmc-deploy
+        with:
+          promote_env: DEV
+        env:
+          XMCLOUD_CLIENT_ID: ${{ secrets.XMCLOUD_CLIENT_ID }}
+          XMCLOUD_CLIENT_SECRET: ${{ secrets.XMCLOUD_CLIENT_SECRET }}
+          XMCLOUD_ENVIRONMENT_ID: ${{ secrets.XMCLOUD_ENVIRONMENT_ID_STG }}
+          XMCLOUD_PROJECT_ID: ${{ vars.XMCLOUD_PROJECT_ID }}
+      - name: Clean up & Publish
+        uses: ./.github/actions/cleanup-pub
+        env:
+          XMCLOUD_CLIENT_ID: ${{ secrets.XMCLOUD_CLIENT_ID }}
+          XMCLOUD_CLIENT_SECRET: ${{ secrets.XMCLOUD_CLIENT_SECRET }}
+          XMCLOUD_ENVIRONMENT_ID: ${{ secrets.XMCLOUD_ENVIRONMENT_ID_STG }}
+          ENVIRONMENT_NAME: stg

@@ -232,6 +232,93 @@ definitions:
           - dotnet tool restore
           - dotnet sitecore cloud login --client-credentials --client-id $SITECOREAI_CLIENT_ID --client-secret $SITECOREAI_CLIENT_SECRET --allow-write true
           - dotnet sitecore cloud editinghost deploy --environment-id $SITECOREAI_EDITING_HOST_ID_DEV --upload
+        after-script:
+          - |
+            if [ "$BITBUCKET_EXIT_CODE" != "0" ]; then
+              echo "Deployment failed with exit code $BITBUCKET_EXIT_CODE! Fetching latest logs..."
+              # Ensure jq and unzip are installed
+              if ! command -v jq >/dev/null 2>&1 || ! command -v unzip >/dev/null 2>&1; then
+                echo "Installing jq and unzip..."
+                apt-get update && apt-get install -y jq unzip
+              fi
+              
+              # Resolve variables supporting both DSI_ and non-DSI_ prefixes
+              CLIENT_ID=${DSI_SITECOREAI_CLIENT_ID:-$SITECOREAI_CLIENT_ID}
+              CLIENT_SECRET=${DSI_SITECOREAI_CLIENT_SECRET:-$SITECOREAI_CLIENT_SECRET}
+              PROJECT_ID=${DSI_SITECOREAI_PROJECT_ID:-$SITECOREAI_PROJECT_ID}
+              ENV_ID_DEV=${DSI_SITECOREAI_ENVIRONMENT_ID_DEV:-$SITECOREAI_ENVIRONMENT_ID_DEV}
+              EH_ID_DEV=${DSI_SITECOREAI_EDITING_HOST_ID_DEV:-$SITECOREAI_EDITING_HOST_ID_DEV}
+              
+              dotnet tool restore
+              dotnet sitecore cloud login --client-credentials --client-id "$CLIENT_ID" --client-secret "$CLIENT_SECRET" --allow-write true
+              
+              echo "=== Verifying Bitbucket Pipelines Variables ==="
+              for var_name in CLIENT_ID CLIENT_SECRET PROJECT_ID ENV_ID_DEV EH_ID_DEV; do
+                eval var_val=\$$var_name
+                if [ -z "$var_val" ]; then
+                  echo "[WARNING] Bitbucket Variable $var_name is empty!"
+                else
+                  echo "[OK] Bitbucket Variable $var_name is configured."
+                fi
+              done
+
+              echo "=== XM Cloud Environment Variables (Editing Host: $EH_ID_DEV) ==="
+              dotnet sitecore cloud environment variable list --environment-id "$EH_ID_DEV" || echo "Failed to fetch variables for Editing Host."
+              
+              echo "=== XM Cloud Environment Variables (Dev Env: $ENV_ID_DEV) ==="
+              dotnet sitecore cloud environment variable list --environment-id "$ENV_ID_DEV" || echo "Failed to fetch variables for Dev."
+
+              echo "Retrieving deployments list for Editing Host ($EH_ID_DEV)..."
+              DEPLOYMENTS_JSON=$(dotnet sitecore cloud deployment list --environment-id "$EH_ID_DEV" --json 2>/dev/null)
+              echo "Raw Editing Host Deployments output:"
+              echo "$DEPLOYMENTS_JSON"
+              
+              # Check if the result is empty or not valid JSON list
+              if [ -z "$DEPLOYMENTS_JSON" ] || [ "$DEPLOYMENTS_JSON" == "[]" ] || [ "$DEPLOYMENTS_JSON" == "null" ] || ! echo "$DEPLOYMENTS_JSON" | jq '.' >/dev/null 2>&1; then
+                echo "No active deployments found for Editing Host ($EH_ID_DEV). Checking main Environment ID ($ENV_ID_DEV)..."
+                DEPLOYMENTS_JSON=$(dotnet sitecore cloud deployment list --environment-id "$ENV_ID_DEV" --json 2>/dev/null)
+                echo "Raw Main Environment Deployments output:"
+                echo "$DEPLOYMENTS_JSON"
+              fi
+
+              if echo "$DEPLOYMENTS_JSON" | jq '.' >/dev/null 2>&1; then
+                echo "Deployments list found and parsed successfully!"
+                echo "Deployments (last 5):"
+                echo "$DEPLOYMENTS_JSON" | jq 'sort_by(.started) | reverse | .[0:5]'
+                
+                DEPLOY_ID=$(echo "$DEPLOYMENTS_JSON" | jq -r 'sort_by(.started) | last | .id')
+                if [ -n "$DEPLOY_ID" ] && [ "$DEPLOY_ID" != "null" ]; then
+                  echo "Fetching logs for deployment: $DEPLOY_ID"
+                  dotnet sitecore cloud deployment log --deployment-id "$DEPLOY_ID" --path ./deploy-log
+                  LOG_FILE=$(find . -maxdepth 1 -name "deploy-log*" | head -n 1)
+                  if [ -n "$LOG_FILE" ]; then
+                    echo "=== Log file found: $LOG_FILE ==="
+                    if [[ "$LOG_FILE" == *.zip ]]; then
+                      if command -v unzip >/dev/null 2>&1; then
+                        unzip -o "$LOG_FILE" -d ./deploy-log-dir
+                      else
+                        python3 -c "import zipfile; zipfile.ZipFile('$LOG_FILE').extractall('./deploy-log-dir')"
+                      fi
+                      find ./deploy-log-dir -type f -exec echo "=== File: {} ===" \; -exec cat {} \;
+                    else
+                      cat "$LOG_FILE"
+                    fi
+                  else
+                    echo "Could not download log file. Trying stdout..."
+                    dotnet sitecore cloud deployment log --deployment-id "$DEPLOY_ID"
+                  fi
+                else
+                  echo "No valid deployment ID could be parsed."
+                fi
+              else
+                echo "Could not retrieve any valid deployments list from either environment."
+              fi
+            else
+              echo "Deployment succeeded."
+            fi
+        artifacts:
+          - deploy-log*
+          - deploy-log-dir/**
 
     - step: &deploy-editing-host-stg
         name: Deploy Next.js to Sitecore Deploy Editing Host (Staging)

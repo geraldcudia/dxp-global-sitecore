@@ -1,0 +1,34 @@
+name: Clean up and publish to XM Cloud (with Bash)
+description: Clean up and publish to XM Cloud (with Bash)
+
+runs:
+  using: 'composite'
+  steps:
+    - name: XMCloud Login and Connect
+      shell: bash
+      run: |
+        dotnet sitecore cloud login --client-credentials --client-id ${{ env.XMCLOUD_CLIENT_ID }} --client-secret ${{ env.XMCLOUD_CLIENT_SECRET }} --verbose --allow-write true
+        dotnet sitecore cloud environment connect -id ${{ env.XMCLOUD_ENVIRONMENT_ID }} --allow-write true
+    - name: Itemres CleanUp (Bash)
+      shell: bash
+      run: |
+        if [ -f "sitecore_itemres.json" ]; then
+          cat "sitecore_itemres.json" | jq -r '.cleanUp[] | select(.recurse == true) | .path' | while read path; do
+            echo "Cleaning up path $path recursively"
+              dotnet sitecore itemres cleanup -n "${{ env.ENVIRONMENT_NAME }}" -p "$path" -f -r -v
+          done
+          cat "sitecore_itemres.json" | jq -r '.cleanUp[] | select(.recurse == false) | .path' | while read path; do
+            echo "Cleaning up path $path only"
+              dotnet sitecore itemres cleanup -n "${{ env.ENVIRONMENT_NAME }}" -p "$path" -f -v
+          done
+        fi
+
+    - name: XMCloud Publish (Bash)
+      shell: bash
+      run: |
+        if [ -f "sitecore_publish.json" ]; then
+          cat "sitecore_publish.json" | jq -r '.publish[].path' | while read path; do
+            echo "Publishing path $path"
+              dotnet sitecore publish item -n "${{ env.ENVIRONMENT_NAME }}" -p "$path" -v
+          done
+        fi

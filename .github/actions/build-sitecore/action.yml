@@ -1,0 +1,54 @@
+name: "Build Sitecore"
+description: "Build and test the Sitecore VS solution"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Setup NuGet
+      uses: NuGet/setup-nuget@v2
+      with:
+        nuget-version: "latest"
+    - name: Setup msbuild
+      uses: microsoft/setup-msbuild@v2
+
+    - name: Restore NuGet Packages
+      shell: powershell
+      run: dotnet restore 'XmCloudAuthoring.sln'
+      working-directory: ${{ github.workspace }}/authoring
+    - name: Build Sitecore Solution
+      shell: powershell
+      run: msbuild XmCloudAuthoring.sln /p:Configuration=Release /p:DeployOnBuild=false
+      working-directory: ${{ github.workspace }}/authoring
+
+    - name: Check for Tests Projects
+      id: check_tests
+      shell: powershell
+      env:
+        GITHUB_OUTPUT: ${{ github.output }}
+      run: |
+        $testProjects = Get-ChildItem -Recurse -Filter *.Tests.csproj
+        if ($testProjects.Count -eq 0) {
+          Write-Output "No test projects found. Skipping tests."
+          echo "::set-output name=TESTS_FOUND::false"
+        } else {
+          Write-Output "Test projects found. Running tests."
+          echo "::set-output name=TESTS_FOUND::true"
+        }
+      working-directory: ${{ github.workspace }}
+
+    - name: Run Unit Test for Sitecore Solution
+      shell: powershell
+      if: steps.check_tests.outputs.TESTS_FOUND == 'true'
+      env:
+        ANY_TESTS: steps.check_tests.outputs.TESTS_FOUND
+      run: |
+        echo "ANY_TESTS: $ANY_TESTS"
+        dotnet test '**/*.Tests.csproj'
+      working-directory: ${{ github.workspace }}
+
+    - name: Publish Unit Test Results for Sitecore Solution
+      if: steps.check_tests.outputs.TESTS_FOUND == 'true'
+      uses: actions/upload-artifact@v4
+      with:
+        name: test-results
+        path: "**/TEST-*.xml"

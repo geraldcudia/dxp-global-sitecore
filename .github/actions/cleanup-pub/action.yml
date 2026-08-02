@@ -1,0 +1,21 @@
+name: Clean up and publish to XM Cloud (with Powershell)
+description: Clean up and publish to XM Cloud (with Powershell)
+
+runs:
+  using: 'composite'
+  steps:
+  - name: XMCloud Login and Connect
+    shell: powershell
+    run: |
+      dotnet sitecore cloud login --client-credentials --client-id ${{ env.XMCLOUD_CLIENT_ID }} --client-secret ${{ env.XMCLOUD_CLIENT_SECRET }} --verbose --allow-write true
+      dotnet sitecore cloud environment connect -id ${{ env.XMCLOUD_ENVIRONMENT_ID }} --allow-write true
+  - name: Itemres CleanUp
+    shell: powershell
+    run: |
+      if (Test-Path "sitecore_itemres.json") { Get-Content "sitecore_itemres.json" | ConvertFrom-Json | Select-Object -ExpandProperty cleanUp | Where-Object { $_.recurse -eq $true } | ForEach-Object { $path = $_.path; Write-Output "Cleaning up path $path recursively"; & dotnet sitecore itemres cleanup -n "${{ env.ENVIRONMENT_NAME }}" -p "$path" -f -r -v } }
+      if (Test-Path "sitecore_itemres.json") { Get-Content "sitecore_itemres.json" | ConvertFrom-Json | Select-Object -ExpandProperty cleanUp | Where-Object { $_.recurse -eq $false } | ForEach-Object { $path = $_.path; Write-Output "Cleaning up path $path only"; & dotnet sitecore itemres cleanup -n "${{ env.ENVIRONMENT_NAME }}" -p "$path" -f -v } }
+  
+  - name: XMCloud Publish
+    shell: powershell
+    run: |
+      if (Test-Path "sitecore_publish.json") { Get-Content "sitecore_publish.json" | ConvertFrom-Json | Select-Object -ExpandProperty publish | ForEach-Object { $path = $_.path; Write-Output "Publishing path $path"; & dotnet sitecore publish item -n "${{ env.ENVIRONMENT_NAME }}" -p "$path" -v } }

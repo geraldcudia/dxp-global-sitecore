@@ -1,0 +1,34 @@
+name: Deploy to XMCloud
+description: Deploy to XMCloud
+
+inputs:
+  shell:
+    description: Which shell to run the commands
+    required: true
+    default: "bash"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+    - name: Ensure Dotnetcore enabled
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: "8.x"
+    # Will be enabled when Search environment is provisioned
+    # - name: Set and Retrieve Github ENV variables
+    #   shell: ${{ inputs.shell }}
+    #   run: |
+    #     echo "SITECORE_SEARCH_CUSTOMER_API_KEY=${{ env.SITECORE_SEARCH_CUSTOMER_API_KEY }}" >> $GITHUB_ENV
+    #     echo "SITECORE_SEARCH_CUSTOMER_KEY=${{ env.SITECORE_SEARCH_CUSTOMER_KEY }}" >> $GITHUB_ENV
+    #     echo "SITECORE_SEARCH_ENVIRONMENT=${{ env.SITECORE_SEARCH_ENVIRONMENT }}" >> $GITHUB_ENV
+    - name: Dotnet Tools Restore
+      shell: ${{ inputs.shell }}
+      run: dotnet tool restore
+    - name: XMCloud Login
+      shell: ${{ inputs.shell }}
+      run: dotnet sitecore cloud login --client-credentials --client-id ${{ env.XMCLOUD_CLIENT_ID }} --client-secret ${{ env.XMCLOUD_CLIENT_SECRET }} --verbose --allow-write true
+    - name: XMCloud Deploy
+      shell: ${{ inputs.shell }}
+      run: dotnet sitecore cloud deployment create --environment-id ${{ env.XMCLOUD_ENVIRONMENT_ID }} --upload --waitForPostActions --verbose

@@ -1,0 +1,56 @@
+name: mh-sitecore-deployment
+
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  validate_sitecore_backend:
+    name: Validate Sitecore Backend
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Build and test the Sitecore solution
+        uses: ./.github/actions/build-sitecore
+
+  validate_rendering:
+    name: Validate Rendering (Next.js)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate Rendering
+        uses: ./.github/actions/validate-rendering
+
+  validate_storybook:
+    name: Validate Storybook
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate Storybook
+        uses: ./.github/actions/validate-storybook
+
+  # xmcloud_deploy_dev:
+  #   name: Deployment to XMCloud Dev
+  #   runs-on: ubuntu-latest
+  #   environment: DEV
+  #   needs: [validate_sitecore_backend, validate_rendering, validate_storybook]
+  #   steps:
+  #     - name: Checkout repository
+  #       uses: actions/checkout@v4
+  #     - name: Deploy to XM Cloud
+  #       uses: ./.github/actions/deploy-xmcloud
+  #       env:
+  #         XMCLOUD_CLIENT_ID: ${{ secrets.XMCLOUD_CLIENT_ID }}
+  #         XMCLOUD_CLIENT_SECRET: ${{ secrets.XMCLOUD_CLIENT_SECRET }}
+  #         XMCLOUD_ENVIRONMENT_ID: ${{ secrets.XMCLOUD_ENVIRONMENT_ID_DEV }}
+  #     - name: Clean up & Publish
+  #       uses: ./.github/actions/cleanup-pub-bash
+  #       env:
+  #         XMCLOUD_CLIENT_ID: ${{ secrets.XMCLOUD_CLIENT_ID }}
+  #         XMCLOUD_CLIENT_SECRET: ${{ secrets.XMCLOUD_CLIENT_SECRET }}
+  #         XMCLOUD_ENVIRONMENT_ID: ${{ secrets.XMCLOUD_ENVIRONMENT_ID_DEV }}
+  #         ENVIRONMENT_NAME: dev

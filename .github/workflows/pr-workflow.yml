@@ -1,0 +1,100 @@
+name: mh-sitecore-build
+
+on:
+  pull_request:
+    branches:
+      - main
+      - develop
+      - staging
+      - release/*
+      - hotfix/*
+
+jobs:
+  validate_branch_name:
+    name: Validate Branch Name
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check branch name
+        shell: bash
+        run: |
+          BRANCH_NAME="${{ github.head_ref }}"
+          REGEX="^(feat|feature|fix|bugfix|hotfix|docs|style|refactor|perf|test|build|ci|chore|revert|release)\/.*$|^(main|develop|staging|dmz)$"
+          if [[ ! $BRANCH_NAME =~ $REGEX ]]; then
+            echo "Error: Branch name '$BRANCH_NAME' does not match the required format."
+            echo "Allowed prefixes: feat/, feature/, bugfix/, fix/, hotfix/, style/, refactor/, chore/, docs/, test/, ci/, perf/, build/, revert/, release/"
+            echo "Or literal: main, develop, staging, dmz"
+            exit 1
+          fi
+
+  validate_pr_title:
+    name: Validate PR Title
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check PR title
+        shell: bash
+        run: |
+          PR_TITLE="${{ github.event.pull_request.title }}"
+          # Regex for type(scope): subject (scope is optional)
+          REGEX="^(feat|feature|fix|bugfix|hotfix|docs|style|refactor|perf|test|build|ci|chore|revert|release)(\(.+\))?: .{1,100}$"
+          if [[ ! $PR_TITLE =~ $REGEX ]]; then
+            echo "Error: PR title '$PR_TITLE' does not match the required format 'type(scope): subject'."
+            echo "Allowed types: feat, feature, fix, bugfix, hotfix, docs, style, refactor, perf, test, build, ci, chore, revert, release"
+            echo "Example: feat(auth): add login functionality"
+            exit 1
+          fi
+
+  validate_sitecore_backend:
+    needs: [validate_branch_name, validate_pr_title]
+    name: Validate Sitecore Backend
+
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Build and test the Sitecore solution
+        uses: ./.github/actions/build-sitecore
+
+  validate_xmc_modules:
+    needs: [validate_branch_name, validate_pr_title]
+    name: Validate XMCloud Modules
+    runs-on: windows-latest
+    environment: DEV
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Ensure Dotnetcore enabled
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.x"
+      - name: Dotnet Tools Restore
+        shell: powershell
+        run: dotnet tool restore
+      - name: XMCloud Login
+        shell: powershell
+        run: dotnet sitecore cloud login --client-credentials --client-id ${{ secrets.XMCLOUD_CLIENT_ID }} --client-secret ${{ secrets.XMCLOUD_CLIENT_SECRET }} --verbose --allow-write true
+      - name: XMCloud Connect
+        shell: powershell
+        run: dotnet sitecore cloud environment connect --environment-id ${{ secrets.XMCLOUD_ENVIRONMENT_ID_DEV }} --verbose --allow-write true
+      - name: XMCloud Ser Push WhatIf
+        shell: powershell
+        run: dotnet sitecore ser push -n dev -w
+
+  validate_rendering:
+    needs: [validate_branch_name, validate_pr_title]
+    name: Validate Rendering (Next.js)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate Rendering
+        uses: ./.github/actions/validate-rendering
+
+  validate_storybook:
+    needs: [validate_branch_name, validate_pr_title]
+    name: Validate Storybook
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate Storybook
+        uses: ./.github/actions/validate-storybook
